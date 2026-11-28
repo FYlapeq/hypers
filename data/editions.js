@@ -5,6 +5,135 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "world",
+        "published": "2026-11-28",
+        "who": "Ludwig",
+        "initials": "LA",
+        "category": "Stream",
+        "hype": 3,
+        "title": "Ludwig na streamie kupował każdą reklamę, którą zobaczył w internecie",
+        "summary": "Ludwig wrzucił na YouTube zapis ponad siedmiogodzinnego streamu pod hasłem „Buy every ad I see online”. Po części z reklamami w planie było GTA.",
+        "body": [
+          "Amerykański streamer Ludwig Ahgren opublikował na swoim kanale na YouTube zapis piątkowego streamu zatytułowanego „Buy every ad I see online”, czyli „kupuję każdą reklamę, jaką zobaczę w sieci”. W tytule zapowiedział też, że po tej części przyjdzie czas na GTA.",
+          "Nagranie trwa niespełna osiem godzin. Do 14:16 w sobotę miało prawie 296 tys. wyświetleń.",
+          "W opisie Ludwig podlinkował swoje projekty, m.in. studio gier Offbrand i grę, którą tworzy z Northernlionem. Widzowie w komentarzach wspominają zabawne momenty z segmentu z reklamami i żegnają się z jego niedawnym maratonem GTA 6."
+        ],
+        "sources": [
+          {
+            "name": "Ludwig / YouTube",
+            "url": "https://www.youtube.com/watch?v=y_8tCLDKLLw",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=y_8tCLDKLLw",
+        "caption": {
+          "credit": "Ludwig / YouTube",
+          "text": "Miniatura zapisu streamu, w którym Ludwig kupował rzeczy z reklam napotkanych w internecie. To z tego nagrania pochodzą informacje o formacie i długości transmisji."
+        },
+        "ig": [
+          "ludwigahgren"
+        ],
+        "insta": {
+          "tytul": "Ludwig kupował na streamie każdą reklamę, którą zobaczył w necie",
+          "opis": "Zapis trwa prawie 8 godzin, a po zakupach w planie było jeszcze GTA."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/y_8tCLDKLLw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/y_8tCLDKLLw/hqdefault.jpg",
+          "credit": "Ludwig / YouTube",
+          "href": "https://www.youtube.com/watch?v=y_8tCLDKLLw",
+          "alt": "Miniatura streamu Ludwiga „Buy every ad I see online”",
+          "caption": "Miniatura zapisu streamu Ludwiga z zakupami z reklam."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-28",
+        "who": "Kai Cenat",
+        "initials": "KC",
+        "category": "Stream",
+        "hype": 3,
+        "title": "Kai Cenat rozdawał na streamie konsole PS5. Zapis ma ponad 900 tys. wyświetleń",
+        "summary": "Kai Cenat zrobił stream pod hasłem „Click here, win PS5”, na którym widzowie mogli wygrać PlayStation 5. Zapis szybko przekroczył 900 tys. wyświetleń.",
+        "body": [
+          "Kai Cenat opublikował na kanale Kai Cenat Live zapis streamu zatytułowanego „Click here, win PS5”. Transmisja trwała prawie dwie godziny, a jej motywem było rozdawanie konsol PlayStation 5 widzom.",
+          "W sobotę rano, kilka godzin po publikacji, nagranie miało ok. 918 tys. wyświetleń i ponad 22 tys. polubień (odczyt o 6:16).",
+          "W komentarzach jedni widzowie dziękują za wygraną konsolę, inni żałują, że przegapili transmisję, a część pyta, czy podobne rozdania obejmą też inne kraje."
+        ],
+        "sources": [
+          {
+            "name": "Kai Cenat Live / YouTube",
+            "url": "https://www.youtube.com/watch?v=ncWi3tk2nkM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=ncWi3tk2nkM",
+        "caption": {
+          "credit": "Kai Cenat Live / YouTube",
+          "text": "Miniatura zapisu streamu z rozdawaniem konsol PS5. Liczby i reakcje widzów w tekście pochodzą spod tego nagrania."
+        },
+        "ig": [
+          "kaicenat"
+        ],
+        "insta": {
+          "tytul": "Kai Cenat rozdawał widzom PS5 na streamie",
+          "opis": "Zapis w kilka godzin dobił do ponad 900 tys. wyświetleń, a w komentarzach ludzie chwalą się wygraną 🎮"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/ncWi3tk2nkM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/ncWi3tk2nkM/hqdefault.jpg",
+          "credit": "Kai Cenat Live / YouTube",
+          "href": "https://www.youtube.com/watch?v=ncWi3tk2nkM",
+          "alt": "Miniatura streamu Kaia Cenata „Click here, win PS5”",
+          "caption": "Miniatura streamu Kaia Cenata z rozdawaniem PS5."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-11-27",
+        "who": "NataliaMagical",
+        "initials": "NM",
+        "category": "Vlog",
+        "hype": 2,
+        "title": "NataliaMagical zabrała widzów na zakupy w Black Friday. Kupiła kolczyki Swarovski i ciuchy Nike",
+        "summary": "NataliaMagical wrzuciła vlog z tegorocznego Black Friday. Pokazuje w nim, co kupiła na promocjach: kolczyki Swarovski i ubrania Nike.",
+        "body": [
+          "NataliaMagical opublikowała w piątek wieczorem vlog „BLACK FRIDAY 🛍️ Kolczyki Swarovski i ciuchy Nike”. Jak pisze w opisie, zabiera w nim widzów na zakupy i pokazuje, co udało jej się kupić na promocjach.",
+          "Film trwa ok. 35 minut. W sobotę o 6:16 miał ok. 4,5 tys. wyświetleń.",
+          "W komentarzach widzowie chwalą kolczyki i wracają do tematu jej nadchodzącego teledysku, o którego przygotowaniach Natalia opowiadała w poprzednich vlogach."
+        ],
+        "sources": [
+          {
+            "name": "NataliaMagical / YouTube",
+            "url": "https://www.youtube.com/watch?v=8ViAepcetjM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=8ViAepcetjM",
+        "caption": {
+          "credit": "NataliaMagical / YouTube",
+          "text": "Miniatura vloga z zakupów w Black Friday. To w tym filmie Natalia pokazuje kupione kolczyki i ubrania."
+        },
+        "insta": {
+          "tytul": "NataliaMagical pokazała, co kupiła w Black Friday",
+          "opis": "W nowym vlogu chwali się kolczykami Swarovski i ciuchami z Nike."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/8ViAepcetjM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/8ViAepcetjM/hqdefault.jpg",
+          "credit": "NataliaMagical / YouTube",
+          "href": "https://www.youtube.com/watch?v=8ViAepcetjM",
+          "alt": "Miniatura vloga NataliiMagical z zakupów w Black Friday",
+          "caption": "Miniatura vloga NataliiMagical z Black Friday."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "pl",
         "published": "2026-11-27",
         "who": "Young Multi",
@@ -230,6 +359,211 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-11-28",
+        "who": "USA",
+        "initials": "US",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "Wojskowa czekolada armii USA miała celowo smakować „trochę lepiej niż gotowany ziemniak”",
+        "summary": "Batonik D-ration z 1937 r. zaprojektowano tak, żeby żołnierze nie zjadali go jak słodyczy, tylko trzymali na czarną godzinę.",
+        "body": [
+          "Czekolada jest częścią racji żywnościowych armii USA od 1937 r., kiedy pojawił się batonik D-ration. Miał dawać dużo energii, mieścić się w kieszeni i nie topić się w upale.",
+          "Wojsko zamówiło go tak, żeby smakował tylko „trochę lepiej niż gotowany ziemniak”. Chodziło o to, żeby żołnierze nie zjadali go od razu jak zwykłej słodyczy, tylko zostawiali na sytuację awaryjną."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Military_chocolate_(United_States)"
+          },
+          {
+            "name": "thevintagenews.com",
+            "url": "https://www.thevintagenews.com/2016/10/28/hersheys-field-ration-d-bars-did-not-melt-in-heat-and-tasted-just-a-little-better-than-a-boiled-potato/"
+          }
+        ],
+        "insta": {
+          "tytul": "Wojskowa czekolada w USA miała smakować jak… gotowany ziemniak",
+          "opis": "Specjalnie. Żeby żołnierze nie zjadali jej od razu, tylko trzymali na czarną godzinę."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/D_ration_chocolate_bar.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:D_ration_chocolate_bar.jpg",
+          "credit": "U.S. Army Center Of Military History / Wikimedia Commons, Public domain",
+          "alt": "Batonik czekoladowy D-ration w opakowaniu",
+          "caption": "Wojskowy batonik czekoladowy D-ration."
+        },
+        "caption": {
+          "credit": "U.S. Army Center Of Military History / Wikimedia Commons",
+          "text": "Na zdjęciu oryginalny batonik D-ration, o którym jest ciekawostka. Widać na nim, że był to zwykły, kompaktowy baton do noszenia w kieszeni munduru."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-28",
+        "who": "Starożytny Rzym",
+        "initials": "SR",
+        "category": "Historia",
+        "hype": 4,
+        "title": "O rzymskim cesarzu Silbannakusie nikt nie wiedział do XX wieku. Zdradziły go dwie monety",
+        "summary": "Silbannakus nie pojawia się w żadnym zachowanym dokumencie z epoki. O jego istnieniu wiemy tylko dzięki dwóm monetom z jego imieniem.",
+        "body": [
+          "Silbannakus był cesarzem albo uzurpatorem w czasie kryzysu III wieku, ok. 250 r. Żadne zachowane źródło pisane z tamtych czasów o nim nie wspomina.",
+          "Historycy dowiedzieli się o nim dopiero w XX wieku, gdy znaleziono dwie monety z jego imieniem: pierwszą w latach 30., drugą w latach 80."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Silbannacus"
+          },
+          {
+            "name": "HistoryExtra",
+            "url": "https://www.historyextra.com/period/roman/silbannacus-the-roman-emperor-that-time-forgot/"
+          }
+        ],
+        "insta": {
+          "tytul": "Był rzymskim cesarzem, a świat dowiedział się o nim dopiero w XX wieku",
+          "opis": "O Silbannakusie nie pisze żadne źródło z epoki. Znamy go tylko z dwóch monet."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Silbannacus-1_obvers.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Silbannacus-1_obvers.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Rzymska moneta z popiersiem cesarza Silbannakusa",
+          "caption": "Awers monety z imieniem Silbannakusa."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje jedną z dwóch znanych monet z imieniem Silbannakusa. To właśnie takie monety są jedynym dowodem, że ten cesarz istniał."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-28",
+        "who": "Tonga",
+        "initials": "TO",
+        "category": "Kraje",
+        "hype": 3,
+        "title": "W Tonga adwentyści dnia siódmego świętują szabat w niedzielę, a nie w sobotę",
+        "summary": "Kościół słynący ze świętowania soboty w Tonga obchodzi szabat w niedzielę. Podobnie jest na Samoa i w Kiribati.",
+        "body": [
+          "Adwentyści dnia siódmego na całym świecie świętują szabat w sobotę. Tonga jest jednym z niewielu wyjątków: tamtejszy Kościół obchodzi go w niedzielę, podobnie jak wierni na Samoa i w Kiribati.",
+          "Kościół działa w Tonga od końca XIX wieku, kiedy przypłynęli tam misjonarze z USA. W 2020 r. miał tam ok. 3,9 tys. członków."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Seventh-day_Adventist_Church_in_Tonga"
+          },
+          {
+            "name": "NationMaster",
+            "url": "https://www.nationmaster.com/country-info/stats/Religion/Seventh--day-Adventist-Membership"
+          }
+        ],
+        "insta": {
+          "tytul": "W Tonga adwentyści dnia siódmego świętują szabat w niedzielę",
+          "opis": "Prawie wszędzie indziej to sobota. Podobny wyjątek jest na Samoa i w Kiribati."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/SDA-church_Tonga.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:SDA-church_Tonga.jpg",
+          "credit": "Tauʻolunga / Wikimedia Commons, CC BY-SA 2.5",
+          "alt": "Kościół adwentystów dnia siódmego w Tonga",
+          "caption": "Kościół adwentystów dnia siódmego w Tonga."
+        },
+        "caption": {
+          "credit": "Tauʻolunga / Wikimedia Commons",
+          "text": "Na zdjęciu świątynia adwentystów w Tonga. To w takich kościołach tamtejsi wierni świętują szabat w niedzielę."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-28",
+        "who": "Kalifornia",
+        "initials": "KA",
+        "category": "Technologia",
+        "hype": 4,
+        "title": "W remizie w Kalifornii od 1901 r. świeci ta sama żarówka",
+        "summary": "Centennial Light w Livermore to najdłużej działająca żarówka na świecie według Guinnessa. Świeci od 1901 r., dziś z mocą ok. 4 watów.",
+        "body": [
+          "Żarówka zwana Centennial Light wisi w remizie straży pożarnej nr 6 w Livermore w Kalifornii. Zapalono ją w 1901 r. i od tego czasu wyłączano ją tylko na krótko, m.in. przy przenosinach do innej remizy.",
+          "Księga Rekordów Guinnessa uznaje ją za najdłużej świecącą żarówkę. Według Guinnessa w 2010 r. świeciła z mocą ok. 4 watów. Można ją oglądać na żywo."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Centennial_Light"
+          },
+          {
+            "name": "Guinness World Records",
+            "url": "https://guinnessworldrecords.com/world-records/longest-burning-light-bulb"
+          }
+        ],
+        "insta": {
+          "tytul": "Ta żarówka świeci w remizie w Kalifornii od 1901 roku",
+          "opis": "Ma rekord Guinnessa. Wyłączano ją tylko na chwilę, np. przy przeprowadzce do nowej remizy 💡"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Livermore_Centennial_Light_Bulb.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Livermore_Centennial_Light_Bulb.jpg",
+          "credit": "LPS.1 / Wikimedia Commons, CC0",
+          "alt": "Świecąca stara żarówka Centennial Light w Livermore",
+          "caption": "Centennial Light w remizie w Livermore."
+        },
+        "caption": {
+          "credit": "LPS.1 / Wikimedia Commons",
+          "text": "Na zdjęciu sama Centennial Light w remizie w Livermore. To ta żarówka ma rekord Guinnessa jako najdłużej świecąca."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-28",
+        "who": "Bułgaria",
+        "initials": "BG",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Ostatni car Bułgarii wrócił po pół wieku i został premierem",
+        "summary": "Symeon II został carem jako sześciolatek i po obaleniu monarchii wyjechał na wygnanie. W 2001 r. wygrał wybory i do 2005 r. był premierem Bułgarii.",
+        "body": [
+          "Symeon II wstąpił na tron Bułgarii w 1943 r., po śmierci ojca Borysa III, mając sześć lat. W 1946 r. monarchię zniesiono w głosowaniu, a on razem z matką wyjechał na emigrację.",
+          "Po upadku komunizmu wrócił do kraju i wszedł do polityki. 24 lipca 2001 r. został premierem Bułgarii jako Symeon Sakskoburggotski i rządził do 2005 r."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Simeon_II"
+          },
+          {
+            "name": "Encyclopaedia Britannica",
+            "url": "https://www.britannica.com/biography/Simeon-Saxecoburggotski"
+          }
+        ],
+        "insta": {
+          "tytul": "Był carem jako 6-latek, a pół wieku później został premierem",
+          "opis": "Symeon II stracił tron w 1946 r., a w 2001 r. został premierem Bułgarii."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Simeon_II_2018.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Simeon_II_2018.jpg",
+          "credit": "EU2018BG Bulgarian Presidency / Wikimedia Commons, CC BY 2.0",
+          "alt": "Symeon II w 2018 roku",
+          "caption": "Symeon II, były car i premier Bułgarii, w 2018 r."
+        },
+        "caption": {
+          "credit": "EU2018BG Bulgarian Presidency / Wikimedia Commons",
+          "text": "Na zdjęciu Symeon II w 2018 r., długo po zakończeniu kadencji premiera. To ten sam człowiek, który w 1943 r. jako dziecko został carem."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-11-28",

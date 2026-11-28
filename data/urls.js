@@ -2,6 +2,9 @@
 window.HYPERS_URLS = {
  "2026-11-28": {
   "luz": [
+   "artykuly/2026-11-28/ludwig-na-streamie-kupowal-kazda-reklame-ktora-zobaczyl-w-internecie.html",
+   "artykuly/2026-11-28/kai-cenat-rozdawal-na-streamie-konsole-ps5-zapis-ma-ponad-900-tys.html",
+   "artykuly/2026-11-28/nataliamagical-zabrala-widzow-na-zakupy-w-black-friday-kupila.html",
    "artykuly/2026-11-28/young-multi-obejrzal-film-o-tym-jak-trzy-razy-podbil-polski-internet.html",
    "artykuly/2026-11-28/rezigiusz-wraca-do-formatu-100-godzin-tym-razem-spedza-je-na-pustyni.html",
    "artykuly/2026-11-28/lootbox-co-wycieto-z-gta-6-i-jak-hideo-kojima-zachwycil-sie-zubrowka.html",
@@ -9,6 +12,11 @@ window.HYPERS_URLS = {
    "artykuly/2026-11-28/gothamchess-pokazal-najlepsza-partie-szachow-ktorej-nie-widzieliscie.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-11-28/wojskowa-czekolada-armii-usa-miala-celowo-smakowac-troche-lepiej-niz.html",
+   "artykuly/2026-11-28/o-rzymskim-cesarzu-silbannakusie-nikt-nie-wiedzial-do-xx-wieku.html",
+   "artykuly/2026-11-28/w-tonga-adwentysci-dnia-siodmego-swietuja-szabat-w-niedziele-a-nie.html",
+   "artykuly/2026-11-28/w-remizie-w-kalifornii-od-1901-r-swieci-ta-sama-zarowka.html",
+   "artykuly/2026-11-28/ostatni-car-bulgarii-wrocil-po-pol-wieku-i-zostal-premierem.html",
    "artykuly/2026-11-28/na-fasadzie-bazyliki-grobu-swietego-od-ok-300-lat-stoi-drabina-ktorej.html",
    "artykuly/2026-11-28/brytyjczycy-w-czasie-ii-wojny-swiatowej-planowali-lotniskowiec-z-lodu.html",
    "artykuly/2026-11-28/w-argentynie-istnieje-kosciol-maradony-kibice-licza-lata-od-jego.html",
