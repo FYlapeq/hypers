@@ -1,5 +1,21 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-11-29": {
+  "luz": [
+   "artykuly/2026-11-29/mrbeast-kazal-objechac-ziemie-lamborghini-a-zwyciezca-zatrzymuje-auto.html",
+   "artykuly/2026-11-29/izak-i-jego-studio-prowadza-polska-transmisje-majora-cs2-w-singapurze.html",
+   "artykuly/2026-11-29/strojny-wbil-2200-poziom-paladynem-w-tibii-i-nazwal-to-historyczna.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-11-29/najwyzszy-czlowiek-w-historii-robert-wadlow-mierzyl-2-72-m.html",
+   "artykuly/2026-11-29/szwedzki-artysta-zrobil-skrzypce-z-kamienia-i-da-sie-na-nich-grac.html",
+   "artykuly/2026-11-29/centrum-handlowe-pod-chicago-stalo-puste-ponad-dwa-razy-dluzej-niz.html",
+   "artykuly/2026-11-29/sa-szachy-w-ktorych-figurami-sa-przebrani-ludzie-w-wietnamie-gra-sie.html",
+   "artykuly/2026-11-29/japonczyk-zrobil-z-wikipedii-gre-karciana-losuje-sie-artykuly.html",
+   "artykuly/2026-11-29/w-anglii-jest-trojkat-rabarbarowy-tamtejszy-rabarbar-jest-chroniony.html",
+   "artykuly/2026-11-29/wedlug-twierdzenia-matematycznego-malpa-walaca-w-klawisze.html"
+  ]
+ },
  "2026-11-28": {
   "luz": [
    "artykuly/2026-11-28/ludwig-na-streamie-kupowal-kazda-reklame-ktora-zobaczyl-w-internecie.html",

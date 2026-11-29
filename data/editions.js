@@ -1,5 +1,440 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-11-29": {
+    "date": "2026-11-29",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "world",
+        "published": "2026-11-28",
+        "who": "MrBeast",
+        "initials": "MB",
+        "category": "YouTube",
+        "hype": 4,
+        "title": "MrBeast kazał objechać Ziemię Lamborghini, a zwycięzca zatrzymuje auto. Film ma 26,7 mln wyświetleń w niecałą dobę",
+        "summary": "Nowy film MrBeasta „Drive Around Earth In Lamborghini, Keep It!” wyszedł w sobotę wieczorem i w kilkanaście godzin przekroczył 26 mln wyświetleń. W niedzielę o 20:00 polskiego czasu twórca robi na Whatnot stream, na którym rozda 100 aut.",
+        "body": [
+          "MrBeast opublikował w sobotę 28 listopada o 18:00 polskiego czasu film „Drive Around Earth In Lamborghini, Keep It!”, czyli „Objedź Ziemię Lamborghini i zatrzymaj je”. Materiał trwa prawie 50 minut.",
+          "W niedzielę o 6:16 film miał ok. 26,7 mln wyświetleń, 521 tys. polubień i ponad 30 tys. komentarzy. W opisie twórca dziękuje m.in. włoskiemu zamkowi Castello Odescalchi.",
+          "Pod filmem MrBeast zapowiada stream na platformie Whatnot: w niedzielę 29 listopada o 14:00 czasu wschodnioamerykańskiego (20:00 w Polsce) ma rozdawać 100 samochodów, a Lamborghini z filmu odda, gdy transmisję będzie oglądać milion osób.",
+          "W komentarzach widzowie najczęściej piszą o parze, która brała udział w wyzwaniu, i żartują z ich relacji."
+        ],
+        "sources": [
+          {
+            "name": "MrBeast / YouTube",
+            "url": "https://www.youtube.com/watch?v=6C-xmYnZ_Rc",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=6C-xmYnZ_Rc",
+        "caption": {
+          "credit": "MrBeast / YouTube",
+          "text": "Miniatura filmu, w którym uczestnicy jadą Lamborghini dookoła świata. To ten sam samochód, który MrBeast obiecuje rozdać na niedzielnym streamie."
+        },
+        "ig": [
+          "mrbeast"
+        ],
+        "insta": {
+          "tytul": "MrBeast kazał objechać Ziemię Lamborghini. Kto da radę, zatrzymuje auto",
+          "opis": "Film ma już ponad 26 mln wyświetleń. Dziś o 20:00 MrBeast robi stream, na którym rozdaje 100 aut 🚗"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/6C-xmYnZ_Rc/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/6C-xmYnZ_Rc/hqdefault.jpg",
+          "credit": "MrBeast / YouTube",
+          "href": "https://www.youtube.com/watch?v=6C-xmYnZ_Rc",
+          "alt": "Miniatura filmu MrBeasta o podróży Lamborghini dookoła Ziemi",
+          "caption": "Kadr z filmu „Drive Around Earth In Lamborghini, Keep It!”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-11-28",
+        "who": "izak",
+        "initials": "IZ",
+        "category": "Esport",
+        "hype": 3,
+        "title": "izak i jego studio prowadzą polską transmisję Majora CS2 w Singapurze. Sobotni dzień trwał ponad 10 godzin",
+        "summary": "Na kanale izak LIVE trafił zapis piątego dnia drugiej fazy PGL Major Singapore 2026. Transmisja A trwała prawie 11 godzin i rano miała blisko 148 tys. wyświetleń.",
+        "body": [
+          "izak ze swoim studiem komentuje po polsku PGL Major Singapore 2026, czyli jeden z najważniejszych turniejów Counter-Strike 2 w roku.",
+          "Zapis piątego dnia drugiej fazy (Stage 2) trafił na kanał izak LIVE w dwóch częściach, bo mecze szły równolegle na transmisji A i B. Transmisja A trwała prawie 11 godzin.",
+          "W niedzielę o 6:16 transmisja A miała ok. 148 tys. wyświetleń, a transmisja B ok. 82 tys.",
+          "W opisie studio zachęca do obserwowania profilu cs_studio na X, gdzie mają trafiać materiały, których nie ma na transmisji."
+        ],
+        "sources": [
+          {
+            "name": "izak LIVE / YouTube",
+            "url": "https://www.youtube.com/watch?v=I4mHxwBf50c",
+            "origin": true
+          },
+          {
+            "name": "izak LIVE / YouTube (transmisja B)",
+            "url": "https://www.youtube.com/watch?v=VMn2rRt_XPY"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=I4mHxwBf50c",
+        "caption": {
+          "credit": "izak LIVE / YouTube",
+          "text": "Miniatura zapisu sobotniej transmisji A z Majora w Singapurze. To jedna z dwóch równoległych transmisji, które studio izaka prowadziło tego dnia."
+        },
+        "insta": {
+          "tytul": "izak komentuje po polsku Majora CS2 w Singapurze",
+          "opis": "Sam sobotni dzień to prawie 11 godzin transmisji, i to tylko na jednym z dwóch kanałów."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/I4mHxwBf50c/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/I4mHxwBf50c/hqdefault.jpg",
+          "credit": "izak LIVE / YouTube",
+          "href": "https://www.youtube.com/watch?v=I4mHxwBf50c",
+          "alt": "Miniatura transmisji PGL CS2 Major Singapore 2026 na kanale izak LIVE",
+          "caption": "Kadr z zapisu transmisji A z piątego dnia Stage 2."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-11-28",
+        "who": "Strojny",
+        "initials": "ST",
+        "category": "Gaming",
+        "hype": 2,
+        "title": "Strojny wbił 2200 poziom paladynem w Tibii i nazwał to „historyczną chwilą”",
+        "summary": "Strojny wrzucił krótki film z momentu, w którym jego paladyn wszedł na 2200 poziom. Tego samego dnia na kanale pojawił się dłuższy materiał o postaci na tym levelu.",
+        "body": [
+          "Strojny, jeden z najbardziej znanych polskich twórców grających w Tibię, pokazał w sobotę krótki film „Historyczna chwila wbicia 2200 lvla na paladynie”. Shorts trwa 36 sekund.",
+          "Kilka godzin później na kanale wyszedł dłuższy materiał „Czy 2200 lvl może umrzeć od 8 ratów pod Thais?”, w którym sprawdza swoją postać już na nowym poziomie.",
+          "W niedzielę rano oba filmy miały po ok. 16 tys. wyświetleń. Widzowie w komentarzach gratulują i podkreślają, że na taki wynik pracował latami.",
+          "Strojny na co dzień streamuje Tibię, której 30-lecie niedawno omawiał na kanale."
+        ],
+        "sources": [
+          {
+            "name": "Strojny / YouTube",
+            "url": "https://www.youtube.com/watch?v=lwsWH0xiWE0",
+            "origin": true
+          },
+          {
+            "name": "Strojny / YouTube",
+            "url": "https://www.youtube.com/watch?v=Uy-xrFD-bZ0"
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/lwsWH0xiWE0",
+        "caption": {
+          "credit": "Strojny / YouTube",
+          "text": "Kadr z dłuższego filmu, w którym Strojny testuje swojego paladyna już na 2200 poziomie. To ta sama postać, której wbicie levelu pokazał w krótkim filmie."
+        },
+        "ig": [
+          "_strojny"
+        ],
+        "insta": {
+          "tytul": "Strojny wbił 2200 level paladynem w Tibii",
+          "opis": "Sam nazwał to historyczną chwilą. Widzowie piszą, że pracował na to latami."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Uy-xrFD-bZ0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Uy-xrFD-bZ0/hqdefault.jpg",
+          "credit": "Strojny / YouTube",
+          "href": "https://www.youtube.com/watch?v=Uy-xrFD-bZ0",
+          "alt": "Miniatura filmu Strojnego o paladynie na 2200 poziomie w Tibii",
+          "caption": "Kadr z filmu „Czy 2200 lvl może umrzeć od 8 ratów pod Thais?”."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "USA",
+        "initials": "US",
+        "category": "Ludzkie ciało",
+        "hype": 3,
+        "title": "Najwyższy człowiek w historii, Robert Wadlow, mierzył 2,72 m",
+        "summary": "Amerykanin Robert Wadlow z Alton w stanie Illinois to najwyższy człowiek, którego wzrost jest bezsprzecznie potwierdzony. Miał 2,72 m i ważył 199 kg.",
+        "body": [
+          "Robert Pershing Wadlow urodził się w 1918 r. w Alton, niewielkim mieście w Illinois niedaleko St. Louis. Nazywano go „Gigantem z Alton”.",
+          "Pod koniec życia mierzył 2,72 m (8 stóp i 11,1 cala) i ważył 199 kg. Zmarł w 1940 r. w wieku 22 lat. Do dziś nikt nie pobił jego udokumentowanego wyniku."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Robert_Wadlow"
+          },
+          {
+            "name": "Alton Museum of History and Art (archiwum)",
+            "url": "https://web.archive.org/web/20220914194400/http://altonweb.com/history/wadlow/"
+          }
+        ],
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "text": "Robert Wadlow na pocztówce z jego czasów. Zdjęcie pokazuje, jak górował nad przeciętnym człowiekiem."
+        },
+        "insta": {
+          "tytul": "Najwyższy człowiek w historii miał 2,72 m wzrostu",
+          "opis": "Robert Wadlow z Illinois. Ważył 199 kg, a jego rekordu nikt nie pobił od ponad 80 lat."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Robert_Wadlow_postcard.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Robert_Wadlow_postcard.jpg",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Robert Wadlow na starej pocztówce, stojący obok zwykłego mężczyzny",
+          "caption": "Robert Wadlow na pocztówce z jego czasów. Zdjęcie pokazuje, jak górował nad przeciętnym człowiekiem."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "Szwecja",
+        "initials": "SZ",
+        "category": "Sztuka",
+        "hype": 3,
+        "title": "Szwedzki artysta zrobił skrzypce z kamienia. I da się na nich grać",
+        "summary": "„Blackbird” to pełnowymiarowe skrzypce wykonane z czarnego diabazu według rysunków Stradivariusa. Zaprojektował je szwedzki artysta Lars Widenfalk.",
+        "body": [
+          "Skrzypce Blackbird, nazywane też Black Stone Violin, powstały z diabazu, czyli ciemnej skały wulkanicznej. Wzorem były rysunki Antonia Stradivariego, ale artysta wprowadził zmiany techniczne, żeby instrument naprawdę grał.",
+          "Nazwa pochodzi od kosa (ang. blackbird), bo skrzypce mają podobny, czarny kolor."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Blackbird_(violin)"
+          },
+          {
+            "name": "Gulf News",
+            "url": "http://gulfnews.com/life-style/people/as-a-work-of-art-it-is-unique-1.275749"
+          }
+        ],
+        "caption": {
+          "credit": "Lars Widenfalk / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Kamienne skrzypce Blackbird na czerwonym aksamicie. Widać ciemny diabaz, z którego je wykonano."
+        },
+        "insta": {
+          "tytul": "Ktoś zrobił skrzypce z kamienia. I one serio grają",
+          "opis": "Szwedzki artysta wyrzeźbił je z czarnego diabazu według rysunków Stradivariusa."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/The_Blackbird._On_Red_Velvet%21.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:The_Blackbird._On_Red_Velvet!.jpg",
+          "credit": "Lars Widenfalk / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Czarne kamienne skrzypce leżące na czerwonym aksamicie",
+          "caption": "Kamienne skrzypce Blackbird na czerwonym aksamicie. Widać ciemny diabaz, z którego je wykonano."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "USA",
+        "initials": "US",
+        "category": "Architektura",
+        "hype": 3,
+        "title": "Centrum handlowe pod Chicago stało puste ponad dwa razy dłużej, niż działało. Zagrało w „Blues Brothers”",
+        "summary": "Dixie Square Mall w Harvey pod Chicago działało tylko 12 lat. Po zamknięciu w 1978 r. stało opuszczone aż do rozbiórki w 2012 r.",
+        "body": [
+          "Centrum otwarto w 1966 r., ale miało dużo pustych lokali i mało klientów, więc w 1978 r. zostało zamknięte. To jeden z pierwszych przykładów tzw. martwego centrum handlowego.",
+          "W 1980 r. nakręcono w nim słynny pościg z filmu „Blues Brothers”. Potem budynek przyciągał miłośników opuszczonych miejsc, aż rozebrano go w 2012 r."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Dixie_Square_Mall"
+          },
+          {
+            "name": "Chicago Tribune",
+            "url": "https://www.chicagotribune.com/news/ct-xpm-2012-01-19-ct-met-dixie-square-mall-20120120-story.html"
+          }
+        ],
+        "caption": {
+          "credit": "Dixie Square Mall / Wikimedia Commons, domena publiczna",
+          "text": "Plan sklepów Dixie Square Mall z czasów, gdy centrum jeszcze działało."
+        },
+        "insta": {
+          "tytul": "Ten mall działał 12 lat, a stał pusty ponad 30",
+          "opis": "Dixie Square pod Chicago. Zdążył jeszcze zagrać w pościgu z „Blues Brothers”, zanim go rozebrali."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Dixie_Square_Directory.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Dixie_Square_Directory.jpg",
+          "credit": "Dixie Square Mall / Wikimedia Commons, domena publiczna",
+          "alt": "Tablica z planem sklepów w Dixie Square Mall",
+          "caption": "Plan sklepów Dixie Square Mall z czasów, gdy centrum jeszcze działało."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "Szachy",
+        "initials": "SZ",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Są szachy, w których figurami są przebrani ludzie. W Wietnamie gra się tak w Nowy Rok",
+        "summary": "Żywe szachy rozgrywa się na wielkiej planszy, a ludzie w kostiumach zastępują figury. W Wietnamie to jedna z ludowych gier świąt księżycowego Nowego Roku.",
+        "body": [
+          "W żywych szachach ludzie zajmują miejsce figur. Gra zwykle toczy się na powietrzu, na dużej szachownicy albo wprost na ziemi, często podczas jarmarków w stylu renesansowym.",
+          "W Wietnamie, zwłaszcza w delcie Rzeki Czerwonej na północy, to tradycyjna zabawa ludowych festynów, szczególnie w czasie księżycowego Nowego Roku."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Human_chess"
+          },
+          {
+            "name": "Vietnam Tourism",
+            "url": "https://www.vietnamtourism.org.vn/attractions/culture/folk-games/human-chess-co-nguoi-a-funny-traditional-game.html"
+          }
+        ],
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "text": "Partia żywych szachów na zdjęciu z 1924 r. Ludzie stoją na polach ogromnej szachownicy zamiast figur."
+        },
+        "insta": {
+          "tytul": "Są szachy, w których figurami są ludzie",
+          "opis": "W Wietnamie to tradycyjna zabawa na Nowy Rok. Gracze wydają polecenia, a przebrani ludzie chodzą po planszy."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Dvorcovaja1924.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Dvorcovaja1924.jpg",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Ludzie ustawieni jak figury na wielkiej szachownicy na placu",
+          "caption": "Partia żywych szachów na zdjęciu z 1924 r. Ludzie stoją na polach ogromnej szachownicy zamiast figur."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "Japonia",
+        "initials": "JA",
+        "category": "Internet",
+        "hype": 3,
+        "title": "Japończyk zrobił z Wikipedii grę karcianą. Losuje się artykuły i walczy nimi",
+        "summary": "Wikigacha to japońska gra typu gacha, w której karty powstają z artykułów Wikipedii. Gracze je zbierają i używają w pojedynkach.",
+        "body": [
+          "Grę stworzył japoński twórca Harusugi. Każda karta to inny artykuł z Wikipedii, więc w talii może się znaleźć roślina obok aktorki.",
+          "Gracze i recenzenci chwalili pomysł połączenia kolekcjonowania kart z ogromną różnorodnością haseł w Wikipedii."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Wikigacha"
+          },
+          {
+            "name": "4Gamer.net",
+            "url": "https://www.4gamer.net/games/999/G999901/20260303034/"
+          }
+        ],
+        "caption": {
+          "credit": "Legovedw / Wikimedia Commons, CC BY-SA 4.0",
+          "text": "Strona główna Wikigachy, gry, w której karty powstają z artykułów Wikipedii."
+        },
+        "insta": {
+          "tytul": "Ktoś zrobił z Wikipedii grę karcianą",
+          "opis": "Losujesz artykuły jak karty i walczysz nimi. Japońska Wikigacha naprawdę istnieje."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Wikigacha_main_page.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Wikigacha_main_page.png",
+          "credit": "Legovedw / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Zrzut ekranu strony głównej gry Wikigacha",
+          "caption": "Strona główna Wikigachy, gry, w której karty powstają z artykułów Wikipedii."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "Anglia",
+        "initials": "AN",
+        "category": "Jedzenie",
+        "hype": 3,
+        "title": "W Anglii jest „Trójkąt Rabarbarowy”. Tamtejszy rabarbar jest chroniony przez UE jak szampan",
+        "summary": "Rhubarb Triangle to ok. 23 km² w hrabstwie West Yorkshire, słynne z uprawy wczesnego, pędzonego rabarbaru. Od 2010 r. ma on chronioną nazwę pochodzenia.",
+        "body": [
+          "Trójkąt wyznaczają miasta Wakefield, Morley i Rothwell. To niewielki obszar, ale słynie z rabarbaru pędzonego, czyli zbieranego wcześniej niż zwykle.",
+          "W 2010 r. Komisja Europejska nadała „Yorkshire Forced Rhubarb” status chronionej nazwy pochodzenia (PDO), tak jak np. szampanowi czy parmezanowi."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Rhubarb_Triangle"
+          },
+          {
+            "name": "The Times (archiwum)",
+            "url": "https://web.archive.org/web/20070216015921/http://www.timesonline.co.uk/tol/life_and_style/food_and_drink/real_food/article1358524.ece"
+          }
+        ],
+        "caption": {
+          "credit": "Mike Kirby / Wikimedia Commons, CC BY-SA 2.0",
+          "text": "Rzeźba rabarbaru z regionu słynącego z jego uprawy."
+        },
+        "insta": {
+          "tytul": "W Anglii jest Trójkąt Rabarbarowy i nie, nikt tam nie znika",
+          "opis": "To 23 km² w Yorkshire, gdzie uprawia się rabarbar z chronioną nazwą, jak szampan."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Rhubarb_Sculpture.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Rhubarb_Sculpture.jpg",
+          "credit": "Mike Kirby / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Rzeźba przedstawiająca łodygi rabarbaru",
+          "caption": "Rzeźba rabarbaru z regionu słynącego z jego uprawy."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "Matematyka",
+        "initials": "MA",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "Według twierdzenia matematycznego małpa waląca w klawisze w nieskończoność napisze każdy tekst",
+        "summary": "Twierdzenie o nieskończonej liczbie małp mówi, że losowe naciskanie klawiszy przez nieskończenie długi czas prawie na pewno da dowolny tekst, np. dzieła Szekspira.",
+        "body": [
+          "To klasyczny przykład z rachunku prawdopodobieństwa: jeśli małpa (albo nieskończenie wiele małp) będzie losowo uderzać w klawisze maszyny do pisania bez końca, to prawie na pewno w końcu powstanie każdy możliwy tekst.",
+          "W praktyce szansa na napisanie choćby jednej sztuki Szekspira w realnym czasie jest tak mała, że nie zdarzyłoby się to nawet przez czas dłuższy niż wiek wszechświata."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Infinite_monkey_theorem"
+          },
+          {
+            "name": "nutters.org (archiwum)",
+            "url": "https://web.archive.org/web/20150418004018/https://www.nutters.org/docs/more-monkeys"
+          }
+        ],
+        "caption": {
+          "credit": "New York Zoological Society / Wikimedia Commons, domena publiczna",
+          "text": "Szympans przy maszynie do pisania, czyli dokładnie obraz z tego twierdzenia."
+        },
+        "insta": {
+          "tytul": "Małpa stukająca w klawisze w nieskończoność napisze Szekspira",
+          "opis": "Tak mówi matematyka. Haczyk: trwałoby to dłużej niż istnieje wszechświat."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Chimpanzee_seated_at_typewriter.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Chimpanzee_seated_at_typewriter.jpg",
+          "credit": "New York Zoological Society / Wikimedia Commons, domena publiczna",
+          "alt": "Szympans siedzący przy maszynie do pisania",
+          "caption": "Szympans przy maszynie do pisania, czyli dokładnie obraz z tego twierdzenia."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-11-28": {
     "date": "2026-11-28",
     "ryby": [],
