@@ -2,11 +2,20 @@
 window.HYPERS_URLS = {
  "2026-11-29": {
   "luz": [
+   "artykuly/2026-11-29/wersow-pokazala-pierwsze-chwile-z-synem-leo-i-spotkanie-mai.html",
+   "artykuly/2026-11-29/blowek-kupil-to-co-polecili-mu-znani-influencerzy-i-ocenil-kazda-rzecz.html",
+   "artykuly/2026-11-29/ekipa-wk-z-patecem-i-wojtkiem-gola-probowala-pobic-dziwne-rekordy.html",
    "artykuly/2026-11-29/mrbeast-kazal-objechac-ziemie-lamborghini-a-zwyciezca-zatrzymuje-auto.html",
    "artykuly/2026-11-29/izak-i-jego-studio-prowadza-polska-transmisje-majora-cs2-w-singapurze.html",
    "artykuly/2026-11-29/strojny-wbil-2200-poziom-paladynem-w-tibii-i-nazwal-to-historyczna.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-11-29/gliniana-nokia-z-pismem-klinowym-miala-byc-starozytnym-znaleziskiem.html",
+   "artykuly/2026-11-29/w-peru-jest-klub-pilkarski-deportivo-wanka-jego-koszulki-sa-hitem.html",
+   "artykuly/2026-11-29/istnieja-windy-bez-drzwi-ktore-jezdza-w-kolko-i-nigdy-sie-nie.html",
+   "artykuly/2026-11-29/rozgniecione-monety-z-automatow-w-muzeach-i-parkach-rozrywki.html",
+   "artykuly/2026-11-29/pierwsza-praca-george-a-washingtona-bylo-mierzenie-ziemi-przydalo.html",
+   "artykuly/2026-11-29/przeniesienie-jednej-osoby-z-grupy-do-grupy-moze-podniesc-srednia.html",
    "artykuly/2026-11-29/najwyzszy-czlowiek-w-historii-robert-wadlow-mierzyl-2-72-m.html",
    "artykuly/2026-11-29/szwedzki-artysta-zrobil-skrzypce-z-kamienia-i-da-sie-na-nich-grac.html",
    "artykuly/2026-11-29/centrum-handlowe-pod-chicago-stalo-puste-ponad-dwa-razy-dluzej-niz.html",

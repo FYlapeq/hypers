@@ -5,6 +5,127 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "pl",
+        "published": "2026-11-29",
+        "who": "Wersow",
+        "initials": "W",
+        "category": "Życie twórców",
+        "hype": 4,
+        "title": "Wersow pokazała pierwsze chwile z synem Leo i spotkanie Mai z braciszkiem",
+        "summary": "Wersow wrzuciła na YouTube film „WITAJ NA ŚWIECIE LEO!”. Pokazuje w nim, co działo się u niej w czasie przerwy: pierwsze spotkanie córki Mai z bratem, welcome baby party i codzienność rodziny w czwórkę.",
+        "body": [
+          "W niedzielę 29 listopada na kanale Wersow pojawił się film „WITAJ NA ŚWIECIE LEO!”. Według opisu to podsumowanie jej przerwy od nagrywania i „jednych z najpiękniejszych chwil” w życiu rodziny.",
+          "W opisie Wersow wymienia, co znalazło się w materiale: pierwsze spotkanie Mai z młodszym braciszkiem, welcome baby party oraz to, jak teraz wygląda codzienność rodziny w czwórkę. Film trwa ok. 18 minut i powstał na planie serialu „FRIZ I WERSOW. W DRODZE”.",
+          "Twórczyni zapowiedziała też, że niedługo wraca z vlogmasem, czyli serią świątecznych vlogów.",
+          "W komentarzach widzowie gratulują rodzinie i piszą, że film ich wzruszył. Wielu porównuje go do materiału sprzed lat, w którym para pokazywała narodziny Mai."
+        ],
+        "sources": [
+          {
+            "name": "Wersow / YouTube",
+            "url": "https://www.youtube.com/watch?v=8SUMhmrsh10",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=8SUMhmrsh10",
+        "caption": {
+          "credit": "Wersow / YouTube",
+          "text": "Film, w którym Wersow pokazuje pierwsze tygodnie z synem Leo. To jej własne ogłoszenie i podsumowanie przerwy od nagrywania."
+        },
+        "noImage": "w kadrze dzieci, osadzamy oryginalny film",
+        "ig": [
+          "wersow"
+        ],
+        "insta": {
+          "tytul": "Wersow pokazała pierwsze chwile z małym Leo",
+          "opis": "W nowym filmie widać, jak Maja pierwszy raz poznaje braciszka. Wersow zapowiada też vlogmas."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-11-29",
+        "who": "Blowek",
+        "initials": "B",
+        "category": "YouTube",
+        "hype": 3,
+        "title": "Blowek kupił to, co polecili mu znani influencerzy, i ocenił każdą rzecz",
+        "summary": "Blowek poprosił dziesięć znanych osób o polecenie ulubionej rzeczy, a potem kupił i przetestował wszystkie. Wśród polecających są m.in. Karol Zdęba, Wojtek Gola, Graf i Kasix.",
+        "body": [
+          "W niedzielę Blowek wrzucił film „Kupiłem to, co polecili mi ZNANI Influencerzy”. Jak pisze w opisie, poprosił dziesięć znanych osób o nagranie, w którym polecają swoją ulubioną rzecz, a potem kupił ją i ocenił.",
+          "W opisie dziękuje m.in. podcastowi FOMO, Kasixowi, kanałowi Imponderabilia, Karolowi Zdębie, Wojtkowi Goli, Adze Grzelak, Internaziomale, Wojtkowi z kanału ojwojtek i Grafowi.",
+          "Blowek przyznaje, że inspiracją był podobny film Mrwhosetheboss z zagranicznymi twórcami.",
+          "W komentarzach widzowie najczęściej wspominają występ Karola Zdęby i proszą o więcej takich materiałów."
+        ],
+        "sources": [
+          {
+            "name": "Blowek / YouTube",
+            "url": "https://www.youtube.com/watch?v=6X5aXGJKHGA",
+            "origin": true
+          }
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/6X5aXGJKHGA/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/6X5aXGJKHGA/hqdefault.jpg",
+          "credit": "Blowek / YouTube",
+          "href": "https://www.youtube.com/watch?v=6X5aXGJKHGA",
+          "alt": "Miniatura filmu Blowka o rzeczach poleconych przez influencerów",
+          "caption": "Miniatura omawianego filmu Blowka."
+        },
+        "caption": {
+          "credit": "Blowek / YouTube",
+          "text": "Film, w którym Blowek testuje rzeczy polecone przez dziesięć znanych osób. W opisie wymienia wszystkich, którzy nagrali dla niego polecenia."
+        },
+        "insta": {
+          "tytul": "Blowek kupił to, co polecili mu znani influencerzy",
+          "opis": "Dziesięć osób, dziesięć poleceń, m.in. od Karola Zdęby, Grafa i Kasixa. Blowek wszystko kupił i ocenił."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-11-29",
+        "who": "EKIPA WK",
+        "initials": "WK",
+        "category": "YouTube",
+        "hype": 3,
+        "title": "Ekipa WK z Patecem i Wojtkiem Golą próbowała pobić dziwne rekordy",
+        "summary": "Na kanale Ekipy WK wyszedł nowy odcinek z serii z rekordami. Gośćmi są Patec i Wojtek Gola, a film w kilka godzin przekroczył 80 tys. wyświetleń.",
+        "body": [
+          "W niedzielę rano na kanale EKIPA WK pojawił się film „Pobijamy DZIWNE Rekordy z PATECEM i WOJTKIEM GOLĄ”. Trwa prawie 47 minut.",
+          "To kolejny odcinek formatu, w którym ekipa Warszawskiego Koksa mierzy się z nietypowymi rekordami. Tym razem dołączyli do nich Patec i Wojtek Gola.",
+          "Do 14:16 film miał ok. 82 tys. wyświetleń i ponad 200 komentarzy. Widzowie chwalą format i proponują kolejnych gości, a część komentarzy dotyczy czasów uzyskanych w poszczególnych konkurencjach."
+        ],
+        "sources": [
+          {
+            "name": "EKIPA WK / YouTube",
+            "url": "https://www.youtube.com/watch?v=Yl00xUFVNew",
+            "origin": true
+          }
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Yl00xUFVNew/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Yl00xUFVNew/hqdefault.jpg",
+          "credit": "EKIPA WK / YouTube",
+          "href": "https://www.youtube.com/watch?v=Yl00xUFVNew",
+          "alt": "Miniatura filmu Ekipy WK o pobijaniu dziwnych rekordów",
+          "caption": "Miniatura omawianego filmu Ekipy WK."
+        },
+        "caption": {
+          "credit": "EKIPA WK / YouTube",
+          "text": "Odcinek, w którym Ekipa WK z Patecem i Wojtkiem Golą bierze się za nietypowe rekordy."
+        },
+        "ig": [
+          "wkdzik"
+        ],
+        "insta": {
+          "tytul": "Ekipa WK, Patec i Wojtek Gola biją dziwne rekordy",
+          "opis": "Nowy odcinek serii z rekordami, prawie 47 minut. Widzowie już typują kolejnych gości."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "world",
         "published": "2026-11-28",
         "who": "MrBeast",
@@ -146,6 +267,256 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "Mezopotamia",
+        "initials": "BN",
+        "category": "Sztuka",
+        "hype": 4,
+        "title": "Gliniana „Nokia” z pismem klinowym miała być starożytnym znaleziskiem. To dzieło artysty z 2012 r.",
+        "summary": "Babylonokia to gliniana tabliczka w kształcie telefonu komórkowego z klawiszami w piśmie klinowym. W sieci przedstawiano ją jako 800-letnie znalezisko archeologiczne.",
+        "body": [
+          "Babylonokię zrobił w 2012 r. niemiecki artysta Karl Weingärtner. Chciał pokazać, jak zmieniało się przekazywanie informacji od starożytności do dziś.",
+          "Zdjęcie pracy podchwycili jednak zwolennicy pseudoarcheologii, którzy przedstawiali ją jako dawne znalezisko. Historia rozeszła się po internecie, m.in. dzięki filmowi na YouTube."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Babylonokia"
+          },
+          {
+            "name": "HuffPost",
+            "url": "https://www.huffpost.com/entry/ancient-babylonian-nokia-isnt-ancient-babylonian-nor-a-nokia_n_568d70abe4b0c8beacf5630b"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Babylonokia.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Babylonokia.jpg",
+          "credit": "Karl Weingärtner (User:Kalligrafiemonk) / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Gliniana tabliczka w kształcie telefonu z klawiszami w piśmie klinowym",
+          "caption": "Babylonokia, gliniany „telefon” Karla Weingärtnera."
+        },
+        "caption": {
+          "credit": "Karl Weingärtner / Wikimedia Commons",
+          "text": "Tak wygląda Babylonokia: gliniana tabliczka z ekranem i klawiszami jak w starej komórce, tylko zapisanymi pismem klinowym."
+        },
+        "insta": {
+          "tytul": "Ktoś wmawiał ludziom, że to starożytna Nokia",
+          "opis": "Gliniany telefon z pismem klinowym zrobił artysta w 2012 r. W sieci i tak krążył jako „800-letnie znalezisko”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "Peru",
+        "initials": "PE",
+        "category": "Sport",
+        "hype": 3,
+        "title": "W Peru jest klub piłkarski Deportivo Wanka. Jego koszulki są hitem w Wielkiej Brytanii",
+        "summary": "Deportivo Wanka z Huancayo nazywa się tak na cześć ludu Wanka, który dawniej zamieszkiwał te tereny. Dla Brytyjczyków nazwa brzmi jak popularne obraźliwe słowo, więc koszulki klubu stały się tam gadżetem.",
+        "body": [
+          "Klub założono w 1969 r. w mieście Huancayo w peruwiańskich Andach. Jego nazwa i nazwa miasta pochodzą od ludu Wanka.",
+          "Po angielsku „wanker” to popularna obelga, dlatego klub zyskał nieoczekiwaną sławę na Wyspach, a jego koszulki zaczęli kupować brytyjscy kibice."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Deportivo_Wanka"
+          },
+          {
+            "name": "SI.com (archiwum)",
+            "url": "https://web.archive.org/web/20120204091430/http://www.cnnsi.com/2004/soccer/11/04/s.america/"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Cd_wanka.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Cd_wanka.png",
+          "credit": "Deportivo Wanka / Wikimedia Commons, Public domain",
+          "alt": "Herb klubu Deportivo Wanka",
+          "caption": "Herb peruwiańskiego klubu Deportivo Wanka."
+        },
+        "caption": {
+          "credit": "Deportivo Wanka / Wikimedia Commons",
+          "text": "Herb klubu z Huancayo, którego nazwa pochodzi od ludu Wanka."
+        },
+        "insta": {
+          "tytul": "W Peru gra klub Deportivo Wanka. Brytyjczycy kochają jego koszulki",
+          "opis": "Nazwa pochodzi od ludu Wanka z Andów. Na Wyspach brzmi jak znana obelga, więc koszulki zeszły jako gadżet 😅"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "Niemcy",
+        "initials": "DE",
+        "category": "Technologia",
+        "hype": 4,
+        "title": "Istnieją windy bez drzwi, które jeżdżą w kółko i nigdy się nie zatrzymują. W Niemczech działa ich ok. 250",
+        "summary": "Winda paternoster to łańcuch otwartych kabin, które bez przerwy krążą w górę i w dół. Wsiada się i wysiada w biegu, na dowolnym piętrze.",
+        "body": [
+          "Kabiny paternostera mieszczą zwykle po dwie osoby i jeżdżą powoli w zamkniętej pętli. Co kilka sekund do piętra podjeżdża kolejna, więc nie trzeba na nic czekać ani wciskać guzików.",
+          "Niemieckie ministerstwo pracy chciało, żeby jeździli nimi tylko przeszkoleni pracownicy. Po protestach się wycofało: windy mogą działać dalej, ale z tablicami ostrzegającymi przed niebezpieczeństwem. Według prasy w Niemczech pracuje ich ok. 250."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Paternoster_lift"
+          },
+          {
+            "name": "Quartz",
+            "url": "https://qz.com/437347/deathtrap-doorless-elevators-are-back-by-popular-demand-in-germany"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/world/article/1849824/they-are-angela-merkel-they-work-well-why-germans-are-loopy-about"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Paternoster.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Paternoster.png",
+          "credit": "Helfmann / Wikimedia Commons, Public domain",
+          "alt": "Schemat windy paternoster z kabinami krążącymi w pętli",
+          "caption": "Schemat windy paternoster."
+        },
+        "caption": {
+          "credit": "Helfmann / Wikimedia Commons",
+          "text": "Schemat pokazuje, jak otwarte kabiny paternostera krążą w pętli: jedne jadą w górę, drugie w dół."
+        },
+        "insta": {
+          "tytul": "Są windy bez drzwi, które jeżdżą w kółko bez zatrzymywania",
+          "opis": "Wskakujesz do kabiny w biegu i wyskakujesz na swoim piętrze. W Niemczech wciąż działa ich ok. 250."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "Pamiątki",
+        "initials": "MO",
+        "category": "Kolekcjonerstwo",
+        "hype": 3,
+        "title": "Rozgniecione monety z automatów w muzeach i parkach rozrywki to osobna dziedzina kolekcjonerstwa",
+        "summary": "Spłaszczona i rozciągnięta moneta z nowym wzorem to popularna pamiątka z muzeów, parków rozrywki i atrakcji turystycznych. Ich zbieranie jest osobną gałęzią numizmatyki.",
+        "body": [
+          "W wielu atrakcjach stoją automaty, które za opłatą rozwałkowują wrzuconą monetę i wytłaczają na niej nowy wzór, np. logo miejsca.",
+          "Takie monety mają swoich kolekcjonerów i zalicza się je do tzw. egzonumii, czyli obiektów podobnych do monet, które nie są środkiem płatniczym."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Elongated_coin"
+          },
+          {
+            "name": "PennyCollector.com",
+            "url": "https://www.pennycollector.com/history.html"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Elongated_coin_Kansas_City_EC_Meet_2010.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Elongated_coin_Kansas_City_EC_Meet_2010.jpg",
+          "credit": "Rave / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Rozciągnięta moneta z wytłoczonym wzorem",
+          "caption": "Rozciągnięta moneta-pamiątka ze spotkania kolekcjonerów w Kansas City (2010)."
+        },
+        "caption": {
+          "credit": "Rave / Wikimedia Commons",
+          "text": "Tak wygląda rozwałkowana moneta z nowym wzorem, pamiątka ze zlotu kolekcjonerów takich monet."
+        },
+        "insta": {
+          "tytul": "Rozgniecione monety z automatów mają swoich kolekcjonerów",
+          "opis": "Wrzucasz monetę, maszyna ją rozwałkowuje i wytłacza wzór. Zbieranie takich pamiątek to osobna gałąź numizmatyki."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "George Washington",
+        "initials": "GW",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Pierwszą pracą George'a Washingtona było mierzenie ziemi. Przydało mu się potem na wojnie",
+        "summary": "Zanim został dowódcą i prezydentem, Washington przez kilka lat pracował jako geodeta. Umiejętności z tej pracy pomagały mu później w karierze wojskowej.",
+        "body": [
+          "Washington interesował się mierzeniem ziemi już jako dziecko, a jako dorosły przez ok. 4–5 lat zawodowo pracował jako geodeta. To była jego pierwsza praca.",
+          "Dzięki niej dobrze poznał teren Wirginii, a w czasie kampanii wojskowych potrafił sam sporządzać mapy okolic, przez które przechodził."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Surveying_career_of_George_Washington"
+          },
+          {
+            "name": "Mount Vernon",
+            "url": "https://www.mountvernon.org/george-washington/washingtons-youth/surveying"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/George_Washington%2C_surveyor_by_Henry_Hintermeister.png",
+          "href": "https://commons.wikimedia.org/wiki/File:George_Washington,_surveyor_by_Henry_Hintermeister.png",
+          "credit": "Henry Hintermeister / Wikimedia Commons, Public domain",
+          "alt": "Obraz przedstawiający młodego Washingtona przy pomiarach ziemi",
+          "caption": "„George Washington, surveyor”, obraz Henry'ego Hintermeistera."
+        },
+        "caption": {
+          "credit": "Henry Hintermeister / Wikimedia Commons",
+          "text": "Obraz pokazuje młodego Washingtona przy pracy geodety, zanim zajął się wojskiem i polityką."
+        },
+        "insta": {
+          "tytul": "Washington zanim został prezydentem, mierzył ziemię",
+          "opis": "Przez kilka lat pracował jako geodeta. Potem na wojnie sam rysował mapy terenu."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "Matematyka",
+        "initials": "WR",
+        "category": "Matematyka",
+        "hype": 4,
+        "title": "Przeniesienie jednej osoby z grupy do grupy może podnieść średnią w obu naraz",
+        "summary": "To zjawisko Willa Rogersa. Nazwę wzięło od żartu amerykańskiego komika o migrantach z Oklahomy, którzy wyjeżdżając do Kalifornii, mieli podnieść średnią inteligencję w obu stanach.",
+        "body": [
+          "Działa to tak: jeśli przenosisz element, który jest poniżej średniej grupy, z której odchodzi, ale powyżej średniej grupy, do której trafia, średnia rośnie w obu grupach.",
+          "Żart przypisywany Willowi Rogersowi brzmiał: kiedy Okies wyjechali z Oklahomy do Kalifornii, podnieśli średnią inteligencję w obu stanach."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Will_Rogers_phenomenon"
+          },
+          {
+            "name": "Quote Investigator",
+            "url": "https://quoteinvestigator.com/2021/10/16/iq/"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Will_Rogers_1922.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Will_Rogers_1922.jpg",
+          "credit": "Melbourne Spurr / Wikimedia Commons, Public domain",
+          "alt": "Portret Willa Rogersa z 1922 roku",
+          "caption": "Will Rogers w 1922 r."
+        },
+        "caption": {
+          "credit": "Melbourne Spurr / Wikimedia Commons",
+          "text": "Will Rogers, komik, od którego żartu wzięła nazwę ta statystyczna sztuczka."
+        },
+        "insta": {
+          "tytul": "Da się podnieść średnią w dwóch grupach, przenosząc jedną osobę",
+          "opis": "Wystarczy, że jest słabsza od średniej starej grupy, a lepsza od średniej nowej. To tzw. zjawisko Willa Rogersa."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-11-29",
