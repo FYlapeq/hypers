@@ -1,0 +1,2042 @@
+{
+ "run": {
+  "date": "2026-11-29",
+  "slot": "rano",
+  "generated_at": "2026-11-29T05:16:26.664Z",
+  "candidates": 98,
+  "with_free_image": 36,
+  "ready": 21
+ },
+ "status": {
+  "wiki-en:Template:Did you know": "ok 9",
+  "wiki-pl:Szablon:Czy wiesz": "ok 4",
+  "rss:Atlas Obscura": "ok 12",
+  "wiki-en:Wikipedia:Recent additions": "ok 351",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 9",
+  "rss:Mental Floss": "ok 12",
+  "rss:Smithsonian Smart News": "ok 12",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4263",
+  "drugie-zrodlo": "ok 21/32"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…dlaczego nazywany „ojcem kolumbijskiej inżynierii” Francisco José de Caldas został rozstrzelany przez Hiszpanów?",
+   "article": {
+    "title": "Francisco José de Caldas",
+    "url": "https://pl.wikipedia.org/wiki/Francisco_Jos%C3%A9_de_Caldas",
+    "extract": "Francisco José de Caldas (ur. 4 października 1768 w Popayán, zm. 29 października 1816 w Bogocie) – kolumbijski naukowiec, astronom, inżynier wojskowy i działacz niepodległościowy, znany jako „Sabio” (Mędrzec). Uważany za pierwszego kolumbijskiego naukowca i ojca kolumbijskiej inżynierii."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Francisco_Jos%C3%A9_de_Caldas%2C_ca._1836.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Francisco_Jos%C3%A9_de_Caldas,_ca._1836.jpg",
+    "file": "File:Francisco José de Caldas, ca. 1836.jpg",
+    "artist": "José María Espinosa Prieto",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 565,
+    "height": 626,
+    "ok": true
+   }
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że kankuamo broni się unikalnymi włoskami parzącymi?",
+   "article": {
+    "title": "Kankuamo kolumbijskie",
+    "url": "https://pl.wikipedia.org/wiki/Kankuamo_kolumbijskie",
+    "extract": "Kankuamo kolumbijskie (Kankuamo marquezi) – gatunek pająka z rodziny ptasznikowatych i podrodziny drapieżnic, jedyny z monotypowego rodzaju kankuamo (Kankuamo). Występuje endemicznie w Kolumbii, w paśmie Sierra Nevada de Santa Marta."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Kankuamo_Marquezi_%28Male_Dorsal_View%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kankuamo_Marquezi_(Male_Dorsal_View).jpg",
+    "file": "File:Kankuamo Marquezi (Male Dorsal View).jpg",
+    "artist": "Zookeys",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1002,
+    "height": 1513,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 3,
+    "closest": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1088734"
+   }
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że w ramach polskiego uniwersum Crystalicum wydano grę fabularną i grę karcianą, a planowano także wydać grę planszową i serię komiksów?",
+   "article": {
+    "title": "Crystalicum",
+    "url": "https://pl.wikipedia.org/wiki/Crystalicum",
+    "extract": "Crystalicum – seria wydawnicza rozgrywająca się w świecie fantasy określanym jako Znany Wszechświat. W ramach serii wydane zostały: gra karciana (2005, II edycja – 2011), a także gra fabularna: podręcznik i powieść (2006). Mimo ambitnych planów, które obejmować miały jeszcze albumy, komiksy i grę planszową, pomysły te nie zostały zrealizowane."
+   },
+   "related": [
+    "Crystalicum: Kryształowa Gra Fabularna",
+    "Crystalicum: Kryształowa Gra Karciana"
+   ],
+   "image": null
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto zorganizował zjazd nazistów w Madison Square Garden?",
+   "article": {
+    "title": "Zjazd nazistów w Madison Square Garden w 1939 roku",
+    "url": "https://pl.wikipedia.org/wiki/Zjazd_nazist%C3%B3w_w_Madison_Square_Garden_w_1939_roku",
+    "extract": "Zjazd nazistów w Madison Square Garden w 1939 roku – nazistowski wiec zorganizowany przez German-American Bund w Madison Square Garden w Nowym Jorku 20 lutego 1939 roku. Wzięło w nim udział ponad 20 000 osób, a jednym z głównych mówców był Fritz Julius Kuhn. Bund zapowiadał zjazd jako wiec na rzecz „amerykanizmu” z okazji urodzin George’a Washingtona. Na scenie umieszczono ogromny portret George’a Washingtona, a po obu jego stronach swastyki."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Nazi Strike 2.jpg)"
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…gdzie samica Brachytheliscus bicolor ma grzebień, którego brakuje samcowi?",
+   "article": {
+    "title": "Brachytheliscus bicolor",
+    "url": "https://pl.wikipedia.org/wiki/Brachytheliscus_bicolor",
+    "extract": "Brachytheliscus bicolor – gatunek pająka z rodziny Entypesidae, jedyny z monotypowego rodzaju Brachytheliscus. Występuje endemicznie w południowoafrykańskiej prowincji KwaZulu-Natal."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 4.0 (File:Brachytheliscus bicolor 313768853 566656423.jpg)"
+  },
+  {
+   "id": "c6",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…który pająk nosi nazwę odnoszącą się do nożyczek bądź golarki?",
+   "article": {
+    "title": "Nożycznik",
+    "url": "https://pl.wikipedia.org/wiki/No%C5%BCycznik",
+    "extract": "Nożycznik (Psalistops) – rodzaj pająków z infrarzędu ptaszników i rodziny ptasznikowatych. Obejmuje dwa opisane gatunki."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c7",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…ile jest specyfikacji sygnałów GPS przeznaczonych do użytku cywilnego?",
+   "article": {
+    "title": "Sygnały GPS",
+    "url": "https://pl.wikipedia.org/wiki/Sygna%C5%82y_GPS",
+    "extract": "Sygnały GPS – sygnały nadawane przez satelity systemu Global Positioning System w celu umożliwienia nawigacji satelitarnej. Korzystając z tych sygnałów, odbiorniki znajdujące się na powierzchni Ziemi lub w jej pobliżu mogą wyznaczyć swoje położenie, prędkość i czas (ang. Position, Velocity and Time, PVT). System GPS wraz z jego konstelacją satelitów obsługują i utrzymują Siły Kosmiczne Stanów Zjednoczonych."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/GPS_Satellite_NASA_art-iif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg",
+    "file": "File:GPS Satellite NASA art-iif.jpg",
+    "artist": "NASA",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1006,
+    "height": 806,
+    "ok": true
+   }
+  },
+  {
+   "id": "c8",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak titi ozdobne (na dolnym zdjęciu) bronią swoich terytoriów?",
+   "article": {
+    "title": "Titi ozdobny",
+    "url": "https://pl.wikipedia.org/wiki/Titi_ozdobny",
+    "extract": "Titi ozdobny (Plecturocebus ornatus) – gatunek ssaka z rodziny sakowatych (Pitheciidae), należącej do rzędu naczelnych (Primates). Jest endemitem Kolumbii zamieszkującym llanos, głównie w departamencie Meta. Występuje w lasach nizinnych, w tym lasach galeriowych, oraz podmokłych lasach z palmami z gatunku Mauritia flexuosa.\nMa białą przepaskę na czole, szarobrązowy grzbiet i czerwonopomarańczowy spód ciała."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 4.0 (File:Plecturocebus ornatus 250522444.jpg)"
+  },
+  {
+   "id": "c9",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…gdzie, spacerując po górskich lasach, można spotkać grdacza soplowatego?",
+   "article": {
+    "title": "Grdacz soplowaty",
+    "url": "https://pl.wikipedia.org/wiki/Grdacz_soplowaty",
+    "extract": "Grdacz soplowaty (Aburria aburri) – gatunek dużego ptaka z rodziny czubaczy (Cracidae), należącej do rzędu grzebiących (Galliformes); jedyny przedstawiciel rodzaju Aburria. Występuje w Kolumbii, zachodniej Wenezueli, Ekwadorze i Peru. Nie wyróżnia się podgatunków. Nie jest zagrożony wyginięciem."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 2.0 (File:Aburria aburri (Pava negra) (4) (16266196642) (cropped).jpg)"
+  },
+  {
+   "id": "c10",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "YouTube Rewind 2019: For the Record: The last YouTube Rewind video that has the same purpose as the one above. It is currently the sixth most-disliked YouTube video.",
+   "article": {
+    "title": "YouTube Rewind",
+    "url": "https://en.wikipedia.org/wiki/YouTube_Rewind",
+    "extract": "YouTube Rewind (stylized as YouTube ЯEWIND) was an annual year-in-review web series that was produced by YouTube and Portal A Interactive from 2010 to 2019. The videos were summaries of each year's viral videos, events, trends, and music. The series' annual installments were uploaded onto YouTube's official channel.\nThe series' 2018 and 2019 installments (Everyone Controls Rewind and For the Record) were received poorly, with the former becoming the most-disliked video of all time on the platform."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Baby Shaker: A highly controversial iPhone application that told you to shake a baby. That's it.",
+   "article": {
+    "title": "Baby Shaker",
+    "url": "https://en.wikipedia.org/wiki/Baby_Shaker",
+    "extract": "Baby Shaker was a controversial mobile game that was available on the Apple App Store for two days in April 2009. Developed by Sikalosoft, the game tasks players with either rocking or shaking their iPhone for as long as possible to quiet a crying baby; by shaking it, the baby dies. The app received negative attention from parents and online child protection groups, who accused it of promoting shaken baby syndrome and infanticide."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "IKEA pencil: Free, popular, and even used in surgery.",
+   "article": {
+    "title": "IKEA pencil",
+    "url": "https://en.wikipedia.org/wiki/IKEA_pencil",
+    "extract": "IKEA pencils are small pencils provided for free in IKEA stores worldwide. They are found in small boxes attached to poles, together with maps, measuring tapes and shopping forms. The IKEA pencil has been known for the wide variety of designs. Through the years the color changed from blue, to yellow to the natural color of wood."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:IKEA Pencils.JPG)"
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Revival of the woolly mammoth: Plans to clone the woolly mammoth and re-introduce them to Siberia.",
+   "article": {
+    "title": "Revival of the woolly mammoth",
+    "url": "https://en.wikipedia.org/wiki/Revival_of_the_woolly_mammoth",
+    "extract": "It has been proposed that frozen soft-tissue remains and DNA from extinct woolly mammoths could be used as a means of regenerating the species. Several methods have been suggested to achieve this goal, including cloning, artificial insemination, and genome editing. Whether or not it is ethical to create a live mammoth is debated."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 2.0 (File:Woolly mammoth model Royal BC Museum in Victoria.jpg)"
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "\"For sale: baby shoes, never worn\": Supposedly the shortest story possible in the English language, though Ernest Hemingway had nothing to do with it.",
+   "article": {
+    "title": "For sale: baby shoes, never worn",
+    "url": "https://en.wikipedia.org/wiki/For_sale:_baby_shoes,_never_worn",
+    "extract": "\"For sale: baby shoes, never worn.\" is a six-word story. Versions of the story date back to the early 1900s, and it was being reproduced and expanded upon within a few years of its initial publication.\nThe story is popularly misattributed to Ernest Hemingway; this is implausible, as versions of the story first appeared in 1906, when Hemingway was 7 years old, and it was first attributed to him in 1989, almost 30 years after his death."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:Babyschoenen van wit leer, enkelhoog met vetersluiting, objectnr 65124-1-2.JPG)"
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Père Fouettard: Santa's nasty friend from Alsace/Lorraine, who whips children. Has many a possible (and strange) origin.",
+   "article": {
+    "title": "Père Fouettard",
+    "url": "https://en.wikipedia.org/wiki/P%C3%A8re_Fouettard",
+    "extract": "Père Fouettard (French for 'Father Whipper' / 'Old Man Whipper'; pronounced [pɛʁ fwɛtaʁ]) is a character who accompanies Saint Nicholas on his rounds during Saint Nicholas Day (6 December) dispensing lumps of coal or beatings to naughty children while Saint Nicholas gives gifts to the well behaved. He is known mainly in the far north and eastern regions of France, in the south of Belgium, and in French-speaking Switzerland, although similar characters exist all over Europe (see Companions of Saint Nicholas). This \"Happy Father\" was said to bring a whip with him to spank all of the naughty children who misbehaved."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Musée alsacien - Le Hans Trapp ou Père fouettard.jpg)"
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Robert Wadlow: An American man who, at 8 ft 11.1 in (2.72 m), was the tallest verified person in human history.",
+   "article": {
+    "title": "Robert Wadlow",
+    "url": "https://en.wikipedia.org/wiki/Robert_Wadlow",
+    "extract": "Robert Pershing Wadlow (February 22, 1918 – July 15, 1940), also known as the Alton Giant and the Giant of Illinois, was an American man known for being the tallest person in recorded history for whom there is irrefutable evidence. Wadlow was born and raised in Alton, Illinois, a small city near St. Louis, Missouri.\nWadlow's height was 8 ft 11.1 in (2.72 m) while his weight reached 439 lb (199 kg) at his death at age 22."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Robert_Wadlow_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Robert_Wadlow_postcard.jpg",
+    "file": "File:Robert Wadlow postcard.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 799,
+    "height": 1311,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20220914194400/http://altonweb.com/history/wadlow/",
+    "title": "Alton Museum of History and Art - Robert Pershing Wadlow - Alton's Gentle Giant",
+    "matched": [
+     "111",
+     "robert",
+     "wadlow",
+     "tallest",
+     "person",
+     "history"
+    ]
+   }
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Lawn mower racing: Leaves the lawn in a very poor condition.",
+   "article": {
+    "title": "Lawn mower racing",
+    "url": "https://en.wikipedia.org/wiki/Lawn_mower_racing",
+    "extract": "Lawnmower racing is a form of motorsport in which competitors race modified lawnmowers, usually of the ride-on or self-propelled variety. The original mower engines are retained, but the blades are removed for safety. The sport attracts all ages and is usually entered into in a spirit of fun rather than extreme competitiveness, though many participants do take it seriously."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "GFDL 1.2 (File:2007 swifts creek lawnmower races04 edit.jpg)"
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of examples of Stigler's law: Bode didn't discover Bode's Law, and Pascal didn't discover Pascal's Triangle. (And Stigler didn't create Stigler's law.)",
+   "article": {
+    "title": "List of examples of Stigler's law",
+    "url": "https://en.wikipedia.org/wiki/List_of_examples_of_Stigler%27s_law",
+    "extract": "Stigler's law concerns the supposed tendency of eponymous expressions for scientific discoveries to honor people other than their respective originators."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Cotard's syndrome: Suffered by people, very much alive, who believe they're dead.",
+   "article": {
+    "title": "Cotard's syndrome",
+    "url": "https://en.wikipedia.org/wiki/Cotard%27s_syndrome",
+    "extract": "Cotard's syndrome, also known as Cotard's delusion or walking corpse syndrome, is a mental disorder in which the affected person holds the delusional belief that they are deceased, do not exist, are putrefying, or have lost their blood or internal organs. Statistical analysis of a hundred-patient cohort indicated that denial of self-existence is present in 45% of the cases of Cotard's syndrome; the other 55% of the patients presented with delusions of immortality.\nIn 1880, the neurologist and psychiatrist Jules Cotard described the condition as le délire des négations (\"the delusion of negation\"), a psychiatric syndrome of varied severity. A mild case is characterized by despair and self-loathing, while a severe case is characterized by intense delusions of negation, and chronic psychiatric depression."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Jules_Cotard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jules_Cotard.jpg",
+    "file": "File:Jules Cotard.jpg",
+    "artist": "unknown",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 214,
+    "height": 236,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20020622060909/http://www.whonamedit.com/synd.cfm/2552.html",
+    "title": "Cotard's syndrome (www.whonamedit.com)",
+    "matched": [
+     "cotard",
+     "syndrome",
+     "suffered",
+     "people",
+     "believe"
+    ]
+   }
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Why did the chicken cross the road?: People have asked this for over 150 years.",
+   "article": {
+    "title": "Why did the chicken cross the road?",
+    "url": "https://en.wikipedia.org/wiki/Why_did_the_chicken_cross_the_road%3F",
+    "extract": "\"Why did the chicken cross the road?\" is a common riddle joke with the answer being \"To get to the other side.\" It is an example of anti-humor, in that the curious setup of the joke leads the listener to expect a traditional punchline, but they are instead given a simple statement of fact. The joke has become iconic as an exemplary generic joke to which most people know the answer, and has been repeated and changed numerous times over the course of history."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Fear_of_crossing_streets_1_by_Greg_Nussbaum_for_the_Wikimedia_Foundation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Fear_of_crossing_streets_1_by_Greg_Nussbaum_for_the_Wikimedia_Foundation.png",
+    "file": "File:Fear of crossing streets 1 by Greg Nussbaum for the Wikimedia Foundation.png",
+    "artist": "Greg Nussbaum for the Wikimedia Foundation",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1025,
+    "height": 897,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20120919023958/http://www.youtube.com/watch?v=_6nSOgsI_vo&gl=US&hl=en",
+    "title": "Why Did The Chicken Cross The Road? - YouTube",
+    "matched": [
+     "150",
+     "chicken",
+     "cross",
+     "people"
+    ]
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Poole versus HAL 9000: \"I'm sorry, Frank, I think you missed it…\"",
+   "article": {
+    "title": "Poole versus HAL 9000",
+    "url": "https://en.wikipedia.org/wiki/Poole_versus_HAL_9000",
+    "extract": "Poole vs. HAL 9000 is a chess game depicted in the 1968 science fiction film 2001: A Space Odyssey.  Astronaut Frank Poole (White) plays the supercomputer HAL 9000 (Black) using a video screen as a chessboard.  Each player takes turns during a game in progress, making their moves orally using descriptive notation and natural language."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Roesch_vs_Schlage%2C_1910.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Roesch_vs_Schlage,_1910.gif",
+    "file": "File:Roesch vs Schlage, 1910.gif",
+    "artist": "Morn",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 800,
+    "height": 800,
+    "ok": true
+   },
+   "second_source": {
+    "name": "billwall.phpwebhosting.com",
+    "url": "http://billwall.phpwebhosting.com/articles/Kubrick.htm",
+    "title": "",
+    "matched": [
+     "9000",
+     "poole",
+     "sorry",
+     "frank",
+     "think",
+     "missed"
+    ]
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Svalbard Global Seed Vault: If a global famine occurs, you better hope you live in Svalbard.",
+   "article": {
+    "title": "Svalbard Global Seed Vault",
+    "url": "https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault",
+    "extract": "The Svalbard Global Seed Vault (Norwegian: Svalbard globale frøhvelv) is a secure backup facility for the Earth's crop diversity on the Norwegian island of Spitsbergen in the remote Arctic Svalbard archipelago. The Seed Vault provides long-term storage for duplicates of seeds from around the world, conserved in gene banks. The Seed Vault is managed under terms spelled out in a tripartite agreement among the Norwegian government, the Crop Trust, and the Nordic Genetic Resource Center (NordGen).\nThe Norwegian government entirely funded the Seed Vault's approximately 45 million kr (US$8.8 million in 2008) construction cost."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Logo_Svalbard_Global_Seed_Vault.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Logo_Svalbard_Global_Seed_Vault.png",
+    "file": "File:Logo Svalbard Global Seed Vault.png",
+    "artist": "Svalbard Global Seed Vault",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 800,
+    "height": 764,
+    "ok": true
+   },
+   "second_source": {
+    "name": "news.bbc.co.uk",
+    "url": "http://news.bbc.co.uk/1/hi/sci/tech/5094450.stm",
+    "title": "BBC NEWS | Science/Nature | Work begins on Arctic seed vault",
+    "matched": [
+     "svalbard",
+     "global",
+     "vault"
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Aha ha: Alan Partridge's favorite wasp?",
+   "article": {
+    "title": "Aha ha",
+    "url": "https://en.wikipedia.org/wiki/Aha_ha",
+    "extract": "Aha ha is a species of Australian wasp, named by the entomologist Arnold Menke in 1977 as a joke. Menke described several years after its discovery how, when he received a package from a colleague containing insect specimens, he exclaimed \"Aha, a new genus\", with fellow entomologist Eric Grissell responding \"ha\" doubtfully. This incident took place on 16 September 1972. The name of the insect is commonly found in lists of bizarre scientific names."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Aha_ha_distribution.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aha_ha_distribution.png",
+    "file": "File:Aha ha distribution.png",
+    "artist": "© Commonwealth of Australia https://www.environment.gov.au/copyright-statement",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "width": 600,
+    "height": 495,
+    "ok": true
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Piganino: Like a harpsichord, but instead of plucking strings, you're poking pigs. May not have existed, but inspired some good music anyway.",
+   "article": {
+    "title": "Piganino",
+    "url": "https://en.wikipedia.org/wiki/Piganino",
+    "extract": "The Piganino is a conjectural musical instrument using a keyboard as to produce sound from pigs by poking them. Satirical use includes further terms as in German: Schweineorgel (pig organ), French: l’orgue à cochons, and \"Hog Harmonium\", \"Swineway\" (a play on \"Steinway\"), or \"Porko Forte\" (a play on \"pianoforte\") in English."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/La_Piganino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:La_Piganino.jpg",
+    "file": "File:La Piganino.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 800,
+    "height": 602,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 5,
+    "closest": "http://www.porkopolis.org/pig_artist/piganino/"
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "War of the stop signs: Free movement means free movement.",
+   "article": {
+    "title": "War of the stop signs",
+    "url": "https://en.wikipedia.org/wiki/War_of_the_stop_signs",
+    "extract": "The war of the stop signs (Catalan: La guerra dels Stops, Spanish: Guerra de los stops, French: Guerre des Stops) was a dispute regarding the N-154 (Spain) / D-68 (France) road that connects the town and Spanish exclave of Llívia with Puigcerdà (Spanish border city next to France) between the early 1970s and the 1980s.\nLlívia is a Spanish town in the province of Girona, Catalonia, which has been completely surrounded by French territory since 1660 (Treaty of the Pyrenees). In 1866, the third Bayonne Treaty established that the path (now road) that connected Llívia with Puigcerdà was of \"free movement\" to ease the crossing to some grazing lands the town owns inside French territory. \nIn the early 1970s, the French government installed stop signs on the road, forcing traffic to stop and yield to the French roads."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Terme_de_Llivia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Terme_de_Llivia.jpg",
+    "file": "File:Terme de Llivia.jpg",
+    "artist": "Ignaciogavira",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1136,
+    "height": 848,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 2,
+    "closest": "https://english.elpais.com/elpais/2014/09/04/inenglish/1409817452_821710.html"
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Deutsche Physik: Or \"German physics\" during the Third Reich. May have caused them to never bother trying to develop nukes.",
+   "article": {
+    "title": "Deutsche Physik",
+    "url": "https://en.wikipedia.org/wiki/Deutsche_Physik",
+    "extract": "Deutsche Physik (German: [ˈdɔʏtʃə fyˈziːk], lit. \"German Physics\") or Aryan Physics (German: Arische Physik)  was a nationalist movement in the German physics community in the early 1930s which had the support of many eminent physicists in Germany. The term appears in the title of a four-volume physics textbook by Nobel laureate Philipp Lenard in the 1930s.\nDeutsche Physik opposed the work of Albert Einstein, who was ethnically Jewish, and other modern theoretically-based physics, which was disparagingly labeled Jewish Physics (German: Jüdische Physik)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Philippe_Lenard_-_Deutsche_Physik_-_2._Band_-_Akustik_und_W%C3%A4rmelehre%2C_M%C3%BCnchen_Lehmann%2C_1936-1937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Philippe_Lenard_-_Deutsche_Physik_-_2._Band_-_Akustik_und_W%C3%A4rmelehre,_M%C3%BCnchen_Lehmann,_1936-1937.jpg",
+    "file": "File:Philippe Lenard - Deutsche Physik - 2. Band - Akustik und Wärmelehre, München Lehmann, 1936-1937.jpg",
+    "artist": "Philipp Lenard (1862 – 1947)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 184,
+    "height": 275,
+    "ok": true
+   },
+   "second_source": {
+    "name": "scientificamerican.com",
+    "url": "https://www.scientificamerican.com/article/how-2-pro-nazi-nobelists-attacked-einstein-s-jewish-science-excerpt1/",
+    "title": "How 2 Pro-Nazi Nobelists Attacked Einstein’s \"Jewish Science\" [Excerpt] | Scientific American",
+    "matched": [
+     "deutsche",
+     "physik",
+     "german",
+     "physics",
+     "reich",
+     "never",
+     "trying",
+     "develop"
+    ]
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that mystery writer Harriette Ashbrook, while working as a publicist in 1928, received a written reply from Mahatma Gandhi after sending him a book about India?",
+   "article": {
+    "title": "Harriette Ashbrook",
+    "url": "https://en.wikipedia.org/wiki/Harriette_Ashbrook",
+    "extract": "Harriette Ashbrook (1898– 5 June 1946) was an American author of mystery and detective stories. She also wrote under the name Susannah Shane. She was born in Manhattan, Kansas, and went to Nebraska in the early 1900s."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Harriette_Ashbrook_in_The_Brooklyn_Daily_Times_%281930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Harriette_Ashbrook_in_The_Brooklyn_Daily_Times_(1930).jpg",
+    "file": "File:Harriette Ashbrook in The Brooklyn Daily Times (1930).jpg",
+    "artist": "The Brooklyn Daily Times",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 513,
+    "height": 925,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://pulpflakes.com/blog/2024/09/harriette-ashbrook-and-the-psychology-of-murder/"
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "NI tank: 69 improvised tanks made due to Soviet shortages during the Siege of Odessa; almost all were captured after the city fell to Romania.",
+   "article": {
+    "title": "NI tank",
+    "url": "https://en.wikipedia.org/wiki/NI_tank",
+    "extract": "The NI tank also known as the Odessa tank (; Russian: Танк НИ tank NI, abbr."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/NI_tank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:NI_tank.jpg",
+    "file": "File:NI tank.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 850,
+    "height": 619,
+    "ok": true
+   },
+   "second_source": {
+    "name": "tanks-encyclopedia.com",
+    "url": "http://www.tanks-encyclopedia.com/ww2/soviet/soviet_NI_Odessa_tank.php",
+    "title": "Odessa Tank / NI - Tank Encyclopedia",
+    "matched": [
+     "69",
+     "improvised",
+     "tanks",
+     "soviet",
+     "shortages",
+     "siege",
+     "odessa",
+     "almost",
+     "captured",
+     "romania"
+    ]
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tonibler: A name given in Kosovo, after their favourite UK Prime Minister.",
+   "article": {
+    "title": "Tonibler",
+    "url": "https://en.wikipedia.org/wiki/Tonibler",
+    "extract": "Tonibler is a male given name in Kosovo, given in honour of Tony Blair, the former British prime minister, following his role in the 1999 NATO air campaign against the Federal Republic of Yugoslavia during the Kosovo War. Blair was considered instrumental in removing Slobodan Milošević from power, and boys born following the war were sometimes given the name Toni or Tonibler.\nIn 2010, Blair made a visit to Kosovo where he met several boys bearing the name. He returned to the country in June 2024, where he met five adult men with the name alongside Kosovan president Vjosa Osmani."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Tony_Blair_in_Kosovo_with_children_named_after_him2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tony_Blair_in_Kosovo_with_children_named_after_him2.jpg",
+    "file": "File:Tony Blair in Kosovo with children named after him2.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 850,
+    "height": 565,
+    "ok": true
+   },
+   "second_source": {
+    "name": "bbc.co.uk",
+    "url": "https://www.bbc.co.uk/news/10576544",
+    "title": "Namesakes welcome Tony Blair during Kosovo visit - BBC News",
+    "matched": [
+     "tonibler",
+     "kosovo",
+     "prime",
+     "minister"
+    ]
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "John Dillermand: A Danish children's series featuring a man who gets into all sorts of (family friendly) trouble with his elongated penis.",
+   "article": {
+    "title": "John Dillermand",
+    "url": "https://en.wikipedia.org/wiki/John_Dillermand",
+    "extract": "John Dillermand (\"John Penisman\", \"John Willieman\" or \"John Dongman\") is a Danish stop motion animated children's television series about a man and his very long penis. It premiered on 3 January 2021 on DR Ramasjang."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/John_Dillermand_cartoon_logo_%282021%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:John_Dillermand_cartoon_logo_(2021).png",
+    "file": "File:John Dillermand cartoon logo (2021).png",
+    "artist": "DR",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 723,
+    "height": 421,
+    "ok": true
+   },
+   "second_source": {
+    "name": "theguardian.com",
+    "url": "http://www.theguardian.com/world/2021/jan/06/john-dillermand-denmark-launches-childrens-tv-show-man-giant-penis",
+    "title": "Denmark launches children's TV show about man with giant penis | Denmark | The Guardian",
+    "matched": [
+     "dillermand",
+     "danish",
+     "children",
+     "series",
+     "penis"
+    ]
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bamboo torture: Death by a growing bamboo shoot.",
+   "article": {
+    "title": "Bamboo torture",
+    "url": "https://en.wikipedia.org/wiki/Bamboo_torture",
+    "extract": "Bamboo torture is a form of torture and execution where a bamboo shoot grows through the body of a victim. It was reportedly used in East and South Asian countries such as China, India, and especially Japan, but claims of its usage lack reliable evidence."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Big_Bamboo_Shoot_%28Joi_Ito%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Big_Bamboo_Shoot_(Joi_Ito).jpg",
+    "file": "File:Big Bamboo Shoot (Joi Ito).jpg",
+    "artist": "Joi Ito",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 861,
+    "height": 1280,
+    "ok": true
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Wikigacha: Wikipedia… as a gacha game. It's just as insane as you think it sounds.",
+   "article": {
+    "title": "Wikigacha",
+    "url": "https://en.wikipedia.org/wiki/Wikigacha",
+    "extract": "Wikigacha, also known as Wikipedia Gacha, is an online gacha trading card game by the Japanese developer Harusugi. It allows players to collect trading cards adapted from articles on Wikipedia, and use them in battle. The game was received positively by players and critics, who highlighted the combination of card collecting with Wikipedia's variety of articles."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Wikigacha_main_page.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wikigacha_main_page.png",
+    "file": "File:Wikigacha main page.png",
+    "artist": "Legovedw",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 866,
+    "height": 885,
+    "ok": true
+   },
+   "second_source": {
+    "name": "4gamer.net",
+    "url": "https://www.4gamer.net/games/999/G999901/20260303034/",
+    "title": "イチョウ（銀杏）vs.ナタリー・ポートマン。ウィキペディアの記事をガチャって品質でバトる「Wikipedia Gacha」が，虚無いのに熱い",
+    "matched": [
+     "wikigacha",
+     "wikipedia",
+     "gacha"
+    ]
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tube Bar prank calls: A series of prank calls to a bar in Jersey City, New Jersey during the 1970s, where two pranksters would call for double-entendre names, such as \"Al Coholic\" and \"Phil Mypockets\". A recording of it inspired a running gag in the Simpsons.",
+   "article": {
+    "title": "Tube Bar prank calls",
+    "url": "https://en.wikipedia.org/wiki/Tube_Bar_prank_calls",
+    "extract": "The Tube Bar prank calls are a series of prank calls made from 1975 until 1977 or 1978 to the Tube Bar in Jersey City, New Jersey, in which Jim Davidson and John Elmo would ask \"Red\", the proprietor of the bar, if they could speak to various non-existent customers. The gag names given by the pranksters were puns and homophones for often offensive phrases. Recordings of the calls were circulated widely on duplicated cassette tapes and were the inspiration for a long-running gag in The Simpsons."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tube_Bar_prank_calls_for_the_Wikimedia_Foundation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tube_Bar_prank_calls_for_the_Wikimedia_Foundation.jpg",
+    "file": "File:Tube Bar prank calls for the Wikimedia Foundation.jpg",
+    "artist": "Zac Naoum and Punkey Doodles for the Wikimedia Foundation",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1079,
+    "height": 1006,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20080925085614/http://www.hudsonreporter.com/site/news.cfm?newsid=15354520&BRD=1291&PAG=461&dept_id=523586&rfi=6",
+    "title": "The Hudson Reporter - Joke on 'Simpsons' started in JCFamed crank calls originated in Tube Bar",
+    "matched": [
+     "1970",
+     "calls",
+     "series",
+     "jersey",
+     "1970s",
+     "names",
+     "coholic"
+    ]
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of \"Weird Al\" Yankovic polka medleys: Popular songs turned into polka melodies.",
+   "article": {
+    "title": "List of \"Weird Al\" Yankovic polka medleys",
+    "url": "https://en.wikipedia.org/wiki/List_of_%22Weird_Al%22_Yankovic_polka_medleys",
+    "extract": "Polka-style medleys of cover songs are a distinguishing part of American musician, satirist, parodist, and songwriter \"Weird Al\" Yankovic's catalog. Twelve of his fourteen albums contain them; his self-titled debut and Even Worse omit them.\n\nThe medleys are composed of various popular songs, each one reinterpreted as a polka (generally an instrumentation of accordion, banjo, tuba, clarinet, and muted brass interspersed with sound effects) with the choruses or memorable lines of various songs juxtaposed for humorous effect and profane lyrics are covered with cartoon sound effects. Yankovic has been known to say that converting these songs to polka was \"...the way God intended\"."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Yankovic-TheSagaBegins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Yankovic-TheSagaBegins.jpg",
+    "file": "File:Yankovic-TheSagaBegins.jpg",
+    "artist": "pudd_nz",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 435,
+    "height": 663,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20061026150255/http://www.mtv.com/news/articles/1541761/20060926/yankovic_weird_al.jhtml",
+    "title": "MTV News | Music News, Movie News, Features and Interviews, Artist Photos",
+    "matched": [
+     "weird",
+     "yankovic",
+     "polka",
+     "medleys",
+     "songs"
+    ]
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Blackbird (violin): A playable violin made out of black stone.",
+   "article": {
+    "title": "Blackbird (violin)",
+    "url": "https://en.wikipedia.org/wiki/Blackbird_(violin)",
+    "extract": "The Blackbird, also called the Black Stone Violin, is a full-size playable violin made of black diabase after drawings by Antonio Stradivari (Stradivarius), but with technical modifications to allow it to be played. The violin was conceived and designed by the Swedish artist Lars Widenfalk. It was named 'Blackbird' after the common blackbird (Turdus merula) because of its coloring."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/The_Blackbird._On_Red_Velvet%21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Blackbird._On_Red_Velvet!.jpg",
+    "file": "File:The Blackbird. On Red Velvet!.jpg",
+    "artist": "The creator of the Art piece- Lars Widenfalk- Poderedellaluna",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 854,
+    "height": 1280,
+    "ok": true
+   },
+   "second_source": {
+    "name": "gulfnews.com",
+    "url": "http://gulfnews.com/life-style/people/as-a-work-of-art-it-is-unique-1.275749",
+    "title": "&#x27;As a work of art it is unique&#x27;",
+    "matched": [
+     "blackbird",
+     "playable",
+     "violin",
+     "black",
+     "stone"
+    ]
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Polydactyl cat: Cats with extraordinary numbers of toes.",
+   "article": {
+    "title": "Polydactyl cat",
+    "url": "https://en.wikipedia.org/wiki/Polydactyl_cat",
+    "extract": "A polydactyl cat is a cat with a congenital physical anomaly called feline polydactyly (also known as polydactylism or hyperdactyly), which causes the cat to be born with more than the usual number of toes on one or more of its paws.\nA point mutation in the noncoding region of the ZRS regulatory sequence causes abnormal SHH expression during limb development, causing variable polydactyly through following developmental processes rather than the mutation alone, explaining why the phenotypic expression of polydactyly varies. Cats with this genetically inherited trait are most commonly found along the East Coast of North America (in the United States and Canada) and in South West England and Wales.\nThe breed, American polydactyl cats, are bred with normal-toed cats by breeders, since the trait is inherited dominantly and can be passed on to offspring reliably."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Polydactyl_cat_7toes_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Polydactyl_cat_7toes_(cropped).jpg",
+    "file": "File:Polydactyl cat 7toes (cropped).jpg",
+    "artist": "Onyxrain",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 597,
+    "height": 594,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.purina.co.uk/articles/cats/behaviour/common-questions/polydactyl-cats"
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "PewDiePie vs T-Series: A competition between two YouTube channels to be the most subscribed channel.",
+   "article": {
+    "title": "PewDiePie vs T-Series",
+    "url": "https://en.wikipedia.org/wiki/PewDiePie_vs_T-Series",
+    "extract": "PewDiePie vs T-Series was an online rivalry between two YouTube channels, PewDiePie (run by Felix Kjellberg) and T-Series (run by the Indian record company of the same name), for the title of the most-subscribed YouTube channel. The rivalry began when T-Series's subscriber count began to near PewDiePie's in late 2018, who had held the title of most-subscribed YouTube channel since August 2013. The rivalry lasted for 8 months until PewDiePie was officially surpassed by T-Series in April 2019, a title T-Series would hold until being surpassed themselves by MrBeast in June 2024.\nMany YouTubers voiced their support for PewDiePie, including Markiplier, Jacksepticeye, MrBeast, DanTDM, KSI, H3h3Productions and Logan Paul."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Pewdiepie_head_shot_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pewdiepie_head_shot_(3x4_cropped).jpg",
+    "file": "File:Pewdiepie head shot (3x4 cropped).jpg",
+    "artist": "Cold Ones Clips",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 540,
+    "height": 720,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20231207064711/https://www.youtube.com/watch?v=KtzBsKbPkHA",
+    "title": "THIS CHANNEL WILL OVERTAKE PEWDIEPIE! LWIAY #0046 - YouTube",
+    "matched": [
+     "pewdiepie",
+     "youtube",
+     "channels",
+     "channel"
+    ]
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Yasuke: An African man who ended up becoming a retainer for Oda Nobunaga, one of Japan's most important feudal lords, in 1581.",
+   "article": {
+    "title": "Yasuke",
+    "url": "https://en.wikipedia.org/wiki/Yasuke",
+    "extract": "Yasuke (Japanese: 弥助 / 弥介; pronounced [jasɯ̥ke]) was a samurai of African origin who served Oda Nobunaga between 1581 and 1582, during the Sengoku period, until Nobunaga's death.\nAccording to historical accounts, Yasuke first arrived in Japan in the service of Italian Jesuit Alessandro Valignano. Nobunaga summoned him out of a desire to see a black man. Subsequently, Nobunaga took him into his service and gave him the name Yasuke."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Rinpa_style_ink-stone_box_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Rinpa_style_ink-stone_box_(cropped).jpg",
+    "file": "File:Rinpa style ink-stone box (cropped).jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 506,
+    "height": 496,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20240716194719/https://www.britannica.com/biography/Yasuke",
+    "title": "Yasuke | African Samurai, History, Oda Nobunaga, & Japan | Britannica",
+    "matched": [
+     "1581",
+     "yasuke",
+     "african",
+     "ended",
+     "retainer",
+     "nobunaga",
+     "japan"
+    ]
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Josip Šimunić: A Croatian footballer booked three times before being sent off in the 2006 World Cup, and also known for giving Ustaše chants to the crowd.",
+   "article": {
+    "title": "Josip Šimunić",
+    "url": "https://en.wikipedia.org/wiki/Josip_%C5%A0imuni%C4%87",
+    "extract": "Josip \"Joe\" Šimunić (Croatian pronunciation: [jǒsip ʃǐmunitɕ]; born 18 February 1978) is a former professional footballer who played as a centre-back.\nBorn in Australia to Bosnian Croat parents, Šimunić started his career at Melbourne Knights, then moved to Germany where he spent 14 seasons in the Bundesliga with Hamburger SV, Hertha BSC and TSG 1899 Hoffenheim before finishing his career in Croatia with Dinamo Zagreb.\nŠimunić played for Croatia from 2001 to 2013, appearing in five major tournaments – the 2002 and 2006 World Cups as well as the 2004, 2008 and 2012 European Championships – and is the sixth-most-capped player in the history of the Croatia national team."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%9A%D0%B8%D0%B5%D0%B2_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%97%D0%B0%D0%B3%D1%80%D0%B5%D0%B1_2-0._3_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_276854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%9A%D0%B8%D0%B5%D0%B2_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%97%D0%B0%D0%B3%D1%80%D0%B5%D0%B1_2-0._3_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_276854.jpg",
+    "file": "File:Матч «Динамо» Киев - «Динамо» Загреб 2-0. 3 октября 2012 года — 276854.jpg",
+    "artist": "Dynamomania.com",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 600,
+    "height": 400,
+    "ok": true
+   },
+   "second_source": {
+    "name": "smh.com.au",
+    "url": "https://www.smh.com.au/sport/soccer/documentary-helps-josip-simunic-continue-his-fight-to-clear-his-name-after-fifa-ban-20160204-gmleu8.html",
+    "title": "Documentary helps Josip Simunic continue his fight to clear his name after FIFA ban",
+    "matched": [
+     "2006",
+     "josip",
+     "simunic",
+     "croatian",
+     "three",
+     "times",
+     "world",
+     "ustase"
+    ]
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Dixie Square Mall: A shopping mall that stood abandoned for over twice as long as it was in business until it was finally demolished in 2012. It was featured in the 1980 film The Blues Brothers and became a popular target for urban explorers.",
+   "article": {
+    "title": "Dixie Square Mall",
+    "url": "https://en.wikipedia.org/wiki/Dixie_Square_Mall",
+    "extract": "Dixie Mall, originally known as Dixie Square Shopping Center and better known as Dixie Square Mall, was an enclosed shopping mall at the junction of 151st Street and Dixie Highway in the Chicago suburb of Harvey, Illinois, United States. Opened in 1966, the mall featured Montgomery Ward, JCPenney, Woolworth, Walgreens, and Jewel as its anchor stores, with discount store Turn Style joining in 1970. The mall was in operation for twelve years, closing permanently in 1978. It is thus considered an early example of a dead mall; it was characterized by high vacancy rates and low patronage, which led to its closure."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Dixie_Square_Directory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dixie_Square_Directory.jpg",
+    "file": "File:Dixie Square Directory.jpg",
+    "artist": "Dixie Square Mall",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 525,
+    "height": 678,
+    "ok": true
+   },
+   "second_source": {
+    "name": "chicagotribune.com",
+    "url": "https://www.chicagotribune.com/news/ct-xpm-2012-01-19-ct-met-dixie-square-mall-20120120-story.html",
+    "title": "‘Blues Brothers’ mall set to star in demolition – Chicago Tribune",
+    "matched": [
+     "2012",
+     "1980",
+     "dixie",
+     "square",
+     "shopping",
+     "business",
+     "demolished",
+     "featured",
+     "blues"
+    ]
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Mellified man: A legendary medicinal substance from Arabia involving honey.",
+   "article": {
+    "title": "Mellified man",
+    "url": "https://en.wikipedia.org/wiki/Mellified_man",
+    "extract": "A mellified man, also known as a human mummy confection, was a legendary medicinal substance created by steeping a human cadaver in honey. The concoction is detailed in Chinese medical sources, including the Bencao Gangmu of the 16th century. Relying on a second-hand account, the text reports a story that some elderly men in Arabia, nearing the end of their lives, would submit themselves to a process of mummification in honey to create a healing confection.\nThis process differed from a simple body donation because of the aspect of self-sacrifice; the mellification process would ideally start before death."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Mellified_man.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mellified_man.JPG",
+    "file": "File:Mellified man.JPG",
+    "artist": "Sachem31",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 390,
+    "height": 512,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20150723101625/http://outofedenwalk.nationalgeographic.com/2015/05/13/honey-im-dead/",
+    "title": "In Ancient Burial, Embalming With Honey | Out Of Eden Walk",
+    "matched": [
+     "mellified",
+     "medicinal",
+     "arabia",
+     "honey"
+    ]
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "C. H. D. Buys Ballot: No evidence of electoral fraud by the chairman of a precursor to the World Meteorological Organization.",
+   "article": {
+    "title": "C. H. D. Buys Ballot",
+    "url": "https://en.wikipedia.org/wiki/C._H._D._Buys_Ballot",
+    "extract": "Christophorus Henricus Diedericus Buys Ballot (Dutch pronunciation: [ˈbœyz bɑˈlɔt]; 10 October 1817 – 3 February 1890) was a Dutch chemist and meteorologist who is the namesake of Buys Ballot's law. He was the first president of the International Meteorological Organization, the organization that would become the World Meteorological Organization."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Christophorus_Henricus_Diedericus_Buys-Ballot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Christophorus_Henricus_Diedericus_Buys-Ballot.jpg",
+    "file": "File:Christophorus Henricus Diedericus Buys-Ballot.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1024,
+    "height": 1342,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://planetarynames.wr.usgs.gov/Feature/939"
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tokyo Sexwale: Despite not being Japanese or a sperm whale, he has control over the global diamond industry.",
+   "article": {
+    "title": "Tokyo Sexwale",
+    "url": "https://en.wikipedia.org/wiki/Tokyo_Sexwale",
+    "extract": "Mosima Gabriel \"Tokyo\" Sexwale (pronounced  seh-KHWAH-lay, Venda: [sexwále]; born 5 March 1953) is a South African businessman, politician, anti-apartheid activist, and former political prisoner. For many years, Sexwale was imprisoned on Robben Island for his anti-apartheid activities, alongside figures such as Nelson Mandela. After the 1994 general election—the first fully democratic election in South Africa—Sexwale became the Premier of Gauteng Province."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Tokyo_Sexwale-wef-crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tokyo_Sexwale-wef-crop.jpg",
+    "file": "File:Tokyo Sexwale-wef-crop.jpg",
+    "artist": "Tokyo_Sexwale_and_Li_Ruogu,_World_Economic_Forum_on_Africa_2007.jpg: Copyright by World Economic Forum (www.weforum.org)",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 456,
+    "height": 534,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20160315040341/http://www.cbsnews.com/news/comrade-capitalist/"
+   }
+  },
+  {
+   "id": "c44",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Olympic oaks: Gifts from the Führer. Some are still alive.",
+   "article": {
+    "title": "Olympic oaks",
+    "url": "https://en.wikipedia.org/wiki/Olympic_oaks",
+    "extract": "The Olympic oaks, informally called Hitler oaks, are English oak trees that were given to gold medal winners of the 1936 Berlin Olympic Games. 130 gold medals and trees, which were year-old saplings, were awarded. Several have survived."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Berlin%2C_Olympiade%2C_Tilly_Fleischer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Olympiade,_Tilly_Fleischer.jpg",
+    "file": "File:Berlin, Olympiade, Tilly Fleischer.jpg",
+    "artist": "MachoCarioca",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "width": 280,
+    "height": 409,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20191008121321/https://www.stuff.co.nz/timaru-herald/news/102652159/timarus-jack-lovelock-oak-inspires-photo-exhibition-of-others-gifted-by-adolf-hitler"
+   }
+  },
+  {
+   "id": "c45",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Pornocracy: A near-60-year period, also known as Saeculum obscurum or the \"Rule of the Harlots\", where the Popes were controlled by the women of a corrupt noble family.",
+   "article": {
+    "title": "Saeculum obscurum",
+    "url": "https://en.wikipedia.org/wiki/Saeculum_obscurum",
+    "extract": "Saeculum obscurum (Ecclesiastical Latin: [ˈsɛː.ku.lu.m obsˈkuː.rum], \"the dark age/century\"), also known as the Rule of the Harlots or the Pornocracy, was a period in the history of the papacy during the first two thirds of the 10th century, following the chaos after the death of Pope Formosus in 896, and the seven legitimate popes and one illegitimate antipope elected between 896 and 964. It began with the installation of Pope Sergius III in 904 and lasted for 60 years until the death of Pope John XII in 964. During this period, the popes were influenced strongly by a powerful and allegedly corrupt aristocratic family, the Theophylacti, and their relatives and allies. The era is seen as one of the lowest points of the history of the papal office."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Pope-John-XII_print-1742.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pope-John-XII_print-1742.jpg",
+    "file": "File:Pope-John-XII print-1742.jpg",
+    "artist": "Antique Print-POPE JOHN XII-Bollandus-Bouttats-1742",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 600,
+    "height": 366,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 2,
+    "closest": "https://web.archive.org/web/20090201164016/http://users.sbuniv.edu/~hgallatin/hi13le25.html"
+   }
+  },
+  {
+   "id": "c46",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bertrand's postulate: Despite now being a theorem, still conventionally called a postulate.",
+   "article": {
+    "title": "Bertrand's postulate",
+    "url": "https://en.wikipedia.org/wiki/Bertrand%27s_postulate",
+    "extract": "In number theory, Bertrand's postulate is the theorem that for any integer n>3, there exists at least one prime number p with \n\nn<p<2n−2.\nA less restrictive formulation is: for every n>1, there is always at least one prime p such that \n\nn<p<2n.\nAnother formulation, where pn is the n-th prime, is: for n≥1\n\npn+1<2pn.\nThis hypothesis was first conjectured in 1845 by Joseph Bertrand, who verified it for all integers up to 3,000,000."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bertrand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bertrand.jpg",
+    "file": "File:Bertrand.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 622,
+    "height": 742,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://arxiv.org/abs/1901.07086v2"
+   }
+  },
+  {
+   "id": "c47",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Toilets in Japan: The most advanced toilets in the world with computers, nozzles and flashing lights.",
+   "article": {
+    "title": "Toilets in Japan",
+    "url": "https://en.wikipedia.org/wiki/Toilets_in_Japan",
+    "extract": "Toilets in Japan are sometimes designed more elaborately than toilets commonly seen in other developed nations. European toilets occasionally have a separate bidet whilst Japan combines an electronic bidet with the toilet. The current state of the art for Western-style toilets in Japan is the bidet toilet, which as of March 2016 is installed in 81% of Japanese households. In Japan, these bidets are commonly called washlets, a brand name of Toto Ltd., and they may include many advanced features rarely seen outside of Asia."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/JapaneseToiletBidet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:JapaneseToiletBidet.jpg",
+    "file": "File:JapaneseToiletBidet.jpg",
+    "artist": "Chris 73",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1024,
+    "height": 1206,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20060830204308/http://www.neverland.to/kanji/list/toilet.html"
+   }
+  },
+  {
+   "id": "c48",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Human chess: Enacted by costumed \"pieces\" on a scaled-up chessboard.",
+   "article": {
+    "title": "Human chess",
+    "url": "https://en.wikipedia.org/wiki/Human_chess",
+    "extract": "Human chess, living chess or live chess is a form of chess in which people take the place of pieces. The game is typically played outdoors, either on a large chessboard or on the ground, and is often played at Renaissance fairs.\nIn Vietnam, human chess is one of the folk games that take place during folk festivals in general and the Northern Delta in particular, especially during the Lunar New Year of the nation."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Dvorcovaja1924.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dvorcovaja1924.jpg",
+    "file": "File:Dvorcovaja1924.jpg",
+    "artist": "Unknown authorUnknown author Original uploader was Kavalira at ru.wikipedia",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 640,
+    "height": 455,
+    "ok": true
+   },
+   "second_source": {
+    "name": "vietnamtourism.org.vn",
+    "url": "https://www.vietnamtourism.org.vn/attractions/culture/folk-games/human-chess-co-nguoi-a-funny-traditional-game.html",
+    "title": "Human chess (co nguoi), a funny traditional game - Vietnam Tourism Information",
+    "matched": [
+     "human",
+     "chess",
+     "costumed",
+     "pieces",
+     "chessboard"
+    ]
+   }
+  },
+  {
+   "id": "c49",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Infinite monkey theorem: An infinite number of monkeys typing on an infinite number of typewriters will (almost surely) produce all possible written texts.",
+   "article": {
+    "title": "Infinite monkey theorem",
+    "url": "https://en.wikipedia.org/wiki/Infinite_monkey_theorem",
+    "extract": "The infinite monkey theorem states that a monkey hitting keys independently and at random on a typewriter keyboard for an infinite amount of time will almost surely type any given text, including the complete works of William Shakespeare. More precisely, under the assumption of independence and randomness of each keystroke, the monkey would almost surely type every possible finite text an infinite number of times. The theorem can be generalized to state that any infinite sequence of independent events whose probabilities are uniformly bounded below by a positive number will almost surely have infinitely many occurrences.\nIn this context, \"almost surely\" is a mathematical term meaning the event happens with probability 1, and the \"monkey\" is not an actual monkey, but a metaphor for an abstract device that produces an endless random sequence of letters and symbols."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Chimpanzee_seated_at_typewriter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chimpanzee_seated_at_typewriter.jpg",
+    "file": "File:Chimpanzee seated at typewriter.jpg",
+    "artist": "New York Zoological Society",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1028,
+    "height": 818,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20150418004018/https://www.nutters.org/docs/more-monkeys",
+    "title": "More Monkey Business",
+    "matched": [
+     "infinite",
+     "monkey",
+     "theorem",
+     "number",
+     "monkeys",
+     "typing",
+     "typewriters",
+     "produce",
+     "possible",
+     "written"
+    ]
+   }
+  },
+  {
+   "id": "c50",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Rhubarb Triangle: A recipe or a dangerous area to fly through?",
+   "article": {
+    "title": "Rhubarb Triangle",
+    "url": "https://en.wikipedia.org/wiki/Rhubarb_Triangle",
+    "extract": "The Rhubarb Triangle is a 9-square-mile (23 km2) area of West Yorkshire, England famous for producing early forced rhubarb. It is delineated by Wakefield, Morley, and Rothwell, and it includes the villages of Carlton, East Ardsley, Kirkhamgate, Lofthouse, and Stanley. In 2010, Yorkshire Forced Rhubarb was awarded Protected Designation of Origin (PDO)\nstatus by the European Commission's Protected Food Name scheme."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Rhubarb_Sculpture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Rhubarb_Sculpture.jpg",
+    "file": "File:Rhubarb Sculpture.jpg",
+    "artist": "Mike Kirby",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 480,
+    "height": 640,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20070216015921/http://www.timesonline.co.uk/tol/life_and_style/food_and_drink/real_food/article1358524.ece",
+    "title": "Yorkshire's rhubarb triangle-Life & Style-Food & Drink-Real Food-TimesOnline",
+    "matched": [
+     "rhubarb",
+     "triangle",
+     "recipe",
+     "through"
+    ]
+   }
+  },
+  {
+   "id": "c51",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Hockanum School House in Hadley, Massachusetts",
+   "article": {
+    "title": "Hockanum School House in Hadley, Massachusetts",
+    "url": "https://www.atlasobscura.com/places/hockanum-school-house",
+    "extract": "Built in 1840, this one-room School House served as the educational center for all of the first to eighth grade children in the Hockanum area, later serving only up to sixth grade. This was one of several school houses serving small neighborhood communities around Hadley. A 1647 Massachusetts law required all towns with 50 or more families to hire a teacher to instruct their children in reading an"
+   },
+   "published": "Wed, 25 Nov 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c52",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Hidden Spiegeltent in Chicago, Illinois",
+   "article": {
+    "title": "The Hidden Spiegeltent in Chicago, Illinois",
+    "url": "https://www.atlasobscura.com/places/the-hidden-spiegeltent",
+    "extract": "Spiegeltents were made to travel. These round wooden dance halls, lined with mirrors and stained glass, went from fair to fair. They went up fast and came down fast. The one on Randolph Street is not going anywhere. It was built indoors, on the 14th floor of a Loop building. The building opened in 1926. Rapp & Rapp designed it, with the Oriental Theatre movie palace on the lower floors. The theate"
+   },
+   "published": "Wed, 25 Nov 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c53",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Cimetière Marin de l'Herbaudière in Noirmoutier-en-l'Île, France",
+   "article": {
+    "title": "Cimetière Marin de l'Herbaudière in Noirmoutier-en-l'Île, France",
+    "url": "https://www.atlasobscura.com/places/cimetiere-marin-de-lherbaudiere",
+    "extract": "On the northwestern tip of France's Noirmoutier Island, behind the 19th-century Church of the Sacred Heart, a small cemetery overlooks the Atlantic Ocean. Beyond its stone walls stretch the waters of the Bay of Biscay, with the tiny island of Le Pilier visible on the horizon. Many of those buried here were sailors and fishermen whose lives were intimately connected to the sea. Among the traditiona"
+   },
+   "published": "Wed, 25 Nov 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c54",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Beguinage of Anderlecht in Anderlecht, Belgium",
+   "article": {
+    "title": "Beguinage of Anderlecht in Anderlecht, Belgium",
+    "url": "https://www.atlasobscura.com/places/beguinage-of-anderlecht",
+    "extract": "Tucked away in the historic centre of Anderlecht, just a stone's throw from the Collegiate Church of Saints Peter and Guido, lies one of Brussels' lesser-known historical treasures: the Beguinage of Anderlecht. Founded in 1252, it is considered the smallest beguinage in Belgium and once provided a home to a community of just eight women. Unlike traditional convents, beguinages offered women an opp"
+   },
+   "published": "Wed, 25 Nov 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c55",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Dinosaur Pulpit at Wat That Phra Aram in Tambon Nai Mueang, Thailand",
+   "article": {
+    "title": "Dinosaur Pulpit at Wat That Phra Aram in Tambon Nai Mueang, Thailand",
+    "url": "https://www.atlasobscura.com/places/dinosaur-pulpit-at-wat-that-phra-aram",
+    "extract": "In a Buddhist temple in the northeast of Thailand, not far from the border with Laos, one can find the World's Only Dinosaur Pulpit. Located in the city of Khon Kean, the fourth-largest city in Thailand and the heart of the Isan region, the pulpit can be found inside the Buddhist temple Wat That Phra Aram Luang. If you look closely, you'll notice there are dinosaur mural paintings on the walls ins"
+   },
+   "published": "Tue, 24 Nov 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c56",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Bolsover Town Earthworks in Bolsover, England",
+   "article": {
+    "title": "Bolsover Town Earthworks in Bolsover, England",
+    "url": "https://www.atlasobscura.com/places/bolsover-town-earthworks",
+    "extract": "The current iteration of Bolsover Castle, in the NE of Derbyshire, is not, despite its appearance, a defensive structure. It does look very reminiscent of the Norman white tower at the tower of London, but it is essentially a Jacobean residence dressed up for effect. However it is clear that the western and northern approaches are up steep slopes and the \"keep\" looks dominant on the escarpment. Bo"
+   },
+   "published": "Tue, 24 Nov 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Walking East in Hong Kong",
+   "article": {
+    "title": "Walking East in Hong Kong",
+    "url": "https://www.atlasobscura.com/places/walking-east",
+    "extract": "Portraying a man walking away from a modern office tower block, as if to explore the surrounding community, 'Walking East' is an impressive painted metal sculpture placed directly onto the street without a plinth. Its creator, French Hong Kong-based sculptor Polo Bourieau, cited the inspiration for 'Walking East' as 'les adventuriers du quotidien' (the daily adventurers), the everyday working peop"
+   },
+   "published": "Tue, 24 Nov 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Macdonald Book Shop in Estes Park, Colorado",
+   "article": {
+    "title": "Macdonald Book Shop in Estes Park, Colorado",
+    "url": "https://www.atlasobscura.com/places/macdonald-book-shop-estes-park",
+    "extract": "At Macdonald Book Shop, a cozy and beloved store in the Colorado mountain town of Estes Park, selling books began as a side hustle. J. Edward Macdonald bought a small log cabin in Estes Park in 1908 and opened a hardware and general store next door — with one corner full of books for sale. When he retired, his wife Jessica turned the parlor of their home into a proper bookstore, also selling magaz"
+   },
+   "published": "Tue, 24 Nov 2026 10:30:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Historic Park Theatre in Estes Park, Colorado",
+   "article": {
+    "title": "Historic Park Theatre in Estes Park, Colorado",
+    "url": "https://www.atlasobscura.com/places/historic-park-theatre",
+    "extract": "The Historic Park Theatre’s most famous feature was born from heartbreak. Its tower, added by owner Ralph Gwynn in 1929, is known locally as the Tower of Love — not for the romance it celebrates but for the one that fell apart. Legend has it that Gwynn was left at the altar, and he built the tower as a tribute to the woman who broke his heart. Decades later, when a new Estes Park sign ordnance thr"
+   },
+   "published": "Tue, 24 Nov 2026 10:26:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Wasserspeier (‘Water Spitter’) in Bern, Switzerland",
+   "article": {
+    "title": "Wasserspeier (‘Water Spitter’) in Bern, Switzerland",
+    "url": "https://www.atlasobscura.com/places/wasserspeier-water-spitter",
+    "extract": "Since 1984, the dragon-like Wasserspeier (\"Water Spitter\") on Bern’s Münstergasse has been delighting and fooling locals and tourists alike. Every spring, artist Luciano Andreani (*1947) and homeowner Tinu Mühlethaler install the spout on the roof of the historic Old Town building. Anyone who lingers too long while bending down to pick up one of the five-franc coins scattered below is in for a sur"
+   },
+   "published": "Tue, 24 Nov 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "‘El Vagamundos’ in Madrid, Spain",
+   "article": {
+    "title": "‘El Vagamundos’ in Madrid, Spain",
+    "url": "https://www.atlasobscura.com/places/el-vagamundos",
+    "extract": "Airports are places of departures and arrivals, but what happens to those who never seem to leave? At Terminal 1 of Madrid-Barajas Airport, a bronze man sits quietly, apparently waiting for a flight that may never come. Known as El Vagamundos (The Wanderer), this 1996 sculpture by Spanish artist Casto Solano captures the peculiar feeling of being suspended between destinations. The seated figure h"
+   },
+   "published": "Mon, 23 Nov 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Indianola in Port Lavaca, Texas",
+   "article": {
+    "title": "Indianola in Port Lavaca, Texas",
+    "url": "https://www.atlasobscura.com/places/indianola",
+    "extract": "Indianola, Texas a coastal town that was once the second largest port in Texas next to at the time Galveston.In 1956 the port received a shipment of camels as part of the United States Camel Corps experiment to replace horses and mules as the primary work animal for southwestern America. During the Civil War, it was occupied by the Union army, once in 1862, then again a year later. Part of that re"
+   },
+   "published": "Mon, 23 Nov 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Martin Scorsese Movie He Considers “Too Personal” to Watch",
+   "article": {
+    "title": "The Martin Scorsese Movie He Considers “Too Personal” to Watch",
+    "url": "https://www.mentalfloss.com/entertainment/movies/martin-scorsese-movie-too-personal-watch?utm_source=RSS",
+    "extract": "Acclaimed director Martin Scorsese named one of his early films as a “favorite,” but that doesn’t mean he’s rewatching it anytime soon."
+   },
+   "published": "Sun, 29 Nov 2026 01:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "25 Superheroes Who Were Almost Played by Completely Different Actors",
+   "article": {
+    "title": "25 Superheroes Who Were Almost Played by Completely Different Actors",
+    "url": "https://www.mentalfloss.com/entertainment/movies/superheroes-almost-played-by-different-actors?utm_source=RSS",
+    "extract": "Your favorite Super-Man, Spider-Man, Captain America, and Wonder Woman could have been played by very different stars. Here are 25 iconic superheroes and villains who were nearly cast differently."
+   },
+   "published": "Sat, 28 Nov 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "12 Bizarre Christmas Facts That Could Change How You See the Holiday",
+   "article": {
+    "title": "12 Bizarre Christmas Facts That Could Change How You See the Holiday",
+    "url": "https://www.mentalfloss.com/holidays/christmas/bizarre-christmas-facts?utm_source=RSS",
+    "extract": "From Rudolph the Red-Nosed Reindeer's true origins to the number of people who go to the hospital per year due to Christmas decorating, these are some truly weird Christmas facts."
+   },
+   "published": "Sat, 28 Nov 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Wealthiest Person in Every State, Mapped",
+   "article": {
+    "title": "The Wealthiest Person in Every State, Mapped",
+    "url": "https://www.mentalfloss.com/geography/maps/wealthiest-person-every-state-map?utm_source=RSS",
+    "extract": "Tech billionaires dominate the top of Forbes' list of the richest person in every state. See who tops the rankings in your state, from $1 trillion on down."
+   },
+   "published": "Sat, 28 Nov 2026 19:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Every Stanley Kubrick Movie, Ranked by Rotten Tomatoes",
+   "article": {
+    "title": "Every Stanley Kubrick Movie, Ranked by Rotten Tomatoes",
+    "url": "https://www.mentalfloss.com/entertainment/movies/every-stanley-kubrick-movie-ranked-rotten-tomatoes?utm_source=RSS",
+    "extract": "Are you surprised at how low ‘The Shining’ and ‘Eyes Wide Shut’ are on the list? Take a look at how Rotten Tomatoes critics rank Stanley Kubrick’s 13 movies."
+   },
+   "published": "Sat, 28 Nov 2026 17:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The 117-Year Lawsuit That May Have Inspired Dickens' 'Bleak House'",
+   "article": {
+    "title": "The 117-Year Lawsuit That May Have Inspired Dickens' 'Bleak House'",
+    "url": "https://www.mentalfloss.com/literature/authors/117-year-lawsuit-inspired-dickens-bleak-house?utm_source=RSS",
+    "extract": "Trivia shows love to name the real Jarndyce and Jarndyce, but the historian who read the court records says the story falls apart."
+   },
+   "published": "Sat, 28 Nov 2026 15:00:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Story Behind the Name ‘Blade Runner’ Has Nothing to Do With Replicants",
+   "article": {
+    "title": "The Story Behind the Name ‘Blade Runner’ Has Nothing to Do With Replicants",
+    "url": "https://www.mentalfloss.com/entertainment/name-blade-runner-history-nothing-replicants?utm_source=RSS",
+    "extract": "Philip K. Dick never wrote the words, but a doctor who moonlighted in science fiction and William S. Burroughs both did."
+   },
+   "published": "Sat, 28 Nov 2026 01:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most Popular Christmas Song the Year You Were Born",
+   "article": {
+    "title": "The Most Popular Christmas Song the Year You Were Born",
+    "url": "https://www.mentalfloss.com/holidays/christmas/most-popular-christmas-song-year-born?utm_source=RSS",
+    "extract": "Find the biggest Christmas song from the year you were born and see how holiday music—and pop culture—sounded when you arrived."
+   },
+   "published": "Sat, 28 Nov 2026 00:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Best Ben Stiller Comedies, Ranked by Rotten Tomatoes",
+   "article": {
+    "title": "The Best Ben Stiller Comedies, Ranked by Rotten Tomatoes",
+    "url": "https://www.mentalfloss.com/entertainment/movies/best-ben-stiller-comedies-ranked-rotten-tomatoes?utm_source=RSS",
+    "extract": "Look back at some of Ben Stiller's most iconic films, each highly rated by the critics at Rotten Tomatoes."
+   },
+   "published": "Fri, 27 Nov 2026 22:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Real Banking History Behind George Bailey’s Building and Loan in ‘It’s a Wonderful Life’",
+   "article": {
+    "title": "The Real Banking History Behind George Bailey’s Building and Loan in ‘It’s a Wonderful Life’",
+    "url": "https://www.mentalfloss.com/real-banking-history-george-bailey-its-a-wonderful-life?utm_source=RSS",
+    "extract": "Bedford Falls is make-believe, but the 60-day wait George hands Tom from ‘It’s a Wonderful Life’ was real banking."
+   },
+   "published": "Fri, 27 Nov 2026 20:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "How Long Do People Live in Every State? See the 2026 Map",
+   "article": {
+    "title": "How Long Do People Live in Every State? See the 2026 Map",
+    "url": "https://www.mentalfloss.com/geography/states/how-long-people-live-every-state-2026-map?utm_source=RSS",
+    "extract": "Does your state have a higher or lower life expectancy than the national average?"
+   },
+   "published": "Fri, 27 Nov 2026 19:00:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "What Black Friday Shopping Looked Like Before the Internet",
+   "article": {
+    "title": "What Black Friday Shopping Looked Like Before the Internet",
+    "url": "https://www.mentalfloss.com/holidays/thanksgiving/black-friday-shopping-before-internet?utm_source=RSS",
+    "extract": "Holiday shopping was much more hectic before the internet made shopping online easy."
+   },
+   "published": "Fri, 27 Nov 2026 17:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "While Exploring a 500-Year-Old Shipwreck Off the Coast of Sweden, Underwater Archaeologists Discovered Medieval Chain Mail That May Have Belonged to German Mercenaries",
+   "article": {
+    "title": "While Exploring a 500-Year-Old Shipwreck Off the Coast of Sweden, Underwater Archaeologists Discovered Medieval Chain Mail That May Have Belonged to German Mercenaries",
+    "url": "https://www.smithsonianmag.com/smart-news/while-exploring-a-500-year-old-shipwreck-off-the-coast-of-sweden-underwater-archaeologists-discovered-medieval-chain-mail-that-may-have-belonged-to-german-mercenaries-180989944/",
+    "extract": "\"Gribshunden\" was the \"floating castle\" of King Hans of Denmark and Norway. It exploded and sank in 1495, but the Baltic Sea's low salinity has kept contents remarkably well preserved"
+   },
+   "published": "Wed, 25 Nov 2026 20:44:21 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "America's Thanksgiving Parade in Detroit Is Celebrating 100 Years of Elaborate Floats, Papier-Mâché 'Big Heads' and a Distinguished Clown Corps",
+   "article": {
+    "title": "America's Thanksgiving Parade in Detroit Is Celebrating 100 Years of Elaborate Floats, Papier-Mâché 'Big Heads' and a Distinguished Clown Corps",
+    "url": "https://www.smithsonianmag.com/smart-news/america-thanksgiving-parade-in-detroit-is-celebrating-100-years-of-elaborate-floats-papier-Mache-big-heads-and-a-distinguished-clown-corps-180989943/",
+    "extract": "A new exhibition at the Detroit Historical Society looks back at 100 years of the city's Thanksgiving Day parade, which is tied with New York City for the country's second-oldest"
+   },
+   "published": "Wed, 25 Nov 2026 18:50:16 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Astronomers Accidentally Find a Rare Triple-Star System That They Say Shouldn't Exist. It's Located Just 28 Light-Years From Earth",
+   "article": {
+    "title": "Astronomers Accidentally Find a Rare Triple-Star System That They Say Shouldn't Exist. It's Located Just 28 Light-Years From Earth",
+    "url": "https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936/",
+    "extract": "The system, called Welopō'ai, includes a red dwarf and two white dwarfs. One of the white dwarfs—a dense stellar leftover—is extremely close to the reddish-orange star, and scientists say the progenitor star that died should have engulfed the red dwarf"
+   },
+   "published": "Wed, 25 Nov 2026 16:37:34 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Scientists Discover Signs of Explosive Volcanic Eruptions 20,000 Feet Underwater—the Deepest Ever Found—in the Mariana Trench",
+   "article": {
+    "title": "Scientists Discover Signs of Explosive Volcanic Eruptions 20,000 Feet Underwater—the Deepest Ever Found—in the Mariana Trench",
+    "url": "https://www.smithsonianmag.com/smart-news/scientists-discover-signs-of-explosive-volcanic-eruptions-20000-feet-underwater-the-deepest-ever-found-in-the-mariana-trench-180989937/",
+    "extract": "The discovery puzzles researchers because volcanic activity at that depth should produce a goopy, seeping flow due to the immense pressure. Nevertheless, they say they've found evidence of explosive volcanism, thanks to a remotely operated submersible"
+   },
+   "published": "Wed, 25 Nov 2026 16:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Meet Earth's New 'Mini-Moon' 2026 QQ8, a Six-Foot-Wide Asteroid That's Temporarily Circling Our Planet",
+   "article": {
+    "title": "Meet Earth's New 'Mini-Moon' 2026 QQ8, a Six-Foot-Wide Asteroid That's Temporarily Circling Our Planet",
+    "url": "https://www.smithsonianmag.com/smart-news/meet-earths-new-mini-moon-2026-qq8-a-six-foot-wide-asteroid-thats-temporarily-circling-our-planet-180989938/",
+    "extract": "An astronomer first spotted the object in August, but scientists needed several weeks to determine whether it was natural or human-made. Earth's gravity captured 2026 QQ8 in April, and the space rock will leave us in December or January"
+   },
+   "published": "Wed, 25 Nov 2026 14:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Indigenous Hunters Drove Bison Off This Tall Cliff for 3,000 Years. It's Only the Second Buffalo Jump Ever Discovered in Texas",
+   "article": {
+    "title": "Indigenous Hunters Drove Bison Off This Tall Cliff for 3,000 Years. It's Only the Second Buffalo Jump Ever Discovered in Texas",
+    "url": "https://www.smithsonianmag.com/smart-news/indigenous-hunters-drove-bison-off-a-cliff-for-3000-years-its-only-the-second-buffalo-jump-ever-discovered-in-texas-180989941/",
+    "extract": "Two science teachers were hiking when they stumbled on hundreds of ancient buffalo bones in Caprock Canyons State Park, which is today home to the Texas State Bison Herd"
+   },
+   "published": "Wed, 25 Nov 2026 13:10:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "The First-Ever Children's Booker Prize Revealed Its Eight Shortlisted Finalists. Meet the Four Young Judges Deciding the Winner",
+   "article": {
+    "title": "The First-Ever Children's Booker Prize Revealed Its Eight Shortlisted Finalists. Meet the Four Young Judges Deciding the Winner",
+    "url": "https://www.smithsonianmag.com/smart-news/the-first-ever-childrens-booker-prize-revealed-its-eight-shortlisted-finalists-meet-the-four-young-judges-deciding-the-winner-180989940/",
+    "extract": "Launched amid a historic low in youth reading enjoyment, the award will be decided by a joint panel of three adults and four young readers, who were selected from more than 4,000 applicants"
+   },
+   "published": "Tue, 24 Nov 2026 20:44:37 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "In the Heart of Harlem, a New Museum Tells the Overlooked Story of the Civil Rights Movement in the North",
+   "article": {
+    "title": "In the Heart of Harlem, a New Museum Tells the Overlooked Story of the Civil Rights Movement in the North",
+    "url": "https://www.smithsonianmag.com/smart-news/in-the-heart-of-harlem-a-new-museum-tells-the-overlooked-story-of-civil-rights-movement-in-the-north-180989934/",
+    "extract": "The Urban Civil Rights Museum bills itself as the first museum to focus on the struggle for racial equality in the cities of the northern United States. It is also the first civil rights museum in New York City"
+   },
+   "published": "Tue, 24 Nov 2026 18:42:38 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Where Does Language Originate in the Brain? New Research Challenges Our 150-Year-Old Understanding",
+   "article": {
+    "title": "Where Does Language Originate in the Brain? New Research Challenges Our 150-Year-Old Understanding",
+    "url": "https://www.smithsonianmag.com/smart-news/where-does-language-originate-in-the-brain-new-research-challenges-our-150-year-old-understanding-180989929/",
+    "extract": "Researchers long thought that a region called Wernicke's area, located just above the left ear, solely played a role in comprehending language. Now, a study suggests that it's also important for producing speech—a finding that will change diagrams in biology textbooks"
+   },
+   "published": "Tue, 24 Nov 2026 16:57:58 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Biologists Discover a 'One-in-a-Million' Bright Yellow Burbot Fish in New York's Oswego Harbor",
+   "article": {
+    "title": "Biologists Discover a 'One-in-a-Million' Bright Yellow Burbot Fish in New York's Oswego Harbor",
+    "url": "https://www.smithsonianmag.com/smart-news/biologists-discovere-a-one-in-a-million-bright-yellow-burbot-fish-in-new-yorks-oswego-harbor-180989928/",
+    "extract": "The species normally has a mottled palette of olive green, earthy brown and golden yellow, but this one had a rare biological condition called xanthochromism, which allows yellow-orange pigment to dominate"
+   },
+   "published": "Tue, 24 Nov 2026 16:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Astronauts Living at NASA's Planned Future Lunar Base Might One Day Snack on Moon-Grown Potatoes",
+   "article": {
+    "title": "Astronauts Living at NASA's Planned Future Lunar Base Might One Day Snack on Moon-Grown Potatoes",
+    "url": "https://www.smithsonianmag.com/smart-news/astronauts-living-at-nasas-planned-future-lunar-base-might-one-day-snack-on-moon-grown-potatoes-180989918/",
+    "extract": "Researchers successfully grew spuds in simulated moon dirt supplemented with vermicompost, a nutrient-rich organic additive with worm poop. The taters are safe and nutritious—but we don't know what they taste like yet"
+   },
+   "published": "Tue, 24 Nov 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Almost 90 Years After Discovering a Ship Burial That Rewrote British History, Archaeologists Returned to Sutton Hoo. This Time, They Uncovered a Ghostly 'Sand Body'",
+   "article": {
+    "title": "Almost 90 Years After Discovering a Ship Burial That Rewrote British History, Archaeologists Returned to Sutton Hoo. This Time, They Uncovered a Ghostly 'Sand Body'",
+    "url": "https://www.smithsonianmag.com/smart-news/almost-90-years-after-discovering-a-ship-burial-that-rewrote-british-history-archaeologists-returned-to-sutton-hoo-this-time-they-uncovered-a-ghostly-sand-body-180989932/",
+    "extract": "Researchers with the \"Time Team\" series also found grave goods, including beads, tweezers, a knife and a brooch as well as evidence that a second person might have been buried in the same grave"
+   },
+   "published": "Tue, 24 Nov 2026 12:15:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  },
+  {
+   "id": "c92",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+   "article": {
+    "title": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/pokrzywy-biczowanie-i-upuszczanie-krwi-jak-dawniej-walczono-z-pozadaniem/",
+    "extract": "Przez stulecia pożądanie uważano za niebezpieczną pokusę, którą należało za wszelką cenę poskromić. Święci rzucali się w pokrzywy, duchowni poddawali się bolesnym umartwieniom, a lekarze zalecali upuszczanie krwi, zimne kąpiele i specjalne diety. Niektóre sposoby walki z popędem seksualnym były równie pomysłowe, co przerażające. The post Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczon"
+   },
+   "published": "Mon, 23 Nov 2026 20:29:15 +0000",
+   "image": null
+  },
+  {
+   "id": "c93",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Abstynencja seksualna. Historia kulturowa",
+   "article": {
+    "title": "Abstynencja seksualna. Historia kulturowa",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/abstynencja-seksualna-historia-kulturowa/",
+    "extract": "(…) historia – czy tego chcemy, czy nie – kręci się wokół seksu lub… jego braku. The post Abstynencja seksualna. Historia kulturowa first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Mon, 23 Nov 2026 19:22:51 +0000",
+   "image": null
+  },
+  {
+   "id": "c94",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Konferencja prasowa XXXIV Targów Książki Historycznej",
+   "article": {
+    "title": "Konferencja prasowa XXXIV Targów Książki Historycznej",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/22/konferencja-prasowa-xxxiv-targow-ksiazki-historycznej/",
+    "extract": "Fundacja Historia i Kultura oraz Porozumienie Wydawców Książki Historycznej zapraszają na konferencję prasową XXXIV Targów Książki Historycznej, która odbędzie się 24 listopada (wtorek) 2026 r. o godz. 12.00 w Sali Kinowej Zamku Królewskiego w Warszawie – Muzeum The post Konferencja prasowa XXXIV Targów Książki Historycznej first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 22 Nov 2026 17:07:23 +0000",
+   "image": null
+  },
+  {
+   "id": "c95",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL",
+   "article": {
+    "title": "Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/21/tragedia-pod-otloczynem-najwieksza-katastrofa-kolejowa-w-historii-prl/",
+    "extract": "19 sierpnia 1980 roku, wczesnym rankiem, pod Otłoczynem doszło do największej katastrofy kolejowej w powojennej historii Polski. W czołowym zderzeniu dwóch pociągów zginęło 67 osób, a 64 zostały ranne. Siła uderzenia była tak ogromna, że jeden z wagonów praktycznie przestał istnieć. The post Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL first appeared on CiekawostkiHistory"
+   },
+   "published": "Sat, 21 Nov 2026 09:59:11 +0000",
+   "image": null
+  },
+  {
+   "id": "c96",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?",
+   "article": {
+    "title": "Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/19/jak-ludwik-pobozny-bratanka-oslepil-i-pokute-odbyc-musial/",
+    "extract": "Czy ktoś wprowadził Ludwika Pobożnego w błąd? A może jego bratanek rzeczywiście się zbuntował? Tak czy inaczej, cesarz potraktował go wyjątkowo brutalnie. Dopiero wymowny tekst wizyjny i seria nieszczęść, które dotknęły państwo, skłoniły władcę do odpokutowania za swój czyn. The post Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał? first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Thu, 19 Nov 2026 07:38:49 +0000",
+   "image": null
+  },
+  {
+   "id": "c97",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Nil. Rzeka dziejów",
+   "article": {
+    "title": "Nil. Rzeka dziejów",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/19/nil-rzeka-dziejow/",
+    "extract": "Zapraszamy do niezwykłej podróży The post Nil. Rzeka dziejów first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Thu, 19 Nov 2026 06:43:29 +0000",
+   "image": null
+  },
+  {
+   "id": "c98",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Tajne więzienia CIA. Jak Amerykanie usprawiedliwiali stosowanie tortur?",
+   "article": {
+    "title": "Tajne więzienia CIA. Jak Amerykanie usprawiedliwiali stosowanie tortur?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/17/tajne-wiezienia-cia-jak-amerykanie-usprawiedliwiali-stosowanie-tortur/",
+    "extract": "Po zamachach z 11 września 2001 roku CIA rozpoczęła bezwzględną walkę z terroryzmem. Amerykański wywiad sięgnął po brutalne metody przesłuchań, w tym podtapianie, pozbawianie snu i przetrzymywanie więźniów w skrajnych warunkach. Choć nawet prawnicy agencji obawiali się, że działania te mogą zostać uznane za tortury, jej kierownictwo szukało sposobów na ich zalegalizowanie. Jak przekonywano, że w i"
+   },
+   "published": "Tue, 17 Nov 2026 18:56:05 +0000",
+   "image": null
+  }
+ ]
+}
