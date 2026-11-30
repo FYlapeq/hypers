@@ -1,0 +1,2063 @@
+{
+ "run": {
+  "date": "2026-11-30",
+  "slot": "rano",
+  "generated_at": "2026-11-30T05:16:36.841Z",
+  "candidates": 99,
+  "with_free_image": 37,
+  "ready": 19
+ },
+ "status": {
+  "wiki-en:Template:Did you know": "ok 9",
+  "rss:Atlas Obscura": "ok 12",
+  "wiki-pl:Szablon:Czy wiesz": "ok 5",
+  "rss:Mental Floss": "ok 12",
+  "wiki-en:Wikipedia:Recent additions": "ok 360",
+  "rss:Smithsonian Smart News": "ok 12",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 9",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4263",
+  "drugie-zrodlo": "ok 19/34"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak zginęli Tymoteusz i Maura?",
+   "article": {
+    "title": "Tymoteusz i Maura",
+    "url": "https://pl.wikipedia.org/wiki/Tymoteusz_i_Maura",
+    "extract": "Tymoteusz i Maura (zm. według tradycji około 286 w Antinoe w Tebaidzie) – małżeństwo chrześcijańskich męczenników z Egiptu, czczonych jako święci w Kościele katolickim i prawosławiu. Tradycja przedstawia Tymoteusza jako lektora, a ich śmierć wiąże z prześladowaniami za panowania Dioklecjana. W katolickim Martyrologium Rzymskim są wspominani 3 maja."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Henryk Siemiradzki - Martyrdom of early Christians - 182561 - National Museum in Warsaw.jpg)"
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że kankuamo broni się unikalnymi włoskami parzącymi?",
+   "article": {
+    "title": "Kankuamo kolumbijskie",
+    "url": "https://pl.wikipedia.org/wiki/Kankuamo_kolumbijskie",
+    "extract": "Kankuamo kolumbijskie (Kankuamo marquezi) – gatunek pająka z rodziny ptasznikowatych i podrodziny drapieżnic, jedyny z monotypowego rodzaju kankuamo (Kankuamo). Występuje endemicznie w Kolumbii, w paśmie Sierra Nevada de Santa Marta."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Kankuamo_Marquezi_%28Male_Dorsal_View%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kankuamo_Marquezi_(Male_Dorsal_View).jpg",
+    "file": "File:Kankuamo Marquezi (Male Dorsal View).jpg",
+    "artist": "Zookeys",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1002,
+    "height": 1513,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 3,
+    "closest": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1088734"
+   }
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak titi ozdobne (na dolnym zdjęciu) bronią swoich terytoriów?",
+   "article": {
+    "title": "Titi ozdobny",
+    "url": "https://pl.wikipedia.org/wiki/Titi_ozdobny",
+    "extract": "Titi ozdobny (Plecturocebus ornatus) – gatunek ssaka z rodziny sakowatych (Pitheciidae), należącej do rzędu naczelnych (Primates). Jest endemitem Kolumbii zamieszkującym llanos, głównie w departamencie Meta. Występuje w lasach nizinnych, w tym lasach galeriowych, oraz podmokłych lasach z palmami z gatunku Mauritia flexuosa.\nMa białą przepaskę na czole, szarobrązowy grzbiet i czerwonopomarańczowy spód ciała."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 4.0 (File:Plecturocebus ornatus 250522444.jpg)"
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…który pająk nosi nazwę odnoszącą się do nożyczek bądź golarki?",
+   "article": {
+    "title": "Nożycznik",
+    "url": "https://pl.wikipedia.org/wiki/No%C5%BCycznik",
+    "extract": "Nożycznik (Psalistops) – rodzaj pająków z infrarzędu ptaszników i rodziny ptasznikowatych. Obejmuje dwa opisane gatunki."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…dlaczego nazywany „ojcem kolumbijskiej inżynierii” Francisco José de Caldas został rozstrzelany przez Hiszpanów?",
+   "article": {
+    "title": "Francisco José de Caldas",
+    "url": "https://pl.wikipedia.org/wiki/Francisco_Jos%C3%A9_de_Caldas",
+    "extract": "Francisco José de Caldas (ur. 4 października 1768 w Popayán, zm. 29 października 1816 w Bogocie) – kolumbijski naukowiec, astronom, inżynier wojskowy i działacz niepodległościowy, znany jako „Sabio” (Mędrzec). Uważany za pierwszego kolumbijskiego naukowca i ojca kolumbijskiej inżynierii."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Francisco_Jos%C3%A9_de_Caldas%2C_ca._1836.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Francisco_Jos%C3%A9_de_Caldas,_ca._1836.jpg",
+    "file": "File:Francisco José de Caldas, ca. 1836.jpg",
+    "artist": "José María Espinosa Prieto",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 565,
+    "height": 626,
+    "ok": true
+   }
+  },
+  {
+   "id": "c6",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…gdzie, spacerując po górskich lasach, można spotkać grdacza soplowatego?",
+   "article": {
+    "title": "Grdacz soplowaty",
+    "url": "https://pl.wikipedia.org/wiki/Grdacz_soplowaty",
+    "extract": "Grdacz soplowaty (Aburria aburri) – gatunek dużego ptaka z rodziny czubaczy (Cracidae), należącej do rzędu grzebiących (Galliformes); jedyny przedstawiciel rodzaju Aburria. Występuje w Kolumbii, zachodniej Wenezueli, Ekwadorze i Peru. Nie wyróżnia się podgatunków. Nie jest zagrożony wyginięciem."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 2.0 (File:Aburria aburri (Pava negra) (4) (16266196642) (cropped).jpg)"
+  },
+  {
+   "id": "c7",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto za pomocą własnoręcznie skonstruowanej radiostacji wezwał Amerykanów do wyzwolenia niemieckiego obozu koncentracyjnego KL Buchenwald?",
+   "article": {
+    "title": "Gwidon Damazyn",
+    "url": "https://pl.wikipedia.org/wiki/Gwidon_Damazyn",
+    "extract": "Gwidon Edmund Damazyn (ur. 21 października 1908 w Bydgoszczy, zm. 16 października 1972 w Warszawie) – polski radiotechnik i inżynier, krótkofalowiec, uczestnik ruchu oporu w czasie II wojny światowej, więzień niemieckiego obozu koncentracyjnego Buchenwald. Zasłynął zbudowaniem konspiracyjnej radiostacji, za pomocą której w kwietniu 1945 roku wysłano apel o pomoc dla więźniów obozu do wojsk alianckich."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c8",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że Parkiem Narodowym Cuevas de Candelaria współzarządzają Majowie z plemienia Qʼeqchiʼ?",
+   "article": {
+    "title": "Park Narodowy Cuevas de Candelaria",
+    "url": "https://pl.wikipedia.org/wiki/Park_Narodowy_Cuevas_de_Candelaria",
+    "extract": "Park Narodowy Cuevas de Candelaria (hiszp. Parque nacional Cuevas de Candelaria) – park narodowy w Gwatemali, w departamencie Alta Verapaz. Został utworzony przez Ministerstwo Kultury i Sportu Gwatemali 20 kwietnia 1999 roku i zajmuje obszar 94,13 km². Od 2004 roku zarządza nim ministerstwo wspólnie z miejscową społecznością (plemię Majów Q’eqchi)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/CuevasCandelaria2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:CuevasCandelaria2.JPG",
+    "file": "File:CuevasCandelaria2.JPG",
+    "artist": "Clemens Schmillen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1024,
+    "height": 683,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 5,
+    "closest": "https://pdfcoffee.com/plan-de-uso-publico-cuevas-candelaria-2-pdf-free.html"
+   }
+  },
+  {
+   "id": "c9",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…ile sprzedano egzemplarzy gier z serii Sniper Elite?",
+   "article": {
+    "title": "Sniper Elite (seria)",
+    "url": "https://pl.wikipedia.org/wiki/Sniper_Elite_(seria)",
+    "extract": "Sniper Elite – seria gier komputerowych tworzona przez brytyjskie studio Rebellion Developments. Jej główne odsłony rozgrywają się podczas II wojny światowej i łączą skradanie się z taktyczną walką na dystans. Pierwsza gra Sniper Elite ukazała się w 2005 roku.\nWe wrześniu 2015 roku Rebellion poinformowało, że łączna światowa sprzedaż gier z serii przekroczyła 10 milionów egzemplarzy."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c10",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Rickrolling: Careful: that link you're about to click on might take you to a video of Rick Astley's \"Never Gonna Give You Up\".",
+   "article": {
+    "title": "Rickrolling",
+    "url": "https://en.wikipedia.org/wiki/Rickrolling",
+    "extract": "Rickrolling  is an Internet meme and prank involving the unexpected appearance of the music video for the 1987 hit song \"Never Gonna Give You Up\", performed by the English singer Rick Astley. The meme is a type of bait and switch and commonly uses a disguised hyperlink that leads to the music video instead of what was expected. The meme has also extended to using the song's lyrics in unexpected contexts or singing it during public events. After the origin of the meme in 2007 and the height of its popularity in 2008, rickrolling has become a very long-lived meme."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Terminator the Second: Terminator 2: Judgment Day, but Shakespearean. \"To be back, or not to be back…\"",
+   "article": {
+    "title": "Terminator the Second",
+    "url": "https://en.wikipedia.org/wiki/Terminator_the_Second",
+    "extract": "Terminator the Second (sometimes referred to as William Shakespeare Presents Terminator the Second, or stylized as Terminator, the Second) is a 2011 American stage production by Husky Jackal Theatre, which adapts the plot of Terminator 2: Judgment Day performed entirely using dialogue taken verbatim from the works of William Shakespeare. Only proper nouns, pronouns and corresponding verb tenses were subject to change.\nThe 2011 crowdfunded production by Husky Jackal was broadly well received by critics and it had two subsequent productions by other production companies, in 2014 by Bootless Stageworks, and in 2019 by Hardly Working Productions. A DVD compiled from footage of the original four-night run was released in 2013."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that some palaeontologists have suggested that a 16th-century dragon statue's head was inspired by the skull of an extinct woolly rhinoceros?",
+   "article": {
+    "title": "Lindwurmbrunnen",
+    "url": "https://en.wikipedia.org/wiki/Lindwurmbrunnen",
+    "extract": "The Lindwurmbrunnen (German for 'Lindworm fountain') is a civic monument in Klagenfurt, Austria. It consists of a large sculpture of a lindworm or dragon, a statue of Hercules that is sometimes referred to as a \"dragon slayer\", and a fountain. It is located on the main square of the city, Neuer Platz. The installation of a monumental fountain was partially prompted by a severe city fire in 1514."
+   },
+   "related": [
+    "Woolly rhinoceros"
+   ],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Klagenfurt Neuer Platz Lindwurmbrunnen 09092015 7222.jpg)"
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "The Worst Movie Ever!: You thought Zyzzyx Road (see below) was the lowest-grossing movie of all time? Well, buddy, you were wrong, as this movie made only $11!",
+   "article": {
+    "title": "The Worst Movie Ever!",
+    "url": "https://en.wikipedia.org/wiki/The_Worst_Movie_Ever!",
+    "extract": "The Worst Movie Ever! (stylized as THE WORST MOVIE EVER!!!!) is a 2011 American action comedy film. The film had its festival premiere at the Van Wert Independent Film Festival in Van Wert, Ohio on July 8, 2011. The film was written, produced, directed by, and starred Glenn Berggoetz."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that K-pop singer Lee Han-gyul was abandoned as a baby, but stated his birth parents \"must have had a reason\"?",
+   "article": {
+    "title": "Lee Han-gyul",
+    "url": "https://en.wikipedia.org/wiki/Lee_Han-gyul",
+    "extract": "Lee Han-gyul (Korean: 이한결; born December 7, 1999), known mononymously as Hangyul, is a South Korean singer and actor. He has been a member of the K-pop groups IM, X1, BAE173, and POLARIX, and was also part of the duo H&D. He made his solo debut on October 14, 2026, with his first extended play (EP), NOISE. He also starred in the 2021 web series Love in Black Hole."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 3.0 (File:Micheal Lee (Hangyul) at Seoul Fashion Week SS 2020 02.png)"
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that Earl Elser, who played 13 top-level professional football games, is not to be confused with Earl Elsey, who played 13 top-level professional football games?",
+   "article": {
+    "title": "Earl Elser",
+    "url": "https://en.wikipedia.org/wiki/Earl_Elser",
+    "extract": "Earl Howard Elser (March 21, 1908 – August 28, 1974) was an American professional football player. A guard, tackle and end, he played college football for the Michigan Wolverines and Butler Bulldogs and later three seasons professionally. Elser was a member of the Portsmouth Spartans, Cincinnati Reds and St. Louis Gunners in the National Football League (NFL) from 1933 to 1934, and a member of the Boston Shamrocks of the American Football League (AFL) in 1936."
+   },
+   "related": [
+    "American football",
+    "Earl Elsey"
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Earl_Elser%2C_Butler%2C_1930.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Earl_Elser,_Butler,_1930.png",
+    "file": "File:Earl Elser, Butler, 1930.png",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 304,
+    "height": 379,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://profootballarchives.com/players/e/else00400.html"
+   }
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Multi-stage fitness test: The FitnessGram™ Pacer Test is a multistage aerobic capacity test that progressively gets more difficult as it continues. The twenty-meter pacer test will begin in thirty seconds. Line up at the start...",
+   "article": {
+    "title": "Multi-stage fitness test",
+    "url": "https://en.wikipedia.org/wiki/Multi-stage_fitness_test",
+    "extract": "The multi-stage fitness test (MSFT), also known as the beep test, bleep test, PACER test (progressive aerobic cardiovascular endurance run), or the 20m shuttle run test, is a multi-stage running test used to estimate an athlete's aerobic capacity (VO2 max). The test gets progressively more difficult as it continues.\nThe test requires participants to run 20 meters back and forth across a marked track keeping time with beeps. Every minute, the time between beeps gets shorter, and participants must run faster."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Grumpy Cat's Worst Christmas Ever: There is a reason why there are no movies about memes.",
+   "article": {
+    "title": "Grumpy Cat's Worst Christmas Ever",
+    "url": "https://en.wikipedia.org/wiki/Grumpy_Cat%27s_Worst_Christmas_Ever",
+    "extract": "Grumpy Cat's Worst Christmas Ever (referred to onscreen as Grumpy Cat's Worst Christmas Ever! The Movie) is a 2014 made-for-television Christmas comedy film directed by Tim Hill, who also co-wrote the screenplay with Jeff Morris. The film stars Internet celebrity cat Tardar Sauce, also known as \"Grumpy Cat\", and Megan Charpentier as a young girl who befriends and later adopts Grumpy Cat, only to discover that the two can communicate with one another.\nThe film premiered on Lifetime on November 29, 2014, to generally negative reviews from critics."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "\"Give That Wolf a Banana\": A song that combines Little Red Riding Hood and two crazy 4.5 billion year old yellow wolves called Keith and Jim. The meaning of the song is debated, but one common theory is of all things, vaccines. It's also a Eurovision song, to boot.",
+   "article": {
+    "title": "Give That Wolf a Banana",
+    "url": "https://en.wikipedia.org/wiki/Give_That_Wolf_a_Banana",
+    "extract": "\"Give That Wolf a Banana\" is the debut song by British-Norwegian pop duo Subwoolfer, released as a single on 10 January 2022. It represented Norway in the Eurovision Song Contest 2022 in Turin, Italy after winning Melodi Grand Prix 2022, Norway's national final. The single reached number four in Norway."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Watermelon Riot: A deadly riot that unfolded over a stolen slice of watermelon.",
+   "article": {
+    "title": "Watermelon Riot",
+    "url": "https://en.wikipedia.org/wiki/Watermelon_Riot",
+    "extract": "The Watermelon Riot was a riot that occurred on the evening of April 15, 1856, in Panama City, then the capital of the State of Panama in the Republic of New Granada. After an American took a slice of watermelon from a street vendor and refused to pay for it, a verbal altercation ensued and then quickly escalated when shots were fired. An angry mob of locals converged on the site and began fighting with the Americans. Before order could be restored, at least fifteen Americans and two Panamanians were killed."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/American_press_depiction_of_the_%22Watermelon_Riot%22_in_Panama_City%2C_April_1856._Frank_Leslie%27s_Illustrated_Newspaper%2C_17_May_1856.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:American_press_depiction_of_the_%22Watermelon_Riot%22_in_Panama_City,_April_1856._Frank_Leslie%27s_Illustrated_Newspaper,_17_May_1856.jpg",
+    "file": "File:American press depiction of the \"Watermelon Riot\" in Panama City, April 1856. Frank Leslie's Illustrated Newspaper, 17 May 1856.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1251,
+    "height": 647,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 3
+   }
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "William McGonagall: A writer widely held to be the worst poet in the English language.",
+   "article": {
+    "title": "William McGonagall",
+    "url": "https://en.wikipedia.org/wiki/William_McGonagall",
+    "extract": "William McGonagall (March 1825 – 29 September 1902) was a Scottish poet and public performer. He gained notoriety as an exceptionally poor poet (also called a poetaster) who exhibited no recognition of or concern for his peers' opinions of his work. McGonagall wrote about 200 poems, including \"The Tay Bridge Disaster\" and \"The Famous Tay Whale\", which are widely regarded as some of the worst in English literature. Groups throughout Scotland engaged him to give recitations from his work, and contemporary descriptions of these performances indicate that many listeners appreciated McGonagall's apparent skill as a comic music hall character."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/William_McGonagall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:William_McGonagall.jpg",
+    "file": "File:William McGonagall.jpg",
+    "artist": "Parisian Photo Co, Edinburgh",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 990,
+    "height": 1287,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20190927221929/http://www.mcgonagall-online.org.uk/life/a-summary-history-of-poet-mcgonagall"
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Jacob's Ladder (Saint Helena): It's all very downhill from here.",
+   "article": {
+    "title": "Jacob's Ladder (Saint Helena)",
+    "url": "https://en.wikipedia.org/wiki/Jacob%27s_Ladder_(Saint_Helena)",
+    "extract": "Jacob's Ladder is a Grade I listed staircase leading from Jamestown, Saint Helena, up the side of Ladder Hill to Ladder Hill Fort. The name is a reference to the biblical Jacob's Ladder, a ladder extending to heaven. \nThe ladder is all that remains of a cable railway that was built there in the early 1800s. Its tracks and cars were later removed, although the stairs have remained in place and have become a tourist attraction connecting Jamestown and the suburb of Half Tree Hollow at the top of the hill."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Jamestown_Jacobs_Ladder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jamestown_Jacobs_Ladder.jpg",
+    "file": "File:Jamestown Jacobs Ladder.jpg",
+    "artist": "Deusdixital",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 874,
+    "height": 1000,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://sainthelenaisland.info/jacobsladder.htm"
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "PewDiePie vs T-Series: A competition between two YouTube channels to be the most subscribed channel.",
+   "article": {
+    "title": "PewDiePie vs T-Series",
+    "url": "https://en.wikipedia.org/wiki/PewDiePie_vs_T-Series",
+    "extract": "PewDiePie vs T-Series was an online rivalry between two YouTube channels, PewDiePie (run by Felix Kjellberg) and T-Series (run by the Indian record company of the same name), for the title of the most-subscribed YouTube channel. The rivalry began when T-Series's subscriber count began to near PewDiePie's in late 2018, who had held the title of most-subscribed YouTube channel since August 2013. The rivalry lasted for 8 months until PewDiePie was officially surpassed by T-Series in April 2019, a title T-Series would hold until being surpassed themselves by MrBeast in June 2024.\nMany YouTubers voiced their support for PewDiePie, including Markiplier, Jacksepticeye, MrBeast, DanTDM, KSI, H3h3Productions and Logan Paul."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Pewdiepie_head_shot_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pewdiepie_head_shot_(3x4_cropped).jpg",
+    "file": "File:Pewdiepie head shot (3x4 cropped).jpg",
+    "artist": "Cold Ones Clips",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 540,
+    "height": 720,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20231207064711/https://www.youtube.com/watch?v=KtzBsKbPkHA",
+    "title": "THIS CHANNEL WILL OVERTAKE PEWDIEPIE! LWIAY #0046 - YouTube",
+    "matched": [
+     "pewdiepie",
+     "youtube",
+     "channels",
+     "channel"
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bog snorkelling: The noble art of competitive snorkelling through cold, noxious bog water.",
+   "article": {
+    "title": "Bog snorkelling",
+    "url": "https://en.wikipedia.org/wiki/Bog_snorkelling",
+    "extract": "Bog snorkelling is a sporting event where competitors aim to complete two consecutive lengths of a 60 yards (55 m) water-filled trench cut through a peat bog in the shortest time possible, wearing traditional snorkel, diving mask and flippers. They complete the course without swimming, relying on flipper power alone.\nThe women's world record stands at 1 minute 22.56 seconds by Kirsty Johnson in 2014. The men's world record was set by Neil Rutter in 2018, with a time of 1 min 18.81 seconds."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/RUD_2821_resize.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:RUD_2821_resize.JPG",
+    "file": "File:RUD 2821 resize.JPG",
+    "artist": "Rud-gr",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 800,
+    "height": 533,
+    "ok": true
+   },
+   "second_source": {
+    "name": "news.bbc.co.uk",
+    "url": "https://news.bbc.co.uk/2/hi/uk_news/wales/898284.stm",
+    "title": "BBC News | WALES | Bog snorkellers set new world record",
+    "matched": [
+     "snorkelling",
+     "competitive",
+     "through",
+     "water"
+    ]
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Affair of the Dancing Lamas: They danced in the UK for a documentary; it made Tibet cut off relations and isolate themselves, which left them unprepared when the Chinese PLA marched in.",
+   "article": {
+    "title": "Affair of the Dancing Lamas",
+    "url": "https://en.wikipedia.org/wiki/Affair_of_the_Dancing_Lamas",
+    "extract": "The Affair of the Dancing Lamas was an Anglo–Tibetan diplomatic controversy stemming mainly from the visit to Britain in 1924–25 of a party of Tibetan monks (only one of whom was a lama) as part of a publicity stunt for The Epic of Everest – the official film of the 1924 British Mount Everest Expedition.\nThe 13th Dalai Lama and the government of Tibet felt that the film and the pseudo-religious performances required of the monks ridiculed Tibetan culture, and as a diplomatic protest they banned future Everest expeditions. The film had been the responsibility of John Noel, the expedition's photographer, but the mountaineering establishment was closely involved and to avoid embarrassment they shifted the blame for the ban on expeditions onto John de Vars Hazard, another member of the team, who had gone exploring off the authorised route. The true cause of the diplomatic fuss was kept secre"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Tibetan_monks_visiting_Britain_in_1924.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tibetan_monks_visiting_Britain_in_1924.jpg",
+    "file": "File:Tibetan monks visiting Britain in 1924.jpg",
+    "artist": "L.N.A.",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 872,
+    "height": 591,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest"
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Moving sofa problem: What is the largest area of a sofa that can be manoeuvred through an L-shaped corner?",
+   "article": {
+    "title": "Moving sofa problem",
+    "url": "https://en.wikipedia.org/wiki/Moving_sofa_problem",
+    "extract": "In mathematics, the moving sofa problem or sofa problem is a two-dimensional idealization of real-life furniture-moving problems and asks for the rigid two-dimensional shape of the largest area that can be maneuvered through an L-shaped planar region with legs of unit width. The area thus obtained is referred to as the sofa constant. The exact value of the sofa constant is an open problem.\nThe leading solution, by Joseph L. Gerver, has a value of approximately 2.2195."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Movingsofaproblem.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Movingsofaproblem.webp",
+    "file": "File:Movingsofaproblem.webp",
+    "artist": "Zchris0783",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 970,
+    "height": 546,
+    "ok": true
+   },
+   "second_source": {
+    "name": "quantamagazine.org",
+    "url": "https://www.quantamagazine.org/the-largest-sofa-you-can-move-around-a-corner-20250214/",
+    "title": "The Largest Sofa You Can Move Around a Corner | Quanta Magazine",
+    "matched": [
+     "moving",
+     "problem",
+     "largest",
+     "through",
+     "shaped",
+     "corner"
+    ]
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Cummingtonite: A mineral named after the city of Cummington, Massachusetts... What? What? We know what you're thinking, so just say it. Say it!",
+   "article": {
+    "title": "Cummingtonite",
+    "url": "https://en.wikipedia.org/wiki/Cummingtonite",
+    "extract": "Cummingtonite ( KUM-ing-tə-nyte) is a metamorphic amphibole with the chemical composition (Mg,Fe2+)2(Mg,Fe2+)5Si8O22(OH)2, magnesium iron silicate hydroxide.\nMonoclinic cummingtonite is compositionally similar and polymorphic with orthorhombic anthophyllite, which is a much more common form of magnesium-rich amphibole, the latter being metastable.\nCummingtonite shares few compositional similarities with alkali amphiboles such as arfvedsonite, glaucophane-riebeckite. There is little solubility between these minerals due to different crystal habit and inability of substitution between alkali elements and ferro-magnesian elements within the amphibole structure."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Amphibole_-_Cummingtonite_w-_chlorite_in_schist_Magnesium_iron_silicate_3800_foot_level_Homestake_Mine_Lawrence_COunty_South_Dakota_2071.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Amphibole_-_Cummingtonite_w-_chlorite_in_schist_Magnesium_iron_silicate_3800_foot_level_Homestake_Mine_Lawrence_COunty_South_Dakota_2071.jpg",
+    "file": "File:Amphibole - Cummingtonite w- chlorite in schist Magnesium iron silicate 3800 foot level Homestake Mine Lawrence COunty South Dakota 2071.jpg",
+    "artist": "Dave Dyet http://www.shutterstone.com http://www.dyet.com",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 568,
+    "height": 470,
+    "ok": true
+   },
+   "second_source": {
+    "name": "webmineral.com",
+    "url": "http://webmineral.com/data/Cummingtonite.shtml",
+    "title": "Cummingtonite Mineral Data",
+    "matched": [
+     "cummingtonite",
+     "mineral",
+     "named",
+     "cummington",
+     "massachusetts"
+    ]
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Donald Duck Party: A non-existent political party, at occasions among the top ten parties in Swedish parliamentary elections.",
+   "article": {
+    "title": "Donald Duck Party",
+    "url": "https://en.wikipedia.org/wiki/Donald_Duck_Party",
+    "extract": "The Donald Duck Party (Swedish: Kalle Anka-partiet) is a Swedish joke political party named after the Disney character Donald Duck. The party has received joke or protest votes without actually existing for several years; however, before the 2002 Swedish general election, Malmö citizen Bosse Persson had ballots made for the party (as well as for several other frivolous parties). Contrary to popular belief, however, the party was never officially registered with the Election Authority.\nIn the 2002 national election, the party received 10 votes from pre-printed ballots and an unknown number of hand-written ballots."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Kalle_Anka_partiet_voting_slip_sweden.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kalle_Anka_partiet_voting_slip_sweden.png",
+    "file": "File:Kalle Anka partiet voting slip sweden.png",
+    "artist": "Scan by Steamboat Willie",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1225,
+    "height": 1716,
+    "ok": true
+   },
+   "second_source": {
+    "name": "abcnews.com",
+    "url": "https://abcnews.com/Entertainment/WolfFiles/story?id=91051&page=1",
+    "title": "Donald Duck&#x27;s a Big Bird in Politics - ABC News",
+    "matched": [
+     "donald",
+     "party",
+     "existent",
+     "political",
+     "among",
+     "swedish",
+     "parliamentary",
+     "elections"
+    ]
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tillie (murals): An odd painting of a grinning face that used to be on the Palace Amusements building in Asbury Park, New Jersey before it was demolished.",
+   "article": {
+    "title": "Tillie (murals)",
+    "url": "https://en.wikipedia.org/wiki/Tillie_(murals)",
+    "extract": "Tillie is the nickname of two murals of a grinning figure that were painted on the side of the Palace Amusements building in Asbury Park, New Jersey, United States. Tillie is an amusement park \"fun face\", painted during the winter of 1955–1956. The name Tillie is likely a nod to George C. Tilyou, owner of Steeplechase Park in Coney Island, New York, which featured the Steeplechase Face, similar grinning face signage."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Tillywb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tillywb.jpg",
+    "file": "File:Tillywb.jpg",
+    "artist": "Wikijazz at English Wikipedia; probably authored by George C. Tilyou (1862 - 30 November 1914[1])",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 842,
+    "height": 583,
+    "ok": true
+   },
+   "second_source": {
+    "name": "savetillie.homestead.com",
+    "url": "https://savetillie.homestead.com/home.html",
+    "title": "home",
+    "matched": [
+     "tillie",
+     "painting",
+     "palace",
+     "amusements",
+     "building",
+     "asbury",
+     "jersey",
+     "demolished"
+    ]
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of avian humanoids: The widely recurring motif in legends and fiction of birds who are people, or people who are birds.",
+   "article": {
+    "title": "List of avian humanoids",
+    "url": "https://en.wikipedia.org/wiki/List_of_avian_humanoids",
+    "extract": "Avian humanoids (people with the characteristics of birds) are a common motif in folklore and popular fiction, mainly found in Greek, Roman, Meitei, Hindu, Persian mythology, etc."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Huitzilopochtli_telleriano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Huitzilopochtli_telleriano.jpg",
+    "file": "File:Huitzilopochtli telleriano.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 548,
+    "height": 637,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.theoi.com/Gigante/GiganteGeryon.html"
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tree of Knowledge (Australia): Killed by ignorance.",
+   "article": {
+    "title": "Tree of Knowledge (Australia)",
+    "url": "https://en.wikipedia.org/wiki/Tree_of_Knowledge_(Australia)",
+    "extract": "The Tree of Knowledge was a heritage-listed tree in Oak Street, Barcaldine, Barcaldine Region, Queensland, Australia, that was poisoned and killed in 2006. It was a 200-year-old Corymbia aparrerinja ghost gum. It was added to the Queensland Heritage Register on 21 October 1992.\nThe town was the headquarters of the 1891 Australian shearers' strike and the tree was the site of the 1892 reading of the Labour Party manifesto leading to the formation of the Australian Labor Party (ALP)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Tree_of_knowledge_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tree_of_knowledge_1.jpg",
+    "file": "File:Tree of knowledge 1.jpg",
+    "artist": "Camerong",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 770,
+    "height": 1026,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://anpsa.org.au/APOL2/jun96-5.html"
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Puedo prometer y prometo: Spain's first political joke after the end of the Franco era.",
+   "article": {
+    "title": "Puedo prometer y prometo",
+    "url": "https://en.wikipedia.org/wiki/Puedo_prometer_y_prometo",
+    "extract": "Puedo prometer y prometo (English: I can promise, and I do promise) is a classic catchphrase said by Spanish politician Adolfo Suárez, first said in the first post-Franco general elections in Spain in 1977.\nThe phrase, which was initially derided by some comedians soon became a definitive accolade for choosing Suárez and is remembered as one of the symbols of the Spanish Transition subsequently being used in popular parlance for both political and journalistic purposes."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Adolfo_Su%C3%A1rez_Gonz%C3%A1lez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Adolfo_Su%C3%A1rez_Gonz%C3%A1lez.jpg",
+    "file": "File:Adolfo Suárez González.jpg",
+    "artist": "Communism in Romania Photo Collection",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 207,
+    "height": 299,
+    "ok": true
+   },
+   "second_source": {
+    "name": "hemeroteca.abc.es",
+    "url": "http://hemeroteca.abc.es/nav/Navigate.exe/hemeroteca/madrid/abc/1978/08/10/034.html",
+    "title": "ABC MADRID 10-08-1978 página 34 - Archivo ABC",
+    "matched": [
+     "puedo",
+     "prometer",
+     "prometo",
+     "political"
+    ]
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tlazōlteōtl: Aztec god of vice, purification, steam baths, lust, filth, and a patroness of adulterers.",
+   "article": {
+    "title": "Tlazōlteōtl",
+    "url": "https://en.wikipedia.org/wiki/Tlaz%C5%8Dlte%C5%8Dtl",
+    "extract": "In Aztec mythology, Tlahzolteōtl (or Classical Nahuatl: Tlâçolteotl, pronounced [t͡ɬaʔs̻oɬˈteoːt͡ɬ]) is a deity of sex, sexuality, lust, carnality, sin, vice, impurity, temptation, fertility, purification, absolution, steam baths, and a patroness of adulterers. She is known by three names, Tlahēlcuāni (\"she who eats tlahēlli or filthy excrescence [sin]\") and Tlazolmiquiztli (\"the death caused by lust\"), and Ixcuina or Ixcuinan (Huastec: Ix Cuinim, Deity of Cotton), the latter of which refers to a quadripartite association of four sister deities.\nTlazolteōtl is the deity for the 13th trecena of the sacred 260-day calendar Tōnalpōhualli, the one beginning with the day Ce Ōllin, or First Movement. She is associated with the day sign of the jaguar."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Tlazoteotl_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tlazoteotl_7.jpg",
+    "file": "File:Tlazoteotl 7.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 476,
+    "height": 428,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.theguardian.com/arts/pictures/image/0,8543,-10404540027,00.html"
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Candiru (fish): Barbed fish allegedly attracted to, lodged in, and extracted from human penises.",
+   "article": {
+    "title": "Candiru (fish)",
+    "url": "https://en.wikipedia.org/wiki/Candiru_(fish)",
+    "extract": "Candiru are South American catfish of a parasitic or scavenging niche. The species known as candiru are not necessarily closely related."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Candiru_catfishes_in_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Candiru_catfishes_in_Brazil.jpg",
+    "file": "File:Candiru catfishes in Brazil.jpg",
+    "artist": "Ivan Sazima, Jansen Zuanon, Efrem J. G. Ferreira",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "width": 1256,
+    "height": 946,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5501477"
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "New Swabia: The Nazi territory in Antarctica.",
+   "article": {
+    "title": "New Swabia",
+    "url": "https://en.wikipedia.org/wiki/New_Swabia",
+    "extract": "New Swabia (Norwegian and German: Neuschwabenland) was an area of Antarctica explored, with the intention to claim it, by Nazi Germany between 1938 and 1939, within the Norwegian territorial claim of Queen Maud Land. The region was named after the expedition's ship, Schwabenland, itself named after the German region of Swabia. Although the name \"New Swabia\" is occasionally mentioned in historical contexts, it is not an officially recognized cartographic name in modern use. The area is now part of Queen Maud Land, governed under the Antarctic Treaty System."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/NewSwabiaMap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:NewSwabiaMap.jpg",
+    "file": "File:NewSwabiaMap.jpg",
+    "artist": "Thomas Blomberg",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "width": 714,
+    "height": 714,
+    "ok": true
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Red rain in Kerala: Did blood rain from the sky?",
+   "article": {
+    "title": "Red rain in Kerala",
+    "url": "https://en.wikipedia.org/wiki/Red_rain_in_Kerala",
+    "extract": "The Kerala red rain phenomenon was a blood rain event that occurred in Wayanad district of the southern Indian state Kerala on Monday, 15 July 1957 , and also from 25 July to 23 September 2001, when heavy downpours of red-coloured rain fell sporadically in Kerala, staining clothes pink. Yellow, green and black rain was also reported. Coloured rain was also reported in Kerala in 1896 and several times since, most recently in June 2012, and from 15 November 2012 to 27 December 2012 in eastern and north-central provinces of Sri Lanka.\nFollowing a light-microscopy examination in 2001, it was initially thought that the rains were coloured by fallout from a hypothetical meteor burst, but a study commissioned by the Government of India concluded that the rains had been coloured by airborne spores from a locally prolific terrestrial green algae from the genus Trentepohlia."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/WaterSample.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:WaterSample.jpg",
+    "file": "File:WaterSample.jpg",
+    "artist": "The original uploader was Vsasi at English Wikipedia.",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "width": 310,
+    "height": 176,
+    "ok": true
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Curry Shop Shimizu: A famous restaurant known for its \"poo-flavored curry\", also founded by a former porn star.",
+   "article": {
+    "title": "Curry Shop Shimizu",
+    "url": "https://en.wikipedia.org/wiki/Curry_Shop_Shimizu",
+    "extract": "Curry Shop Shimizu (Japanese: カレーショップ志み津, Hepburn: Karēshoppu shimizu) was a restaurant in Tokyo. Owned by Japanese pornographic actor Ken Shimizu, it was infamous for serving feces-flavored curry."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Joypark_Chitose-funabashi_20210811.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Joypark_Chitose-funabashi_20210811.jpg",
+    "file": "File:Joypark Chitose-funabashi 20210811.jpg",
+    "artist": "逃亡者",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 936,
+    "height": 640,
+    "ok": true
+   },
+   "second_source": {
+    "name": "philstar.com",
+    "url": "https://www.philstar.com/pang-masa/para-malibang/2016/08/19/1615025/tae-pinagkakitaan-sa-isang-resto-sa-japan",
+    "title": "‘Tae’ pinagkakitaan sa isang resto sa Japan! | Pang-Masa",
+    "matched": [
+     "curry",
+     "shimizu",
+     "restaurant",
+     "flavored",
+     "former"
+    ]
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bloop: A mysterious underwater animal-like sound that was loud enough to be heard across the Pacific Ocean.",
+   "article": {
+    "title": "Bloop",
+    "url": "https://en.wikipedia.org/wiki/Bloop",
+    "extract": "Bloop was an ultra-low-frequency, high-amplitude underwater sound detected by the U.S. National Oceanic and Atmospheric Administration (NOAA) in 1997. By 2012, earlier speculation that the sound originated from a marine animal was replaced by NOAA's description of the sound as being consistent with noises generated via non-tectonic cryoseisms originating from glacial movements such as ice calving, or through seabed gouging by ice."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Bloop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bloop.jpg",
+    "file": "File:Bloop.jpg",
+    "artist": "National Oceanic and Atmospheric Administration",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 316,
+    "height": 203,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20130106141048/http://www.science.org.au/nova/newscientist/102ns_001.htm",
+    "title": "Further reading - New Scientist",
+    "matched": [
+     "bloop",
+     "mysterious",
+     "underwater",
+     "animal",
+     "sound",
+     "heard",
+     "across",
+     "pacific",
+     "ocean"
+    ]
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bottle-kicking: A ruleless drunken rugby-like sport played every Easter Monday since the 1700s in Hallaton, Leicestershire.",
+   "article": {
+    "title": "Bottle-kicking",
+    "url": "https://en.wikipedia.org/wiki/Bottle-kicking",
+    "extract": "Bottle-kicking is an old Leicestershire custom that takes place in the  village of Hallaton each Easter Monday. It is an outdoor sport played across a mile-long playing area, in which two teams attempt to move a wooden barrel (known as a \"bottle\") across the opposing team's stream at the far end of the area.\nRecords of bottle-kicking date to the late 18th century, but the custom is thought to originate much earlier, from before the Christian era."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Bottle_Kicking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bottle_Kicking.jpg",
+    "file": "File:Bottle Kicking.jpg",
+    "artist": "Michael Trolove",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 800,
+    "height": 600,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20070708035212/http://www.hallaton.org/introducingbottl.html"
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ararat anomaly: A strange geological element that, for years, has confused practicing Christians and geologists.",
+   "article": {
+    "title": "Ararat anomaly",
+    "url": "https://en.wikipedia.org/wiki/Ararat_anomaly",
+    "extract": "The Ararat anomaly is an alleged structure appearing on photographs of the snowfields near the summit of Mount Ararat, Turkey, and advanced by some Christian believers  as the remains of Noah's Ark."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Ararat_anomaly_1949.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ararat_anomaly_1949.jpeg",
+    "file": "File:Ararat anomaly 1949.jpeg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 400,
+    "height": 305,
+    "ok": true
+   },
+   "second_source": {
+    "name": "cnn.com",
+    "url": "http://www.cnn.com/2006/TECH/space/03/13/satellite.noahs.ark/index.html",
+    "title": "CNN.com - Satellite closes in on Noah's Ark mystery - Mar 13, 2006",
+    "matched": [
+     "ararat",
+     "anomaly",
+     "strange",
+     "geological",
+     "geologists"
+    ]
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Davy Crockett (nuclear device): A portable nuclear weapon.",
+   "article": {
+    "title": "Davy Crockett (nuclear device)",
+    "url": "https://en.wikipedia.org/wiki/Davy_Crockett_(nuclear_device)",
+    "extract": "The M28 or M29 Davy Crockett Weapon System was a tactical nuclear recoilless smoothbore gun for firing the M388 nuclear projectile, armed with the W54 nuclear warhead, that was deployed by the United States during the Cold War. It was the first project assigned to the United States Army Weapon Command in Rock Island, Illinois.  \nIt remains one of the smallest nuclear weapon systems ever built, incorporating a warhead with yields of 10 to 20 tons of TNT (42 to 84 GJ). It is named after American folk hero, soldier, and congressman Davy Crockett."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/DavyCrockettBomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:DavyCrockettBomb.jpg",
+    "file": "File:DavyCrockettBomb.jpg",
+    "artist": "US government DOD and/or DOE photograph",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 800,
+    "height": 640,
+    "ok": true
+   },
+   "second_source": {
+    "name": "armyhistory.org",
+    "url": "https://armyhistory.org/the-m28m29-davy-crockett-nuclear-weapon-system/",
+    "title": "The M28/M29 Davy Crockett Nuclear Weapon System - The Army Historical Foundation",
+    "matched": [
+     "crockett",
+     "portable",
+     "nuclear",
+     "weapon"
+    ]
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Angels of Mons: Phantom bowmen from the Battle of Agincourt rose up from the dead to enact justice on the invading German Empire during the Battle of Mons… supposedly.",
+   "article": {
+    "title": "Angels of Mons",
+    "url": "https://en.wikipedia.org/wiki/Angels_of_Mons",
+    "extract": "The legend of the Angels of Mons (German: Die Legende der Engel von Mons, or simply Die Engel von Mons) is one of many stories of the appearance of a variety of supernatural entities which protected the British Army from defeat by the invading forces of the German Empire at the beginning of World War I during the Battle of Mons in Belgium on 23 August 1914."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Nov_29_1915_-_Illustrated_London_News_The_Ghostly_Bowmen_of_Mons_fight_the_Germans_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nov_29_1915_-_Illustrated_London_News_The_Ghostly_Bowmen_of_Mons_fight_the_Germans_(cropped).jpg",
+    "file": "File:Nov 29 1915 - Illustrated London News The Ghostly Bowmen of Mons fight the Germans (cropped).jpg",
+    "artist": "After Amédée Forestier",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 996,
+    "height": 618,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20070818132117/http://netowne.com/angels-christian/angels/index.htm/",
+    "title": "Visions of Bowmen and Angels",
+    "matched": [
+     "angels",
+     "phantom",
+     "bowmen",
+     "battle",
+     "agincourt",
+     "german",
+     "supposedly"
+    ]
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "What Is It Like to Be a Bat?: Have you ever wondered that? No? Apparently this is one of the most important contemporary philosophical questions.",
+   "article": {
+    "title": "What Is It Like to Be a Bat?",
+    "url": "https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F",
+    "extract": "\"What Is It Like to Be a Bat?\" is a paper by American philosopher Thomas Nagel, first published in The Philosophical Review in October 1974, and later in Nagel's Mortal Questions (1979). The paper presents several difficulties posed by phenomenal consciousness, including the potential insolubility of the mind–body problem owing to \"facts beyond the reach of human concepts\", the limits of objectivity and reductionism, the \"phenomenological features\" of subjective experience, the limits of human imagination, and what it means to be a particular, conscious thing. \nNagel asserts that \"an organism has conscious mental states if and only if there is something that it is like to be that organism—something it is like for the organism.\" This assertion has achieved special status in consciousness studies as \"the standard 'what it's like' locution\". Daniel Dennett, while sharply disagreeing on some"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/Big-eared-townsend-fledermaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Big-eared-townsend-fledermaus.jpg",
+    "file": "File:Big-eared-townsend-fledermaus.jpg",
+    "artist": "PD-USGov, exact author unknown",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 617,
+    "height": 375,
+    "ok": true
+   },
+   "second_source": {
+    "name": "iep.utm.edu",
+    "url": "http://www.iep.utm.edu/qualia/",
+    "title": "Qualia | Internet Encyclopedia of Philosophy",
+    "matched": [
+     "important",
+     "contemporary",
+     "philosophical",
+     "questions"
+    ]
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that a figure skater maxed out bonus points by putting all her jumps in the second half of an Olympic final, earning a gold medal and a rule patch?",
+   "article": {
+    "title": "Figure skating at the 2018 Winter Olympics – Women's singles",
+    "url": "https://en.wikipedia.org/wiki/Figure_skating_at_the_2018_Winter_Olympics_%E2%80%93_Women%27s_singles",
+    "extract": "The women's singles figure skating competition at the 2018 Winter Olympics was held at the Gangneung Ice Arena in Gangneung, South Korea, on 21 and 23 February 2018, and featured 30 skaters from 20 nations. Alina Zagitova and Evgenia Medvedeva, both competing as Olympic Athletes from Russia, won the gold and silver medals, respectively; while Kaetlyn Osmond of Canada won the bronze. Zagitova and Medvedeva each set new world record scores in succession in the short program. While both Zagitova and Medvedeva were seen as equal contenders for the gold medal, each with a resume of championship wins to their credit, it was Zagitova who ultimately emerged victorious."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Winter_Olympic_Games_2018_-_Ladies_%28Podium%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Winter_Olympic_Games_2018_-_Ladies_(Podium).jpg",
+    "file": "File:Winter Olympic Games 2018 - Ladies (Podium).jpg",
+    "artist": "David W. Carmichael",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 600,
+    "height": 400,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20180302201732/https://www.nytimes.com/2016/12/09/sports/russia-doping-mclaren-report.html"
+   }
+  },
+  {
+   "id": "c44",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Hanatarash: The Japanese noise band that drove a bulldozer into their concert venue.",
+   "article": {
+    "title": "Hanatarash",
+    "url": "https://en.wikipedia.org/wiki/Hanatarash",
+    "extract": "Hanatarashi (ハナタラシ), meaning \"sniveler\" or \"snot-nosed\" in Japanese, was a noise band created by Yamantaka Eye in Osaka, Japan in 1983. The other core member during the early years was Ikuo Taketani. After the release of the first album, the \"I\" was dropped and the name became \"Hanatarash\". Both men later formed Boredoms, and Taketani played drums for Zeni Geva."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Hanatarash_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hanatarash_Logo.png",
+    "file": "File:Hanatarash Logo.png",
+    "artist": "Yamatsuka \"EYE\" Tetsuo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 300,
+    "height": 278,
+    "ok": true
+   },
+   "second_source": {
+    "name": "grrif.ch",
+    "url": "https://www.grrif.ch/musique/perfos-sous-x-hanatarash/",
+    "title": "Perfos sous X : Hanatarash : GRRIF",
+    "matched": [
+     "hanatarash",
+     "noise",
+     "bulldozer",
+     "concert"
+    ]
+   }
+  },
+  {
+   "id": "c45",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "2013 Emergency Alert System hijackings: Civil authorities in your area have reported that the bodies of the dead are rising from their graves and attacking the living.",
+   "article": {
+    "title": "2013 Emergency Alert System hijackings",
+    "url": "https://en.wikipedia.org/wiki/2013_Emergency_Alert_System_hijackings",
+    "extract": "On February 11, 2013, the Emergency Alert System (EAS) of five different television stations across the U.S. states of Montana, Michigan, Wisconsin, and New Mexico were hijacked, interrupting each television broadcast with a local area emergency message warning viewers of \"bodies of the dead\" whom are \"attacking the living\". The message was subsequently declared as a hoax by local authorities and was reported to be a result of hackers gaining access to the Emergency Alert System equipment of various television stations.\nThe first incident took place in Great Falls, Montana, during an afternoon airing of The Steve Wilkos Show on CBS affiliate television station KRTV. The television signal was abruptly interrupted by an audible local area emergency alert reading \"Civil authorities in your area have reported that the bodies of the dead are rising from their graves and attacking the living\"."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Great_falls_montana_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Great_falls_montana_night.jpg",
+    "file": "File:Great falls montana night.jpg",
+    "artist": "Tim1965",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 855,
+    "height": 581,
+    "ok": true
+   },
+   "second_source": {
+    "name": "arstechnica.com",
+    "url": "https://arstechnica.com/information-technology/2013/02/bogus-zombie-apocolypse-warnings-undermine-us-emergency-alert-system/",
+    "title": "Bogus zombie apocalypse warnings undermine US emergency alert system - Ars Technica",
+    "matched": [
+     "2013",
+     "emergency",
+     "alert",
+     "system",
+     "civil",
+     "authorities",
+     "reported",
+     "bodies",
+     "rising",
+     "attacking",
+     "living"
+    ]
+   }
+  },
+  {
+   "id": "c46",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that Christopher H. Bidmead became the script editor for Doctor Who after writing a \"fan letter\"?",
+   "article": {
+    "title": "Christopher H. Bidmead",
+    "url": "https://en.wikipedia.org/wiki/Christopher_H._Bidmead",
+    "extract": "Christopher Hamilton Bidmead (18 January 1941 – 6 August 2025) was an English screenwriter, journalist, and actor, best known for his work as the script editor on the eighteenth season of Doctor Who from 1980 to 1981. His brief tenure on the series saw the departure of Tom Baker as the Fourth Doctor and a return to a focus on education and hard science fiction.\nBidmead was born in Bolton and trained as an actor at the Royal Academy of Dramatic Art. After a career in repertory theatre in several cities, he joined the Royal Shakespeare Company and later began acting in several radio plays on BBC Radio 4."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Christopher_H._Bidmead%2C_PanoptiCon_2003_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Christopher_H._Bidmead,_PanoptiCon_2003_(cropped).jpg",
+    "file": "File:Christopher H. Bidmead, PanoptiCon 2003 (cropped).jpg",
+    "artist": "M Doran",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 425,
+    "height": 692,
+    "ok": true
+   },
+   "second_source": {
+    "name": "bleedingcool.com",
+    "url": "https://bleedingcool.com/tv/doctor-who-script-editor-christopher-h-bidmead-passes-away-age-84/",
+    "title": "Doctor Who Script Editor Christopher H. Bidmead Passes Away, Age 84",
+    "matched": [
+     "christopher",
+     "bidmead",
+     "script",
+     "editor",
+     "doctor",
+     "writing"
+    ]
+   }
+  },
+  {
+   "id": "c47",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ulrich Schnaft: A former Waffen-SS soldier reinvents himself as a Holocaust survivor named Gavriel Weissman and moves to Israel.",
+   "article": {
+    "title": "Ulrich Schnaft",
+    "url": "https://en.wikipedia.org/wiki/Ulrich_Schnaft",
+    "extract": "Ulrich Schnaft (3 October 1923 – 1 November 2013) was a German military officer. During World War II he served in the Waffen-SS rising to the rank of captain. After the war, he immigrated to Israel in 1949 by posing as a Jew, where he later served in the Israeli Army. Afterwards he was later convicted of spying for Egypt."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Ulrich_Schnaft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ulrich_Schnaft.jpg",
+    "file": "File:Ulrich Schnaft.jpg",
+    "artist": "The Israeli government",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 474,
+    "height": 789,
+    "ok": true
+   },
+   "second_source": {
+    "name": "ynetnews.com",
+    "url": "https://www.ynetnews.com/magazine/article/sjkqlwxebl",
+    "title": "The Schnaft affair: how a Nazi SS soldier became an IDF officer",
+    "matched": [
+     "ulrich",
+     "schnaft",
+     "former",
+     "waffen",
+     "soldier",
+     "reinvents",
+     "himself",
+     "holocaust",
+     "survivor",
+     "named",
+     "gavriel"
+    ]
+   }
+  },
+  {
+   "id": "c48",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Aron Ralston: One tough guy who, to escape from death, cut off his own arm with a dull knife after a boulder fell on it. Inspired the movie 127 Hours.",
+   "article": {
+    "title": "Aron Ralston",
+    "url": "https://en.wikipedia.org/wiki/Aron_Ralston",
+    "extract": "Aron Lee Ralston (born October 27, 1975) is an American mountaineer, mechanical engineer, and motivational speaker. He survived a canyoneering accident in 2003 by cutting off part of his own right arm.\nOn April 26, 2003, during a solo descent of Bluejohn Canyon in southeastern Utah, Ralston dislodged a boulder, pinning his right wrist to the side of the canyon wall. After five days, he had to break his forearm and amputate it with a dull pocket knife to break free."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Aron_Ralston_on_Capitol_Peak_Winter_2003_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aron_Ralston_on_Capitol_Peak_Winter_2003_(cropped).JPG",
+    "file": "File:Aron Ralston on Capitol Peak Winter 2003 (cropped).JPG",
+    "artist": "Aron Ralston",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1152,
+    "height": 1536,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20110513194526/http://www.cmu.edu/commencement/event/main-ceremony/keynote.html",
+    "title": "Keynote Speaker & Honorees-Commencement Weekend - Carnegie Mellon University",
+    "matched": [
+     "127",
+     "ralston",
+     "knife",
+     "boulder",
+     "inspired",
+     "hours"
+    ]
+   }
+  },
+  {
+   "id": "c49",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Saparmurat Niyazov: Eccentric Turkmen dictator who ruled the nation for 15 years. The highlights of his resume include closing down all libraries outside the national capital, because he believed all his people needed to read is Quran and his autobiography. Some of his legacy are items listed on this page as well.",
+   "article": {
+    "title": "Saparmurat Niyazov",
+    "url": "https://en.wikipedia.org/wiki/Saparmurat_Niyazov",
+    "extract": "Saparmurat Atayevich Niyazov (19 February 1940 – 21 December 2006) was a Turkmen politician and dictator who led Turkmenistan from 1985 until his death in 2006. He was the first secretary of the Communist Party of Turkmenistan from 1985 until 1991 and supported the 1991 Soviet coup attempt. He continued to rule Turkmenistan as the first president for 15 years after independence from the Soviet Union in 1991.\nTurkmen media referred to Niyazov using the title His Excellency Saparmyrat Türkmenbaşy, President of Turkmenistan and Chairman of the Cabinet of Ministers."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Nyyazov_in_February_1998.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nyyazov_in_February_1998.jpg",
+    "file": "File:Nyyazov in February 1998.jpg",
+    "artist": "Danny Gys",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "width": 934,
+    "height": 1174,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.telegraph.co.uk/news/worldnews/asia/turkmenistan/1404016/A-date-with-destiny-for-Turkmen-leader.html"
+   }
+  },
+  {
+   "id": "c50",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Erfurt latrine disaster: It's incredible how quickly someone's life can go to shit. Literally.",
+   "article": {
+    "title": "Erfurt latrine disaster",
+    "url": "https://en.wikipedia.org/wiki/Erfurt_latrine_disaster",
+    "extract": "On 26 July 1184, in the German city of Erfurt, approximately sixty local nobles died when the floor of a building collapsed  through the ground floor and into the latrine cesspit below. They were attending a Hoftag (\"court day\") conducted by King Henry VI when their combined weight caused the floor of the building to collapse. Some of the attendees drowned in human waste after falling into the cesspit."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Codex_Manesse_Heinrich_VI._%28HRR%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Codex_Manesse_Heinrich_VI._(HRR).jpg",
+    "file": "File:Codex Manesse Heinrich VI. (HRR).jpg",
+    "artist": "Meister des Codex Manesse",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 938,
+    "height": 1332,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.erfurt-lese.de/streifzuege/geschichtliches/erfurter-latrinensturz/"
+   }
+  },
+  {
+   "id": "c51",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Koteka: An unusual traditional garment of western New Guinea, also known as the \"penis gourd\".",
+   "article": {
+    "title": "Koteka",
+    "url": "https://en.wikipedia.org/wiki/Koteka",
+    "extract": "The koteka (Mee, lit. 'clothing'), also referred to as a horim or penis gourd, is a penis sheath traditionally worn by native male inhabitants of some (mainly highland) ethnic groups in New Guinea. The koteka is normally made from a dried-out gourd, Lagenaria siceraria, although unrelated species such as pitcher-plant (Nepenthes mirabilis) are also used. The koteka is held in place by a small loop of fiber attached to the base of the koteka and placed around the scrotum. A secondary loop placed around the chest or abdomen is attached to the main body of the koteka."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Koteka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Koteka.jpg",
+    "file": "File:Koteka.jpg",
+    "artist": "The original uploader was Billga at English Wikipedia.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 510,
+    "height": 702,
+    "ok": true
+   },
+   "second_source": {
+    "name": "pilotguides.com",
+    "url": "https://www.pilotguides.com/articles/penis-gourds-from-papua-new-guinea/",
+    "title": "Penis Gourds from Papua New Guinea - PILOT GUIDES",
+    "matched": [
+     "garment",
+     "western",
+     "guinea",
+     "known",
+     "penis",
+     "gourd"
+    ]
+   }
+  },
+  {
+   "id": "c52",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Bigfoot Footprint Records Released: Here’s What We Know",
+   "article": {
+    "title": "Bigfoot Footprint Records Released: Here’s What We Know",
+    "url": "https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know",
+    "extract": "In what may be the weightiest Bigfoot news of 2026, we learned last week about the release of several government documents with cryptid claims. The most significant are two U.S. Forest Service documents focused on a series of suspiciously large footprints reported in the Umatilla National Forest, straddling the border of northeast Oregon and southeast Washington. The first and most informative is "
+   },
+   "published": "Sun, 29 Nov 2026 11:21:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c53",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Hockanum School House in Hadley, Massachusetts",
+   "article": {
+    "title": "Hockanum School House in Hadley, Massachusetts",
+    "url": "https://www.atlasobscura.com/places/hockanum-school-house",
+    "extract": "Built in 1840, this one-room School House served as the educational center for all of the first to eighth grade children in the Hockanum area, later serving only up to sixth grade. This was one of several school houses serving small neighborhood communities around Hadley. A 1647 Massachusetts law required all towns with 50 or more families to hire a teacher to instruct their children in reading an"
+   },
+   "published": "Wed, 25 Nov 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c54",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Hidden Spiegeltent in Chicago, Illinois",
+   "article": {
+    "title": "The Hidden Spiegeltent in Chicago, Illinois",
+    "url": "https://www.atlasobscura.com/places/the-hidden-spiegeltent",
+    "extract": "Spiegeltents were made to travel. These round wooden dance halls, lined with mirrors and stained glass, went from fair to fair. They went up fast and came down fast. The one on Randolph Street is not going anywhere. It was built indoors, on the 14th floor of a Loop building. The building opened in 1926. Rapp & Rapp designed it, with the Oriental Theatre movie palace on the lower floors. The theate"
+   },
+   "published": "Wed, 25 Nov 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c55",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Cimetière Marin de l'Herbaudière in Noirmoutier-en-l'Île, France",
+   "article": {
+    "title": "Cimetière Marin de l'Herbaudière in Noirmoutier-en-l'Île, France",
+    "url": "https://www.atlasobscura.com/places/cimetiere-marin-de-lherbaudiere",
+    "extract": "On the northwestern tip of France's Noirmoutier Island, behind the 19th-century Church of the Sacred Heart, a small cemetery overlooks the Atlantic Ocean. Beyond its stone walls stretch the waters of the Bay of Biscay, with the tiny island of Le Pilier visible on the horizon. Many of those buried here were sailors and fishermen whose lives were intimately connected to the sea. Among the traditiona"
+   },
+   "published": "Wed, 25 Nov 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c56",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Beguinage of Anderlecht in Anderlecht, Belgium",
+   "article": {
+    "title": "Beguinage of Anderlecht in Anderlecht, Belgium",
+    "url": "https://www.atlasobscura.com/places/beguinage-of-anderlecht",
+    "extract": "Tucked away in the historic centre of Anderlecht, just a stone's throw from the Collegiate Church of Saints Peter and Guido, lies one of Brussels' lesser-known historical treasures: the Beguinage of Anderlecht. Founded in 1252, it is considered the smallest beguinage in Belgium and once provided a home to a community of just eight women. Unlike traditional convents, beguinages offered women an opp"
+   },
+   "published": "Wed, 25 Nov 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Dinosaur Pulpit at Wat That Phra Aram in Tambon Nai Mueang, Thailand",
+   "article": {
+    "title": "Dinosaur Pulpit at Wat That Phra Aram in Tambon Nai Mueang, Thailand",
+    "url": "https://www.atlasobscura.com/places/dinosaur-pulpit-at-wat-that-phra-aram",
+    "extract": "In a Buddhist temple in the northeast of Thailand, not far from the border with Laos, one can find the World's Only Dinosaur Pulpit. Located in the city of Khon Kean, the fourth-largest city in Thailand and the heart of the Isan region, the pulpit can be found inside the Buddhist temple Wat That Phra Aram Luang. If you look closely, you'll notice there are dinosaur mural paintings on the walls ins"
+   },
+   "published": "Tue, 24 Nov 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Bolsover Town Earthworks in Bolsover, England",
+   "article": {
+    "title": "Bolsover Town Earthworks in Bolsover, England",
+    "url": "https://www.atlasobscura.com/places/bolsover-town-earthworks",
+    "extract": "The current iteration of Bolsover Castle, in the NE of Derbyshire, is not, despite its appearance, a defensive structure. It does look very reminiscent of the Norman white tower at the tower of London, but it is essentially a Jacobean residence dressed up for effect. However it is clear that the western and northern approaches are up steep slopes and the \"keep\" looks dominant on the escarpment. Bo"
+   },
+   "published": "Tue, 24 Nov 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Walking East in Hong Kong",
+   "article": {
+    "title": "Walking East in Hong Kong",
+    "url": "https://www.atlasobscura.com/places/walking-east",
+    "extract": "Portraying a man walking away from a modern office tower block, as if to explore the surrounding community, 'Walking East' is an impressive painted metal sculpture placed directly onto the street without a plinth. Its creator, French Hong Kong-based sculptor Polo Bourieau, cited the inspiration for 'Walking East' as 'les adventuriers du quotidien' (the daily adventurers), the everyday working peop"
+   },
+   "published": "Tue, 24 Nov 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Macdonald Book Shop in Estes Park, Colorado",
+   "article": {
+    "title": "Macdonald Book Shop in Estes Park, Colorado",
+    "url": "https://www.atlasobscura.com/places/macdonald-book-shop-estes-park",
+    "extract": "At Macdonald Book Shop, a cozy and beloved store in the Colorado mountain town of Estes Park, selling books began as a side hustle. J. Edward Macdonald bought a small log cabin in Estes Park in 1908 and opened a hardware and general store next door — with one corner full of books for sale. When he retired, his wife Jessica turned the parlor of their home into a proper bookstore, also selling magaz"
+   },
+   "published": "Tue, 24 Nov 2026 10:30:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Historic Park Theatre in Estes Park, Colorado",
+   "article": {
+    "title": "Historic Park Theatre in Estes Park, Colorado",
+    "url": "https://www.atlasobscura.com/places/historic-park-theatre",
+    "extract": "The Historic Park Theatre’s most famous feature was born from heartbreak. Its tower, added by owner Ralph Gwynn in 1929, is known locally as the Tower of Love — not for the romance it celebrates but for the one that fell apart. Legend has it that Gwynn was left at the altar, and he built the tower as a tribute to the woman who broke his heart. Decades later, when a new Estes Park sign ordnance thr"
+   },
+   "published": "Tue, 24 Nov 2026 10:26:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Wasserspeier (‘Water Spitter’) in Bern, Switzerland",
+   "article": {
+    "title": "Wasserspeier (‘Water Spitter’) in Bern, Switzerland",
+    "url": "https://www.atlasobscura.com/places/wasserspeier-water-spitter",
+    "extract": "Since 1984, the dragon-like Wasserspeier (\"Water Spitter\") on Bern’s Münstergasse has been delighting and fooling locals and tourists alike. Every spring, artist Luciano Andreani (*1947) and homeowner Tinu Mühlethaler install the spout on the roof of the historic Old Town building. Anyone who lingers too long while bending down to pick up one of the five-franc coins scattered below is in for a sur"
+   },
+   "published": "Tue, 24 Nov 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "‘El Vagamundos’ in Madrid, Spain",
+   "article": {
+    "title": "‘El Vagamundos’ in Madrid, Spain",
+    "url": "https://www.atlasobscura.com/places/el-vagamundos",
+    "extract": "Airports are places of departures and arrivals, but what happens to those who never seem to leave? At Terminal 1 of Madrid-Barajas Airport, a bronze man sits quietly, apparently waiting for a flight that may never come. Known as El Vagamundos (The Wanderer), this 1996 sculpture by Spanish artist Casto Solano captures the peculiar feeling of being suspended between destinations. The seated figure h"
+   },
+   "published": "Mon, 23 Nov 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "12 Bizarre Christmas Facts That Could Change How You See the Holiday",
+   "article": {
+    "title": "12 Bizarre Christmas Facts That Could Change How You See the Holiday",
+    "url": "https://www.mentalfloss.com/holidays/christmas/bizarre-christmas-facts?utm_source=RSS",
+    "extract": "From Rudolph the Red-Nosed Reindeer's true origins to the number of people who go to the hospital per year due to Christmas decorating, these are some truly weird Christmas facts."
+   },
+   "published": "Sat, 28 Nov 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "10 Best Quotes From 'It's a Wonderful Life' That Never Get Old",
+   "article": {
+    "title": "10 Best Quotes From 'It's a Wonderful Life' That Never Get Old",
+    "url": "https://www.mentalfloss.com/entertainment/movies/best-quotes-it-s-a-wonderful-life-never-get-old?utm_source=RSS",
+    "extract": "Revisit the Christmas classic with these beloved quotes that have yet to lose their charm."
+   },
+   "published": "Mon, 30 Nov 2026 01:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "75 Silly, G-Rated Jokes for Kindergarteners",
+   "article": {
+    "title": "75 Silly, G-Rated Jokes for Kindergarteners",
+    "url": "https://www.mentalfloss.com/entertainment/75-silly-g-rated-jokes-kindergarteners?utm_source=RSS",
+    "extract": "Get the entire classroom laughing with these silly, clean jokes tailor-made for little comedians."
+   },
+   "published": "Sun, 29 Nov 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "10 Old-Fashioned Words for Partying",
+   "article": {
+    "title": "10 Old-Fashioned Words for Partying",
+    "url": "https://www.mentalfloss.com/language/words/old-fashioned-words-partying?utm_source=RSS",
+    "extract": "Discover 10 forgotten, delightful, and downright wild historical slang words for partying, from Victorian \"carpet-dances\" to 1940s \"whooper-doopers.\""
+   },
+   "published": "Sun, 29 Nov 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Best—And Worst—U.S. Cities for Sober Travelers",
+   "article": {
+    "title": "The Best—And Worst—U.S. Cities for Sober Travelers",
+    "url": "https://www.mentalfloss.com/geography/cities/best-worst-cities-sober-travelers?utm_source=RSS",
+    "extract": "Using factors like the number of bars, attractions, and recovery meetings, The Balance pulls together the rankings for the best and worst cities to travel to if you’re practicing a sober lifestyle."
+   },
+   "published": "Sun, 29 Nov 2026 19:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "6 Historic American Hotels Where Famous Writers Once Stayed",
+   "article": {
+    "title": "6 Historic American Hotels Where Famous Writers Once Stayed",
+    "url": "https://www.mentalfloss.com/geography/wanderlust/historic-american-hotels-famous-writers-stayed?utm_source=RSS",
+    "extract": "Quite a few of the Historic Hotels of America boast famous authors and poets on their guest lists."
+   },
+   "published": "Sun, 29 Nov 2026 17:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Why Did Banks Invent the Christmas Club?",
+   "article": {
+    "title": "Why Did Banks Invent the Christmas Club?",
+    "url": "https://www.mentalfloss.com/history/why-banks-invent-christmas-club?utm_source=RSS",
+    "extract": "A small-town Pennsylvania banker got the credit for the Christmas Club, but the idea walked in the door with three shoe-factory workers."
+   },
+   "published": "Sun, 29 Nov 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Martin Scorsese Movie He Considers “Too Personal” to Watch",
+   "article": {
+    "title": "The Martin Scorsese Movie He Considers “Too Personal” to Watch",
+    "url": "https://www.mentalfloss.com/entertainment/movies/martin-scorsese-movie-too-personal-watch?utm_source=RSS",
+    "extract": "Acclaimed director Martin Scorsese named one of his early films as a “favorite,” but that doesn’t mean he’s rewatching it anytime soon."
+   },
+   "published": "Sun, 29 Nov 2026 01:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "25 Superheroes Who Were Almost Played by Completely Different Actors",
+   "article": {
+    "title": "25 Superheroes Who Were Almost Played by Completely Different Actors",
+    "url": "https://www.mentalfloss.com/entertainment/movies/superheroes-almost-played-by-different-actors?utm_source=RSS",
+    "extract": "Your favorite Super-Man, Spider-Man, Captain America, and Wonder Woman could have been played by very different stars. Here are 25 iconic superheroes and villains who were nearly cast differently."
+   },
+   "published": "Sat, 28 Nov 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Wealthiest Person in Every State, Mapped",
+   "article": {
+    "title": "The Wealthiest Person in Every State, Mapped",
+    "url": "https://www.mentalfloss.com/geography/maps/wealthiest-person-every-state-map?utm_source=RSS",
+    "extract": "Tech billionaires dominate the top of Forbes' list of the richest person in every state. See who tops the rankings in your state, from $1 trillion on down."
+   },
+   "published": "Sat, 28 Nov 2026 19:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Every Stanley Kubrick Movie, Ranked by Rotten Tomatoes",
+   "article": {
+    "title": "Every Stanley Kubrick Movie, Ranked by Rotten Tomatoes",
+    "url": "https://www.mentalfloss.com/entertainment/movies/every-stanley-kubrick-movie-ranked-rotten-tomatoes?utm_source=RSS",
+    "extract": "Are you surprised at how low ‘The Shining’ and ‘Eyes Wide Shut’ are on the list? Take a look at how Rotten Tomatoes critics rank Stanley Kubrick’s 13 movies."
+   },
+   "published": "Sat, 28 Nov 2026 17:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The 117-Year Lawsuit That May Have Inspired Dickens' 'Bleak House'",
+   "article": {
+    "title": "The 117-Year Lawsuit That May Have Inspired Dickens' 'Bleak House'",
+    "url": "https://www.mentalfloss.com/literature/authors/117-year-lawsuit-inspired-dickens-bleak-house?utm_source=RSS",
+    "extract": "Trivia shows love to name the real Jarndyce and Jarndyce, but the historian who read the court records says the story falls apart."
+   },
+   "published": "Sat, 28 Nov 2026 15:00:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "While Exploring a 500-Year-Old Shipwreck Off the Coast of Sweden, Underwater Archaeologists Discovered Medieval Chain Mail That May Have Belonged to German Mercenaries",
+   "article": {
+    "title": "While Exploring a 500-Year-Old Shipwreck Off the Coast of Sweden, Underwater Archaeologists Discovered Medieval Chain Mail That May Have Belonged to German Mercenaries",
+    "url": "https://www.smithsonianmag.com/smart-news/while-exploring-a-500-year-old-shipwreck-off-the-coast-of-sweden-underwater-archaeologists-discovered-medieval-chain-mail-that-may-have-belonged-to-german-mercenaries-180989944/",
+    "extract": "\"Gribshunden\" was the \"floating castle\" of King Hans of Denmark and Norway. It exploded and sank in 1495, but the Baltic Sea's low salinity has kept contents remarkably well preserved"
+   },
+   "published": "Wed, 25 Nov 2026 20:44:21 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "America's Thanksgiving Parade in Detroit Is Celebrating 100 Years of Elaborate Floats, Papier-Mâché 'Big Heads' and a Distinguished Clown Corps",
+   "article": {
+    "title": "America's Thanksgiving Parade in Detroit Is Celebrating 100 Years of Elaborate Floats, Papier-Mâché 'Big Heads' and a Distinguished Clown Corps",
+    "url": "https://www.smithsonianmag.com/smart-news/america-thanksgiving-parade-in-detroit-is-celebrating-100-years-of-elaborate-floats-papier-Mache-big-heads-and-a-distinguished-clown-corps-180989943/",
+    "extract": "A new exhibition at the Detroit Historical Society looks back at 100 years of the city's Thanksgiving Day parade, which is tied with New York City for the country's second-oldest"
+   },
+   "published": "Wed, 25 Nov 2026 18:50:16 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Astronomers Accidentally Find a Rare Triple-Star System That They Say Shouldn't Exist. It's Located Just 28 Light-Years From Earth",
+   "article": {
+    "title": "Astronomers Accidentally Find a Rare Triple-Star System That They Say Shouldn't Exist. It's Located Just 28 Light-Years From Earth",
+    "url": "https://www.smithsonianmag.com/smart-news/astronomers-accidentally-find-a-rare-triple-star-system-that-they-say-shouldnt-exist-its-located-just-28-light-years-from-earth-180989936/",
+    "extract": "The system, called Welopō'ai, includes a red dwarf and two white dwarfs. One of the white dwarfs—a dense stellar leftover—is extremely close to the reddish-orange star, and scientists say the progenitor star that died should have engulfed the red dwarf"
+   },
+   "published": "Wed, 25 Nov 2026 16:37:34 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Scientists Discover Signs of Explosive Volcanic Eruptions 20,000 Feet Underwater—the Deepest Ever Found—in the Mariana Trench",
+   "article": {
+    "title": "Scientists Discover Signs of Explosive Volcanic Eruptions 20,000 Feet Underwater—the Deepest Ever Found—in the Mariana Trench",
+    "url": "https://www.smithsonianmag.com/smart-news/scientists-discover-signs-of-explosive-volcanic-eruptions-20000-feet-underwater-the-deepest-ever-found-in-the-mariana-trench-180989937/",
+    "extract": "The discovery puzzles researchers because volcanic activity at that depth should produce a goopy, seeping flow due to the immense pressure. Nevertheless, they say they've found evidence of explosive volcanism, thanks to a remotely operated submersible"
+   },
+   "published": "Wed, 25 Nov 2026 16:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Meet Earth's New 'Mini-Moon' 2026 QQ8, a Six-Foot-Wide Asteroid That's Temporarily Circling Our Planet",
+   "article": {
+    "title": "Meet Earth's New 'Mini-Moon' 2026 QQ8, a Six-Foot-Wide Asteroid That's Temporarily Circling Our Planet",
+    "url": "https://www.smithsonianmag.com/smart-news/meet-earths-new-mini-moon-2026-qq8-a-six-foot-wide-asteroid-thats-temporarily-circling-our-planet-180989938/",
+    "extract": "An astronomer first spotted the object in August, but scientists needed several weeks to determine whether it was natural or human-made. Earth's gravity captured 2026 QQ8 in April, and the space rock will leave us in December or January"
+   },
+   "published": "Wed, 25 Nov 2026 14:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Indigenous Hunters Drove Bison Off This Tall Cliff for 3,000 Years. It's Only the Second Buffalo Jump Ever Discovered in Texas",
+   "article": {
+    "title": "Indigenous Hunters Drove Bison Off This Tall Cliff for 3,000 Years. It's Only the Second Buffalo Jump Ever Discovered in Texas",
+    "url": "https://www.smithsonianmag.com/smart-news/indigenous-hunters-drove-bison-off-a-cliff-for-3000-years-its-only-the-second-buffalo-jump-ever-discovered-in-texas-180989941/",
+    "extract": "Two science teachers were hiking when they stumbled on hundreds of ancient buffalo bones in Caprock Canyons State Park, which is today home to the Texas State Bison Herd"
+   },
+   "published": "Wed, 25 Nov 2026 13:10:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "The First-Ever Children's Booker Prize Revealed Its Eight Shortlisted Finalists. Meet the Four Young Judges Deciding the Winner",
+   "article": {
+    "title": "The First-Ever Children's Booker Prize Revealed Its Eight Shortlisted Finalists. Meet the Four Young Judges Deciding the Winner",
+    "url": "https://www.smithsonianmag.com/smart-news/the-first-ever-childrens-booker-prize-revealed-its-eight-shortlisted-finalists-meet-the-four-young-judges-deciding-the-winner-180989940/",
+    "extract": "Launched amid a historic low in youth reading enjoyment, the award will be decided by a joint panel of three adults and four young readers, who were selected from more than 4,000 applicants"
+   },
+   "published": "Tue, 24 Nov 2026 20:44:37 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "In the Heart of Harlem, a New Museum Tells the Overlooked Story of the Civil Rights Movement in the North",
+   "article": {
+    "title": "In the Heart of Harlem, a New Museum Tells the Overlooked Story of the Civil Rights Movement in the North",
+    "url": "https://www.smithsonianmag.com/smart-news/in-the-heart-of-harlem-a-new-museum-tells-the-overlooked-story-of-civil-rights-movement-in-the-north-180989934/",
+    "extract": "The Urban Civil Rights Museum bills itself as the first museum to focus on the struggle for racial equality in the cities of the northern United States. It is also the first civil rights museum in New York City"
+   },
+   "published": "Tue, 24 Nov 2026 18:42:38 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Where Does Language Originate in the Brain? New Research Challenges Our 150-Year-Old Understanding",
+   "article": {
+    "title": "Where Does Language Originate in the Brain? New Research Challenges Our 150-Year-Old Understanding",
+    "url": "https://www.smithsonianmag.com/smart-news/where-does-language-originate-in-the-brain-new-research-challenges-our-150-year-old-understanding-180989929/",
+    "extract": "Researchers long thought that a region called Wernicke's area, located just above the left ear, solely played a role in comprehending language. Now, a study suggests that it's also important for producing speech—a finding that will change diagrams in biology textbooks"
+   },
+   "published": "Tue, 24 Nov 2026 16:57:58 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Biologists Discover a 'One-in-a-Million' Bright Yellow Burbot Fish in New York's Oswego Harbor",
+   "article": {
+    "title": "Biologists Discover a 'One-in-a-Million' Bright Yellow Burbot Fish in New York's Oswego Harbor",
+    "url": "https://www.smithsonianmag.com/smart-news/biologists-discovere-a-one-in-a-million-bright-yellow-burbot-fish-in-new-yorks-oswego-harbor-180989928/",
+    "extract": "The species normally has a mottled palette of olive green, earthy brown and golden yellow, but this one had a rare biological condition called xanthochromism, which allows yellow-orange pigment to dominate"
+   },
+   "published": "Tue, 24 Nov 2026 16:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Astronauts Living at NASA's Planned Future Lunar Base Might One Day Snack on Moon-Grown Potatoes",
+   "article": {
+    "title": "Astronauts Living at NASA's Planned Future Lunar Base Might One Day Snack on Moon-Grown Potatoes",
+    "url": "https://www.smithsonianmag.com/smart-news/astronauts-living-at-nasas-planned-future-lunar-base-might-one-day-snack-on-moon-grown-potatoes-180989918/",
+    "extract": "Researchers successfully grew spuds in simulated moon dirt supplemented with vermicompost, a nutrient-rich organic additive with worm poop. The taters are safe and nutritious—but we don't know what they taste like yet"
+   },
+   "published": "Tue, 24 Nov 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Almost 90 Years After Discovering a Ship Burial That Rewrote British History, Archaeologists Returned to Sutton Hoo. This Time, They Uncovered a Ghostly 'Sand Body'",
+   "article": {
+    "title": "Almost 90 Years After Discovering a Ship Burial That Rewrote British History, Archaeologists Returned to Sutton Hoo. This Time, They Uncovered a Ghostly 'Sand Body'",
+    "url": "https://www.smithsonianmag.com/smart-news/almost-90-years-after-discovering-a-ship-burial-that-rewrote-british-history-archaeologists-returned-to-sutton-hoo-this-time-they-uncovered-a-ghostly-sand-body-180989932/",
+    "extract": "Researchers with the \"Time Team\" series also found grave goods, including beads, tweezers, a knife and a brooch as well as evidence that a second person might have been buried in the same grave"
+   },
+   "published": "Tue, 24 Nov 2026 12:15:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+   "article": {
+    "title": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/29/krwawa-sched%d0%b0-po-karolu-wielkim-bratobojcza-bitwa-pod-fontenoy/",
+    "extract": "„Ludwik Pobożny zmarł 20 czerwca 840 roku. Niemal dokładnie rok później jego synowie próbowali wzajemnie się pozabijać. Wszystko, co próbował zbudować, zostało zniweczone, a kruki i wilki ucztowały na ciałach Franków”. Ten cytat idealnie oddaje kontekst bitwy pod Fontenoy. The post Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 29 Nov 2026 14:54:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c92",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c93",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  },
+  {
+   "id": "c94",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+   "article": {
+    "title": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/pokrzywy-biczowanie-i-upuszczanie-krwi-jak-dawniej-walczono-z-pozadaniem/",
+    "extract": "Przez stulecia pożądanie uważano za niebezpieczną pokusę, którą należało za wszelką cenę poskromić. Święci rzucali się w pokrzywy, duchowni poddawali się bolesnym umartwieniom, a lekarze zalecali upuszczanie krwi, zimne kąpiele i specjalne diety. Niektóre sposoby walki z popędem seksualnym były równie pomysłowe, co przerażające. The post Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczon"
+   },
+   "published": "Mon, 23 Nov 2026 20:29:15 +0000",
+   "image": null
+  },
+  {
+   "id": "c95",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Abstynencja seksualna. Historia kulturowa",
+   "article": {
+    "title": "Abstynencja seksualna. Historia kulturowa",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/abstynencja-seksualna-historia-kulturowa/",
+    "extract": "(…) historia – czy tego chcemy, czy nie – kręci się wokół seksu lub… jego braku. The post Abstynencja seksualna. Historia kulturowa first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Mon, 23 Nov 2026 19:22:51 +0000",
+   "image": null
+  },
+  {
+   "id": "c96",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Konferencja prasowa XXXIV Targów Książki Historycznej",
+   "article": {
+    "title": "Konferencja prasowa XXXIV Targów Książki Historycznej",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/22/konferencja-prasowa-xxxiv-targow-ksiazki-historycznej/",
+    "extract": "Fundacja Historia i Kultura oraz Porozumienie Wydawców Książki Historycznej zapraszają na konferencję prasową XXXIV Targów Książki Historycznej, która odbędzie się 24 listopada (wtorek) 2026 r. o godz. 12.00 w Sali Kinowej Zamku Królewskiego w Warszawie – Muzeum The post Konferencja prasowa XXXIV Targów Książki Historycznej first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 22 Nov 2026 17:07:23 +0000",
+   "image": null
+  },
+  {
+   "id": "c97",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL",
+   "article": {
+    "title": "Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/21/tragedia-pod-otloczynem-najwieksza-katastrofa-kolejowa-w-historii-prl/",
+    "extract": "19 sierpnia 1980 roku, wczesnym rankiem, pod Otłoczynem doszło do największej katastrofy kolejowej w powojennej historii Polski. W czołowym zderzeniu dwóch pociągów zginęło 67 osób, a 64 zostały ranne. Siła uderzenia była tak ogromna, że jeden z wagonów praktycznie przestał istnieć. The post Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL first appeared on CiekawostkiHistory"
+   },
+   "published": "Sat, 21 Nov 2026 09:59:11 +0000",
+   "image": null
+  },
+  {
+   "id": "c98",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?",
+   "article": {
+    "title": "Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/19/jak-ludwik-pobozny-bratanka-oslepil-i-pokute-odbyc-musial/",
+    "extract": "Czy ktoś wprowadził Ludwika Pobożnego w błąd? A może jego bratanek rzeczywiście się zbuntował? Tak czy inaczej, cesarz potraktował go wyjątkowo brutalnie. Dopiero wymowny tekst wizyjny i seria nieszczęść, które dotknęły państwo, skłoniły władcę do odpokutowania za swój czyn. The post Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał? first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Thu, 19 Nov 2026 07:38:49 +0000",
+   "image": null
+  },
+  {
+   "id": "c99",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Nil. Rzeka dziejów",
+   "article": {
+    "title": "Nil. Rzeka dziejów",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/19/nil-rzeka-dziejow/",
+    "extract": "Zapraszamy do niezwykłej podróży The post Nil. Rzeka dziejów first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Thu, 19 Nov 2026 06:43:29 +0000",
+   "image": null
+  }
+ ]
+}
