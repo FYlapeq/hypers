@@ -2,6 +2,8 @@
 window.HYPERS_URLS = {
  "2026-11-30": {
   "luz": [
+   "artykuly/2026-11-30/ospanno-pokazal-w-shorcie-bug-na-nieskonczona-kase-w-gta-6.html",
+   "artykuly/2026-11-30/ludwig-przeszedl-w-godzinnym-filmie-john-gleep-gre-wydana-przez-jego.html",
    "artykuly/2026-11-30/ksiazulo-ruszyl-na-swiateczne-jarmarki-i-testowal-na-co-wydawac.html",
    "artykuly/2026-11-30/kinia-tymoszuk-wydala-piosenke-miales-byc-na-zawsze-z-teledyskiem.html",
    "artykuly/2026-11-30/nataliamagical-zrobila-andrzejkowy-wieczor-z-laniem-wosku.html",
@@ -9,6 +11,14 @@ window.HYPERS_URLS = {
    "artykuly/2026-11-30/sidemen-sprawdzili-ulubione-restauracje-innych-youtuberow-i-ocenili.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-11-30/w-1983-r-radziecki-oficer-uznal-alarm-o-rakietach-z-usa-za-falszywy.html",
+   "artykuly/2026-11-30/w-toronto-przez-10-lat-kobiety-scigaly-sie-ktora-urodzi-najwiecej.html",
+   "artykuly/2026-11-30/istnieje-teoria-wedlug-ktorej-smieszne-koty-w-internecie-chronia.html",
+   "artykuly/2026-11-30/strona-z-napisem-ta-strona-celowo-pozostawiona-pusta-przez-ten-napis.html",
+   "artykuly/2026-11-30/bratanek-hitlera-urodzil-sie-w-liverpoolu-i-w-czasie-ii-wojny-walczyl.html",
+   "artykuly/2026-11-30/wegierski-baron-jako-pierwszy-opisal-ze-dinozaury-na-wyspach-byly.html",
+   "artykuly/2026-11-30/w-brazylii-rosnie-nerkowiec-wielki-jak-70-zwyklych-drzew-wyglada-jak.html",
+   "artykuly/2026-11-30/jest-powiesc-na-ponad-50-tys-slow-w-ktorej-ani-razu-nie-pada-litera-e.html",
    "artykuly/2026-11-30/istnieje-sport-w-ktorym-w-fajce-i-pletwach-przeplywa-sie-row-pelen.html",
    "artykuly/2026-11-30/matematycy-od-dekad-licza-jak-duza-kanape-da-sie-przeniesc-przez.html",
    "artykuly/2026-11-30/w-szwecji-ludzie-glosuja-na-partie-kaczora-donalda-ktora-nigdy-nie.html",

@@ -6,6 +6,107 @@ window.HYPERS_EDITIONS = {
     "luz": [
       {
         "region": "pl",
+        "published": "2026-11-30",
+        "who": "Ospanno",
+        "initials": "OS",
+        "category": "Gaming",
+        "hype": 2,
+        "title": "Ospanno pokazał w shorcie bug na „nieskończoną kasę” w GTA 6",
+        "summary": "Ospanno wrzucił 42-sekundowy short zatytułowany „BUG NA NIESKOŃCZONĄ KASĘ w GTA 6”. Po trzech godzinach miał niespełna tysiąc wyświetleń.",
+        "body": [
+          "Ospanno opublikował 30 listopada na YouTube krótki film „BUG NA NIESKOŃCZONĄ KASĘ w GTA 6”. Short trwa 42 sekundy i, jak wskazuje tytuł, dotyczy błędu w grze, który ma pozwalać zdobywać pieniądze bez końca.",
+          "Gra wyszła 19 listopada, a polscy twórcy od tego czasu wrzucają kolejne poradniki i znaleziska z Leonidy. Rockstar nie odniósł się do błędu pokazanego w filmie.",
+          "O 14:21 (odczyt zbieracza) film miał ok. 970 wyświetleń i 61 polubień. W komentarzu jeden z widzów napisał, że przy tej sztuczce zaczynają mu się psuć torby, których potem nie da się podnieść."
+        ],
+        "sources": [
+          {
+            "name": "Ospanno / YouTube",
+            "url": "https://www.youtube.com/shorts/Kcr3iGwSJAY",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/Kcr3iGwSJAY",
+        "caption": {
+          "credit": "Ospanno / YouTube",
+          "text": "Miniatura shorta, w którym Ospanno pokazuje bug na pieniądze w GTA 6. To ten film omawiamy w newsie."
+        },
+        "ig": [
+          "ospanno"
+        ],
+        "insta": {
+          "tytul": "Ospanno znalazł w GTA 6 bug na nieskończoną kasę",
+          "opis": "Pokazał go w 42-sekundowym shorcie. Widzowie piszą, że przy okazji potrafią się zbugować torby."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Kcr3iGwSJAY/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Kcr3iGwSJAY/hqdefault.jpg",
+          "credit": "Ospanno / YouTube",
+          "href": "https://www.youtube.com/shorts/Kcr3iGwSJAY",
+          "alt": "Miniatura shorta Ospanno o bugu w GTA 6",
+          "caption": "Kadr z shorta Ospanno o bugu na pieniądze w GTA 6."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "Ludwig",
+        "initials": "LU",
+        "category": "Gaming",
+        "hype": 3,
+        "title": "Ludwig przeszedł w godzinnym filmie „JOHN GLEEP”, grę wydaną przez jego Offbrand Games",
+        "summary": "Ludwig wrzucił film „Beating Steam's Highest Rated Game”, w którym gra w JOHN GLEEP. Grę wydało jego studio Offbrand Games, a na Steamie ma ponad 95% pozytywnych recenzji.",
+        "body": [
+          "Ludwig Ahgren opublikował 30 listopada na YouTube ponad godzinny film „Beating Steam's Highest Rated Game”. W opisie odsyła do strony gry JOHN GLEEP na Steamie i oznacza go hasztagiem #offbrandgames.",
+          "JOHN GLEEP to roguelike, w którym mały kosmita ratuje swoje upadające kasyno i spłaca długi u mafii, porywając hazardzistów z kolejnych planet. Grę zrobiło studio monthbug, a wydało Offbrand Games, czyli wydawnicza część firmy Offbrand założonej przez Ludwiga. Premiera była 11 listopada 2026 r., cena na Steamie to 11,99 euro.",
+          "Według zestawienia recenzji ze Steama z 30 listopada gra miała 974 opinie, z czego 955 pozytywnych. Widzowie w komentarzach żartują, że Ludwig gra we własną grę, a inni przypominają, że inne tytuły też mają na Steamie po kilkadziesiąt tysięcy niemal samych pozytywnych recenzji.",
+          "O 14:21 (odczyt zbieracza) film miał ok. 199 tys. wyświetleń i 4,1 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "Ludwig / YouTube",
+            "url": "https://www.youtube.com/watch?v=hyO3H2-d84c",
+            "origin": true
+          },
+          {
+            "name": "Steam: JOHN GLEEP",
+            "url": "https://store.steampowered.com/app/4739500/JOHN_GLEEP/"
+          },
+          {
+            "name": "WASDland",
+            "url": "https://www.wasdland.com/game/john-gleep-4739500/"
+          },
+          {
+            "name": "Tubefilter",
+            "url": "https://www.tubefilter.com/2024/06/11/ludwig-offbrand-games-hire-pirate-software-publisher/"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=hyO3H2-d84c",
+        "caption": {
+          "credit": "Ludwig / YouTube",
+          "text": "Miniatura filmu, w którym Ludwig gra w JOHN GLEEP. To gra z katalogu jego własnego wydawnictwa Offbrand Games."
+        },
+        "ig": [
+          "ludwigahgren"
+        ],
+        "insta": {
+          "tytul": "Ludwig nagrał godzinę grania w grę, którą sam wydał",
+          "opis": "JOHN GLEEP wyszedł 11 listopada pod szyldem jego Offbrand Games. Na Steamie prawie same pozytywne opinie."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/hyO3H2-d84c/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/hyO3H2-d84c/hqdefault.jpg",
+          "credit": "Ludwig / YouTube",
+          "href": "https://www.youtube.com/watch?v=hyO3H2-d84c",
+          "alt": "Miniatura filmu Ludwiga o grze JOHN GLEEP",
+          "caption": "Kadr z filmu Ludwiga „Beating Steam's Highest Rated Game”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
         "published": "2026-11-29",
         "who": "Książulo",
         "initials": "KS",
@@ -228,6 +329,334 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "ZSRR",
+        "initials": "SP",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W 1983 r. radziecki oficer uznał alarm o rakietach z USA za fałszywy i być może zapobiegł wojnie atomowej",
+        "summary": "Stanisław Pietrow miał dyżur, gdy system wczesnego ostrzegania pokazał odpalenie amerykańskich rakiet. Uznał to za fałszywy alarm i miał rację.",
+        "body": [
+          "26 września 1983 r. podpułkownik Stanisław Pietrow pełnił dyżur w centrum dowodzenia radzieckiego systemu Oko. System zgłosił odpalenie rakiety z USA, a potem kolejnych, maksymalnie czterech.",
+          "Pietrow uznał, że to błąd, i wbrew procedurom nie przekazał alarmu dalej. Dziś przypisuje mu się, że zapobiegł omyłkowemu odwetowi, który mógł zacząć wojnę nuklearną."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Stanislav_Petrov"
+          },
+          {
+            "name": "World Citizens (archiwum)",
+            "url": "https://web.archive.org/web/20110721000030/http://www.worldcitizens.org/petrov2.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Jeden radziecki oficer w 1983 r. uznał alarm atomowy za błąd. I miał rację",
+          "opis": "System pokazał odpalone rakiety z USA. Stanisław Pietrow nie puścił alarmu dalej, choć łamał tym procedury."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Stanislaw-jewgrafowitsch-petrow-2016.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Stanislaw-jewgrafowitsch-petrow-2016.jpg",
+          "credit": "Queery-54 / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Starszy mężczyzna, Stanisław Pietrow, w 2016 roku",
+          "caption": "Stanisław Pietrow na zdjęciu z 2016 roku."
+        },
+        "caption": {
+          "credit": "Queery-54 / Wikimedia Commons, CC BY-SA 4.0",
+          "text": "Pietrow na zdjęciu z 2016 r. To on w 1983 r. miał dyżur w centrum systemu Oko i nie przekazał dalej alarmu o rakietach."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "Kanada",
+        "initials": "TO",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W Toronto przez 10 lat kobiety ścigały się, która urodzi najwięcej dzieci. Chodziło o spadek",
+        "summary": "Tzw. Wielkie Bocianie Derby trwały od 1926 do 1936 r. Zaczęły się od testamentu znanego dowcipnisia.",
+        "body": [
+          "Prawnik Charles Vance Millar, znany z zamiłowania do żartów, zostawił w testamencie nietypowy zapis: dużą część majątku miała dostać mieszkanka Toronto, która w ciągu 10 lat od jego śmierci urodzi najwięcej dzieci.",
+          "Tak zaczęło się „Great Stork Derby”, które trwało od 1926 do 1936 r. Rywalizacja kobiet z Toronto stała się głośna w całej Kanadzie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Great_Stork_Derby"
+          },
+          {
+            "name": "FiveThirtyEight (archiwum)",
+            "url": "https://web.archive.org/web/20160113130046/http://fivethirtyeight.com/features/how-a-dead-millionaire-convinced-dozens-of-women-to-have-as-many-babies-as-possible/"
+          }
+        ],
+        "insta": {
+          "tytul": "Milioner w testamencie kazał kobietom z Toronto ścigać się na liczbę dzieci",
+          "opis": "Pieniądze miała dostać ta, która w 10 lat urodzi ich najwięcej. „Bocianie derby” trwały do 1936 r."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/Charles_Vance_Millar.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Charles_Vance_Millar.jpg",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Portret Charlesa Vance'a Millara",
+          "caption": "Charles Vance Millar, autor testamentu, od którego zaczęły się „bocianie derby”."
+        },
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "text": "Portret Charlesa Vance'a Millara, prawnika, którego testament wywołał „bocianie derby” w Toronto."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "Internet",
+        "initials": "KT",
+        "category": "Internet",
+        "hype": 3,
+        "title": "Istnieje teoria, według której śmieszne koty w internecie chronią aktywistów przed cenzurą",
+        "summary": "„Teorię słodkiego kota” wymyślił w 2008 r. Ethan Zuckerman. Mówi, że platformy do wrzucania kotków są trudne do zablokowania.",
+        "body": [
+          "Według Ethana Zuckermana większość ludzi używa internetu do błahych rzeczy, jak oglądanie zdjęć kotów. Narzędzia do tego, np. Facebook, Twitter czy Blogger, świetnie nadają się też dla aktywistów.",
+          "Gdy rząd blokuje taką popularną platformę, wywołuje większy sprzeciw niż przy blokowaniu niszowej strony dla aktywistów. Dlatego, jak twierdzi teoria, „koty” chronią aktywizm."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Cute_cat_theory_of_digital_activism"
+          },
+          {
+            "name": "Foreign Affairs",
+            "url": "http://www.foreignaffairs.com/articles/67038/clay-shirky/the-political-power-of-social-media"
+          }
+        ],
+        "insta": {
+          "tytul": "Jest teoria, że zdjęcia kotów chronią internet przed cenzurą",
+          "opis": "Ethan Zuckerman w 2008 r.: platform, na których wszyscy wrzucają koty, rządy boją się blokować 🐈"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Censorshiplolcat.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Censorshiplolcat.jpg",
+          "credit": "Mr.Z-man, na podstawie zdjęcia Carlosa Botelho / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Lolcat, czyli zdjęcie kota z żartobliwym podpisem o cenzurze",
+          "caption": "Lolcat o cenzurze, ilustracja do artykułu o „teorii słodkiego kota”."
+        },
+        "caption": {
+          "credit": "Mr.Z-man, na podstawie zdjęcia Carlosa Botelho / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Lolcat o cenzurze, czyli dokładnie ten rodzaj „kociego” contentu, od którego wzięła nazwę teoria Zuckermana."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "Druk",
+        "initials": "PS",
+        "category": "Język",
+        "hype": 3,
+        "title": "Strona z napisem „Ta strona celowo pozostawiona pusta” przez ten napis przestaje być pusta",
+        "summary": "Takie strony są w instrukcjach, dokumentach prawnych i arkuszach egzaminacyjnych. Napis ma uspokoić czytelnika, że to nie błąd drukarni.",
+        "body": [
+          "Puste strony w druku służą jako wypełniacz albo oddzielają części tekstu. W dokumentach, w których brak strony mógłby mieć poważne skutki, dodaje się dopisek, że pustka jest zamierzona.",
+          "Efekt jest paradoksalny: zdanie o tym, że strona jest pusta, sprawia, że pusta już nie jest."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Intentionally_blank_page"
+          },
+          {
+            "name": "MIT (J. N. Chiappa)",
+            "url": "http://mercury.lcs.mit.edu/~jnc/prints/genji.html"
+          }
+        ],
+        "insta": {
+          "tytul": "„Ta strona celowo pozostawiona pusta”. No to już nie jest pusta",
+          "opis": "Taki dopisek trafia do instrukcji i arkuszy egzaminacyjnych, żeby nikt nie myślał, że drukarnia coś zgubiła."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Blank_page_intentionally_end_of_book.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Blank_page_intentionally_end_of_book.jpg",
+          "credit": "Roke~commonswiki / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Pusta strona książki z dopiskiem, że celowo pozostawiono ją pustą",
+          "caption": "Celowo pusta strona na końcu książki."
+        },
+        "caption": {
+          "credit": "Roke~commonswiki / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Celowo pusta strona z dopiskiem na końcu książki. Widać na niej paradoks: napis sprawia, że strona nie jest już pusta."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "Wielka Brytania",
+        "initials": "WH",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Bratanek Hitlera urodził się w Liverpoolu i w czasie II wojny walczył w marynarce USA",
+        "summary": "William Patrick Hitler był przyrodnim bratankiem Adolfa. Po wojnie zmienił nazwisko na Stuart-Houston.",
+        "body": [
+          "William Patrick urodził się w 1911 r. w Liverpoolu jako syn Aloisa Hitlera juniora, przyrodniego brata Adolfa, i Irlandki Bridget Dowling. W latach 30. pracował w Niemczech, ale pokłócił się z wujem i wrócił do Londynu.",
+          "Potem wyjechał do USA, dostał obywatelstwo i służył w US Navy przeciwko nazistowskim Niemcom. Po wojnie przyjął nazwisko Stuart-Houston."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/William_Stuart-Houston"
+          },
+          {
+            "name": "U.S. Navy Memorial",
+            "url": "https://navylog.navymemorial.org/hitler-william"
+          }
+        ],
+        "insta": {
+          "tytul": "Bratanek Hitlera walczył w II wojnie… po stronie USA",
+          "opis": "William Patrick urodził się w Liverpoolu, służył w amerykańskiej marynarce, a po wojnie zmienił nazwisko."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/William-Patrick-Hitler.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:William-Patrick-Hitler.jpg",
+          "credit": "fotograf US Navy / Wikimedia Commons, domena publiczna",
+          "alt": "William Patrick Hitler w mundurze marynarki USA",
+          "caption": "William Patrick Hitler (później Stuart-Houston) w mundurze US Navy."
+        },
+        "caption": {
+          "credit": "fotograf US Navy / Wikimedia Commons, domena publiczna",
+          "text": "William Patrick Hitler w mundurze marynarki USA, w której służył w czasie II wojny światowej."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "Węgry",
+        "initials": "FN",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "Węgierski baron jako pierwszy opisał, że dinozaury na wyspach były mniejsze",
+        "summary": "Franz Nopcsa był arystokratą, paleontologiem i znawcą Albanii. Opisał zjawisko karłowatości wyspowej.",
+        "body": [
+          "Baron Franz Nopcsa (1877–1933) uchodzi za jednego z pierwszych paleobiologów. To on pierwszy opisał teorię karłowatości wyspowej, czyli tego, że zwierzęta żyjące na wyspach z czasem stają się mniejsze.",
+          "Był też podróżnikiem i badaczem Albanii. Zrobił pierwszą mapę geologiczną jej północnej części."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Franz_Nopcsa_von_Fels%C5%91-Szilv%C3%A1s"
+          },
+          {
+            "name": "Early Photography in Albania (archiwum)",
+            "url": "https://web.archive.org/web/20140613005527/http://www.albanianphotography.net/nopcsa/"
+          }
+        ],
+        "insta": {
+          "tytul": "Baron z Węgier odkrył, że dinozaury na wyspach były mniejsze",
+          "opis": "Franz Nopcsa był paleontologiem, podróżnikiem i znawcą Albanii. Zrobił też pierwszą mapę geologiczną jej północy."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Baron_Franz_Nopcsa_in_Albanian_uniform.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Baron_Franz_Nopcsa_in_Albanian_uniform.jpg",
+          "credit": "Albanian222 / Wikimedia Commons, domena publiczna",
+          "alt": "Baron Franz Nopcsa w albańskim stroju",
+          "caption": "Franz Nopcsa w albańskim stroju."
+        },
+        "caption": {
+          "credit": "Albanian222 / Wikimedia Commons, domena publiczna",
+          "text": "Franz Nopcsa w albańskim stroju. Baron był nie tylko paleontologiem, ale też badaczem Albanii."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "Brazylia",
+        "initials": "BR",
+        "category": "Przyroda",
+        "hype": 4,
+        "title": "W Brazylii rośnie nerkowiec wielki jak 70 zwykłych drzew. Wygląda jak cały las",
+        "summary": "Cajueiro de Pirangi zajmuje ok. 7,3–8,4 tys. m². Jego gałęzie, dotykając ziemi, zapuszczają nowe korzenie.",
+        "body": [
+          "Drzewo nerkowca w Pirangi do Norte w stanie Rio Grande do Norte nazywane jest największym nerkowcem świata. Zajmuje od ok. 7,3 do 8,4 tys. m², czyli tyle, co 70 zwykłych drzew tego gatunku.",
+          "Rośnie tak, bo jego gałęzie pod własnym ciężarem opadają do ziemi i tam zapuszczają nowe korzenie. Księga Rekordów Guinnessa uznaje je za największe drzewo nerkowca."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Cashew_of_Pirangi"
+          },
+          {
+            "name": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/113603-largest-cashew-nut-tree"
+          }
+        ],
+        "insta": {
+          "tytul": "To nie las. To jedno drzewo nerkowca w Brazylii",
+          "opis": "Zajmuje tyle, co 70 zwykłych nerkowców. Gałęzie opadają do ziemi i zapuszczają nowe korzenie 🌳"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Vista_do_mirante_do_cajueiro_de_Pirangi.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Vista_do_mirante_do_cajueiro_de_Pirangi.jpg",
+          "credit": "Marina Almeida / Wikimedia Commons, CC BY 2.0",
+          "alt": "Widok z góry na rozłożystą koronę nerkowca w Pirangi",
+          "caption": "Nerkowiec z Pirangi widziany z punktu widokowego."
+        },
+        "caption": {
+          "credit": "Marina Almeida / Wikimedia Commons, CC BY 2.0",
+          "text": "Widok na nerkowiec z Pirangi z punktu widokowego. Cała ta zieleń to jedno drzewo."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "Literatura",
+        "initials": "GA",
+        "category": "Język",
+        "hype": 3,
+        "title": "Jest powieść na ponad 50 tys. słów, w której ani razu nie pada litera „e”",
+        "summary": "„Gadsby” Ernesta Vincenta Wrighta wyszedł w 1939 r. Autor pominął najczęstszą literę angielskiego.",
+        "body": [
+          "Ernest Vincent Wright napisał „Gadsby” bez żadnego słowa z literą E, choć to najczęstsza litera w angielskim. Taki tekst nazywa się lipogramem.",
+          "Książka wyszła w 1939 r. własnym nakładem autora i przeszła bez echa. Dziś jest ulubioną ciekawostką fanów pisania z ograniczeniami i poszukiwanym białym krukiem."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Gadsby_(novel)"
+          },
+          {
+            "name": "Project Gutenberg",
+            "url": "https://www.gutenberg.org/ebooks/47342"
+          }
+        ],
+        "insta": {
+          "tytul": "Ktoś napisał całą powieść bez ani jednej litery „e”",
+          "opis": "„Gadsby” z 1939 r. ma ponad 50 tys. słów. W angielskim, gdzie „e” jest najczęstszą literą."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Gadsby_%28book_cover%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Gadsby_(book_cover).jpg",
+          "credit": "Ernest Vincent Wright / Wikimedia Commons, domena publiczna",
+          "alt": "Okładka powieści Gadsby",
+          "caption": "Okładka pierwszego wydania „Gadsby”."
+        },
+        "caption": {
+          "credit": "Ernest Vincent Wright / Wikimedia Commons, domena publiczna",
+          "text": "Okładka „Gadsby” z 1939 r. Już w tytule nie ma litery E."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-11-30",
