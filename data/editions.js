@@ -1,5 +1,440 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-11-30": {
+    "date": "2026-11-30",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-11-29",
+        "who": "Książulo",
+        "initials": "KS",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "Książulo ruszył na świąteczne jarmarki i testował, na co wydawać pieniądze, a na co szkoda",
+        "summary": "Książulo wrzucił prawie godzinny odcinek z jarmarku świątecznego pod tytułem „Wydałem kupę forsy na jarmarku, żebyś ty nie musiał”. W poniedziałek o 6:16 film miał ok. 844 tys. wyświetleń.",
+        "body": [
+          "Książulo opublikował w niedzielę wieczorem nowy odcinek pod tytułem „WYDAŁEM KUPĘ FORSY NA JARMARKU ŻEBYŚ TY NIE MUSIAŁ”. Materiał trwa prawie godzinę.",
+          "Jarmarkowe odcinki to już coroczna seria na jego kanale: widzowie w komentarzach piszą, że traktują ją jak kalendarz adwentowy i znak, że zaczął się przedświąteczny sezon.",
+          "W poniedziałek o 6:16 film miał ok. 844 tys. wyświetleń, 16 tys. polubień i ok. 1,3 tys. komentarzy. Widzowie najczęściej dyskutują o cenach na jarmarkach, m.in. o kaucji za kubki i drogim grzańcu."
+        ],
+        "sources": [
+          {
+            "name": "Książulo / YouTube",
+            "url": "https://www.youtube.com/watch?v=QzRoB4xSxrU",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=QzRoB4xSxrU",
+        "caption": {
+          "credit": "Książulo / YouTube",
+          "text": "Miniatura nowego odcinka z jarmarku świątecznego. To pierwszy w tym sezonie materiał z jego corocznej serii o jarmarkach."
+        },
+        "insta": {
+          "tytul": "Książulo wrócił na jarmarki świąteczne. Sezon na drogiego grzańca otwarty",
+          "opis": "Prawie godzina testowania jarmarkowego jedzenia. W komentarzach widzowie najbardziej żalą się na ceny i kaucję za kubki."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/QzRoB4xSxrU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/QzRoB4xSxrU/hqdefault.jpg",
+          "credit": "Książulo / YouTube",
+          "href": "https://www.youtube.com/watch?v=QzRoB4xSxrU",
+          "alt": "Miniatura filmu Książula z jarmarku świątecznego",
+          "caption": "Kadr z odcinka Książula z jarmarku świątecznego."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-11-29",
+        "who": "Kinia Tymoszuk",
+        "initials": "KT",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Kinia Tymoszuk wydała piosenkę „Miałeś Być Na Zawsze” z teledyskiem",
+        "summary": "Kinia Tymoszuk opublikowała na YouTube utwór „Miałeś Być Na Zawsze” z klipem. Muzykę i produkcję zrobił 2DRGN, tekst napisali razem.",
+        "body": [
+          "Kinia Tymoszuk wypuściła w niedzielę wieczorem nowy utwór „Miałeś Być Na Zawsze”. Klip trwa niecałe trzy minuty.",
+          "Według opisu za muzykę, produkcję i miks odpowiada 2DRGN, a tekst napisał razem z Kinią. Teledysk nakręciło MzQ Media.",
+          "W poniedziałek o 6:16 klip miał ok. 368 tys. wyświetleń, prawie 23 tys. polubień i ponad 5 tys. komentarzy. Widzowie gratulują jej spełnienia kolejnego marzenia i dopytują o kolejne projekty."
+        ],
+        "sources": [
+          {
+            "name": "Kinia Tymoszuk / YouTube",
+            "url": "https://www.youtube.com/watch?v=kbrW2iRmLhI",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=kbrW2iRmLhI",
+        "caption": {
+          "credit": "Kinia Tymoszuk / YouTube",
+          "text": "Kadr z klipu do „Miałeś Być Na Zawsze”. Utwór wyprodukował 2DRGN, a teledysk zrobiło MzQ Media."
+        },
+        "ig": [
+          "kiniatymoszuk"
+        ],
+        "insta": {
+          "tytul": "Kinia wydała nową piosenkę „Miałeś Być Na Zawsze”",
+          "opis": "Jest też klip. Muzykę zrobił 2DRGN, tekst napisali razem, a pod filmem w dobę ponad 5 tys. komentarzy."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/kbrW2iRmLhI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/kbrW2iRmLhI/hqdefault.jpg",
+          "credit": "Kinia Tymoszuk / YouTube",
+          "href": "https://www.youtube.com/watch?v=kbrW2iRmLhI",
+          "alt": "Kadr z teledysku Kini Tymoszuk „Miałeś Być Na Zawsze”",
+          "caption": "Kadr z teledysku „Miałeś Być Na Zawsze”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-11-29",
+        "who": "NataliaMagical",
+        "initials": "NM",
+        "category": "Vlog",
+        "hype": 2,
+        "title": "NataliaMagical zrobiła andrzejkowy wieczór z laniem wosku",
+        "summary": "W nowym vlogu NataliaMagical lała wosk i sprawdzała, co przepowiadają jej andrzejkowe wróżby. Widzów poprosiła, żeby sami napisali, co widzą w cieniu wosku.",
+        "body": [
+          "NataliaMagical opublikowała w niedzielę vlog „Co przepowiedziała mi wróżba andrzejkowa? Oby się spełniła!”. Film trwa ok. 45 minut.",
+          "Jak pisze w opisie, to andrzejkowy wieczór z wróżbami i tradycyjnym laniem wosku. Na koniec poprosiła widzów, żeby w komentarzach napisali, co widzą w cieniu jej wosku i czy wierzą w takie wróżby.",
+          "W komentarzach widzowie dzielą się swoimi interpretacjami kształtów i radami, jak lać wosk, żeby wyszły lepsze figury."
+        ],
+        "sources": [
+          {
+            "name": "NataliaMagical / YouTube",
+            "url": "https://www.youtube.com/watch?v=xpdw30A786c",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=xpdw30A786c",
+        "caption": {
+          "credit": "NataliaMagical / YouTube",
+          "text": "Miniatura andrzejkowego vloga. Lanie wosku i wróżby to główny temat odcinka."
+        },
+        "insta": {
+          "tytul": "NataliaMagical lała wosk na andrzejki i prosi widzów o interpretację",
+          "opis": "Andrzejkowy wieczór z wróżbami. Co wyszło z wosku, mają ocenić widzowie w komentarzach 🕯️"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/xpdw30A786c/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/xpdw30A786c/hqdefault.jpg",
+          "credit": "NataliaMagical / YouTube",
+          "href": "https://www.youtube.com/watch?v=xpdw30A786c",
+          "alt": "Miniatura andrzejkowego vloga NataliiMagical",
+          "caption": "Kadr z andrzejkowego vloga NataliiMagical."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "GothamChess",
+        "initials": "GC",
+        "category": "Szachy",
+        "hype": 4,
+        "title": "Sindarow wygrał pierwszą partię w meczu o mistrzostwo świata z Gukeshem. GothamChess omówił ją od razu po końcu",
+        "summary": "W piątej partii meczu o mistrzostwo świata w szachach Jawochir Sindarow pokonał Gukesha białymi i prowadzi 3:2. Levy Rozman (GothamChess) wrzucił omówienie chwilę po zakończeniu partii.",
+        "body": [
+          "Piąta partia meczu o mistrzostwo świata w Genewie, rozegrana 29 listopada, przyniosła pierwszy rozstrzygnięty wynik. Uzbek Jawochir Sindarow, który grał białymi, pokonał broniącego tytułu Gukesha Dommaraju i prowadzi 3:2. Cztery wcześniejsze partie zakończyły się remisami.",
+          "Mecz ma do 14 partii klasycznych, a tytuł zdobywa ten, kto pierwszy zbierze 7,5 punktu. Szósta partia jest zaplanowana na 30 listopada.",
+          "GothamChess wrzucił ponad półgodzinne omówienie pod tytułem „HE WON HE WON…”. Widzowie zauważają, że film pojawił się kilkanaście minut po końcu partii. W poniedziałek o 6:16 miał ponad milion wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "GothamChess / YouTube",
+            "url": "https://www.youtube.com/watch?v=F24zefey9YQ",
+            "origin": true
+          },
+          {
+            "name": "ChessBase India",
+            "url": "https://chessbase.in/news/world-championship-2026-game-5-report"
+          },
+          {
+            "name": "ESPN",
+            "url": "https://www.espn.com/chess/story/_/id/50630903/gukesh-sindarov-live-fide-world-chess-championship-2026-game-5-latest-updates"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=F24zefey9YQ",
+        "caption": {
+          "credit": "GothamChess / YouTube",
+          "text": "Miniatura omówienia piątej partii meczu Gukesh – Sindarow. Film trafił na kanał tuż po pierwszej wygranej partii w meczu."
+        },
+        "ig": [
+          "gothamchess"
+        ],
+        "insta": {
+          "tytul": "W meczu o mistrzostwo świata w szachach w końcu ktoś wygrał. Sindarow prowadzi 3:2",
+          "opis": "Po czterech remisach Uzbek pokonał Gukesha białymi. GothamChess miał omówienie na YouTube kilkanaście minut po partii."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/F24zefey9YQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/F24zefey9YQ/hqdefault.jpg",
+          "credit": "GothamChess / YouTube",
+          "href": "https://www.youtube.com/watch?v=F24zefey9YQ",
+          "alt": "Miniatura filmu GothamChess o piątej partii meczu o mistrzostwo świata",
+          "caption": "Kadr z omówienia GothamChess."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-29",
+        "who": "Sidemen",
+        "initials": "SM",
+        "category": "Jedzenie",
+        "hype": 3,
+        "title": "Sidemen sprawdzili ulubione restauracje innych youtuberów i ocenili je „brutalnie”",
+        "summary": "W nowym odcinku Sidemen Sunday ekipa jadła w restauracjach polecanych przez innych twórców i wystawiała im oceny. Film trwa ponad 70 minut.",
+        "body": [
+          "Sidemen wrzucili w niedzielę odcinek „We Tried Every Youtubers' Favourite Restaurants”. Jak piszą w opisie, odwiedzają ulubione miejsca innych youtuberów i oceniają je „brutalnie”.",
+          "Widzowie w komentarzach śmieją się m.in. z zamówień samych członków ekipy, np. z tego, jak Simon zauważył, że specjalne zamówienie Harry'ego w Five Guys wychodzi taniej niż zwykły burger.",
+          "W poniedziałek o 6:16 film miał ok. 1,6 mln wyświetleń i 35 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "Sidemen / YouTube",
+            "url": "https://www.youtube.com/watch?v=qNB8DUw03v0",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=qNB8DUw03v0",
+        "caption": {
+          "credit": "Sidemen / YouTube",
+          "text": "Miniatura odcinka, w którym Sidemen jedzą w ulubionych restauracjach innych twórców i oceniają każde miejsce."
+        },
+        "ig": [
+          "sidemen"
+        ],
+        "insta": {
+          "tytul": "Sidemen zjedli w ulubionych knajpach innych youtuberów i wystawili oceny",
+          "opis": "Ponad godzina jedzenia i ocen bez litości. Fani najbardziej śmieją się z tego, jak Harry zamawia w Five Guys."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/qNB8DUw03v0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/qNB8DUw03v0/hqdefault.jpg",
+          "credit": "Sidemen / YouTube",
+          "href": "https://www.youtube.com/watch?v=qNB8DUw03v0",
+          "alt": "Miniatura odcinka Sidemen o restauracjach youtuberów",
+          "caption": "Kadr z odcinka Sidemen Sunday."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "Walia",
+        "initials": "WA",
+        "category": "Sport",
+        "hype": 3,
+        "title": "Istnieje sport, w którym w fajce i płetwach przepływa się rów pełen wody z torfowiska",
+        "summary": "Bog snorkelling to zawody, w których trzeba dwa razy pokonać ok. 55-metrowy rów wykopany w torfowisku. Pływać rękami nie wolno, napędzają tylko płetwy.",
+        "body": [
+          "Zawodnicy w masce, fajce i płetwach muszą przepłynąć dwie długości rowu z wodą wykopanego w torfowisku, mierzącego 60 jardów, czyli ok. 55 m. Nie wolno płynąć normalnym stylem, liczy się tylko praca płetw.",
+          "Rekord kobiet to 1:22,56 (Kirsty Johnson, 2014), a mężczyzn 1:18,81 (Neil Rutter, 2018). Zawody najbardziej kojarzą się z Walią, gdzie BBC relacjonowało bicie rekordów."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Bog_snorkelling"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://news.bbc.co.uk/2/hi/uk_news/wales/898284.stm"
+          }
+        ],
+        "insta": {
+          "tytul": "Jest sport, w którym płynie się w fajce przez rów z wodą z bagna",
+          "opis": "Dwie długości po ok. 55 m, tylko płetwy, rękami nie wolno. Rekord to niecałe 1 min 19 s."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/RUD_2821_resize.JPG",
+          "href": "https://commons.wikimedia.org/wiki/File:RUD_2821_resize.JPG",
+          "credit": "Rud-gr / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Zawodnik w masce i fajce w rowie z ciemną wodą torfowiska",
+          "caption": "Zawodnik podczas wyścigu w rowie wykopanym w torfowisku."
+        },
+        "caption": {
+          "credit": "Rud-gr / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Zdjęcie pokazuje zawodnika w torfowym rowie, w którym rozgrywa się ten wyścig. Widać, że płynie się w masce, fajce i płetwach."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "Matematyka",
+        "initials": "MA",
+        "category": "Matematyka",
+        "hype": 3,
+        "title": "Matematycy od dekad liczą, jak dużą kanapę da się przenieść przez zakręt korytarza",
+        "summary": "„Problem przesuwania kanapy” pyta o największą figurę, którą da się przesunąć przez korytarz w kształcie litery L o szerokości 1. Najlepsze znane rozwiązanie ma pole ok. 2,2195.",
+        "body": [
+          "To matematyczna wersja kłopotu znanego z każdej przeprowadzki: jaki największy płaski kształt przejdzie przez zakręt korytarza w kształcie litery L, którego oba ramiona mają szerokość 1.",
+          "Szukane pole nazywa się stałą kanapy. Najlepszy kształt zaproponował Joseph Gerver i ma on pole ok. 2,2195. O problemie i próbach jego rozwiązania pisał m.in. Quanta Magazine."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Moving_sofa_problem"
+          },
+          {
+            "name": "Quanta Magazine",
+            "url": "https://www.quantamagazine.org/the-largest-sofa-you-can-move-around-a-corner-20250214/"
+          }
+        ],
+        "insta": {
+          "tytul": "Matematycy mają swój problem z przeprowadzką: jak duża kanapa przejdzie przez zakręt",
+          "opis": "Szukają największej figury, która zmieści się na zakręcie korytarza w kształcie L. Najlepsza znana kanapa ma pole ok. 2,22."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Movingsofaproblem.webp",
+          "href": "https://commons.wikimedia.org/wiki/File:Movingsofaproblem.webp",
+          "credit": "Zchris0783 / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Schemat kształtu kanapy przesuwanej przez zakręt korytarza w kształcie litery L",
+          "caption": "Schemat kanapy przesuwanej przez zakręt korytarza."
+        },
+        "caption": {
+          "credit": "Zchris0783 / Wikimedia Commons, CC BY-SA 4.0",
+          "text": "Schemat pokazuje, jak kanapa musi się obracać na zakręcie korytarza w kształcie L. Właśnie o pole takiej figury chodzi w problemie."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "Szwecja",
+        "initials": "SZ",
+        "category": "Ciekawostki",
+        "hype": 3,
+        "title": "W Szwecji ludzie głosują na partię Kaczora Donalda, która nigdy nie istniała",
+        "summary": "Kalle Anka-partiet to szwedzka partia żart nazwana od Kaczora Donalda. Dostaje głosy, choć nigdy nie była oficjalnie zarejestrowana.",
+        "body": [
+          "Partia Kaczora Donalda (Kalle Anka-partiet) od lat dostaje w Szwecji głosy żartem albo na znak protestu, mimo że nie istnieje. Przed wyborami w 2002 r. mieszkaniec Malmö Bosse Persson wydrukował dla niej karty do głosowania.",
+          "Wbrew popularnej opinii nigdy nie została zarejestrowana w urzędzie wyborczym. W wyborach w 2002 r. dostała 10 głosów z drukowanych kart i nieznaną liczbę głosów wpisanych ręcznie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Donald_Duck_Party"
+          },
+          {
+            "name": "ABC News",
+            "url": "https://abcnews.com/Entertainment/WolfFiles/story?id=91051&page=1"
+          }
+        ],
+        "insta": {
+          "tytul": "W Szwecji można zagłosować na partię Kaczora Donalda. Tyle że ona nie istnieje",
+          "opis": "Nigdy jej nie zarejestrowano, a i tak zbiera głosy. W 2002 r. ktoś nawet wydrukował dla niej karty do głosowania."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Kalle_Anka_partiet_voting_slip_sweden.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Kalle_Anka_partiet_voting_slip_sweden.png",
+          "credit": "Scan by Steamboat Willie / Wikimedia Commons, Public domain",
+          "alt": "Karta do głosowania z napisem Kalle Anka-partiet",
+          "caption": "Karta do głosowania na Partię Kaczora Donalda."
+        },
+        "caption": {
+          "credit": "Scan by Steamboat Willie / Wikimedia Commons, Public domain",
+          "text": "To prawdziwa karta do głosowania na partię Kaczora Donalda. Takie karty wydrukowano przed wyborami w 2002 r."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "Ocean Spokojny",
+        "initials": "OS",
+        "category": "Przyroda",
+        "hype": 3,
+        "title": "W 1997 r. w Pacyfiku nagrano tajemniczy dźwięk „Bloop”. Długo podejrzewano, że to zwierzę",
+        "summary": "Amerykańska NOAA zarejestrowała w 1997 r. bardzo niski i głośny podwodny dźwięk. Dziś uważa się, że pochodził z pękającego lodu, a nie od morskiego stwora.",
+        "body": [
+          "„Bloop” to dźwięk o bardzo niskiej częstotliwości i dużej głośności, który w 1997 r. wychwyciła amerykańska agencja NOAA. Był tak mocny, że niósł się przez Pacyfik, a jego brzmienie przypominało odgłos zwierzęcia.",
+          "Do 2012 r. hipotezę o wielkim zwierzęciu zastąpiło wyjaśnienie NOAA: dźwięk pasuje do odgłosów pękania lodu, np. odłamywania się gór lodowych od lodowców."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Bloop"
+          },
+          {
+            "name": "New Scientist (archiwum)",
+            "url": "https://web.archive.org/web/20130106141048/http://www.science.org.au/nova/newscientist/102ns_001.htm"
+          }
+        ],
+        "insta": {
+          "tytul": "W Pacyfiku nagrano dźwięk „Bloop” i przez lata myślano, że to jakiś stwór",
+          "opis": "Słychać go było przez cały ocean. Ostatecznie wyszło, że to najpewniej pękający lód."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Bloop.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Bloop.jpg",
+          "credit": "National Oceanic and Atmospheric Administration / Wikimedia Commons, Public domain",
+          "alt": "Spektrogram dźwięku Bloop zarejestrowanego przez NOAA",
+          "caption": "Spektrogram dźwięku „Bloop” z nagrań NOAA."
+        },
+        "caption": {
+          "credit": "National Oceanic and Atmospheric Administration / Wikimedia Commons, Public domain",
+          "text": "Spektrogram pokazuje zapis dźwięku „Bloop” z czujników NOAA. Widać na nim, jak niska była jego częstotliwość."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "Ararat",
+        "initials": "AR",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Na zdjęciach szczytu Araratu widać dziwny kształt. Część wierzących uważa, że to Arka Noego",
+        "summary": "„Anomalia Araratu” to rzekoma struktura widoczna na zdjęciach pól śnieżnych pod szczytem góry w Turcji. Niektórzy chrześcijanie uznają ją za szczątki Arki.",
+        "body": [
+          "Anomalia to kształt widoczny na zdjęciach lotniczych i satelitarnych śnieżnych pól w pobliżu szczytu Araratu w Turcji. Niektórzy wierzący przedstawiają go jako pozostałości Arki Noego.",
+          "Pierwsze zdjęcia pochodzą z 1949 r., a sprawą przez lata interesowały się media. W 2006 r. CNN pisało o próbach przyjrzenia się jej na nowych zdjęciach satelitarnych."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Ararat_anomaly"
+          },
+          {
+            "name": "CNN",
+            "url": "http://www.cnn.com/2006/TECH/space/03/13/satellite.noahs.ark/index.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Na Araracie widać dziwny kształt w śniegu. Część ludzi twierdzi, że to Arka Noego",
+          "opis": "Pierwsze zdjęcie zrobiono w 1949 r. To wciąż tylko rzekoma struktura, nikt nie potwierdził, że to Arka."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Ararat_anomaly_1949.jpeg",
+          "href": "https://commons.wikimedia.org/wiki/File:Ararat_anomaly_1949.jpeg",
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Zdjęcie z 1949 r. śnieżnego zbocza Araratu z ciemnym kształtem",
+          "caption": "Zdjęcie z 1949 r. z kształtem nazywanym anomalią Araratu."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "text": "Zdjęcie z 1949 r. to pierwsze ujęcie kształtu nazywanego anomalią Araratu. To na jego podstawie część wierzących mówi o Arce."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-11-29": {
     "date": "2026-11-29",
     "ryby": [],

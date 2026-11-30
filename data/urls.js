@@ -1,5 +1,21 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-11-30": {
+  "luz": [
+   "artykuly/2026-11-30/ksiazulo-ruszyl-na-swiateczne-jarmarki-i-testowal-na-co-wydawac.html",
+   "artykuly/2026-11-30/kinia-tymoszuk-wydala-piosenke-miales-byc-na-zawsze-z-teledyskiem.html",
+   "artykuly/2026-11-30/nataliamagical-zrobila-andrzejkowy-wieczor-z-laniem-wosku.html",
+   "artykuly/2026-11-30/sindarow-wygral-pierwsza-partie-w-meczu-o-mistrzostwo-swiata.html",
+   "artykuly/2026-11-30/sidemen-sprawdzili-ulubione-restauracje-innych-youtuberow-i-ocenili.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-11-30/istnieje-sport-w-ktorym-w-fajce-i-pletwach-przeplywa-sie-row-pelen.html",
+   "artykuly/2026-11-30/matematycy-od-dekad-licza-jak-duza-kanape-da-sie-przeniesc-przez.html",
+   "artykuly/2026-11-30/w-szwecji-ludzie-glosuja-na-partie-kaczora-donalda-ktora-nigdy-nie.html",
+   "artykuly/2026-11-30/w-1997-r-w-pacyfiku-nagrano-tajemniczy-dzwiek-bloop-dlugo.html",
+   "artykuly/2026-11-30/na-zdjeciach-szczytu-araratu-widac-dziwny-ksztalt-czesc-wierzacych.html"
+  ]
+ },
  "2026-11-29": {
   "luz": [
    "artykuly/2026-11-29/wersow-pokazala-pierwsze-chwile-z-synem-leo-i-spotkanie-mai.html",
