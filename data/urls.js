@@ -2,6 +2,9 @@
 window.HYPERS_URLS = {
  "2026-12-01": {
   "luz": [
+   "artykuly/2026-12-01/hinol-i-jano-z-polskiej-wersji-wydali-podirytowany-stary-h-j-czwarty.html",
+   "artykuly/2026-12-01/kai-cenat-rozpakowal-na-streamie-stroj-w-stylu-iron-mana-za-20-tys.html",
+   "artykuly/2026-12-01/wersow-zaczela-tegoroczne-vlogmasy-w-pierwszym-odcinku-ubiera-choinke.html",
    "artykuly/2026-12-01/sindarow-wygral-czarnymi-szosta-partie-meczu-o-mistrzostwo-swiata.html",
    "artykuly/2026-12-01/mrbeast-i-arnold-schwarzenegger-zgadywali-wage-przedmiotow-short.html",
    "artykuly/2026-12-01/nataliamagical-zapowiedziala-start-vlogmasow-od-1-grudnia.html",
@@ -9,6 +12,13 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-01/kaluch-w-pogromcach-mitow-sprawdzal-polskie-mity-z-gta-6-odcinek.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-01/w-1964-r-szwedzcy-krytycy-oceniali-obrazy-francuskiego-artysty.html",
+   "artykuly/2026-12-01/watykan-ma-wlasne-obserwatorium-astronomiczne-a-jego-teleskop-stoi.html",
+   "artykuly/2026-12-01/istnieje-instrument-dety-zrobiony-z-puszki-po-kawie-nazywa-sie.html",
+   "artykuly/2026-12-01/w-1946-r-szwedzi-zglosili-ok-2-tys-obserwacji-tajemniczych-rakiet.html",
+   "artykuly/2026-12-01/wyspa-sokotra-nalezy-do-jemenu-ale-lezy-blizej-afryki-niz-polwyspu.html",
+   "artykuly/2026-12-01/amerykanski-bogacz-wydal-w-1802-r-autobiografie-prawie-bez-znakow.html",
+   "artykuly/2026-12-01/tylko-raz-w-historii-okret-podwodny-zatopil-inny-okret-podwodny-gdy.html",
    "artykuly/2026-12-01/irlandzka-policja-dlugo-szukala-recydywisty-prawo-jazdy-tak-naprawde.html",
    "artykuly/2026-12-01/wieza-kosciola-w-niemieckiej-wsi-suurhusen-przechyla-sie-bardziej-niz.html",
    "artykuly/2026-12-01/istnieje-jezyk-programowania-w-ktorym-kod-sklada-sie-tylko-ze-spacji.html",

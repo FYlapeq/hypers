@@ -5,6 +5,128 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "pl",
+        "published": "2026-12-01",
+        "who": "Hinol",
+        "initials": "HI",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Hinol i Jano z Polskiej Wersji wydali „PODIRYTOWANY STARY H/J”, czwarty singiel przed albumem „To Tylko Ja”",
+        "summary": "Hinol Polska Wersja wypuścił kolejny numer zapowiadający solowy album „To Tylko Ja”. Na featuringu jest Jano, a bit zrobił 2check.",
+        "body": [
+          "1 grudnia o 14:00 na kanale Polska Wersja pojawił się teledysk do utworu „PODIRYTOWANY STARY H/J”. To czwarty singiel promujący album Hinola „To Tylko Ja”.",
+          "Gościnnie wystąpił Jano Polska Wersja. Za produkcję odpowiada 2check, za miks i mastering Dizzma, a teledysk zrealizował Krizis.",
+          "W opisie filmu numer przedstawiono jako ironiczną, ale bezpośrednią opowieść o codziennej frustracji dorosłego człowieka. Album można już zamówić w limitowanym preorderze na stronie totylkoja.pl, a singiel jest dostępny w serwisach streamingowych.",
+          "Po pierwszych kilkunastu minutach (odczyt 14:19) teledysk miał ok. 1,6 tys. wyświetleń i ponad 350 polubień. Widzowie w komentarzach chwalą bit i piszą, że tekst jest „prawdziwy”."
+        ],
+        "sources": [
+          {
+            "name": "Polska Wersja / YouTube",
+            "url": "https://www.youtube.com/watch?v=RoYkmSRy9vs",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=RoYkmSRy9vs",
+        "caption": {
+          "credit": "Polska Wersja / YouTube",
+          "text": "Kadr z teledysku do „PODIRYTOWANY STARY H/J”. To czwarty klip zapowiadający album „To Tylko Ja”, tym razem Hinol nagrał go razem z Jano."
+        },
+        "ig": [
+          "hinol_polska_wersja",
+          "jano_polska_wersja"
+        ],
+        "insta": {
+          "tytul": "Hinol i Jano wydali numer o tym, jak irytuje dorosłe życie",
+          "opis": "„PODIRYTOWANY STARY H/J” to już czwarty singiel przed albumem „To Tylko Ja”. Bit zrobił 2check."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/RoYkmSRy9vs/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/RoYkmSRy9vs/hqdefault.jpg",
+          "credit": "Polska Wersja / YouTube",
+          "href": "https://www.youtube.com/watch?v=RoYkmSRy9vs",
+          "alt": "Miniatura teledysku Hinola i Jano z Polskiej Wersji",
+          "caption": "Miniatura teledysku „PODIRYTOWANY STARY H/J”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-01",
+        "who": "Kai Cenat",
+        "initials": "KC",
+        "category": "Stream",
+        "hype": 3,
+        "title": "Kai Cenat rozpakował na streamie strój w stylu Iron Mana za 20 tys. dolarów. Zapis ma ponad 2,2 mln wyświetleń",
+        "summary": "Amerykański streamer złożył na żywo zbroję, którą według tytułu kupił za 20 tys. dolarów. Kilkugodzinny zapis streamu szybko przebił 2 mln wyświetleń.",
+        "body": [
+          "Na kanale Kai Cenat Live pojawił się zapis streamu „UNBOXING MY $20,000 IRON MAN SUIT”. Według tytułu Kai Cenat zapłacił za strój 20 tys. dolarów.",
+          "Zapis trwa ponad 5,5 godziny. Kilka godzin po publikacji (odczyt 14:19) miał ponad 2,26 mln wyświetleń i ok. 21,5 tys. polubień.",
+          "Widzowie w komentarzach żartują, że streamer składał zbroję z taką pewnością siebie, jakby zaraz miał odlecieć. Część zwraca uwagę, że strój bardziej przypomina War Machine niż Iron Mana."
+        ],
+        "sources": [
+          {
+            "name": "Kai Cenat Live / YouTube",
+            "url": "https://www.youtube.com/watch?v=2EFPBHXqPbI",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=2EFPBHXqPbI",
+        "caption": {
+          "credit": "Kai Cenat Live / YouTube",
+          "text": "Miniatura zapisu streamu, na którym Kai Cenat rozpakowywał i składał zbroję. Tytuł filmu podaje cenę 20 tys. dolarów."
+        },
+        "ig": [
+          "kaicenat"
+        ],
+        "insta": {
+          "tytul": "Kai Cenat kupił strój Iron Mana za 20 tys. dolarów i złożył go na streamie",
+          "opis": "Widzowie i tak wytknęli, że to bardziej War Machine niż Iron Man 😅"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/2EFPBHXqPbI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/2EFPBHXqPbI/hqdefault.jpg",
+          "credit": "Kai Cenat Live / YouTube",
+          "href": "https://www.youtube.com/watch?v=2EFPBHXqPbI",
+          "alt": "Miniatura streamu Kaia Cenata z rozpakowywania stroju Iron Mana",
+          "caption": "Miniatura zapisu streamu „UNBOXING MY $20,000 IRON MAN SUIT”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-01",
+        "who": "Wersow",
+        "initials": "WE",
+        "category": "Vlog",
+        "hype": 3,
+        "title": "Wersow zaczęła tegoroczne vlogmasy. W pierwszym odcinku ubiera choinkę z całą rodziną",
+        "summary": "Wersow wróciła z grudniowymi vlogami. W pierwszym odcinku dekoruje dom na święta, a w opisie podkreśla, że to pierwsze takie święta w czwórkę.",
+        "body": [
+          "1 grudnia na kanale Wersow pojawił się pierwszy odcinek tegorocznego Vlogmasu, „UBIERAMY CHOINKĘ CAŁĄ RODZINĄ!”. Film trwa prawie pół godziny.",
+          "Według opisu w odcinku widać dekorowanie domu na święta, wspólne ubieranie choinki i czas w rodzinnym gronie. Wersow napisała, że uwielbia ten okres, a teraz, „kiedy jest nas już czwórka”, te chwile mają dla niej jeszcze większe znaczenie.",
+          "Widzowie w komentarzach cieszą się z powrotu jej rodzinnych vlogów i chwalą nową, krótszą fryzurę. Po dwóch godzinach (odczyt 14:19) film miał ok. 21 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Wersow / YouTube",
+            "url": "https://www.youtube.com/watch?v=hDt3JgMLfdQ",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=hDt3JgMLfdQ",
+        "caption": {
+          "credit": "Wersow / YouTube",
+          "text": "Pierwszy odcinek tegorocznego Vlogmasu Wersow. To od niego zaczyna się jej grudniowa seria rodzinnych vlogów."
+        },
+        "ig": [
+          "wersow"
+        ],
+        "noImage": "w filmie i na miniaturze są dzieci, tylko embed",
+        "slot": "15:00"
+      },
+      {
         "region": "world",
         "published": "2026-11-30",
         "who": "GothamChess",
@@ -244,6 +366,293 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-01",
+        "who": "Szwecja",
+        "initials": "SE",
+        "category": "Sztuka",
+        "hype": 4,
+        "title": "W 1964 r. szwedzcy krytycy oceniali obrazy „francuskiego artysty”. Namalował je szympans",
+        "summary": "Dziennikarz z Göteborga wystawił prace szympansa Petera pod nazwiskiem Pierre Brassau. Chciał sprawdzić, czy krytycy odróżnią awangardę od małpich bazgrołów.",
+        "body": [
+          "Mistyfikację przygotował Åke Axelsson, dziennikarz gazety Göteborgs-Tidningen. Namówił 17-letniego opiekuna czteroletniego szympansa Petera z zoo w Borås, żeby dał zwierzęciu pędzel i farby.",
+          "Obrazy pokazano na wystawie jako dzieła nieznanego francuskiego artysty Pierre'a Brassau. Część krytyków je chwaliła, zanim wyszło na jaw, kto naprawdę był autorem."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Pierre_Brassau"
+          },
+          {
+            "name": "hoaxes.org",
+            "url": "http://hoaxes.org/archive/permalink/pierre_brassau_monkey_artist/"
+          }
+        ],
+        "insta": {
+          "tytul": "Krytycy chwalili obrazy „francuskiego artysty”. Malował je szympans",
+          "opis": "W 1964 r. szwedzki dziennikarz wystawił prace szympansa Petera jako dzieła Pierre'a Brassau. Część recenzentów dała się nabrać."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Brassau.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Brassau.jpg",
+          "credit": "Åke Axelsson / Wikimedia Commons, domena publiczna",
+          "alt": "Szympans Peter, znany jako Pierre Brassau, przy malowaniu",
+          "caption": "Szympans Peter, czyli „Pierre Brassau”, na zdjęciu autora mistyfikacji."
+        },
+        "caption": {
+          "credit": "Åke Axelsson / Wikimedia Commons",
+          "text": "Szympans Peter, czyli „Pierre Brassau”, na zdjęciu autora mistyfikacji. Dziennikarz z Göteborga wystawił prace szympansa Petera pod nazwiskiem Pierre Brassau."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-01",
+        "who": "Watykan",
+        "initials": "VA",
+        "category": "Kosmos",
+        "hype": 3,
+        "title": "Watykan ma własne obserwatorium astronomiczne, a jego teleskop stoi w Arizonie",
+        "summary": "Specola Vaticana to instytucja naukowa wspierana przez Stolicę Apostolską. Siedzibę ma w Castel Gandolfo, ale bada niebo także z USA.",
+        "body": [
+          "Obserwatorium Watykańskie powstało przy Kolegium Rzymskim, a dziś jego siedziba mieści się w Castel Gandolfo pod Rzymem. To jedna z niewielu oficjalnych instytucji naukowych związanych z Kościołem katolickim.",
+          "Do obserwacji używa też własnego teleskopu w Mount Graham International Observatory w Arizonie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Vatican_Observatory"
+          },
+          {
+            "name": "Vatican Observatory",
+            "url": "http://www.vaticanobservatory.org/VOF/index.php/about-us/history"
+          }
+        ],
+        "insta": {
+          "tytul": "Watykan ma swoje obserwatorium astronomiczne. Teleskop stoi aż w Arizonie",
+          "opis": "Specola Vaticana ma siedzibę w Castel Gandolfo, ale do obserwacji używa teleskopu w USA."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Specola1.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Specola1.jpg",
+          "credit": "Rb85 / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Kopuła Obserwatorium Watykańskiego",
+          "caption": "Budynek Obserwatorium Watykańskiego z kopułą teleskopu."
+        },
+        "caption": {
+          "credit": "Rb85 / Wikimedia Commons",
+          "text": "Budynek Obserwatorium Watykańskiego z kopułą teleskopu. Specola Vaticana to instytucja naukowa wspierana przez Stolicę Apostolską."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-01",
+        "who": "Muzyka",
+        "initials": "MU",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Istnieje instrument dęty zrobiony z puszki po kawie. Nazywa się folgerphone",
+        "summary": "Muzycy budują go sami z ustnika saksofonu, miedzianej rurki i metalowej puszki. Nazwa pochodzi od amerykańskiej marki kawy Folgers.",
+        "body": [
+          "Folgerphone to eksperymentalny instrument dęty. Choć jest z metalu, tak jak saksofon zalicza się do drewnianych, bo ma stroik. Używa się w nim ustnika od saksofonu altowego.",
+          "Nie produkuje się go seryjnie: muzycy konstruują go sami. Nie musi to nawet być prawdziwa puszka po kawie, wystarczy dowolne metalowe pudło rezonansowe."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Folgerphone"
+          },
+          {
+            "name": "Fusetron Sound (archiwum)",
+            "url": "https://web.archive.org/web/20160822212538/http://www.fusetronsound.com/label.php?whomart=HATCHER,NOLANCRAIGNUTT"
+          }
+        ],
+        "insta": {
+          "tytul": "Ktoś zrobił instrument dęty z puszki po kawie i to naprawdę gra",
+          "opis": "Folgerphone to ustnik od saksofonu, miedziana rurka i puszka. Nazwa od kawy Folgers ☕"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Folgerphone_Nutt_front.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Folgerphone_Nutt_front.jpg",
+          "credit": "Craig Nutt / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Folgerphone: instrument z puszki po kawie, miedzianej rurki i ustnika saksofonu",
+          "caption": "Folgerphone zbudowany przez Craiga Nutta."
+        },
+        "caption": {
+          "credit": "Craig Nutt / Wikimedia Commons",
+          "text": "Folgerphone zbudowany przez Craiga Nutta. Muzycy budują go sami z ustnika saksofonu, miedzianej rurki i metalowej puszki."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-01",
+        "who": "Szwecja",
+        "initials": "SE",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W 1946 r. Szwedzi zgłosili ok. 2 tys. obserwacji tajemniczych „rakiet-duchów” na niebie",
+        "summary": "Obiekty w kształcie rakiet widywano w Skandynawii przez większą część 1946 r. Około 200 obserwacji potwierdziły radary.",
+        "body": [
+          "Pierwsze relacje o „spökraketer”, czyli rakietach-duchach, przyszły od obserwatorów z Finlandii 26 lutego 1946 r. Od maja do grudnia zanotowano ok. 2 tys. obserwacji, najwięcej 9 i 11 sierpnia.",
+          "Około 200 przypadków potwierdziły odczyty radarowe, a władze zebrały fizyczne fragmenty przypisywane tym obiektom."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Ghost_rockets"
+          },
+          {
+            "name": "Saturday Night Uforia",
+            "url": "https://www.saturdaynightuforia.com/html/articles/articlehtml/ghostrocketsof1946.html"
+          }
+        ],
+        "insta": {
+          "tytul": "W 1946 r. nad Szwecją latały „rakiety-duchy”. Zgłoszeń było ok. 2 tys.",
+          "opis": "Około 200 obserwacji potwierdziły radary, a władze zebrały nawet fragmenty."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ghostrocket_7-09-1946.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Ghostrocket_7-09-1946.jpg",
+          "credit": "Erik Reuterswärd / Wikimedia Commons, domena publiczna",
+          "alt": "Zdjęcie świetlnego śladu na nocnym niebie z 1946 r.",
+          "caption": "Zdjęcie domniemanej „rakiety-ducha” z 1946 r."
+        },
+        "caption": {
+          "credit": "Erik Reuterswärd / Wikimedia Commons",
+          "text": "Zdjęcie domniemanej „rakiety-ducha” z 1946 r. Obiekty w kształcie rakiet widywano w Skandynawii przez większą część 1946 r."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-01",
+        "who": "Jemen",
+        "initials": "YE",
+        "category": "Geografia",
+        "hype": 3,
+        "title": "Wyspa Sokotra należy do Jemenu, ale leży bliżej Afryki niż Półwyspu Arabskiego",
+        "summary": "Od Rogu Afryki dzieli ją 232 km, od Półwyspu Arabskiego 380 km. Przez dziwną roślinność bywa nazywana najbardziej „kosmicznym” miejscem na Ziemi.",
+        "body": [
+          "Sokotra to największa wyspa archipelagu o tej samej nazwie na Oceanie Indyjskim, ok. 95% jego powierzchni. Leży 232 km na wschód od Rogu Afryki i 380 km na południe od Półwyspu Arabskiego, a politycznie należy do Jemenu.",
+          "Słynie z nietypowej flory, m.in. smoczych drzew, przez którą nazywa się ją najbardziej „obcym” miejscem na Ziemi."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Socotra"
+          },
+          {
+            "name": "AIYS (archiwum)",
+            "url": "https://web.archive.org/web/20060806223654/http://www.aiys.org/webdate/socot.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Sokotra jest jemeńska, ale do Afryki ma bliżej niż do Arabii",
+          "opis": "232 km do Rogu Afryki, 380 km do Półwyspu Arabskiego. Rosną tam m.in. smocze drzewa."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Socotra_satview.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Socotra_satview.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, domena publiczna",
+          "alt": "Zdjęcie satelitarne wyspy Sokotra",
+          "caption": "Sokotra na zdjęciu satelitarnym."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Sokotra na zdjęciu satelitarnym. Od Rogu Afryki dzieli ją 232 km, od Półwyspu Arabskiego 380 km."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-01",
+        "who": "USA",
+        "initials": "US",
+        "category": "Literatura",
+        "hype": 3,
+        "title": "Amerykański bogacz wydał w 1802 r. autobiografię prawie bez znaków interpunkcyjnych",
+        "summary": "Timothy Dexter napisał „A Pickle for the Knowing Ones” z bardzo słabą ortografią i niemal bez kropek i przecinków. W książce stwierdza m.in., że powinien zostać cesarzem USA.",
+        "body": [
+          "Timothy Dexter był ekscentrycznym biznesmenem, który dorobił się na nierozsądnych, ale szczęśliwie trafionych inwestycjach. W 1802 r. wydał autobiograficzną książkę „A Pickle for the Knowing Ones”, znaną też jako „Plain Truths in a Homespun Dress”.",
+          "Tekst ma wyjątkowo słabą pisownię i gramatykę i prawie nie ma interpunkcji. Dexter narzeka w nim na polityków i duchownych, wychwala samego siebie i twierdzi, że powinien być cesarzem Stanów Zjednoczonych."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/A_Pickle_for_the_Knowing_Ones"
+          },
+          {
+            "name": "Jacket2",
+            "url": "https://jacket2.org/commentary/outsider-poems-mini-anthology-progress-48-lord-timothy-dexter-pickle-knowing-ones-or-plai"
+          }
+        ],
+        "insta": {
+          "tytul": "W 1802 r. bogacz wydał autobiografię prawie bez kropek i przecinków",
+          "opis": "Timothy Dexter pisał z błędami, chwalił sam siebie i uznał, że powinien zostać cesarzem USA."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Title_page_of_A_Pickle_for_the_Knowing_Ones%2C_fourth_edition.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Title_page_of_A_Pickle_for_the_Knowing_Ones,_fourth_edition.jpg",
+          "credit": "Timothy Dexter, skan University of California / Wikimedia Commons, domena publiczna",
+          "alt": "Strona tytułowa książki A Pickle for the Knowing Ones",
+          "caption": "Strona tytułowa czwartego wydania książki Timothy'ego Dextera."
+        },
+        "caption": {
+          "credit": "Timothy Dexter, skan University of California / Wikimedia Commons",
+          "text": "Strona tytułowa czwartego wydania książki Timothy'ego Dextera. Timothy Dexter napisał „A Pickle for the Knowing Ones” z bardzo słabą ortografią i niemal bez kropek i przecinków."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-01",
+        "who": "Norwegia",
+        "initials": "NO",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Tylko raz w historii okręt podwodny zatopił inny okręt podwodny, gdy oba były pod wodą",
+        "summary": "9 lutego 1945 r. brytyjski HMS Venturer zatopił niemiecki U-864 u wybrzeży Norwegii. Do dziś to jedyny taki przypadek.",
+        "body": [
+          "Do starcia doszło 9 lutego 1945 r. w okolicach wyspy Fedje na Morzu Północnym. Brytyjski okręt HMS Venturer patrolował tamtejsze wody i zaatakował niemiecki U-864.",
+          "Według historyków marynarki to jedyny znany przypadek, w którym okręt podwodny zatopił inny, gdy oba były zanurzone."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Sinking_of_U-864"
+          },
+          {
+            "name": "uboat.net",
+            "url": "http://uboat.net/boats/u864.htm"
+          }
+        ],
+        "insta": {
+          "tytul": "Tylko raz okręt podwodny zatopił drugi, gdy oba były pod wodą",
+          "opis": "Było to w 1945 r. u wybrzeży Norwegii: brytyjski HMS Venturer trafił niemiecki U-864."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/HMS_Venturer_%28P68%29_%28IWM_FL_004031%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:HMS_Venturer_(P68)_(IWM_FL_004031).jpg",
+          "credit": "Royal Navy official photographer, obróbka: Gunfighter-6 / Wikimedia Commons, domena publiczna",
+          "alt": "Brytyjski okręt podwodny HMS Venturer na powierzchni",
+          "caption": "HMS Venturer, okręt, który zatopił U-864."
+        },
+        "caption": {
+          "credit": "Royal Navy official photographer, obróbka: Gunfighter-6 / Wikimedia Commons",
+          "text": "HMS Venturer, okręt, który zatopił U-864. 9 lutego 1945 r."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "pl",
         "published": "2026-12-01",
