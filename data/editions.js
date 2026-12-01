@@ -1,5 +1,415 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-01": {
+    "date": "2026-12-01",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "GothamChess",
+        "initials": "GC",
+        "category": "Szachy",
+        "hype": 4,
+        "title": "Sindarow wygrał czarnymi szóstą partię meczu o mistrzostwo świata i prowadzi z Gukeshem 4:2. GothamChess nie krył zachwytu",
+        "summary": "Javokhir Sindarow wygrał z Gukeshem szóstą partię meczu o tytuł mistrza świata w szachach i ma już dwa punkty przewagi. GothamChess omówił ją w filmie zatytułowanym „HE WON WITH 100% ACCURACY”.",
+        "body": [
+          "Mecz o mistrzostwo świata w szachach nabiera tempa. Po wygranej w piątej partii Javokhir Sindarow z Uzbekistanu wygrał także szóstą, tym razem czarnymi, i prowadzi z broniącym tytułu Gukeshem 4:2. Potwierdzają to relacje Chess.com, ChessBase i ESPN.",
+          "Serwisy szachowe piszą o partii w samych superlatywach: ChessBase porównuje ją do gry Kasparowa, a Chess.com nazywa ją brylantem. Według relacji Sindarow sięgnął po ostry wariant smoczy obrony sycylijskiej, mimo że już prowadził w meczu.",
+          "Levy Rozman, czyli GothamChess, omówił partię w 25-minutowym filmie „HE WON WITH 100% ACCURACY!!!”. Do 1 grudnia ok. 6:20 materiał miał ok. 1,5 mln wyświetleń i ponad 37 tys. polubień.",
+          "W komentarzach widzowie najczęściej wracają do poświęcenia wieży, które stało się główną akcją partii, i żartują, że w tym meczu wieże Sindarowa nie mają pewnej posady."
+        ],
+        "sources": [
+          {
+            "name": "GothamChess / YouTube",
+            "url": "https://www.youtube.com/watch?v=C3MFDoaD0Xs",
+            "origin": true
+          },
+          {
+            "name": "Chess.com",
+            "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6"
+          },
+          {
+            "name": "ChessBase",
+            "url": "https://en.chessbase.com/post/world-championship-2026-6"
+          },
+          {
+            "name": "ESPN",
+            "url": "https://www.espn.com/chess/story/_/id/50643526/gukesh-sindarov-live-fide-world-chess-championship-2026-game-6-latest-updates"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=C3MFDoaD0Xs",
+        "caption": {
+          "credit": "GothamChess / YouTube",
+          "text": "Film GothamChessa z omówieniem szóstej partii meczu o mistrzostwo świata. Wynik i przebieg potwierdzają relacje serwisów szachowych."
+        },
+        "ig": [
+          "gothamchess"
+        ],
+        "insta": {
+          "tytul": "Sindarow znowu ograł Gukesha i prowadzi 4:2 w meczu o mistrzostwo świata",
+          "opis": "Tym razem wygrał czarnymi, a serwisy szachowe porównują partię do Kasparowa. GothamChess omówił ją od razu po meczu ♟️"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/C3MFDoaD0Xs/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/C3MFDoaD0Xs/hqdefault.jpg",
+          "credit": "GothamChess / YouTube",
+          "href": "https://www.youtube.com/watch?v=C3MFDoaD0Xs",
+          "alt": "Miniatura filmu GothamChess o szóstej partii meczu o mistrzostwo świata",
+          "caption": "Kadr z filmu GothamChess omawiającego szóstą partię."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-11-30",
+        "who": "MrBeast",
+        "initials": "MB",
+        "category": "Współpraca",
+        "hype": 4,
+        "title": "MrBeast i Arnold Schwarzenegger zgadywali wagę przedmiotów. Short ma ponad 12 mln wyświetleń w pół doby",
+        "summary": "Na kanale MrBeasta pojawił się minutowy short z Arnoldem Schwarzeneggerem, w którym obaj zgadują, ile ważą różne rzeczy. W niecałą dobę obejrzało go ponad 12 mln osób.",
+        "body": [
+          "MrBeast opublikował 30 listopada short „Can Arnold Schwarzenegger Guess the Weight?”, czyli zabawę w zgadywanie wagi przedmiotów z udziałem aktora i byłego kulturysty.",
+          "Pod filmem MrBeast przypiął komentarz z oznaczeniem #PrimeVideoPartner, więc nagranie powstało we współpracy z Prime Video, które emituje jego program Beast Games.",
+          "Do 1 grudnia ok. 6:20 short miał ponad 12,3 mln wyświetleń i ok. 460 tys. polubień. Widzowie w komentarzach nazywają to jedną z największych współprac na YouTube i żartują z tego, że Schwarzenegger podaje wagę w gramach."
+        ],
+        "sources": [
+          {
+            "name": "MrBeast / YouTube",
+            "url": "https://www.youtube.com/shorts/K1hX54cdhA8",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/K1hX54cdhA8",
+        "caption": {
+          "credit": "MrBeast / YouTube",
+          "text": "Short MrBeasta z Arnoldem Schwarzeneggerem, o którym mowa w newsie. Liczby wyświetleń z porannego odczytu."
+        },
+        "ig": [
+          "mrbeast"
+        ],
+        "insta": {
+          "tytul": "MrBeast i Arnold Schwarzenegger zgadywali, ile ważą różne rzeczy",
+          "opis": "Minutowy short, a w pół doby ponad 12 mln wyświetleń. Arnold podawał wagę w gramach i widzowie to wyłapali 😄"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/K1hX54cdhA8/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/K1hX54cdhA8/hqdefault.jpg",
+          "credit": "MrBeast / YouTube",
+          "href": "https://www.youtube.com/shorts/K1hX54cdhA8",
+          "alt": "Miniatura shorta MrBeasta z Arnoldem Schwarzeneggerem",
+          "caption": "Kadr z shorta MrBeasta z Arnoldem Schwarzeneggerem."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-11-30",
+        "who": "NataliaMagical",
+        "initials": "NM",
+        "category": "Vlog",
+        "hype": 2,
+        "title": "NataliaMagical zapowiedziała start vlogmasów od 1 grudnia",
+        "summary": "W ostatnim listopadowym vlogu NataliaMagical gotowała fasolkę po bretońsku i ogłosiła, że od 1 grudnia rusza z codziennymi świątecznymi vlogami.",
+        "body": [
+          "NataliaMagical opublikowała 30 listopada vlog „FASOLKA PO BRETOŃSKU 😋 A JUŻ JUTRO RUSZAMY Z VLOGMASAMI! 🎄”. W opisie napisała, że to ostatni listopadowy odcinek, a od jutra startuje seria vlogmasów.",
+          "Vlogmas to popularny wśród twórców format, w którym przez grudzień do świąt codziennie pojawia się nowy vlog.",
+          "Widzowie od razu zaczęli podsyłać pomysły na odcinki: dekorowanie mieszkania, wyjście na jarmark, pieczenie pierników, przygotowanie paczki dla seniora albo domu dziecka i świąteczną sesję zdjęciową."
+        ],
+        "sources": [
+          {
+            "name": "NataliaMagical / YouTube",
+            "url": "https://www.youtube.com/watch?v=SFjR3zkanEM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=SFjR3zkanEM",
+        "caption": {
+          "credit": "NataliaMagical / YouTube",
+          "text": "Ostatni listopadowy vlog NataliaMagical, w którym zapowiedziała vlogmasy. Plan serii pochodzi z opisu filmu."
+        },
+        "insta": {
+          "tytul": "NataliaMagical od dziś codziennie wrzuca świąteczne vlogi",
+          "opis": "Ostatni listopadowy odcinek to fasolka po bretońsku, a od 1 grudnia startują vlogmasy 🎄"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/SFjR3zkanEM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/SFjR3zkanEM/hqdefault.jpg",
+          "credit": "NataliaMagical / YouTube",
+          "href": "https://www.youtube.com/watch?v=SFjR3zkanEM",
+          "alt": "Miniatura vloga NataliaMagical z fasolką po bretońsku",
+          "caption": "Kadr z vloga NataliaMagical zapowiadającego vlogmasy."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-11-30",
+        "who": "LootBox",
+        "initials": "LB",
+        "category": "Gry",
+        "hype": 3,
+        "title": "LootBox o nowej aktualizacji GTA 6, promocji na RDR2 i doniesieniach o The Elder Scrolls 6",
+        "summary": "W poniedziałkowym przeglądzie LootBox omówił aktualizację GTA 6, w której Rockstar załatał m.in. błędy, promocję na Red Dead Redemption 2 i doniesienia, że The Elder Scrolls 6 jest w pełnej produkcji.",
+        "body": [
+          "LootBox opublikował 30 listopada odcinek „Rockstar NAPRAWIA GTA 6 — Kup RDR2 ZA GROSZE Zanim Będzie Za Późno — TES 6 w Pełnej Produkcji”. Najdłuższa część, niemal sześć minut, dotyczy nowej aktualizacji GTA 6.",
+          "Jako źródło kanał podaje oficjalne notatki Rockstar do aktualizacji 930.087.001 dla PS5 i Xbox Series X/S. Widzowie w komentarzach dyskutują głównie o tym, że łatka usunęła błąd, który część graczy uważała za przydatny, a kilka osób pisze, że wciąż nie widzi zmian pogody w grze.",
+          "Dalej w odcinku: promocja na Red Dead Redemption 2, pytanie o los remake'u Assassin's Creed (na podstawie artykułu Eurogamera o planach Ubisoftu) i doniesienia Insider Gaming, według których The Elder Scrolls 6 jest już w pełnej produkcji. Bethesda tego oficjalnie nie ogłosiła.",
+          "Część widzów zauważyła, że RDR2 często bywa w podobnej cenie, więc promocja nie jest wyjątkowa."
+        ],
+        "sources": [
+          {
+            "name": "LootBox / YouTube",
+            "url": "https://www.youtube.com/watch?v=4hiv5kyDAfo",
+            "origin": true
+          },
+          {
+            "name": "Rockstar Support",
+            "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+          },
+          {
+            "name": "Insider Gaming",
+            "url": "https://insider-gaming.com/elder-scrolls-6-sentinel-full-production/"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=4hiv5kyDAfo",
+        "caption": {
+          "credit": "LootBox / YouTube",
+          "text": "Przegląd newsów LootBoxa z 30 listopada. Tematy odcinka wynikają z jego opisu i rozdziałów."
+        },
+        "ig": [
+          "lootbox_news"
+        ],
+        "insta": {
+          "tytul": "GTA 6 dostało kolejną łatkę, a TES 6 podobno jest już w pełnej produkcji",
+          "opis": "LootBox zebrał to w jednym odcinku. Widzowie najbardziej dyskutują o błędzie, który Rockstar właśnie załatał."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/4hiv5kyDAfo/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/4hiv5kyDAfo/hqdefault.jpg",
+          "credit": "LootBox / YouTube",
+          "href": "https://www.youtube.com/watch?v=4hiv5kyDAfo",
+          "alt": "Miniatura odcinka LootBoxa o aktualizacji GTA 6",
+          "caption": "Kadr z odcinka LootBoxa z 30 listopada."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-11-30",
+        "who": "Kaluch",
+        "initials": "KA",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Kaluch w „Pogromcach mitów” sprawdzał polskie mity z GTA 6. Odcinek ma ponad 220 tys. wyświetleń",
+        "summary": "W czwartym odcinku serii „GTA 6 Pogromcy mitów” Kaluch wziął na warsztat mity o polskich akcentach w grze. Widzowie zasypali komentarze kolejnymi pomysłami do sprawdzenia.",
+        "body": [
+          "Kaluch opublikował 30 listopada odcinek „POLSKIE MITY! 🇵🇱 - GTA 6 POGROMCY MITÓW #4”. To czwarta część serii, w której sprawdza w grze krążące wśród graczy teorie i plotki.",
+          "Do 1 grudnia ok. 6:20 film miał ok. 225 tys. wyświetleń i niemal 900 komentarzy. Widzowie, oznaczając wpisy „#mit”, podsyłają kolejne rzeczy do sprawdzenia, m.in. nawiązania do seriali i filmów ukryte na mapie oraz polskie akcenty w jednej z galerii handlowych w grze."
+        ],
+        "sources": [
+          {
+            "name": "Kaluch / YouTube",
+            "url": "https://www.youtube.com/watch?v=27DrWgiw15w",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=27DrWgiw15w",
+        "caption": {
+          "credit": "Kaluch / YouTube",
+          "text": "Czwarty odcinek serii Kalucha o mitach z GTA 6, tym razem o polskich. Opis opiera się na tytule, statystykach i komentarzach."
+        },
+        "ig": [
+          "kaluch_"
+        ],
+        "insta": {
+          "tytul": "Kaluch sprawdził polskie mity z GTA 6",
+          "opis": "Czwarty odcinek „Pogromców mitów”, a w komentarzach widzowie już podsyłają kolejne rzeczy do sprawdzenia."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/27DrWgiw15w/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/27DrWgiw15w/hqdefault.jpg",
+          "credit": "Kaluch / YouTube",
+          "href": "https://www.youtube.com/watch?v=27DrWgiw15w",
+          "alt": "Miniatura odcinka Kalucha o polskich mitach w GTA 6",
+          "caption": "Kadr z odcinka Kalucha „Pogromcy mitów #4”."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "pl",
+        "published": "2026-12-01",
+        "who": "Irlandia",
+        "initials": "PJ",
+        "category": "Język",
+        "hype": 4,
+        "title": "Irlandzka policja długo szukała recydywisty „Prawo Jazdy”. Tak naprawdę to napis z polskiego dokumentu",
+        "summary": "W irlandzkich policyjnych rejestrach jeden „kierowca” miał na koncie dziesiątki wykroczeń. Okazało się, że funkcjonariusze wpisywali jako imię i nazwisko napis z polskiego prawa jazdy.",
+        "body": [
+          "Na początku 2009 r. wyszło na jaw, że w bazie irlandzkiej policji najbardziej „zapracowanym” piratem drogowym był niejaki Prawo Jazdy, który za każdym razem podawał inny adres.",
+          "Powód był prosty: policjanci zatrzymujący Polaków przepisywali do formularza słowa z góry dokumentu, uznając je za imię i nazwisko kierowcy. Sprawę opisało m.in. BBC, a historia trafiła do artykułu Wikipedii o polskim prawie jazdy."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Driving_licence_in_Poland"
+          },
+          {
+            "name": "BBC News",
+            "url": "http://news.bbc.co.uk/1/hi/northern_ireland/7899171.stm"
+          }
+        ],
+        "insta": {
+          "tytul": "Irlandzka policja szukała pirata drogowego o nazwisku… Prawo Jazdy",
+          "opis": "Policjanci przepisywali z polskich dokumentów napis z góry jako imię i nazwisko. Tak powstał „najgorszy kierowca” Irlandii."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Driving_licence_Poland_2013_recto.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Driving_licence_Poland_2013_recto.png",
+          "credit": "Government of Poland / Wikimedia Commons, domena publiczna",
+          "alt": "Wzór polskiego prawa jazdy z napisem „PRAWO JAZDY” na górze",
+          "caption": "Wzór polskiego prawa jazdy. Napis z góry dokumentu irlandzcy policjanci brali za imię i nazwisko."
+        },
+        "caption": {
+          "credit": "Government of Poland / Wikimedia Commons",
+          "text": "Wzór polskiego prawa jazdy. Napis z góry dokumentu irlandzcy policjanci brali za imię i nazwisko. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-01",
+        "who": "Niemcy",
+        "initials": "SU",
+        "category": "Architektura",
+        "hype": 3,
+        "title": "Wieża kościoła w niemieckiej wsi Suurhusen przechyla się bardziej niż Krzywa Wieża w Pizie",
+        "summary": "Średniowieczna wieża w Suurhusen we Fryzji Wschodniej odchyla się od pionu o 1,22 stopnia bardziej niż słynna wieża w Pizie. Księga Guinnessa uznała ją kiedyś za najbardziej przechyloną wieżę świata.",
+        "body": [
+          "Suurhusen to mała wieś na północnym zachodzie Niemiec. Tamtejsza późnośredniowieczna wieża kościelna w 2007 r. trafiła do Księgi rekordów Guinnessa jako najbardziej pochylona wieża świata, z przechyłem o 1,22 stopnia większym niż w Pizie.",
+          "Rekord dotyczy wież przechylonych przypadkiem. Budowle pochylone celowo, jak wieża stadionu olimpijskiego w Montrealu, mają znacznie większy kąt."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Suurhusen"
+          },
+          {
+            "name": "AFP via The Raw Story (archiwum)",
+            "url": "https://web.archive.org/web/20090504212210/http://rawstory.com/news/afp/German_steeple_beats_Leaning_Tower__11082007.html"
+          }
+        ],
+        "insta": {
+          "tytul": "W niemieckiej wsi stoi wieża krzywsza niż ta w Pizie",
+          "opis": "Kościół w Suurhusen przechyla się o 1,22 stopnia bardziej. Guinness uznał go kiedyś za najbardziej pochyloną wieżę świata."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Suurhusen_kirche.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Suurhusen_kirche.jpg",
+          "credit": "Axel Heymann / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Ceglany kościół w Suurhusen z wyraźnie przechyloną wieżą",
+          "caption": "Kościół w Suurhusen z przechyloną wieżą."
+        },
+        "caption": {
+          "credit": "Axel Heymann / Wikimedia Commons",
+          "text": "Kościół w Suurhusen z przechyloną wieżą. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-01",
+        "who": "Programowanie",
+        "initials": "WS",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Istnieje język programowania, w którym kod składa się tylko ze spacji, tabulatorów i entera",
+        "summary": "W języku Whitespace liczą się wyłącznie białe znaki, a wszystkie litery i cyfry są ignorowane. Program wygląda więc jak pusta strona.",
+        "body": [
+          "Whitespace to tzw. ezoteryczny język programowania, czyli stworzony bardziej dla zabawy niż do pracy. Znaczenie mają w nim tylko spacja, tabulator i znak nowej linii, odwrotnie niż w większości języków, które białe znaki pomijają.",
+          "Dzięki temu program w Whitespace da się ukryć w odstępach kodu napisanego w innym języku, który białe znaki ignoruje. Jeden plik działa wtedy jako dwa różne programy."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Whitespace_(programming_language)"
+          },
+          {
+            "name": "Whitespace Tutorial, Durham University (archiwum)",
+            "url": "https://web.archive.org/web/20150618184706/http://compsoc.dur.ac.uk/whitespace/tutorial.php"
+          }
+        ],
+        "insta": {
+          "tytul": "Jest język programowania, w którym kod to same spacje i tabulatory",
+          "opis": "Litery są ignorowane, więc program wygląda jak pusta strona. Da się go nawet ukryć w odstępach innego kodu."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Whitespace_in_vim2.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Whitespace_in_vim2.png",
+          "credit": "uploader / Wikimedia Commons, domena publiczna",
+          "alt": "Program w języku Whitespace w edytorze vim z podświetlonymi spacjami i tabulatorami",
+          "caption": "Kod w Whitespace w edytorze z podświetlonymi białymi znakami."
+        },
+        "caption": {
+          "credit": "uploader / Wikimedia Commons",
+          "text": "Kod w Whitespace w edytorze z podświetlonymi białymi znakami. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-01",
+        "who": "Wielka Brytania",
+        "initials": "MP",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "W Wielkiej Brytanii jest rockowy zespół złożony z posłów do parlamentu. Nazywa się MP4",
+        "summary": "MP4 to brytyjska kapela rockowa, w której grają czterej obecni i byli członkowie Izby Gmin. Nazwa to gra słów: MP to po angielsku poseł.",
+        "body": [
+          "Zespół MP4 tworzą czterej obecni i byli brytyjscy posłowie (Members of Parliament, w skrócie MP). Grają rocka, a nazwa łączy skrót od posła z liczbą członków kapeli.",
+          "O zespole pisało m.in. BBC."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/MP4_(band)"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/humber/content/articles/2005/05/11/mp4_music_feature.shtml"
+          }
+        ],
+        "insta": {
+          "tytul": "Brytyjscy posłowie mają własny zespół rockowy. Nazywa się MP4",
+          "opis": "Czterech obecnych i byłych członków Izby Gmin. MP to po angielsku poseł, więc nazwa sama się napisała."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mp4theband.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Mp4theband.jpg",
+          "credit": "Matthew Thomas / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Członkowie brytyjskiego zespołu MP4",
+          "caption": "Zespół MP4, czyli brytyjscy posłowie, którzy grają rocka."
+        },
+        "caption": {
+          "credit": "Matthew Thomas / Wikimedia Commons",
+          "text": "Zespół MP4, czyli brytyjscy posłowie, którzy grają rocka. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-11-30": {
     "date": "2026-11-30",
     "ryby": [],

@@ -1,5 +1,20 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-01": {
+  "luz": [
+   "artykuly/2026-12-01/sindarow-wygral-czarnymi-szosta-partie-meczu-o-mistrzostwo-swiata.html",
+   "artykuly/2026-12-01/mrbeast-i-arnold-schwarzenegger-zgadywali-wage-przedmiotow-short.html",
+   "artykuly/2026-12-01/nataliamagical-zapowiedziala-start-vlogmasow-od-1-grudnia.html",
+   "artykuly/2026-12-01/lootbox-o-nowej-aktualizacji-gta-6-promocji-na-rdr2-i-doniesieniach.html",
+   "artykuly/2026-12-01/kaluch-w-pogromcach-mitow-sprawdzal-polskie-mity-z-gta-6-odcinek.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-01/irlandzka-policja-dlugo-szukala-recydywisty-prawo-jazdy-tak-naprawde.html",
+   "artykuly/2026-12-01/wieza-kosciola-w-niemieckiej-wsi-suurhusen-przechyla-sie-bardziej-niz.html",
+   "artykuly/2026-12-01/istnieje-jezyk-programowania-w-ktorym-kod-sklada-sie-tylko-ze-spacji.html",
+   "artykuly/2026-12-01/w-wielkiej-brytanii-jest-rockowy-zespol-zlozony-z-poslow.html"
+  ]
+ },
  "2026-11-30": {
   "luz": [
    "artykuly/2026-11-30/ospanno-pokazal-w-shorcie-bug-na-nieskonczona-kase-w-gta-6.html",
