@@ -1,0 +1,1937 @@
+{
+ "run": {
+  "date": "2026-12-02",
+  "slot": "popoludnie",
+  "generated_at": "2026-12-02T13:17:48.199Z",
+  "candidates": 95,
+  "with_free_image": 33,
+  "ready": 17
+ },
+ "status": {
+  "wiki-en:Template:Did you know": "ok 9",
+  "wiki-pl:Szablon:Czy wiesz": "ok 3",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 8",
+  "wiki-en:Wikipedia:Recent additions": "ok 18",
+  "rss:Atlas Obscura": "ok 12",
+  "rss:Mental Floss": "ok 12",
+  "rss:Smithsonian Smart News": "ok 12",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4264",
+  "drugie-zrodlo": "ok 17/31"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto i po co pisał literaturę dla ludu?",
+   "article": {
+    "title": "Literatura dla ludu",
+    "url": "https://pl.wikipedia.org/wiki/Literatura_dla_ludu",
+    "extract": "Literatura dla ludu – typ piśmiennictwa rozwijający się przede wszystkim w XIX wieku w Polsce, przeznaczony początkowo dla odbiorców chłopskich, a następnie również robotniczych. Obejmował publikacje o charakterze edukacyjnym, moralizatorskim i rozrywkowym, mające służyć podnoszeniu poziomu wiedzy i świadomości społecznej warstw ludowych. Jego twórcami byli przede wszystkim ziemianie, duchowni, nauczyciele i dziennikarze.\nLiteratura dla ludu stanowiła odrębne zjawisko zarówno wobec literatury ludowej (folkloru), z której przejmowała jedynie wybrane motywy, jak i wobec literatury popularnej o charakterze komercyjnym."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/Alexander_Roslin_003.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alexander_Roslin_003.png",
+    "file": "File:Alexander Roslin 003.png",
+    "artist": "Alexander Roslin",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 978,
+    "height": 1186,
+    "ok": true
+   }
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…dlaczego w 2026 roku powiększono rodzinę helwingiowatych?",
+   "article": {
+    "title": "Helwingiowate",
+    "url": "https://pl.wikipedia.org/wiki/Helwingiowate",
+    "extract": "Helwingiowate (Helwingiaceae Decne.) – rodzina roślin okrytonasiennych z rzędu ostrokrzewowców (Aquifoliales). Obejmuje w zależności od ujęcia jeden (Helwingia) lub dwa rodzaje (+ Phyllonoma). W węższym ujęciu są to rośliny występujące w południowo-wschodniej i wschodniej Azji, w szerszym dodawany jest tu rodzaj o zasięgu obejmującym Amerykę Środkową i północno-zachodnią część Ameryki Południowej."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:Helwingia japonica2.jpg)"
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto zajmuje się organizacją transportu publicznego w Sztokholmie?",
+   "article": {
+    "title": "Storstockholms Lokaltrafik",
+    "url": "https://pl.wikipedia.org/wiki/Storstockholms_Lokaltrafik",
+    "extract": "Storstockholms Lokaltrafik (dosł. Transport Wielkiego Miasta Sztokholmu, w skrócie: SL) – spółka akcyjna odpowiedzialna za zarządzanie i organizowanie transportu publicznego na terenie regionu Sztokholmskiego, do którego należy 100% udziałów. Od kwietnia 2025 roku przezesem spółki jest Erik Norling."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:SL logo.svg)"
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…gdzie płytkami ceramicznymi zastąpiono oryginalną asfaltową posadzkę, mylnie uznając ją za wylewkę wyrównującą?",
+   "article": {
+    "title": "Kościół Trójcy Świętej w Oslo",
+    "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Tr%C3%B3jcy_%C5%9Awi%C4%99tej_w_Oslo",
+    "extract": "Kościół Trójcy Świętej (nor. Trefoldighetskirken) – neogotycka świątynia luterańska znajdująca się w Oslo, wzniesiona w latach 1850–1858."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:Trefoldighetskirken Oslo.jpg)"
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że krajobraz polowań par force w północnej Zelandii został zaprojektowany w oparciu o geometrię kartezjańską?",
+   "article": {
+    "title": "Krajobraz polowań par force w północnej Zelandii",
+    "url": "https://pl.wikipedia.org/wiki/Krajobraz_polowa%C5%84_par_force_w_p%C3%B3%C5%82nocnej_Zelandii",
+    "extract": "Krajobraz polowań par force w północnej Zelandii (duń. Parforcejagtlandskabet i Nordsjælland, ang. The par force hunting landscape in North Zealand) – obiekt dziedzictwa kulturowego znajdujący się w Danii, ok. 30 km na północ od Kopenhagi, obejmujący dawne królewskie lasy łowieckie wpisane w 2015 roku na listę światowego dziedzictwa UNESCO.\nObszary te zajmują łączną powierzchnię 4543 ha i stanowią zaprojektowany od podstaw krajobraz, w którym duńscy władcy wraz ze swoim dworem udawali się na widowiskowe polowania par force (konno i z psami gończymi), głównie na jelenie szlachetne."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:Grib skov.jpg)"
+  },
+  {
+   "id": "c6",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że pewną grupę zwierząt nazwano od gwiezdnowojennych szturmowców?",
+   "article": {
+    "title": "Stormtropis",
+    "url": "https://pl.wikipedia.org/wiki/Stormtropis",
+    "extract": "Stormtropis – rodzaj pająków z infrarzędu ptaszników i rodziny Paratropididae. Obejmuje 8 opisanych gatunków."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Stormtropis_colima%2C_male%2C_dorsal_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stormtropis_colima,_male,_dorsal_view.jpg",
+    "file": "File:Stormtropis colima, male, dorsal view.jpg",
+    "artist": "Carlos Perafán, William Galvis, Fernando Pérez-Miles",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "width": 480,
+    "height": 688,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 3,
+    "closest": "https://www.irmng.org/aphia.php?p=taxdetails&id=11914932"
+   }
+  },
+  {
+   "id": "c7",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…ile kilogramów dynamitu zużyto do wyburzenia kominów EC2 w Łodzi?",
+   "article": {
+    "title": "Kominy EC2 w Łodzi",
+    "url": "https://pl.wikipedia.org/wiki/Kominy_EC2_w_%C5%81odzi",
+    "extract": "Kominy EC2 w Łodzi – nieistniejący zespół trzech kominów przemysłowych elektrociepłowni EC-2 przy ul. Walerego Wróblewskiego 26 w Łodzi. Najwyższy z nich miał 160 m, a dwa pozostałe po 120 m wysokości. Przez dziesięciolecia były jedną z najbardziej rozpoznawalnych dominant przemysłowego krajobrazu miasta."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 4.0 (File:3 kominy 10 minut przed wyburzeniem.jpg)"
+  },
+  {
+   "id": "c8",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…gdzie na Górnym Śląsku zorganizowano wystawę o podboju kosmosu, która przyciągnęła ponad 800 tysięcy zwiedzających?",
+   "article": {
+    "title": "Pawilon CG",
+    "url": "https://pl.wikipedia.org/wiki/Pawilon_CG",
+    "extract": "Pawilon CG – pawilon wystawowy wzniesiony w latach 1962–1964 w Chorzowie na terenie Ośrodka Postępu Technicznego w Katowicach w obrębie Parku Śląskiego (wówczas Wojewódzkiego Parku Kultury i Wypoczynku), wpisany do rejestru zabytków nieruchomych województwa śląskiego."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Chorzow CG exhibition pavilion.jpg)"
+  },
+  {
+   "id": "c9",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "2013 Emergency Alert System hijackings: Civil authorities in your area have reported that the bodies of the dead are rising from their graves and attacking the living.",
+   "article": {
+    "title": "2013 Emergency Alert System hijackings",
+    "url": "https://en.wikipedia.org/wiki/2013_Emergency_Alert_System_hijackings",
+    "extract": "On February 11, 2013, the Emergency Alert System (EAS) of five different television stations across the U.S. states of Montana, Michigan, Wisconsin, and New Mexico were hijacked, interrupting each television broadcast with a local area emergency message warning viewers of \"bodies of the dead\" whom are \"attacking the living\". The message was subsequently declared as a hoax by local authorities and was reported to be a result of hackers gaining access to the Emergency Alert System equipment of various television stations.\nThe first incident took place in Great Falls, Montana, during an afternoon airing of The Steve Wilkos Show on CBS affiliate television station KRTV. The television signal was abruptly interrupted by an audible local area emergency alert reading \"Civil authorities in your area have reported that the bodies of the dead are rising from their graves and attacking the living\"."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Great_falls_montana_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Great_falls_montana_night.jpg",
+    "file": "File:Great falls montana night.jpg",
+    "artist": "Tim1965",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 855,
+    "height": 581,
+    "ok": true
+   },
+   "second_source": {
+    "name": "arstechnica.com",
+    "url": "https://arstechnica.com/information-technology/2013/02/bogus-zombie-apocolypse-warnings-undermine-us-emergency-alert-system/",
+    "title": "Bogus zombie apocalypse warnings undermine US emergency alert system - Ars Technica",
+    "matched": [
+     "2013",
+     "emergency",
+     "alert",
+     "system",
+     "civil",
+     "authorities",
+     "reported",
+     "bodies",
+     "rising",
+     "attacking",
+     "living"
+    ]
+   }
+  },
+  {
+   "id": "c10",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Crooked Forest: A grove of pine trees that are all bent in the same direction just as they emerge from the ground, before going straight back up again as normal. Nobody knows why this is the case.",
+   "article": {
+    "title": "Crooked Forest",
+    "url": "https://en.wikipedia.org/wiki/Crooked_Forest",
+    "extract": "The Crooked Forest (Polish: Krzywy Las) is a grove of oddly-shaped Scots pine trees located in the village of Nowe Czarnowo near the town of Gryfino, West Pomerania, in north-western Poland. It is a protected natural monument of Poland.\nThis grove of 400 pines was planted in around 1930. Each pine tree bends sharply to the north, just above ground level, then curves back upright after a sideways excursion of one to three meters (3–9 feet)."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Attribution (File:Crooked Forest.jpg)"
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ruben Enaje: A former construction worker from the Philippines who has been voluntarily crucified 36 times as of 2025.",
+   "article": {
+    "title": "Ruben Enaje",
+    "url": "https://en.wikipedia.org/wiki/Ruben_Enaje",
+    "extract": "Ruben Enaje (born 1960 or 1961) is a Filipino carpenter, sign painter, and former construction worker. He was noted for being a participant of the San Pedro Cutud Lenten Rites, being crucified 37 times as of 2026. He had been crucified every Good Friday since 1986, except from 2020 to 2022 due to the COVID-19 pandemic, and his last crucifixion took place in 2026."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:SanPedroCutudjf3144 06.JPG)"
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Fnord: Deliberately misleading, irrelevant or false information meant to suggest conspiracy. A popular word among Discordians.",
+   "article": {
+    "title": "Fnord",
+    "url": "https://en.wikipedia.org/wiki/Fnord",
+    "extract": "Fnord () is a word coined in 1965 by Kerry Thornley and Greg Hill in the Discordian religious text Principia Discordia.  It entered into popular culture after appearing in The Illuminatus! Trilogy (1975) of novels written by Robert Shea and Robert Anton Wilson. Here, the interjection fnord is given hypnotic power over the unenlightened, and children in grade school are taught to be unable to see the word consciously."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Fnord_text.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Fnord_text.png",
+    "file": "File:Fnord text.png",
+    "artist": "The Anome",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1110,
+    "height": 512,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/19970703082257/http://www.rawilson.com/illuminatus.html#fnord"
+   }
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Charles Manson discography: Wait, whose discography??",
+   "article": {
+    "title": "Charles Manson discography",
+    "url": "https://en.wikipedia.org/wiki/Charles_Manson_discography",
+    "extract": "Several recordings by Charles Manson and members of his \"Family\" have been released since Manson was indicted in late 1969 for the Tate–LaBianca murders."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Charles-mansonbookingphoto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Charles-mansonbookingphoto.jpg",
+    "file": "File:Charles-mansonbookingphoto.jpg",
+    "artist": "San Quentin",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 661,
+    "height": 849,
+    "ok": true
+   },
+   "second_source": {
+    "name": "esquarterly.com",
+    "url": "http://www.esquarterly.com/bellagio/unreleased.html",
+    "title": "UNRELEASED",
+    "matched": [
+     "charles",
+     "manson",
+     "discography"
+    ]
+   }
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Thatcher's Techbase: A mod of Doom II where the main goal is to kill an undead Margaret Thatcher.",
+   "article": {
+    "title": "Thatcher's Techbase",
+    "url": "https://en.wikipedia.org/wiki/Thatcher%27s_Techbase",
+    "extract": "Thatcher's Techbase is a mod for the video game Doom II, released by Scottish Doom developer 3D: Doom Daddy Digital on 24 September 2021. The game is set in the United Kingdom, and the player is tasked with killing former prime minister Margaret Thatcher, who has risen from the dead."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Music in psychological operations: Music used to especially torture prisoners of war.",
+   "article": {
+    "title": "Music in psychological operations",
+    "url": "https://en.wikipedia.org/wiki/Music_in_psychological_operations",
+    "extract": "Music can be used as a tool of psychological warfare. The term \"music torture\" is sometimes used to describe the practice. While it is acknowledged by United States interrogation experts to cause discomfort, it has also been characterized as having no \"long-term effects\".\nMusic and sound have been usually used as part of a combination of interrogation methods, today recognized by international bodies as amounting to torture."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Gacek: One classy cat who became one of Szczecin's top tourist attractions in 2020.",
+   "article": {
+    "title": "Gacek",
+    "url": "https://en.wikipedia.org/wiki/Gacek",
+    "extract": "Gacek (Polish: [ˈɡat͡sɛk]; born c. 2013) is a male domestic cat with tuxedo fur. Between 2020 and 2023, this homeless cat was a tourist attraction in Szczecin, Poland. In 2020, a video of Gacek was distributed around the world on social media. Tourists came to see Gacek in his usual location on Kaszubska Street."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 2.0 (File:Gacek on the walk.jpg)"
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Pit of despair: An attempt to give monkeys depression.",
+   "article": {
+    "title": "Pit of despair",
+    "url": "https://en.wikipedia.org/wiki/Pit_of_despair",
+    "extract": "The pit of despair was a name used by American comparative psychologist Harry Harlow for a device he designed, technically called a vertical chamber apparatus, that he used in experiments on rhesus macaque monkeys at the University of Wisconsin–Madison in the 1970s. The aim of the research was to produce an animal model of depression. Researcher Stephen Suomi described the device as \"little more than a stainless-steel trough with sides that sloped to a rounded bottom\":\n\nA 3⁄8 in. wire mesh floor 1 in."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Wistar rat.jpg)"
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Mathematical fallacy: Trying to prove that 2 = 1 or that 1 < 0.",
+   "article": {
+    "title": "Mathematical fallacy",
+    "url": "https://en.wikipedia.org/wiki/Mathematical_fallacy",
+    "extract": "In mathematics, certain kinds of mistaken proof are often exhibited, and sometimes collected, as illustrations of a concept called mathematical fallacy. There is a distinction between a simple mistake and a mathematical fallacy in a proof, in that a mistake in a proof leads to an invalid proof while in the best-known examples of mathematical fallacies there is some element of concealment or deception in the presentation of the proof.\nFor example, the reason why validity fails may be attributed to a division by zero that is hidden by algebraic notation. There is a certain quality of the mathematical fallacy: as typically presented, it leads not only to an absurd result, but does so in a crafty or clever way."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Kazuo Uzuki: The greatest baseball prospect who never played.",
+   "article": {
+    "title": "Kazuo Uzuki",
+    "url": "https://en.wikipedia.org/wiki/Kazuo_Uzuki",
+    "extract": "Kazuo Uzuki is a fictional baseball player, the subject of a baseball card issued by Topps as an April Fools' Day hoax. The card was released on February 6, 2008, of a supposed high school superstar named Kazuo \"The Uzi\" Uzuki. In Japanese, Kazuo Uzuki means \"the first son of April.\" The person actually depicted on the card was a New York University law student named Sensen Lin.\nHe is listed as 5'11\" and 165 lbs and could supposedly throw a 104 mph pitch."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Oliver Cromwell's head: This English political leader's head has an interesting journey after its owner is posthumously executed, more so than the one he cut off himself.",
+   "article": {
+    "title": "Oliver Cromwell's head",
+    "url": "https://en.wikipedia.org/wiki/Oliver_Cromwell%27s_head",
+    "extract": "Oliver Cromwell's head was severed from his body in 1661, three years after his death and burial. The head was placed on a 20-foot (6.1 m) pole and displayed on the roof of Westminster Hall until at least 1684. Cromwell's body had been removed from Westminster Abbey, where it had been buried since he had died on 3 September 1658 of natural causes. Cromwell had been Lord Protector, the ruler of the Commonwealth of England, after the defeat and the beheading of King Charles I after the Second English Civil War."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/Cromwell%27s_Head_-_1911_news_photos_%28better_copy_of_news_photo_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cromwell%27s_Head_-_1911_news_photos_(better_copy_of_news_photo_cropped).jpg",
+    "file": "File:Cromwell's Head - 1911 news photos (better copy of news photo cropped).jpg",
+    "artist": "Anonymous (unsigned - both pages of the 1911 article were examined, at archive.org)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 420,
+    "height": 301,
+    "ok": true
+   },
+   "second_source": {
+    "name": "axtellfamily.org",
+    "url": "http://www.axtellfamily.org/axfamous/regicide/DanielAxtellTrial1660.htm",
+    "title": "The Trial of Col. Daniel Axtell, Regicide 1660",
+    "matched": [
+     "oliver",
+     "cromwell",
+     "english",
+     "political",
+     "journey",
+     "executed",
+     "himself"
+    ]
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Chicken eyeglasses: Tiny spectacles for chicks, to stop them from seeing red.",
+   "article": {
+    "title": "Chicken eyeglasses",
+    "url": "https://en.wikipedia.org/wiki/Chicken_eyeglasses",
+    "extract": "Chicken eyeglasses, also known as chicken specs, chicken goggles, generically as pick guards, and under other names, are small eyeglasses made for chickens intended to prevent feather pecking and cannibalism. They differ from blinders in that they allow the bird to see forward, whereas blinders do not. One variety used rose-colored lenses, as the coloring was thought to prevent a chicken wearing them from recognizing blood on other chickens, which may increase the tendency for abnormal injurious behavior. They were mass-produced and sold throughout the United States as early as the beginning of the 20th century."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/Eye_Glasses_For_Chickens.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Eye_Glasses_For_Chickens.png",
+    "file": "File:Eye Glasses For Chickens.png",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 460,
+    "height": 911,
+    "ok": true
+   },
+   "second_source": {
+    "name": "chicagotribune.com",
+    "url": "https://www.chicagotribune.com/1986/07/18/blinders-make-a-spectacle-for-chicken-hearted-collectors/",
+    "title": "BLINDERS MAKE A SPECTACLE FOR CHICKEN-HEARTED COLLECTORS – Chicago Tribune",
+    "matched": [
+     "chicken",
+     "eyeglasses",
+     "spectacles",
+     "chicks",
+     "seeing"
+    ]
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Spelling of Shakespeare's name: What is the correct spelling of the famous English playwright?",
+   "article": {
+    "title": "Spelling of Shakespeare's name",
+    "url": "https://en.wikipedia.org/wiki/Spelling_of_Shakespeare%27s_name",
+    "extract": "The spelling of William Shakespeare's name has varied over time. It was not consistently spelled any single way during his lifetime (1564–1616), including by Shakespeare himself, in manuscript or in printed form; historians note that this was not unusual for documents in the Elizabethan era. After his death, the name was spelled variously by editors of his work, and there was no fixed spelling until well into the 20th century.\nThe standard spelling of the surname as \"Shakespeare\" was the most common published form in Shakespeare's lifetime, but it was not one of the inconsistent variations used in his own handwritten signatures."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Dedication_page_of_The_Rape_of_Lucrece_by_William_Shakespeare_1594.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dedication_page_of_The_Rape_of_Lucrece_by_William_Shakespeare_1594.jpg",
+    "file": "File:Dedication page of The Rape of Lucrece by William Shakespeare 1594.jpg",
+    "artist": "William Shakespeare",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1017,
+    "height": 1536,
+    "ok": true
+   },
+   "second_source": {
+    "name": "shakespeareauthorship.com",
+    "url": "http://shakespeareauthorship.com/name1.html",
+    "title": "The Spelling and Pronunciation of Shakespeare's Name",
+    "matched": [
+     "spelling",
+     "shakespeare",
+     "english",
+     "playwright"
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Aron Ralston: One tough guy who, to escape from death, cut off his own arm with a dull knife after a boulder fell on it. Inspired the movie 127 Hours.",
+   "article": {
+    "title": "Aron Ralston",
+    "url": "https://en.wikipedia.org/wiki/Aron_Ralston",
+    "extract": "Aron Lee Ralston (born October 27, 1975) is an American mountaineer, mechanical engineer, and motivational speaker. He survived a canyoneering accident in 2003 by cutting off part of his own right arm.\nOn April 26, 2003, during a solo descent of Bluejohn Canyon in southeastern Utah, Ralston dislodged a boulder, pinning his right wrist to the side of the canyon wall. After five days, he had to break his forearm and amputate it with a dull pocket knife to break free."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Aron_Ralston_on_Capitol_Peak_Winter_2003_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aron_Ralston_on_Capitol_Peak_Winter_2003_(cropped).JPG",
+    "file": "File:Aron Ralston on Capitol Peak Winter 2003 (cropped).JPG",
+    "artist": "Aron Ralston",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1152,
+    "height": 1536,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20110513194526/http://www.cmu.edu/commencement/event/main-ceremony/keynote.html",
+    "title": "Keynote Speaker & Honorees-Commencement Weekend - Carnegie Mellon University",
+    "matched": [
+     "127",
+     "ralston",
+     "knife",
+     "boulder",
+     "inspired",
+     "hours"
+    ]
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Interactive urinal: A talking urinal made for advertising purposes.",
+   "article": {
+    "title": "Interactive urinal",
+    "url": "https://en.wikipedia.org/wiki/Interactive_urinal",
+    "extract": "An interactive urinal is a device that allows users to play video games or control interactive displays while urinating. Several designs have been produced to date, usually comprising a urinal fitted with a pressure sensor to measure the strength and position of the urine flow and an LCD screen mounted above the urinal to provide animated graphics."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Global_Warming.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Global_Warming.jpg",
+    "file": "File:Global Warming.jpg",
+    "artist": "Ricardo Carvalho",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 466,
+    "height": 620,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20110101061849/http://www.yankodesign.com/2006/03/21/on-target-by-marcel-neundorfer/",
+    "title": "On Target by Marcel Neundorfer &raquo; Yanko Design",
+    "matched": [
+     "interactive",
+     "urinal",
+     "advertising",
+     "purposes"
+    ]
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Andalusian language movement: A group of people have attempted to promote Andalusian Spanish as a distinct language. They have successfully created an Andalusian version of Minecraft.",
+   "article": {
+    "title": "Andalusian language movement",
+    "url": "https://en.wikipedia.org/wiki/Andalusian_language_movement",
+    "extract": "A social movement aiming to recognize Andalusian Spanish as an independent language separate from Spanish exists. Prominent advocate groups and organizations include the Society for the Study of Andalusian (ZEA), Er Prinçipito Andalûh (EPA) and AndaluGeeks.\nOne of the movement's most impactful initiatives is Êttandâ pal andalûh (\"Standard for Andalusian\"; EPA), a standardized orthographic system for Andalusian which has been used, among other things, to create Andalusian versions of Minecraft, Telegram and Wikipedia."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Eccribe_n_andaluh.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Eccribe_n_andaluh.png",
+    "file": "File:Eccribe n andaluh.png",
+    "artist": "El Mono Español",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1080,
+    "height": 1127,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.yorokobu.es/como-se-escribe-en-andaluz-no-se-escribir-en-andaluz/"
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Gef: A poltergeist-like creature which claimed to have been an 80-year-old Indian mongoose, alleged to have haunted a Manx cottage during the 1930s.",
+   "article": {
+    "title": "Gef",
+    "url": "https://en.wikipedia.org/wiki/Gef",
+    "extract": "Gef ( JEF), also referred to as the Talking Mongoose or the Dalby Spook, was an allegedly talking mongoose said to have lived in a farmhouse owned by the Irving family at Cashen's Gap, near the hamlet of Dalby on the Isle of Man. The story received extensive coverage in the British tabloid press in the early 1930s, attracting the attention of parapsychologists and ghost hunters, including Harry Price, Hereward Carrington, and Nandor Fodor. Some investigators at the time, as well as contemporary critics, concluded that the phenomenon was a hoax perpetuated by the Irving family through ventriloquism."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Gef_the_talking_mongoose.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Gef_the_talking_mongoose.png",
+    "file": "File:Gef the talking mongoose.png",
+    "artist": "Harry Price and Richard Lambert",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 604,
+    "height": 396,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20120216140513/http://dalbyspook.110mb.com/gefpawprints.html"
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Winterval: An attempt to erase Christmas? No, just a word for Birmingham City Council's collective festive plans, but that didn't stop the UK media from going wild.",
+   "article": {
+    "title": "Winterval",
+    "url": "https://en.wikipedia.org/wiki/Winterval",
+    "extract": "Winterval was a season of public events in Birmingham, England, organised by Birmingham City Council in each of two consecutive winters: first from 20 November to 31 December 1997, and then again from mid-October 1998 to mid-January 1999. The intention was to encourage people into the newly rejuvenated city centre, with secular and religious events marking religious and other occasions, including Christmas, during the relevant period. The name \"Winterval\" has since become used in the UK as shorthand for what are misrepresented as attempts to  \"rebrand\" Christmas so as not to exclude non-Christians."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Christmas_in_Birmingham_-_Winterval_poster_1998.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Christmas_in_Birmingham_-_Winterval_poster_1998.jpg",
+    "file": "File:Christmas in Birmingham - Winterval poster 1998.jpg",
+    "artist": "Trinity Mirror Midlands",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 821,
+    "height": 1155,
+    "ok": true
+   },
+   "second_source": {
+    "name": "theguardian.com",
+    "url": "https://www.theguardian.com/world/2006/dec/08/religion.communities",
+    "title": "The phoney war on Christmas | Religion | The Guardian",
+    "matched": [
+     "winterval",
+     "attempt",
+     "erase",
+     "christmas",
+     "birmingham",
+     "council",
+     "festive",
+     "media",
+     "going"
+    ]
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tuanaki: The Cook Islands that never were.",
+   "article": {
+    "title": "Tuanaki",
+    "url": "https://en.wikipedia.org/wiki/Tuanaki",
+    "extract": "Tuanaki or Tuanahe is the name of an anecdotal vanished group of islets, once part of the Cook Islands. It was located south of Rarotonga and within two days sail of Mangaia.\nIn 1916, the Polynesian Society of Honolulu reprinted an account by a sailor who had visited there in 1842, spending six days among the natives.  However this account added that two years later in 1844, a schooner of English missionaries had found nothing."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Stielers_Handatlas_1891_76_Cook_detail.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stielers_Handatlas_1891_76_Cook_detail.png",
+    "file": "File:Stielers Handatlas 1891 76 Cook detail.png",
+    "artist": "Von A. Petermann, Revidirt von Dr. R. Lüddecke Petermann, August Heinrich, 1822-1878, GND 119408953 Lüddecke, Richard Ca",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 309,
+    "height": 359,
+    "ok": true
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tonibler: A name given in Kosovo, after their favourite UK Prime Minister.",
+   "article": {
+    "title": "Tonibler",
+    "url": "https://en.wikipedia.org/wiki/Tonibler",
+    "extract": "Tonibler is a male given name in Kosovo, given in honour of Tony Blair, the former British prime minister, following his role in the 1999 NATO air campaign against the Federal Republic of Yugoslavia during the Kosovo War. Blair was considered instrumental in removing Slobodan Milošević from power, and boys born following the war were sometimes given the name Toni or Tonibler.\nIn 2010, Blair made a visit to Kosovo where he met several boys bearing the name. He returned to the country in June 2024, where he met five adult men with the name alongside Kosovan president Vjosa Osmani."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Tony_Blair_in_Kosovo_with_children_named_after_him2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tony_Blair_in_Kosovo_with_children_named_after_him2.jpg",
+    "file": "File:Tony Blair in Kosovo with children named after him2.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 850,
+    "height": 565,
+    "ok": true
+   },
+   "second_source": {
+    "name": "bbc.co.uk",
+    "url": "https://www.bbc.co.uk/news/10576544",
+    "title": "Namesakes welcome Tony Blair during Kosovo visit - BBC News",
+    "matched": [
+     "tonibler",
+     "kosovo",
+     "prime",
+     "minister"
+    ]
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "FM-2030: A transhumanist philosopher changed his name to this, inspired by his predictions for the year 2030.",
+   "article": {
+    "title": "FM-2030",
+    "url": "https://en.wikipedia.org/wiki/FM-2030",
+    "extract": "FM-2030 (born Fereidoun M. Esfandiary; Persian: فریدون اسفندیاری; October 15, 1930 – July 8, 2000) was a Belgian-born Iranian-American author, teacher, transhumanist philosopher, futurist, consultant, and Olympic athlete.\nHe became notable as a transhumanist with the book Are You a Transhuman?: Monitoring and Stimulating Your Personal Rate of Growth in a Rapidly Changing World, published in 1989. He wrote a number of works of fiction under his original name F. M. Esfandiary."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/FM2030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:FM2030.jpg",
+    "file": "File:FM2030.jpg",
+    "artist": "Ms. Flora Schnall, New York, New York Original remastering by Antonu",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 392,
+    "height": 633,
+    "ok": true
+   },
+   "second_source": {
+    "name": "archives.nypl.org",
+    "url": "https://archives.nypl.org/mss/4846",
+    "title": "archives.nypl.org -- F. M. Esfandiary / FM-2030 papers",
+    "matched": [
+     "2030",
+     "transhumanist",
+     "philosopher",
+     "changed",
+     "predictions"
+    ]
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Kasparov versus the World: \"The greatest game in the history of chess\", per Kasparov. His opponent suffered from flame wars, poor chess software and accusations of ballot stuffing.",
+   "article": {
+    "title": "Kasparov versus the World",
+    "url": "https://en.wikipedia.org/wiki/Kasparov_versus_the_World",
+    "extract": "Kasparov versus the World was a game of chess played in 1999 over the Internet.  It was a consultation game, in which a World Team of thousands decided each move for the black pieces by plurality vote, while Garry Kasparov conducted the white pieces by himself. More than 50,000 people from over 75 countries participated in the game.\nThe host and promoter of the match was the MSN Gaming Zone, with sponsorship from First USA bank."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Kasparov_versus_the_World%2C_1999.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kasparov_versus_the_World,_1999.gif",
+    "file": "File:Kasparov versus the World, 1999.gif",
+    "artist": "Morn",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 800,
+    "height": 800,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://cse.buffalo.edu/~regan/chess/K-W/38Rd1.html"
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "One red paperclip: A man's small piece of metal turns out to be worth more than expected.",
+   "article": {
+    "title": "One red paperclip",
+    "url": "https://en.wikipedia.org/wiki/One_red_paperclip",
+    "extract": "One red paperclip is a website created by Canadian blogger Kyle MacDonald, who traded his way from a single red paperclip to a house in a series of 14 online trades over the course of a year. MacDonald was inspired by the children's game Bigger, Better. His site received a considerable amount of notice for tracking the transactions. \"A lot of people have been asking how I've stirred up so much publicity around the project, and my simple answer is: 'I have no idea'\", he told the BBC. The story has inspired countless copycats, who have attempted to trade their way up from a paperclip or other small items to something expensive, with varying degrees of success."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/One_red_paperclip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:One_red_paperclip.jpg",
+    "file": "File:One red paperclip.jpg",
+    "artist": "Kyle MacDonald",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 515,
+    "height": 345,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://oneredpaperclip.blogspot.com/2005/11/one-instant-party.html"
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Musical saw: The least favourite instrument of Ronnie Wood, the Hollies and the Screaming Trees.",
+   "article": {
+    "title": "Musical saw",
+    "url": "https://en.wikipedia.org/wiki/Musical_saw",
+    "extract": "A musical saw, also called a singing saw, is a hand saw used as a musical instrument. Capable of continuous glissando (portamento), the sound creates an ethereal tone, very similar to the theremin. The musical saw is classified as a plaque friction idiophone with direct friction (132.1) under the Hornbostel-Sachs system of musical instrument classification and as a metal sheet played by friction (151) under the revision of the Hornbostel-Sachs classification by the MIMO Consortium."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pascal-Ayerbe-scie-musicale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pascal-Ayerbe-scie-musicale.jpg",
+    "file": "File:Pascal-Ayerbe-scie-musicale.jpg",
+    "artist": "Maron Bouillie",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 600,
+    "height": 642,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.sawlady.com/DifferentSaws.htm"
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that Pak Kasur used a live cat to teach reading?",
+   "article": {
+    "title": "Pak Kasur",
+    "url": "https://en.wikipedia.org/wiki/Pak_Kasur",
+    "extract": "Soerjono (Enhanced Spelling: Suryono, 26 July 1912 – 26 June 1992), better known as Pak Kasur, was an Indonesian educator, entertainer, and songwriter. Born in Purbalingga, he served as a teacher in Yogyakarta and Bandung in the 1930s. In 1950, after having fought as a guerrilla in the Indonesian National Revolution, he moved to Jakarta with his wife Sandiah (better known as Ibu Kasur). The two established several schools, including a kindergarten that grew to involve a thousand children."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Pak_Kasur%2C_Varia%2C_1958-07-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pak_Kasur,_Varia,_1958-07-09.jpg",
+    "file": "File:Pak Kasur, Varia, 1958-07-09.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 388,
+    "height": 395,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20261123000325/https://filmindonesia.or.id/film/lf-h011-79-129339/kredit"
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Political interpretations of The Wonderful Wizard of Oz: The context of U.S. politics of the mid-to-late 1890s gives a different understanding of the gold, silver and emerald symbolism, among other things.",
+   "article": {
+    "title": "Political interpretations of The Wonderful Wizard of Oz",
+    "url": "https://en.wikipedia.org/wiki/Political_interpretations_of_The_Wonderful_Wizard_of_Oz",
+    "extract": "Political interpretations of The Wonderful Wizard of Oz include treatments of the modern fairy tale (written by L. Frank Baum and first published in 1900) as an allegory or metaphor for the political, economic, and social events of America in the 1890s. Scholars have examined four quite different versions of Oz: the novel of 1900, the Broadway play of 1902, the Hollywood film of 1939, and the numerous follow-up Oz novels written after 1900 by Baum and others.\nThe political interpretations focus on the first three, and emphasize the close relationship between the visual images and the storyline to the political interests of the day. Biographers report that Baum had been a political activist in the 1890s with a special interest in the money question of gold and silver (bimetallism), and the illustrator William Wallace Denslow was a full-time editorial cartoonist for a major daily newspaper"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Hearst_1906_Wizard_of_Ooze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hearst_1906_Wizard_of_Ooze.jpg",
+    "file": "File:Hearst 1906 Wizard of Ooze.jpg",
+    "artist": "William Allen Rogers",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 720,
+    "height": 922,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20130925125738/http://www.halcyon.com/piglet/Populism.htm",
+    "title": "Oz Populism Theory",
+    "matched": [
+     "1890",
+     "political",
+     "interpretations",
+     "wonderful",
+     "wizard",
+     "context",
+     "politics",
+     "different",
+     "understanding",
+     "silver",
+     "emerald"
+    ]
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Beringer's Lying Stones: Fossils planted by God? No, just a prank created to discredit a professor whom the hoaxers didn't like.",
+   "article": {
+    "title": "Beringer's Lying Stones",
+    "url": "https://en.wikipedia.org/wiki/Beringer%27s_Lying_Stones",
+    "extract": "Beringer's Lying Stones (German: Lügensteine) are pieces of limestone which were carved into the shape of various fictitious animals and \"discovered\" in 1725 by Johann Bartholomeus Adam Beringer (1667–1740), Dean of the Faculty of Medicine at the University of Würzburg. Beringer believed them to be fossils, and because some of them bore the name of God in Hebrew, suggested that they might be of divine origin. The scientific community at the time was still unsure as to what fossils actually were, the notion that they were the petrified remains of once-living organisms being merely one of several competing hypotheses.\nBeringer published a book on his findings but shortly after discovered that he had been the victim of a hoax."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Luegensteine_Senckenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Luegensteine_Senckenberg.jpg",
+    "file": "File:Luegensteine Senckenberg.jpg",
+    "artist": "MBq",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 800,
+    "height": 523,
+    "ok": true
+   },
+   "second_source": {
+    "name": "archive.archaeology.org",
+    "url": "https://archive.archaeology.org/online/features/hoaxes/beringer.html",
+    "title": "Archaeology Magazine - Hoaxes, Fakes, and Strange Sites - The Beringer Hoax - Archaeology Magazine Archive",
+    "matched": [
+     "beringer",
+     "lying",
+     "stones",
+     "fossils",
+     "planted",
+     "prank",
+     "created",
+     "professor",
+     "hoaxers"
+    ]
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Brainfuck: An intentionally difficult-to-use programming language containing only eight commands, all of them punctuation. See also JSFuck, which takes the same approach to make JavaScript somehow worse.",
+   "article": {
+    "title": "Brainfuck",
+    "url": "https://en.wikipedia.org/wiki/Brainfuck",
+    "extract": "Brainfuck is an esoteric programming language created in 1993 by Swiss student Urban Müller. Designed to be extremely minimalistic, the language consists of only eight simple commands, a data pointer, and an instruction pointer.\nBrainfuck is an example of a so-called Turing tarpit: it can be used to write any program, but it is not practical to do so because it provides so little abstraction that the programs get very long or complicated. While Brainfuck is fully Turing-complete, it is not intended for practical use but to challenge and amuse programmers."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/BrainfuckHelloWorld.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:BrainfuckHelloWorld.png",
+    "file": "File:BrainfuckHelloWorld.png",
+    "artist": "Wattcle",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1000,
+    "height": 1000,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://iwriteiam.nl/Ha_bf_Turing.html"
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Taiping Rebellion: One of the most lethal wars in history centers around a Chinese man claiming to be the brother of Jesus Christ.",
+   "article": {
+    "title": "Taiping Rebellion",
+    "url": "https://en.wikipedia.org/wiki/Taiping_Rebellion",
+    "extract": "The Taiping Rebellion (1850–1864) was a civil war in late imperial China fought between the ruling Qing dynasty and the rebelling Taiping Heavenly Kingdom. It was the deadliest civil war in history and the second-deadliest conflict in history overall. Estimates of the war's death toll range from 20 to 30 million, around 5–10% of the total Chinese population at the time, to 73–100 million, around 25% of the population. The Rebellion is widely considered to be the most important event in 19th-century Chinese history, and although the kingdom was defeated, the victory came at a great cost to the Qing dynasty's economy and political stability."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Regaining_the_Provincial_City_Anqing2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Regaining_the_Provincial_City_Anqing2.jpg",
+    "file": "File:Regaining the Provincial City Anqing2.jpg",
+    "artist": "Wu Youru",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1024,
+    "height": 595,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://researchonline.lse.ac.uk/id/eprint/124690/"
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Dinosaur erotica: Have you ever been Taken by a T-Rex or Ravished by a Triceratops?",
+   "article": {
+    "title": "Dinosaur erotica",
+    "url": "https://en.wikipedia.org/wiki/Dinosaur_erotica",
+    "extract": "Dinosaur erotica, part of the larger genre of bestiality porn, is a subgenre of erotic literature that involves sexual encounters between humans and non-avian dinosaurs. Works include titles such as Taken by the T-Rex, Ravished by Triceratops and A Billionaire Dinosaur Forced Me Gay. Despite being called by some in the media \"the Kardashian of erotica,\" the genre's titles have generated sales and media interest."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/MUJA_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:MUJA_04.jpg",
+    "file": "File:MUJA 04.jpg",
+    "artist": "Usuario:NeGRa",
+    "license": "CC BY-SA 2.5 es",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/es/deed.en",
+    "width": 638,
+    "height": 682,
+    "ok": true
+   },
+   "second_source": {
+    "name": "theguardian.com",
+    "url": "https://www.theguardian.com/books/booksblog/2015/feb/13/rex-appeal-literary-attraction-dinosaur-erotica",
+    "title": "Rex appeal: the literary attraction of dinosaur erotica | Romance books | The Guardian",
+    "matched": [
+     "dinosaur",
+     "erotica",
+     "taken",
+     "ravished",
+     "triceratops"
+    ]
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "On the Art of the Cinema: North Korean cinema is best Korean cinema.",
+   "article": {
+    "title": "On the Art of the Cinema",
+    "url": "https://en.wikipedia.org/wiki/On_the_Art_of_the_Cinema",
+    "extract": "On the Art of the Cinema (Korean: 영화예술론; lit. 'Film Art Theory') is a 1973 treatise by the North Korean leader Kim Jong Il. It is considered the most authoritative work on North Korean filmmaking.\nThe book sets forth several original theories, which can be applied to the practices of filmmaking, the arts, and beyond."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/On_the_Art_of_the_Cinema_cover.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:On_the_Art_of_the_Cinema_cover.png",
+    "file": "File:On the Art of the Cinema cover.png",
+    "artist": "Kim Jong-il",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 717,
+    "height": 1015,
+    "ok": true
+   },
+   "second_source": {
+    "name": "hazlitt.net",
+    "url": "http://hazlitt.net/blog/hollywood-north-korea-how-make-movies-kim-jong-il-way",
+    "title": "Hollywood North Korea: How to Make Movies the Kim Jong-il Way | Hazlitt",
+    "matched": [
+     "cinema",
+     "north",
+     "korean"
+    ]
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Shakespeare apocrypha: Anti-Stratfordians (see \"Shakespeare authorship question\" below) can take heart that there really are works attributed to Shakespeare that weren't written by him!",
+   "article": {
+    "title": "Shakespeare apocrypha",
+    "url": "https://en.wikipedia.org/wiki/Shakespeare_apocrypha",
+    "extract": "The Shakespeare apocrypha refers to a group of plays and poems that have sometimes been attributed to William Shakespeare, either individually or collaboratively, but whose authorship is disputed for various reasons. The issue is distinct from the Shakespearean authorship question, which concerns the authorship of the works traditionally attributed to Shakespeare."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Third_folio.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Third_folio.JPG",
+    "file": "File:Third folio.JPG",
+    "artist": "Philip Chetwinde",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 491,
+    "height": 767,
+    "ok": true
+   },
+   "second_source": {
+    "name": "rsc.org.uk",
+    "url": "https://www.rsc.org.uk/news/thomas-cromwell-in-shakespeare",
+    "title": "Thomas Cromwell in Shakespeare | Royal Shakespeare Company",
+    "matched": [
+     "shakespeare",
+     "stratfordians",
+     "there",
+     "really",
+     "works",
+     "attributed",
+     "written"
+    ]
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Auto-brewery syndrome: Like a microbrewery in your digestive system.",
+   "article": {
+    "title": "Auto-brewery syndrome",
+    "url": "https://en.wikipedia.org/wiki/Auto-brewery_syndrome",
+    "extract": "Auto-brewery syndrome (ABS) (also known as gut fermentation syndrome or endogenous ethanol fermentation) is an extremely rare and underdiagnosed medical condition characterized by the fermentation of ingested carbohydrates in the gastrointestinal tract caused by bacteria or fungi.\nIntoxicating amounts of ethanol are produced through endogenous fermentation within the digestive system. The organisms responsible for ABS include various yeasts and bacteria, including Saccharomyces cerevisiae, S. boulardii, Candida albicans, C. tropicalis, P. kudriavzevii, N. glabratus, C. parapsilosis, Kluyveromyces marxianus, Klebsiella pneumoniae, and Enterococcus faecium. These organisms undergo lactic acid fermentation or mixed acid fermentation pathways to produce an ethanol end product."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/2401_Components_of_the_Digestive_System.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2401_Components_of_the_Digestive_System.jpg",
+    "file": "File:2401 Components of the Digestive System.jpg",
+    "artist": "OpenStax College",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 936,
+    "height": 1185,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.ajol.info/index.php/ajcem/article/view/97311"
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Israel Epstein: Somehow this Chinese journalist‘s name isn’t the most unusual fact about him.",
+   "article": {
+    "title": "Israel Epstein",
+    "url": "https://en.wikipedia.org/wiki/Israel_Epstein",
+    "extract": "Israel Epstein (20 April 1915 – 26 May 2005), also known by his Chinese nickname \"Aipei\", was a Polish-born Chinese journalist who was one of the few foreign-born members of the Chinese Communist Party.\nBorn into a Polish family which fled to China after Epstein's birth, he covered the Japanese invasion of China for Allied news agencies and was later captured by Japanese forces. After the war, he became editor in chief of China Today."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Israel_Epstein_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Israel_Epstein_01.jpg",
+    "file": "File:Israel Epstein 01.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 300,
+    "height": 418,
+    "ok": true
+   },
+   "second_source": {
+    "name": "telegraph.co.uk",
+    "url": "https://www.telegraph.co.uk/news/obituaries/1491973/Israel-Epstein.html",
+    "title": "Israel Epstein",
+    "matched": [
+     "israel",
+     "epstein",
+     "chinese",
+     "journalist"
+    ]
+   }
+  },
+  {
+   "id": "c44",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Pole and Hungarian brothers be: A two-nation proverb often cited, usually while drinking, in both Poland and Hungary.",
+   "article": {
+    "title": "Pole and Hungarian brothers be",
+    "url": "https://en.wikipedia.org/wiki/Pole_and_Hungarian_brothers_be",
+    "extract": "\"Pole and Hungarian brothers be\" (the Polish version) and \"Pole and Hungarian, two good friends\" (the Hungarian version) are English translations of a proverbial saying about the traditional brotherhood and camaraderie between Poles and Hungarians."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Wegrzy_polacy_XVIIw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wegrzy_polacy_XVIIw.jpg",
+    "file": "File:Wegrzy polacy XVIIw.jpg",
+    "artist": "Johann Wilhelm Baur",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1158,
+    "height": 545,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.gov.pl/web/magyarorszag/magyar-segtsg-a-lengyel-bolsevik-hborban"
+   }
+  },
+  {
+   "id": "c45",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Footsies: Did you know? It's possible for a couple to flirt by touching each other's legs.",
+   "article": {
+    "title": "Footsies",
+    "url": "https://en.wikipedia.org/wiki/Footsies",
+    "extract": "Footsies (also footsy or footsie) is a flirting game where two people touch feet under a table or otherwise concealed place, often as a romantic prelude. It is a game played either as an act of flirtatious body language, or simply for enjoyment. Although footsies is not inherently romantic, the nature of it as playful touching is often done between romantic partners as a sign of affection, and most often without discussion. The term comes from a 1940s humorous diminutive of foot."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/083-_Anonym%2C_c.1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:083-_Anonym,_c.1920.jpg",
+    "file": "File:083- Anonym, c.1920.jpg",
+    "artist": "see file name",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 683,
+    "height": 1062,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.bostonglobe.com/metro/2013/07/11/daniel-wegner-harvard-social-psychologist-unraveled-mysteries-thought-and-memory/SATmfA8Vo07c5lezCPZFyH/story.html"
+   }
+  },
+  {
+   "id": "c46",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of classical music concerts with an unruly audience response: Concerts which didn't work out quite as well as hoped.",
+   "article": {
+    "title": "List of classical music concerts with an unruly audience response",
+    "url": "https://en.wikipedia.org/wiki/List_of_classical_music_concerts_with_an_unruly_audience_response",
+    "extract": "There have been many notable instances of unruly behaviour at classical music concerts, often at the premiere of a new work or production. Audience members displayed unruly behavior for a variety of reasons."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Artaxerxes_riots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Artaxerxes_riots.jpg",
+    "file": "File:Artaxerxes riots.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 955,
+    "height": 602,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.hberlioz.com/Special/cwasselin_1e.htm"
+   }
+  },
+  {
+   "id": "c47",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Dhana Kumari Bajracharya: A woman did not walk for 60 years.",
+   "article": {
+    "title": "Dhana Kumari Bajracharya",
+    "url": "https://en.wikipedia.org/wiki/Dhana_Kumari_Bajracharya",
+    "extract": "Dhana Kumari Bajracharya is a Nepalese Kumari, and the former Kumari of Patan. Kumaris are prepubescent girls worshipped in Asian religious traditions as manifestations of female divine energy. Bajracharya was chosen as the official Kumari of the city of Patan in 1954, when she was 2 years old. She was supposed to leave her position after her first menstruation, however it never came."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Dhana_Kumari_Bajracharya.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dhana_Kumari_Bajracharya.png",
+    "file": "File:Dhana Kumari Bajracharya.png",
+    "artist": "G. Jontes",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "width": 458,
+    "height": 300,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20260127115047/https://thenepalweekly.com/2022/08/16/12186/",
+    "title": "The Nepal Weekly | &raquo; At 70, Dhanakumari is worshiped with the same respect as the official Kumari",
+    "matched": [
+     "60",
+     "dhana",
+     "kumari",
+     "bajracharya"
+    ]
+   }
+  },
+  {
+   "id": "c48",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Roxy Theater in Muskogee, Oklahoma",
+   "article": {
+    "title": "The Roxy Theater in Muskogee, Oklahoma",
+    "url": "https://www.atlasobscura.com/places/the-roxy-theater-muskogee",
+    "extract": "Step back into classic Americana at the Roxy Theater, one of downtown Muskogee, Oklahoma's most beloved landmarks. Originally opening it's doors in 1948 as a movie house, this charming venue has been lovingly restored and reinvented as a vibrant multi-purpose arts entertainment space that still draws crowds from across the region. With seating for about 300 guests, the Roxy is a perfect blend of n"
+   },
+   "published": "Tue, 01 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c49",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Église du Graal (Church of the Grail) in Tréhorenteuc, France",
+   "article": {
+    "title": "Église du Graal (Church of the Grail) in Tréhorenteuc, France",
+    "url": "https://www.atlasobscura.com/places/eglise-du-graal-church-of-the-grail",
+    "extract": "When Abbé Henri Gillard became rector of Tréhorenteuc in 1942, he set out to revive his parish by turning its small church into a place of art and reflection. Over twenty years, he designed every window, painting and mosaic himself, blending Christian symbolism with the Arthurian legends of the surrounding forest: a mosaic of the White Stag, a Round Table window facing the Last Supper, a green Gra"
+   },
+   "published": "Tue, 01 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c50",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "13 Retro Diners Serving Up Classic Americana",
+   "article": {
+    "title": "13 Retro Diners Serving Up Classic Americana",
+    "url": "https://www.atlasobscura.com/articles/retro-diners-classic-americana",
+    "extract": "Few things in life are as reliable as diner food. Whether it’s the crack of dawn halfway through a long road trip or midafternoon the day after a bender, hard-scrambled eggs with greasy hash browns and a big mug of drip coffee will never not hit the spot. And go ahead: Tack on a side of generously buttered toast with jam, or a cherry-topped milkshake in a tall glass. Drink a root beer float throug"
+   },
+   "published": "Tue, 01 Dec 2026 13:45:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c51",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Fontaine de Barenton in Paimpont, France",
+   "article": {
+    "title": "Fontaine de Barenton in Paimpont, France",
+    "url": "https://www.atlasobscura.com/places/fontaine-de-barenton",
+    "extract": "Around 1160, the Norman poet Wace described a fountain in the forest of Brocéliande: hunters would scoop up its water and splash it onto a nearby stone slab to make it rain. Wace was curious enough to make the trip himself. He found no marvel, no fairy, no storm, and summed up the outing in a famous couplet: he went there a fool, and came back a fool. His disappointment didn’t stop the legend. Chr"
+   },
+   "published": "Tue, 01 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c52",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Cairns of the Fontaine de Jouvence in Paimpont, France",
+   "article": {
+    "title": "Cairns of the Fontaine de Jouvence in Paimpont, France",
+    "url": "https://www.atlasobscura.com/places/cairns-of-the-fontaine-de-jouvence",
+    "extract": "In a clearing on the edge of the forest of Brocéliande, the ground of an old quarry is covered with small cairns. Visitors stack stones to make a wish, sometimes slipping folded notes between them. Some call the place the “sacred esplanade” and walk between the cairns to “capture the energies” of the site. The ritual is barely a few decades old. It grew up beside the Fontaine de Jouvence, a modest"
+   },
+   "published": "Tue, 01 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c53",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Jelengrad Castle in Katoličko Selišće, Croatia",
+   "article": {
+    "title": "Jelengrad Castle in Katoličko Selišće, Croatia",
+    "url": "https://www.atlasobscura.com/places/jelengrad-castle",
+    "extract": "Deep in the wooded hills of Moslavačka Gora, near Gornja Jelenska, the stone walls of Jelengrad enclose a long, narrow plateau. Its builders followed the shape of the hill, creating an elongated fortress surrounded by a defensive ditch and earthen banks. The castle’s origins are traced to the 13th century. It belonged to the Čupor family and later passed to other powerful owners, including the Erd"
+   },
+   "published": "Mon, 30 Nov 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c54",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Railway Bridge Abutments of St. Catharines in St. Catharines, Ontario",
+   "article": {
+    "title": "Railway Bridge Abutments of St. Catharines in St. Catharines, Ontario",
+    "url": "https://www.atlasobscura.com/places/forgotten-railway-bridge-abutments-of-st-catharines",
+    "extract": "Hidden among the natural landscape of St. Catharines are the surviving stone abutments of a former bridge associated with the Niagara, St. Catharines & Toronto Railway (NS&T). The NS&T was an electric railway that once connected communities throughout the Niagara Region, carrying passengers and freight between cities and towns. During an era before automobiles became the dominant form of transport"
+   },
+   "published": "Mon, 30 Nov 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c55",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "‘Litistynyt houkka’ (‘Flattened Fool’) in Helsinki, Finland",
+   "article": {
+    "title": "‘Litistynyt houkka’ (‘Flattened Fool’) in Helsinki, Finland",
+    "url": "https://www.atlasobscura.com/places/litistynyt-houkka-flattened-fool",
+    "extract": "In 2016, artist Pekka Kauhanen won a Helsinki open art competition for a waterfront square in the new Kalasatama district with an entry called Litistynyt houkka (Flattened Fool). Kauhanen died in 2020, before the sculpture was installed. A team of artists and craftspeople then saw the project through on his behalf, and it was unveiled in 2024. The result is a roughly life-size figure of mirror-pol"
+   },
+   "published": "Mon, 30 Nov 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c56",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Dinosaur Provincial Park in Alberta",
+   "article": {
+    "title": "Dinosaur Provincial Park in Alberta",
+    "url": "https://www.atlasobscura.com/places/dinosaur-provincial-park",
+    "extract": "Erosion does most of the work at Dinosaur Provincial Park. Wind and water strip back the Canadian Badlands along the Red Deer River valley northeast of Brooks, Alberta, peeling away layers of rock that have held their secrets for some 75 million years. More than 150 complete dinosaur skeletons have come out of these formations, and gone into the collections of more than 30 major museums around the"
+   },
+   "published": "Mon, 30 Nov 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Written by the Wild: How Alberta Inspired Some of Our Time’s Greatest Stories",
+   "article": {
+    "title": "Written by the Wild: How Alberta Inspired Some of Our Time’s Greatest Stories",
+    "url": "https://www.atlasobscura.com/articles/podcast-alberta-written-by-the-wild",
+    "extract": "With vibrant cities, stunning landscapes, and enduring history of communities enduring against all odds, Alberta has no shortage of stories worth telling. So it’s no surprise that the province has raised some of the greatest storytellers of our time, spanning genres from speculative fiction to romance, comedy, and mystery. To learn more about why Alberta looms so large in the imagination, we caugh"
+   },
+   "published": "Mon, 30 Nov 2026 11:35:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Chasing Auroras in Northern Alberta",
+   "article": {
+    "title": "Chasing Auroras in Northern Alberta",
+    "url": "https://www.atlasobscura.com/articles/chasing-auroras-in-northern-alberta",
+    "extract": "They descend in curtains of green and luminescent blue, the auroras of my youth. They ripple and flow, dissolve and then reappear, undulating across night skies. I was born and raised in Northern Alberta, in the historic fur-trading hamlet of Fort Vermilion, closer to the Arctic Circle than the American border. The summer twilights were glorious, the sun barely setting. The winters, long and dark."
+   },
+   "published": "Mon, 30 Nov 2026 10:49:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Witch of Hadley’s Gravesite in Hadley, Massachusetts",
+   "article": {
+    "title": "The Witch of Hadley’s Gravesite in Hadley, Massachusetts",
+    "url": "https://www.atlasobscura.com/places/the-witch-of-hadleys-gravesite",
+    "extract": "Mary “Molly” Webster and her husband, William, lived on Cemetery Road, right behind 29 West Street, across from what had been the town pound. The home in which they lived, referred to as the “town house”, was built on common land in 1679 and was used to house the town’s poorest families. William was the town poundkeeper, and the son of Connecticut governor, United Colonies commissioner, and foundi"
+   },
+   "published": "Mon, 30 Nov 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Best Christmas Trivia Questions That Might Even Stump Santa",
+   "article": {
+    "title": "The Best Christmas Trivia Questions That Might Even Stump Santa",
+    "url": "https://www.mentalfloss.com/holidays/christmas/best-christmas-trivia-questions?utm_source=RSS",
+    "extract": "Test your holiday IQ with 100 Christmas trivia questions and answers on festive movies, weird history, classic carols, and seasonal traditions."
+   },
+   "published": "Wed, 02 Dec 2026 13:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "20 Famous Songs With Disturbing Meanings You’ve Never Noticed",
+   "article": {
+    "title": "20 Famous Songs With Disturbing Meanings You’ve Never Noticed",
+    "url": "https://www.mentalfloss.com/entertainment/music/famous-songs-disturbing-meanings?utm_source=RSS",
+    "extract": "Whether they feature upbeat melodies or seemingly lighthearted lyrics, these songs actually have very dark meanings."
+   },
+   "published": "Wed, 02 Dec 2026 01:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "One of the Most Beloved Christmas Songs Was Written During a Scorching Summer Afternoon",
+   "article": {
+    "title": "One of the Most Beloved Christmas Songs Was Written During a Scorching Summer Afternoon",
+    "url": "https://www.mentalfloss.com/entertainment/music/christmas-song-written-in-summer?utm_source=RSS",
+    "extract": "This classic Christmas hit, made famous by Nat King Cole, was originally written as a distraction from oppressive heat."
+   },
+   "published": "Tue, 01 Dec 2026 23:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "9 Forgotten Toys Every Kid Wanted for Christmas in the 1990s",
+   "article": {
+    "title": "9 Forgotten Toys Every Kid Wanted for Christmas in the 1990s",
+    "url": "https://www.mentalfloss.com/nostalgia/90s/forgotten-toys-every-kid-wanted-christmas-90s?utm_source=RSS",
+    "extract": "From Floam to Moon Shoes, these were the most desirable kids' gifts of the '90s."
+   },
+   "published": "Tue, 01 Dec 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most Popular Christmas Gift the Year You Were Born",
+   "article": {
+    "title": "The Most Popular Christmas Gift the Year You Were Born",
+    "url": "https://www.mentalfloss.com/holidays/christmas/most-popular-christmas-gift-year-you-were-born?utm_source=RSS",
+    "extract": "These beloved holiday toys topped children's Christmas lists from 1925 to 2015."
+   },
+   "published": "Tue, 01 Dec 2026 19:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "'Slopaganda' Is Oxford’s 2026 Word of the Year—Here's What It Means",
+   "article": {
+    "title": "'Slopaganda' Is Oxford’s 2026 Word of the Year—Here's What It Means",
+    "url": "https://www.mentalfloss.com/language/words/slopaganda-oxford-word-year-2026?utm_source=RSS",
+    "extract": "This word addresses the increasing reality of AI-generated propaganda, and joins a series of Words of the Year that concern the internet's effect on life and culture."
+   },
+   "published": "Tue, 01 Dec 2026 18:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "100 December Trivia Questions to Sparkle Up the Last Month of the Year",
+   "article": {
+    "title": "100 December Trivia Questions to Sparkle Up the Last Month of the Year",
+    "url": "https://www.mentalfloss.com/random-facts/december-trivia-questions?utm_source=RSS",
+    "extract": "Test your knowledge of December history, holidays, food, film, and more with this collection of December trivia questions with answers."
+   },
+   "published": "Tue, 01 Dec 2026 15:00:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The 10 Best Alfred Hitchcock Movies, Ranked by Metacritic",
+   "article": {
+    "title": "The 10 Best Alfred Hitchcock Movies, Ranked by Metacritic",
+    "url": "https://www.mentalfloss.com/entertainment/movies/best-alfred-hitchcock-movies-ranked-metacritic?utm_source=RSS",
+    "extract": "Every movie on this list has a score of 90/100 or higher. Did your favorite Hitchcock film make the list?"
+   },
+   "published": "Tue, 01 Dec 2026 13:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "All 12 David Lynch Movies and TV Shows, Ranked by Rotten Tomatoes",
+   "article": {
+    "title": "All 12 David Lynch Movies and TV Shows, Ranked by Rotten Tomatoes",
+    "url": "https://www.mentalfloss.com/entertainment/movies/david-lynch-movies-ranked-rotten-tomatoes?utm_source=RSS",
+    "extract": "Take a deeper look into David Lynch's damn fine filmography and see where classics like 'Twin Peaks,' 'Mulholland Drive,' and 'Dune' fall on Rotten Tomatoes' Tomatometer."
+   },
+   "published": "Mon, 30 Nov 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "25 Non-Christmas Things That Have Happened on December 25",
+   "article": {
+    "title": "25 Non-Christmas Things That Have Happened on December 25",
+    "url": "https://www.mentalfloss.com/holidays/christmas/25-non-christmasy-things-have-happened-december-25?utm_source=RSS",
+    "extract": "Other momentous events have happened on December 25, like Washington crossing the Delaware and the birth of Jimmy Buffett."
+   },
+   "published": "Tue, 25 Dec 2018 08:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most Annoying Christmas Song Isn't What You Think It Is",
+   "article": {
+    "title": "The Most Annoying Christmas Song Isn't What You Think It Is",
+    "url": "https://www.mentalfloss.com/holidays/christmas/most-annoying-christmas-songs-ranked?utm_source=RSS",
+    "extract": "A new study analyzed 99 holiday hits for repetition, shrillness, and filler words to rank the most annoying Christmas songs—and Mariah Carey isn't #1."
+   },
+   "published": "Mon, 30 Nov 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The States That Produce the Most Christmas Trees, Ranked",
+   "article": {
+    "title": "The States That Produce the Most Christmas Trees, Ranked",
+    "url": "https://www.mentalfloss.com/holidays/christmas/states-produce-most-christmas-trees-ranked?utm_source=RSS",
+    "extract": "How easy is it to find a quality real Christmas tree near you? It might depend on what state you live in."
+   },
+   "published": "Mon, 30 Nov 2026 19:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Fourteen French Runners Allegedly Filmed a Promotional Video on a Hill Bearing an Ancient Geoglyph in Chile. Five Days Later, They Were Arrested",
+   "article": {
+    "title": "Fourteen French Runners Allegedly Filmed a Promotional Video on a Hill Bearing an Ancient Geoglyph in Chile. Five Days Later, They Were Arrested",
+    "url": "https://www.smithsonianmag.com/smart-news/fourteen-french-runners-allegedly-filmed-a-promotional-video-on-a-hill-bearing-an-ancient-geoglyph-in-chile-five-days-later-they-were-arrested-180989967/",
+    "extract": "Ahead of a 310-mile desert relay race, the athletes allegedly walked and waved a flag on Cerro Unita, the protected hillside in the Atacama Desert where Giant of Tarapacá, a massive pre-Hispanic geoglyph, is located"
+   },
+   "published": "Tue, 01 Dec 2026 20:31:29 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "England Launches World-First National Program Offering 'Liquid Biopsies' That Can Help Identify Mystery Cancers Via Blood Samples",
+   "article": {
+    "title": "England Launches World-First National Program Offering 'Liquid Biopsies' That Can Help Identify Mystery Cancers Via Blood Samples",
+    "url": "https://www.smithsonianmag.com/smart-news/england-launches-world-first-national-program-offering-liquid-biopsies-that-can-help-identify-mystery-cancers-via-blood-samples-180989964/",
+    "extract": "The test analyzes fragments of DNA shed by tumors. It's now being offered through the National Health Service in England to patients whose cancer has metastasized—spread to another location in the body—but doctors can't figure out where the disease originated"
+   },
+   "published": "Tue, 01 Dec 2026 19:34:51 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "In 1885, an English Ship Rescued Three Pearl Divers Stranded in the Indian Ocean. A Teenage Sailor's Diary Reveals What Happened Next",
+   "article": {
+    "title": "In 1885, an English Ship Rescued Three Pearl Divers Stranded in the Indian Ocean. A Teenage Sailor's Diary Reveals What Happened Next",
+    "url": "https://www.smithsonianmag.com/smart-news/in-1885-an-english-ship-rescued-three-pearl-divers-stranded-in-the-indian-ocean-a-teenage-sailors-diary-reveals-what-happened-next-180989960/",
+    "extract": "Colin Nicholson recorded his travels between 1880 and 1885 in a leatherbound journal. A London bookseller is offering the newly transcribed manuscript for £1,750"
+   },
+   "published": "Tue, 01 Dec 2026 19:09:13 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Located in a Massive Old Meat Market, the Newly Reopened London Museum Tells the City's Story 'in All Its Grit and Glitter'",
+   "article": {
+    "title": "Located in a Massive Old Meat Market, the Newly Reopened London Museum Tells the City's Story 'in All Its Grit and Glitter'",
+    "url": "https://www.smithsonianmag.com/smart-news/located-in-a-massive-old-meat-market-the-newly-reopened-london-museum-tells-the-citys-story-in-all-its-grit-and-glitter-180989961/",
+    "extract": "At the world's largest city museum, seven million objects—from Roman mosaics to gargantuan sewage clogs and glittering jewels—tell thousands of years of London's history, ranging from the grotesque to the gorgeous"
+   },
+   "published": "Tue, 01 Dec 2026 18:57:27 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Clinical Trial Shows a GLP-1 Can Help Young Kids With Obesity Shed Pounds. But Should Children Take This Type of Medication?",
+   "article": {
+    "title": "A Clinical Trial Shows a GLP-1 Can Help Young Kids With Obesity Shed Pounds. But Should Children Take This Type of Medication?",
+    "url": "https://www.smithsonianmag.com/smart-news/a-clinical-trial-shows-a-glp-1-can-help-young-kids-with-obesity-shed-pounds-but-should-children-take-this-type-of-medication-180989953/",
+    "extract": "A study that tracked kids ages 6 to 11 for two years found that those who took the active ingredient in Ozempic and Wegovy had a greater reduction in body mass index than those who took a placebo. Some experts praise the possibility of a new medical tool, but others worry about unknown effects"
+   },
+   "published": "Tue, 01 Dec 2026 17:45:46 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Eavesdropping Seabirds Are Helping Scientists Spot Hidden Ships, Which Could Further Reveal How Vessels Are Affecting Wildlife",
+   "article": {
+    "title": "Eavesdropping Seabirds Are Helping Scientists Spot Hidden Ships, Which Could Further Reveal How Vessels Are Affecting Wildlife",
+    "url": "https://www.smithsonianmag.com/smart-news/eavesdropping-seabirds-are-helping-scientists-spot-hidden-ships-which-could-further-reveal-how-vessels-are-affecting-wildlife-180989954/",
+    "extract": "Scientists outfitted avians with lightweight GPS devices and audio recorders. When they approach the water to feed, the tech can pick up the hum of boats, some of which have their tracking systems turned off"
+   },
+   "published": "Tue, 01 Dec 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "These Five Objects Help Explain How a Medici Duke Turned Renaissance Art Into the Ultimate Political Power Play",
+   "article": {
+    "title": "These Five Objects Help Explain How a Medici Duke Turned Renaissance Art Into the Ultimate Political Power Play",
+    "url": "https://www.smithsonianmag.com/smart-news/these-five-objects-help-explain-how-a-medici-duke-turned-renaissance-art-into-the-ultimate-political-power-play-180989957/",
+    "extract": "Drawn entirely from the holdings of the Wallace Collection in London, a new five-object exhibition traces how Cosimo I de' Medici transformed himself from an unlikely teenage Duke of Florence into the first Grand Duke of Tuscany through visual propaganda and magnificent artworks"
+   },
+   "published": "Tue, 01 Dec 2026 13:10:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "At This German Art Museum, You Can Work Out Your Mind and Your Muscles All at Once",
+   "article": {
+    "title": "At This German Art Museum, You Can Work Out Your Mind and Your Muscles All at Once",
+    "url": "https://www.smithsonianmag.com/smart-news/at-this-german-art-museum-you-can-work-out-your-mind-and-your-muscles-all-at-once-180989956/",
+    "extract": "A new project at the Kunstpalast in Düsseldorf lets visitors exercise while admiring its artworks. It's a gambit to draw more young visitors and break down the binary choice between arts and exercise"
+   },
+   "published": "Mon, 30 Nov 2026 20:47:46 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "In 2022, NASA Intentionally Slammed a Spacecraft Into an Asteroid. New Images Reveal the Collision Created a Stadium-Size Crater",
+   "article": {
+    "title": "In 2022, NASA Intentionally Slammed a Spacecraft Into an Asteroid. New Images Reveal the Collision Created a Stadium-Size Crater",
+    "url": "https://www.smithsonianmag.com/smart-news/in-2022-nasa-intentionally-slammed-a-spacecraft-into-an-asteroid-new-images-reveal-the-collision-created-a-stadium-size-crater-180989955/",
+    "extract": "The European Space Agency's Hera mission is investigating the aftermath of the world's first planetary defense experiment. The data will help researchers better understand the crash site and asteroids in general"
+   },
+   "published": "Mon, 30 Nov 2026 20:18:19 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Shuttered for Nearly 20 Years, the Old Acropolis Museum in Athens Just Reopened With Antiquities and Contemporary Art in Time-Transcending Conversation",
+   "article": {
+    "title": "Shuttered for Nearly 20 Years, the Old Acropolis Museum in Athens Just Reopened With Antiquities and Contemporary Art in Time-Transcending Conversation",
+    "url": "https://www.smithsonianmag.com/smart-news/shuttered-for-nearly-20-years-the-old-acropolis-museum-in-athens-just-reopened-with-antiquities-and-contemporary-art-in-time-transcending-conversation-180989952/",
+    "extract": "The first museum built in modern Greece is open to the public once again in its humble stone structure by the Parthenon. Greece's culture minister calls it \"a space for dialogue between the past and the present\""
+   },
+   "published": "Mon, 30 Nov 2026 19:07:41 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "An Experimental Combination Therapy Might Be the 'Closest to Cure' Ever Found for Pancreatic Cancer, One of the Deadliest Cancers",
+   "article": {
+    "title": "An Experimental Combination Therapy Might Be the 'Closest to Cure' Ever Found for Pancreatic Cancer, One of the Deadliest Cancers",
+    "url": "https://www.smithsonianmag.com/smart-news/an-experimental-combination-therapy-might-be-the-closest-to-cure-ever-found-for-pancreatic-cancer-one-of-the-deadliest-cancers-180989946/",
+    "extract": "A pill developed by biotech company Revolution Medicines, plus standard chemotherapy, showed promising results in an early clinical trial. But more research is needed before the treatment regimen can be given to patients"
+   },
+   "published": "Mon, 30 Nov 2026 18:13:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Divers Discover the Wreck of the 'Spitfire,' the First Australian-Built Warship, Exactly 128 Years After It Sank",
+   "article": {
+    "title": "Divers Discover the Wreck of the 'Spitfire,' the First Australian-Built Warship, Exactly 128 Years After It Sank",
+    "url": "https://www.smithsonianmag.com/smart-news/divers-discover-the-wreck-of-the-spitfire-the-first-australian-built-warship-exactly-128-years-after-it-sank-180989950/",
+    "extract": "The schooner served the colonial government of New South Wales during the Crimean War. After it foundered in an 1898 cyclone, archival sources reported conflicting information about its final location"
+   },
+   "published": "Mon, 30 Nov 2026 16:41:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+   "article": {
+    "title": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/29/krwawa-sched%d0%b0-po-karolu-wielkim-bratobojcza-bitwa-pod-fontenoy/",
+    "extract": "„Ludwik Pobożny zmarł 20 czerwca 840 roku. Niemal dokładnie rok później jego synowie próbowali wzajemnie się pozabijać. Wszystko, co próbował zbudować, zostało zniweczone, a kruki i wilki ucztowały na ciałach Franków”. Ten cytat idealnie oddaje kontekst bitwy pod Fontenoy. The post Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 29 Nov 2026 14:54:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+   "article": {
+    "title": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/pokrzywy-biczowanie-i-upuszczanie-krwi-jak-dawniej-walczono-z-pozadaniem/",
+    "extract": "Przez stulecia pożądanie uważano za niebezpieczną pokusę, którą należało za wszelką cenę poskromić. Święci rzucali się w pokrzywy, duchowni poddawali się bolesnym umartwieniom, a lekarze zalecali upuszczanie krwi, zimne kąpiele i specjalne diety. Niektóre sposoby walki z popędem seksualnym były równie pomysłowe, co przerażające. The post Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczon"
+   },
+   "published": "Mon, 23 Nov 2026 20:29:15 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Abstynencja seksualna. Historia kulturowa",
+   "article": {
+    "title": "Abstynencja seksualna. Historia kulturowa",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/abstynencja-seksualna-historia-kulturowa/",
+    "extract": "(…) historia – czy tego chcemy, czy nie – kręci się wokół seksu lub… jego braku. The post Abstynencja seksualna. Historia kulturowa first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Mon, 23 Nov 2026 19:22:51 +0000",
+   "image": null
+  },
+  {
+   "id": "c92",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Konferencja prasowa XXXIV Targów Książki Historycznej",
+   "article": {
+    "title": "Konferencja prasowa XXXIV Targów Książki Historycznej",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/22/konferencja-prasowa-xxxiv-targow-ksiazki-historycznej/",
+    "extract": "Fundacja Historia i Kultura oraz Porozumienie Wydawców Książki Historycznej zapraszają na konferencję prasową XXXIV Targów Książki Historycznej, która odbędzie się 24 listopada (wtorek) 2026 r. o godz. 12.00 w Sali Kinowej Zamku Królewskiego w Warszawie – Muzeum The post Konferencja prasowa XXXIV Targów Książki Historycznej first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 22 Nov 2026 17:07:23 +0000",
+   "image": null
+  },
+  {
+   "id": "c93",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL",
+   "article": {
+    "title": "Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/21/tragedia-pod-otloczynem-najwieksza-katastrofa-kolejowa-w-historii-prl/",
+    "extract": "19 sierpnia 1980 roku, wczesnym rankiem, pod Otłoczynem doszło do największej katastrofy kolejowej w powojennej historii Polski. W czołowym zderzeniu dwóch pociągów zginęło 67 osób, a 64 zostały ranne. Siła uderzenia była tak ogromna, że jeden z wagonów praktycznie przestał istnieć. The post Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL first appeared on CiekawostkiHistory"
+   },
+   "published": "Sat, 21 Nov 2026 09:59:11 +0000",
+   "image": null
+  },
+  {
+   "id": "c94",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?",
+   "article": {
+    "title": "Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/19/jak-ludwik-pobozny-bratanka-oslepil-i-pokute-odbyc-musial/",
+    "extract": "Czy ktoś wprowadził Ludwika Pobożnego w błąd? A może jego bratanek rzeczywiście się zbuntował? Tak czy inaczej, cesarz potraktował go wyjątkowo brutalnie. Dopiero wymowny tekst wizyjny i seria nieszczęść, które dotknęły państwo, skłoniły władcę do odpokutowania za swój czyn. The post Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał? first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Thu, 19 Nov 2026 07:38:49 +0000",
+   "image": null
+  },
+  {
+   "id": "c95",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Nil. Rzeka dziejów",
+   "article": {
+    "title": "Nil. Rzeka dziejów",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/19/nil-rzeka-dziejow/",
+    "extract": "Zapraszamy do niezwykłej podróży The post Nil. Rzeka dziejów first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Thu, 19 Nov 2026 06:43:29 +0000",
+   "image": null
+  }
+ ]
+}
