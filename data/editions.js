@@ -1,5 +1,429 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-02": {
+    "date": "2026-12-02",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "world",
+        "published": "2026-12-01",
+        "who": "Linus Tech Tips",
+        "initials": "LT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips nazwał Googlebooka „najgorszą premierą, jaką widział”",
+        "summary": "Linus Sebastian przez jakiś czas używał na co dzień Googlebooka, następcy Chromebooków. W opisie filmu pisze, że Google nie powinien był go wypuszczać.",
+        "body": [
+          "Na kanale Linus Tech Tips 1 grudnia wieczorem ukazał się film „The Worst Launch I’ve Ever Seen - Googlebook”. Linus Sebastian bierze w nim na warsztat Googlebooka, czyli laptopa, którego Google od miesięcy zapowiadał jako następcę Chromebooków.",
+          "W opisie Linus pisze, że po próbie używania sprzętu na co dzień uważa, że Google nie powinien był go wypuszczać. Rozdziały filmu dotyczą m.in. systemu, funkcji „Magic Pointer”, braku obsługi aplikacji desktopowych i „jasnych stron” urządzenia.",
+          "Do rana 2 grudnia (odczyt ok. 6:15) film miał ok. 933 tys. wyświetleń i ponad tysiąc komentarzy. Najwyżej oceniane komentarze krytykują Google za porzucanie własnych produktów i dublowanie ich kolejnymi."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=XL8BtBxD1IQ",
+            "origin": true
+          }
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/XL8BtBxD1IQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/XL8BtBxD1IQ/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=XL8BtBxD1IQ",
+          "alt": "Miniatura filmu Linus Tech Tips o Googlebooku",
+          "caption": "Miniatura filmu, w którym Linus ocenia Googlebooka."
+        },
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "Film to recenzja Googlebooka po kilku tygodniach codziennego używania. Linus ocenia system, nowe funkcje i braki w aplikacjach, a werdykt jest w tytule."
+        },
+        "insta": {
+          "tytul": "Linus używał nowego laptopa Google i mówi wprost: nie powinni go wypuszczać",
+          "opis": "Googlebook miał zastąpić Chromebooki. Według Linusa to najgorsza premiera, jaką widział."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-01",
+        "who": "jacksepticeye",
+        "initials": "JS",
+        "category": "Charytatywnie",
+        "hype": 3,
+        "title": "jacksepticeye zapowiedział charytatywny stream Thankmas na 5 grudnia",
+        "summary": "Irlandzki youtuber ogłosił w shorcie, że Thankmas wystartuje 5 grudnia. To jego świąteczny stream, na którym od lat zbiera pieniądze dla organizacji charytatywnych.",
+        "body": [
+          "Sean McLoughlin, znany jako jacksepticeye, wrzucił 1 grudnia krótki film „Thankmas stream is coming Dec. 5th!”. Zapowiada w nim tegoroczną edycję swojego świątecznego streamu.",
+          "Thankmas to charytatywna transmisja, na której jacksepticeye razem z innymi twórcami zbiera pieniądze dla organizacji pomocowych. Wcześniejsze edycje przyniosły miliony dolarów.",
+          "Pod zapowiedzią widzowie piszą, że czekają na stream, a część z nich wspomina, że ogląda kanał od lat. Organizacji, dla której zbiórka będzie w tym roku, film nie podaje."
+        ],
+        "sources": [
+          {
+            "name": "jacksepticeye / YouTube",
+            "url": "https://www.youtube.com/shorts/TEyT-xp0dW8",
+            "origin": true
+          },
+          {
+            "name": "ABC News",
+            "url": "https://abcnews.go.com/Business/wireStory/irish-youtuber-turned-niche-millions-charities-holiday-livestreams-116445191"
+          }
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/TEyT-xp0dW8/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/TEyT-xp0dW8/hqdefault.jpg",
+          "credit": "jacksepticeye / YouTube",
+          "href": "https://www.youtube.com/watch?v=TEyT-xp0dW8",
+          "alt": "Kadr z zapowiedzi streamu Thankmas",
+          "caption": "Kadr z shorta, w którym jacksepticeye zapowiada Thankmas."
+        },
+        "caption": {
+          "credit": "jacksepticeye / YouTube",
+          "text": "Krótka zapowiedź z datą tegorocznego Thankmas. To z tego filmu wiadomo, że stream ruszy 5 grudnia."
+        },
+        "insta": {
+          "tytul": "jacksepticeye wraca z Thankmas. Charytatywny stream rusza 5 grudnia",
+          "opis": "Na poprzednich edycjach razem z innymi twórcami zebrał miliony dolarów na cele charytatywne."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-01",
+        "who": "Ariana Grande",
+        "initials": "AG",
+        "category": "Muzyka",
+        "hype": 4,
+        "title": "Trasa Ariany Grande trafi na Peacock w dwóch częściach, 11 i 12 grudnia",
+        "summary": "Ariana Grande pokazała zwiastun „the eternal sunshine tour: A Two-Part Event”. Zapis trasy pojawi się w serwisie Peacock 11 i 12 grudnia, a do tego wyjdzie album koncertowy.",
+        "body": [
+          "1 grudnia na kanale Ariany Grande pojawił się oficjalny zwiastun „the eternal sunshine tour: A Two-Part Event”. To zapis jej trasy koncertowej przygotowany dla serwisu Peacock.",
+          "Według opisu pierwsza część trafi na platformę 11 grudnia, a druga 12 grudnia. W opisie jest też link do zapisów na album koncertowy z trasy.",
+          "Pod zwiastunem fani z innych krajów dopytują, czy materiał będzie dostępny poza USA. Informacji o tym w opisie nie ma. Do rana 2 grudnia (ok. 6:15) zwiastun obejrzano ok. 217 tys. razy."
+        ],
+        "sources": [
+          {
+            "name": "Ariana Grande / YouTube",
+            "url": "https://www.youtube.com/shorts/IUJJ1FEQFE8",
+            "origin": true
+          }
+        ],
+        "ig": [
+          "arianagrande"
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/IUJJ1FEQFE8/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/IUJJ1FEQFE8/hqdefault.jpg",
+          "credit": "Ariana Grande / YouTube",
+          "href": "https://www.youtube.com/watch?v=IUJJ1FEQFE8",
+          "alt": "Kadr ze zwiastuna eternal sunshine tour",
+          "caption": "Kadr ze zwiastuna zapisu trasy na Peacock."
+        },
+        "caption": {
+          "credit": "Ariana Grande / YouTube",
+          "text": "Oficjalny zwiastun zapisu trasy z datami premiery na Peacock. Z opisu pochodzi też informacja o albumie koncertowym."
+        },
+        "insta": {
+          "tytul": "Trasa Ariany Grande wyjdzie jako film w dwóch częściach",
+          "opis": "Peacock pokaże ją 11 i 12 grudnia. Do tego będzie album koncertowy 🎤"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-01",
+        "who": "Eleven",
+        "initials": "EL",
+        "category": "YouTube",
+        "hype": 3,
+        "title": "Eleven wrócił do korzeni i znów gra w SCP: Containment Breach",
+        "summary": "Eleven zapowiadał powrót do starych formatów i dotrzymał słowa. Nowy odcinek z SCP: Containment Breach w ciągu nocy zebrał ponad 80 tys. wyświetleń.",
+        "body": [
+          "Eleven wrzucił 1 grudnia wieczorem film „AH SH*T HERE WE GO AGAIN” z gry SCP: Containment Breach (Ultimate Edition Reborn). W opisie przypomina, że mówił o planach powrotu do korzeni, i dodaje, że nie kłamał.",
+          "SCP to seria, z którą wielu widzów kojarzy starsze filmy z jego kanału. Na końcu odcinka gra muzyka z menu gry.",
+          "Do rana 2 grudnia (ok. 6:15) film miał ok. 82 tys. wyświetleń i ok. 6,3 tys. polubień. W komentarzach widzowie cieszą się z nostalgicznego odcinka i chwalą twórcę, że po latach dalej utrzymuje widownię."
+        ],
+        "sources": [
+          {
+            "name": "Eleven / YouTube",
+            "url": "https://www.youtube.com/watch?v=aeUBn1ur3BM",
+            "origin": true
+          }
+        ],
+        "ig": [
+          "elekkartofelek"
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/aeUBn1ur3BM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/aeUBn1ur3BM/hqdefault.jpg",
+          "credit": "Eleven / YouTube",
+          "href": "https://www.youtube.com/watch?v=aeUBn1ur3BM",
+          "alt": "Miniatura filmu Elevena z SCP: Containment Breach",
+          "caption": "Miniatura odcinka, którym Eleven wraca do SCP."
+        },
+        "caption": {
+          "credit": "Eleven / YouTube",
+          "text": "To odcinek, który Eleven sam opisuje jako powrót do korzeni. Gra SCP: Containment Breach w nowej wersji."
+        },
+        "insta": {
+          "tytul": "Eleven obiecał powrót do korzeni i wrócił do SCP",
+          "opis": "Widzowie piszą o nostalgii, a film w jedną noc zrobił ponad 80 tys. wyświetleń."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-01",
+        "who": "Arkadikuss",
+        "initials": "AK",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Arkadikuss ostrzega przed fałszywymi „portami” GTA 6 na PC",
+        "summary": "Oficjalnego GTA 6 na komputery nadal nie ma. Arkadikuss zebrał w filmie, co dzieje się wokół nieoficjalnych projektów, i ostrzega przed repozytoriami udającymi pecetową wersję gry.",
+        "body": [
+          "W filmie „Pecetowy burdel wokół GTA 6. Porty, rankingi i dramy” Arkadikuss opisuje, co dzieje się wokół prób uruchomienia GTA 6 na komputerach. Oficjalnej wersji PC Rockstar nie wydał.",
+          "Według opisu filmu konto GitHuba na X pochwaliło projekt do uruchamiania plików z PS5 na komputerze, a potem skasowało wpis. Twórcy takich projektów pokazują grę na starszych kartach graficznych, ale przy kilku klatkach na sekundę i mocno okrojonej grafice.",
+          "Najważniejsza część dotyczy bezpieczeństwa. Arkadikuss przytacza ustalenia badaczy, którzy znaleźli na GitHubie setki złośliwych repozytoriów. Część z nich miała udawać pecetowe GTA 6 i instalować program kradnący hasła. Sam adres GitHuba nie oznacza, że ktoś sprawdził pliki.",
+          "W filmie są też rekordy: według Arkadikussa Red Dead Redemption 2 pobiło na Steamie swój rekord jednoczesnych graczy, a album z GTA 6 trafił na szczyt listy Billboard 200."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=DhicAfQ0P0Q",
+            "origin": true
+          }
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/DhicAfQ0P0Q/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/DhicAfQ0P0Q/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=DhicAfQ0P0Q",
+          "alt": "Miniatura filmu Arkadikussa o portach GTA 6 na PC",
+          "caption": "Miniatura filmu o nieoficjalnych portach GTA 6."
+        },
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Film zbiera doniesienia o nieoficjalnych próbach uruchomienia GTA 6 na PC. Główny wątek to ostrzeżenie przed fałszywymi plikami."
+        },
+        "insta": {
+          "tytul": "Nie ściągajcie „GTA 6 na PC”. Część takich plików kradnie hasła",
+          "opis": "Arkadikuss zebrał, co dzieje się wokół nieoficjalnych portów. Oficjalnej wersji na komputery dalej nie ma."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-02",
+        "who": "USA",
+        "initials": "US",
+        "category": "Jedzenie",
+        "hype": 3,
+        "title": "Na Halloween robi się pieczeń w kształcie ludzkiej stopy. Nazywa się „feetloaf”",
+        "summary": "Feetloaf to klopsiec uformowany w stopę, z orzechami brazylijskimi jako paznokciami i keczupem udającym krew.",
+        "body": [
+          "Najstarsza znana wzmianka o tym daniu pochodzi z bloga kulinarnego z 2009 roku. Przepis wziął się z sezonowej książki kucharskiej sprzedawanej przy kasie w sklepie.",
+          "Mięso formuje się w kształt stopy, orzechy brazylijskie robią za paznokcie, a keczup albo sos barbecue za krew. Pierwotnie danie nazywało się „Bloody Stump”, czyli „krwawy kikut”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Feetloaf"
+          },
+          {
+            "name": "triedandtruefavoriterecipes.blogspot.com",
+            "url": "http://triedandtruefavoriterecipes.blogspot.com/2009/10/halloween-dinner-bloody-stump-or-feet.html"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Feetloaf%21_it%27s_what%27s_for_dinner%21.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Feetloaf!_it%27s_what%27s_for_dinner!.jpg",
+          "credit": "Christopher Chapman / Wikimedia Commons, CC BY 2.0",
+          "alt": "Pieczeń mięsna w kształcie ludzkiej stopy na talerzu",
+          "caption": "Feetloaf, czyli pieczeń uformowana na kształt stopy."
+        },
+        "caption": {
+          "credit": "Christopher Chapman / Wikimedia Commons, CC BY 2.0",
+          "text": "Na zdjęciu widać właśnie feetloaf: klops w kształcie stopy z paznokciami z orzechów."
+        },
+        "insta": {
+          "tytul": "Na Halloween niektórzy pieką klopsa w kształcie ludzkiej stopy",
+          "opis": "Paznokcie robi się z orzechów brazylijskich, a krew z keczupu. Nazywa się to feetloaf."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-02",
+        "who": "Muzyka",
+        "initials": "MU",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Był zespół metalcore'owy, który śpiewał tylko o Nedzie Flandersie i grał przebrany za niego",
+        "summary": "Okilly Dokilly z Phoenix w Arizonie grało metalcore o sąsiedzie Simpsonów. Muzycy występowali w jego wąsach i swetrach.",
+        "body": [
+          "Okilly Dokilly to amerykański zespół z Phoenix, którego cała twórczość kręciła się wokół Neda Flandersa z „Simpsonów”.",
+          "Członkowie grupy wychodzili na scenę przebrani za Flandersa, a nazwa zespołu to jego słynne powiedzonko."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Okilly_Dokilly"
+          },
+          {
+            "name": "sacurrent.com",
+            "url": "https://www.sacurrent.com/music/pay-tribute-to-ned-flanders-and-catch-metalcore-outfit-okilly-dokilly-at-paper-tiger-20203993"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%22It_feels_like_I%27m_wearing_nothing_at_all%22_screams_Sexy_Flanders%2C_In_front_of_Ned_Flanders-themed_metal_band_Okilly_Dokilly._%2832885763504%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:%22It_feels_like_I%27m_wearing_nothing_at_all%22_screams_Sexy_Flanders,_In_front_of_Ned_Flanders-themed_metal_band_Okilly_Dokilly._(32885763504).jpg",
+          "credit": "Aram Zucker-Scharff from Fairfax, VA, USA / Wikimedia Commons, CC BY 2.0",
+          "alt": "Fan przebrany za Neda Flandersa przed sceną, na której gra zespół Okilly Dokilly",
+          "caption": "Fan w przebraniu Flandersa na koncercie Okilly Dokilly."
+        },
+        "caption": {
+          "credit": "Aram Zucker-Scharff from Fairfax, VA, USA / Wikimedia Commons, CC BY 2.0",
+          "text": "Zdjęcie z koncertu Okilly Dokilly. Na pierwszym planie fan przebrany za Flandersa, w tle zespół."
+        },
+        "insta": {
+          "tytul": "Istniał metalowy zespół, który śpiewał tylko o Nedzie Flandersie",
+          "opis": "Muzycy z Okilly Dokilly grali przebrani za sąsiada Simpsonów. Wąsy i sweter obowiązkowe."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-02",
+        "who": "Tonga",
+        "initials": "TO",
+        "category": "Przyroda",
+        "hype": 3,
+        "title": "Wulkan na Pacyfiku w 2015 r. połączył dwie wyspy w jedną. W 2022 r. kolejny wybuch znów je rozdzielił",
+        "summary": "Hunga Tonga–Hunga Haʻapai to podmorski wulkan koło Tonga. Jego erupcje dwa razy w ciągu kilku lat zmieniły mapę.",
+        "body": [
+          "Hunga Tonga i Hunga Haʻapai były osobnymi wysepkami na szczycie podmorskiego wulkanu. Erupcja z przełomu 2014 i 2015 roku usypała między nimi ląd i połączyła je w jedną wyspę.",
+          "Potężna erupcja w styczniu 2022 roku zniszczyła większość tego lądu i z połączonej wyspy znów zostały osobne kawałki. Wulkan wznosi się ok. 2 km nad dnem morza."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Hunga_Tonga%E2%80%93Hunga_Ha%CA%BBapai"
+          },
+          {
+            "name": "bbc.co.uk",
+            "url": "https://www.bbc.co.uk/news/science-environment-61567521"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Hunga_Tonga%E2%80%93Hunga_Ha%CA%BBapai_on_Sentinel-2_L2A_21_February_2022_%28cropped%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Hunga_Tonga%E2%80%93Hunga_Ha%CA%BBapai_on_Sentinel-2_L2A_21_February_2022_(cropped).jpg",
+          "credit": "ESA / Copernicus Sentinel-2 L2A / Wikimedia Commons, CC BY-SA 3.0 igo",
+          "alt": "Zdjęcie satelitarne resztek wysp Hunga Tonga i Hunga Haʻapai na oceanie",
+          "caption": "Zdjęcie satelitarne Sentinel-2 z 21 lutego 2022 r., po erupcji."
+        },
+        "caption": {
+          "credit": "ESA / Copernicus Sentinel-2 L2A / Wikimedia Commons, CC BY-SA 3.0 igo",
+          "text": "Zdjęcie satelitarne z lutego 2022 roku, już po wielkiej erupcji. Widać, ile zostało z wyspy, która powstała w 2015 roku."
+        },
+        "insta": {
+          "tytul": "Wulkan połączył dwie wyspy w jedną, a 7 lat później znów je rozdzielił",
+          "opis": "Tak było z Hunga Tonga koło Tonga: ląd powstał w 2015 roku, a erupcja w 2022 roku go zniszczyła."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-02",
+        "who": "Francja",
+        "initials": "FR",
+        "category": "Historia",
+        "hype": 3,
+        "title": "W XVIII w. hrabia Saint-Germain twierdził, że ma 500 lat. Do dziś nie wiadomo, kim był",
+        "summary": "Tajemniczy hrabia bywał na europejskich dworach i znał Casanovę i Woltera. Jego prawdziwego nazwiska i pochodzenia nie ustalono.",
+        "body": [
+          "Hrabia Saint-Germain zmarł w 1784 roku, ale nawet rok jego urodzenia jest niepewny: podaje się 1691 albo 1712. Zajmował się alchemią, nauką i sztuką i obracał się wśród elit, m.in. Casanovy, Woltera i Mozarta.",
+          "O swoim pochodzeniu opowiadał sprzeczne historie, w tym że ma 500 lat. Po jego śmierci różne osoby twierdziły, że go spotkały."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Count_of_St._Germain"
+          },
+          {
+            "name": "davidpratt.info",
+            "url": "http://davidpratt.info/st-germain1.htm"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Count_of_St_Germain.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Count_of_St_Germain.jpg",
+          "credit": "Nicolas Thomas / Wikimedia Commons, Public domain",
+          "alt": "Dawny portret mężczyzny w peruce, hrabiego Saint-Germain",
+          "caption": "Portret hrabiego Saint-Germain."
+        },
+        "caption": {
+          "credit": "Nicolas Thomas / Wikimedia Commons, Public domain",
+          "text": "To portret hrabiego Saint-Germain, człowieka, którego prawdziwej tożsamości nie znamy do dziś."
+        },
+        "insta": {
+          "tytul": "W XVIII w. pewien hrabia mówił, że ma 500 lat. Nikt nie wie, kim był",
+          "opis": "Saint-Germain znał Casanovę i Woltera, a jego prawdziwego nazwiska do dziś nie ustalono."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-02",
+        "who": "Telewizja",
+        "initials": "TE",
+        "category": "Popkultura",
+        "hype": 3,
+        "title": "Gdy postać w serialu z sezonu na sezon staje się karykaturą, nazywa się to „flanderyzacją”",
+        "summary": "Nazwa pochodzi od Neda Flandersa z „Simpsonów”, który z miłego sąsiada zmienił się w religijnego fanatyka.",
+        "body": [
+          "Termin wymyślili użytkownicy serwisu TV Tropes. Chodzi o proces, w którym jedna cecha postaci jest z czasem coraz bardziej upraszczana i wyolbrzymiana.",
+          "Ned Flanders zaczynał jako życzliwy, wierzący sąsiad, a z biegiem lat scenarzyści zrobili z niego dogmatycznego kaznodzieję. Flanderyzację często łączy się ze spadkiem jakości serialu."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Flanderization"
+          },
+          {
+            "name": "buzzfeed.com",
+            "url": "https://www.buzzfeed.com/emmacooke24/tv-shows-jumped-the-shark"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Winston_Rowntree_-_Sitcom_Flanderization.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Winston_Rowntree_-_Sitcom_Flanderization.png",
+          "credit": "Winston Rowntree / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Komiks pokazujący, jak postać z sitcomu zmienia się w karykaturę",
+          "caption": "Komiks Winstona Rowntree o flanderyzacji."
+        },
+        "caption": {
+          "credit": "Winston Rowntree / Wikimedia Commons, CC BY-SA 4.0",
+          "text": "Komiks w kilku kadrach pokazuje flanderyzację: postać z serialu z czasem sprowadza się do jednej przesadzonej cechy."
+        },
+        "insta": {
+          "tytul": "Kiedy postać w serialu robi się karykaturą, mówi się na to flanderyzacja",
+          "opis": "Od Neda Flandersa z Simpsonów. Zaczynał jako miły sąsiad, skończył jako fanatyk."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-01": {
     "date": "2026-12-01",
     "ryby": [],

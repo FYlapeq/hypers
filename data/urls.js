@@ -1,5 +1,21 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-02": {
+  "luz": [
+   "artykuly/2026-12-02/linus-tech-tips-nazwal-googlebooka-najgorsza-premiera-jaka-widzial.html",
+   "artykuly/2026-12-02/jacksepticeye-zapowiedzial-charytatywny-stream-thankmas-na-5-grudnia.html",
+   "artykuly/2026-12-02/trasa-ariany-grande-trafi-na-peacock-w-dwoch-czesciach-11-i-12-grudnia.html",
+   "artykuly/2026-12-02/eleven-wrocil-do-korzeni-i-znow-gra-w-scp-containment-breach.html",
+   "artykuly/2026-12-02/arkadikuss-ostrzega-przed-falszywymi-portami-gta-6-na-pc.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-02/na-halloween-robi-sie-pieczen-w-ksztalcie-ludzkiej-stopy-nazywa-sie.html",
+   "artykuly/2026-12-02/byl-zespol-metalcore-owy-ktory-spiewal-tylko-o-nedzie-flandersie.html",
+   "artykuly/2026-12-02/wulkan-na-pacyfiku-w-2015-r-polaczyl-dwie-wyspy-w-jedna-w-2022.html",
+   "artykuly/2026-12-02/w-xviii-w-hrabia-saint-germain-twierdzil-ze-ma-500-lat-do-dzis-nie.html",
+   "artykuly/2026-12-02/gdy-postac-w-serialu-z-sezonu-na-sezon-staje-sie-karykatura-nazywa.html"
+  ]
+ },
  "2026-12-01": {
   "luz": [
    "artykuly/2026-12-01/hinol-i-jano-z-polskiej-wersji-wydali-podirytowany-stary-h-j-czwarty.html",
