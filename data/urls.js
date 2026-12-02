@@ -2,6 +2,9 @@
 window.HYPERS_URLS = {
  "2026-12-02": {
   "luz": [
+   "artykuly/2026-12-02/lukasyno-wydal-klip-z-gor-po-morze-z-ludowymi-tancerzami-i-spiewem.html",
+   "artykuly/2026-12-02/xntentacion-i-randombruce-rozegrali-wielki-final-swojego-szachowego.html",
+   "artykuly/2026-12-02/bachus-pokazal-nowy-sposob-na-widok-z-pierwszej-osoby-w-gta-6.html",
    "artykuly/2026-12-02/linus-tech-tips-nazwal-googlebooka-najgorsza-premiera-jaka-widzial.html",
    "artykuly/2026-12-02/jacksepticeye-zapowiedzial-charytatywny-stream-thankmas-na-5-grudnia.html",
    "artykuly/2026-12-02/trasa-ariany-grande-trafi-na-peacock-w-dwoch-czesciach-11-i-12-grudnia.html",
@@ -9,6 +12,12 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-02/arkadikuss-ostrzega-przed-falszywymi-portami-gta-6-na-pc.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-02/kurom-zakladano-kiedys-okulary-rozowe-szkla-mialy-zniechecac.html",
+   "artykuly/2026-12-02/w-1725-r-profesor-uznal-rzezbione-kamienie-za-skamienialosci.html",
+   "artykuly/2026-12-02/w-kosowie-chlopcow-nazywa-sie-tonibler-na-czesc-tony-ego-blaira.html",
+   "artykuly/2026-12-02/filozof-zmienil-nazwisko-na-fm-2030-bo-wierzyl-ze-rok-2030-bedzie.html",
+   "artykuly/2026-12-02/winterval-z-birmingham-do-dzis-uchodzi-za-probe-skasowania-swiat.html",
+   "artykuly/2026-12-02/glowe-olivera-cromwella-odcieto-trzy-lata-po-jego-smierci.html",
    "artykuly/2026-12-02/na-halloween-robi-sie-pieczen-w-ksztalcie-ludzkiej-stopy-nazywa-sie.html",
    "artykuly/2026-12-02/byl-zespol-metalcore-owy-ktory-spiewal-tylko-o-nedzie-flandersie.html",
    "artykuly/2026-12-02/wulkan-na-pacyfiku-w-2015-r-polaczyl-dwie-wyspy-w-jedna-w-2022.html",

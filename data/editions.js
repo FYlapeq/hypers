@@ -5,6 +5,141 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "pl",
+        "published": "2026-12-02",
+        "who": "Lukasyno",
+        "initials": "LU",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Lukasyno wydał klip „Z gór po morze” z ludowymi tancerzami i śpiewem Moniki Horodek-Jaworskiej",
+        "summary": "Lukasyno pokazał czwarty teledysk z albumu „Amor Fati”, który wyszedł 27 listopada. W „Z gór po morze” rap łączy się ze śpiewem etnicznym, skrzypcami i tańcem ludowym.",
+        "body": [
+          "Lukasyno opublikował 2 grudnia na YouTube teledysk do utworu „Z gór po morze”. Według opisu to czwarty klip z płyty „Amor Fati”, która ukazała się 27 listopada 2026 roku.",
+          "W utworze śpiewa Monika Horodek-Jaworska, na skrzypcach gra Jan Jaworski, a na sazie i dwojnicy Ridnovir. Produkcją zajął się Kriso, a miksem i masteringiem Slang Studio.",
+          "Klip ma wyraźnie ludowy charakter: kostiumy przygotował Podlaski Instytut Kultury, za choreografię i konsultację strojów ludowych odpowiadała Julita Balejko, a w teledysku tańczą m.in. członkowie Zespołu Pieśni i Tańca Kurpie Zielone. Reżyserem wideo jest King Yeti.",
+          "W komentarzach widzowie chwalą połączenie rapu z muzyką etniczną, a część z nich podkreśla, że Lukasyno reprezentuje Podlasie. Około 14:20 film miał niecałe 3 tys. wyświetleń i ponad 450 polubień."
+        ],
+        "sources": [
+          {
+            "name": "Lukasyno Official / YouTube",
+            "url": "https://www.youtube.com/watch?v=EzR7sDtff-k",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=EzR7sDtff-k",
+        "caption": {
+          "credit": "Lukasyno Official / YouTube",
+          "text": "Kadr z teledysku „Z gór po morze”. To czwarty klip z albumu „Amor Fati”, w którym rap spotyka się z ludowym śpiewem i tańcem."
+        },
+        "ig": [
+          "lukasynoofficial"
+        ],
+        "insta": {
+          "tytul": "Lukasyno wrzucił klip, w którym rap spotyka się z ludowym śpiewem i tańcem",
+          "opis": "„Z gór po morze” to już czwarty teledysk z płyty „Amor Fati”. Śpiewa Monika Horodek-Jaworska, tańczą m.in. ludzie z zespołu Kurpie Zielone."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/EzR7sDtff-k/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/EzR7sDtff-k/hqdefault.jpg",
+          "credit": "Lukasyno Official / YouTube",
+          "href": "https://www.youtube.com/watch?v=EzR7sDtff-k",
+          "alt": "Miniatura teledysku Lukasyno „Z gór po morze”",
+          "caption": "Miniatura teledysku „Z gór po morze” z albumu „Amor Fati”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-01",
+        "who": "xntentacion",
+        "initials": "XN",
+        "category": "Szachy",
+        "hype": 2,
+        "title": "xntentacion i RandomBruce rozegrali wielki finał swojego szachowego pojedynku",
+        "summary": "Szachowy youtuber xntentacion wrzucił ponad 80-minutowy finał rywalizacji z RandomBrucem: dziewięć partii, każda z osobną oceną. W opisie filmu przypiął link do zbiórki na rzecz zwierząt.",
+        "body": [
+          "xntentacion, który na YouTube uczy szachów i komentuje partie, opublikował 1 grudnia film „XN vs RANDOMBRUCE - WIELKI FINAŁ”. To zamknięcie serii pojedynków z RandomBrucem.",
+          "Według rozpiski w opisie w finale rozegrano dziewięć partii, a po każdej przychodzi jej ocena. Film zaczyna się od fragmentu, w którym RandomBruce ma wątpliwości co do sposobu liczenia punktów. Całość trwa ok. 85 minut.",
+          "Na samej górze opisu xntentacion umieścił link do zbiórki w serwisie ratujemyzwierzaki.pl. Widzowie w komentarzach zachęcają do wpłat, a sporo z nich żartuje z punktów, które RandomBruce miał dostać „na zachętę”.",
+          "Około 14:20 film miał ok. 47 tys. wyświetleń i blisko 800 polubień."
+        ],
+        "sources": [
+          {
+            "name": "xntentacion / YouTube",
+            "url": "https://www.youtube.com/watch?v=xnvuPLH80Iw",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=xnvuPLH80Iw",
+        "caption": {
+          "credit": "xntentacion / YouTube",
+          "text": "Miniatura finału pojedynku xntentaciona z RandomBrucem. W filmie jest dziewięć partii i ocena każdej z nich."
+        },
+        "ig": [
+          "fake_chess_coach"
+        ],
+        "insta": {
+          "tytul": "xntentacion i RandomBruce zagrali wielki finał swojego szachowego starcia",
+          "opis": "Dziewięć partii, ocena po każdej i spór o punktację na start. W opisie filmu jest link do zbiórki dla zwierzaków."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/xnvuPLH80Iw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/xnvuPLH80Iw/hqdefault.jpg",
+          "credit": "xntentacion / YouTube",
+          "href": "https://www.youtube.com/watch?v=xnvuPLH80Iw",
+          "alt": "Miniatura filmu XN vs RandomBruce - wielki finał",
+          "caption": "Miniatura filmu „XN vs RANDOMBRUCE - WIELKI FINAŁ”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-01",
+        "who": "Bachus",
+        "initials": "BA",
+        "category": "Gry",
+        "hype": 2,
+        "title": "Bachus pokazał nowy sposób na widok z pierwszej osoby w GTA 6 po aktualizacji z 30 listopada",
+        "summary": "Rockstar w ostatniej aktualizacji usunął glitch, który dawał widok z pierwszej osoby w GTA 6. Bachus w nowym filmie pokazuje inny sposób, który według niego znów działa na PS5 i Xboksach Series X/S.",
+        "body": [
+          "GTA 6 nie ma oficjalnie trybu pierwszoosobowego, ale gracze szybko znaleźli glitch, który go włączał. Według opisu filmu Bachusa Rockstar usunął go w aktualizacji z 30 listopada 2026 roku.",
+          "W filmie „GTA 6 – NOWY GLITCH NA PIERWSZĄ OSOBĘ! (Po aktualizacji)” Bachus pokazuje krok po kroku nowy sposób. Jak pisze w opisie, pozwala on znów jeździć, strzelać i zwiedzać Vice City z perspektywy pierwszej osoby na PS5 i Xbox Series X/S.",
+          "Widzowie w komentarzach żartują, że jeden glitch załatano, a drugi pojawił się w jego miejsce, i spodziewają się, że kolejna aktualizacja też go usunie.",
+          "Około 14:20 film miał ponad 10 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Bachus / YouTube",
+            "url": "https://www.youtube.com/watch?v=CLfjcLmTat8",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=CLfjcLmTat8",
+        "caption": {
+          "credit": "Bachus / YouTube",
+          "text": "Miniatura poradnika Bachusa. Film pokazuje, jak po aktualizacji z 30 listopada znów włączyć widok z pierwszej osoby w GTA 6."
+        },
+        "ig": [
+          "bachus_to_ja"
+        ],
+        "insta": {
+          "tytul": "Rockstar załatał pierwszą osobę w GTA 6, a Bachus już znalazł nowy sposób",
+          "opis": "Po aktualizacji z 30 listopada stary glitch nie działa. Bachus pokazał inny, który według niego działa na PS5 i Xboksie."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/CLfjcLmTat8/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/CLfjcLmTat8/hqdefault.jpg",
+          "credit": "Bachus / YouTube",
+          "href": "https://www.youtube.com/watch?v=CLfjcLmTat8",
+          "alt": "Miniatura filmu Bachusa o glitchu na pierwszą osobę w GTA 6",
+          "caption": "Miniatura filmu „GTA 6 – NOWY GLITCH NA PIERWSZĄ OSOBĘ!”."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "world",
         "published": "2026-12-01",
         "who": "Linus Tech Tips",
@@ -217,6 +352,252 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-02",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Kurom zakładano kiedyś okulary. Różowe szkła miały zniechęcać je do dziobania się nawzajem",
+        "summary": "Na początku XX wieku w USA masowo sprzedawano malutkie okulary dla kur. Miały ograniczać wydziobywanie piór i atakowanie innych ptaków.",
+        "body": [
+          "Kurze okulary nie zasłaniały ptakom widoku do przodu, w przeciwieństwie do klapek. Niektóre miały różowe szkła, bo uważano, że dzięki nim kura nie zauważy krwi u innych kur, co mogło nasilać agresję.",
+          "W Stanach Zjednoczonych produkowano je masowo już na początku XX wieku. Dziś są gratką dla kolekcjonerów."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Chicken_eyeglasses"
+          },
+          {
+            "name": "Chicago Tribune",
+            "url": "https://www.chicagotribune.com/1986/07/18/blinders-make-a-spectacle-for-chicken-hearted-collectors/"
+          }
+        ],
+        "insta": {
+          "tytul": "Kiedyś kurom zakładało się okulary. Serio",
+          "opis": "Malutkie okulary, czasem z różowymi szkłami, miały powstrzymać kury przed dziobaniem się nawzajem. W USA sprzedawano je masowo już na początku XX wieku."
+        },
+        "caption": {
+          "credit": "Wikimedia Commons",
+          "text": "Stara ilustracja pokazuje okulary dla kur. Tak wyglądały ochraniacze sprzedawane hodowcom w USA."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/Eye_Glasses_For_Chickens.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Eye_Glasses_For_Chickens.png",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Rysunek kurzych okularów",
+          "caption": "Ilustracja okularów dla kur."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-02",
+        "who": "Niemcy",
+        "initials": "DE",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "W 1725 r. profesor uznał rzeźbione kamienie za skamieniałości. Podrzucili mu je złośliwi koledzy",
+        "summary": "Johann Beringer z Würzburga opisał w książce „skamieniałości” z dziwnymi stworzeniami i hebrajskim imieniem Boga. Okazało się, że to wyrzeźbiony wapień.",
+        "body": [
+          "Beringer był dziekanem wydziału medycyny Uniwersytetu w Würzburgu. Znalezione w 1725 r. kamienie z wymyślonymi zwierzętami uznał za skamieniałości, a te z imieniem Boga po hebrajsku nawet za dzieło boskie. Ówcześni naukowcy nie byli jeszcze pewni, czym są skamieniałości.",
+          "Wydał o nich książkę, a niedługo potem odkrył, że padł ofiarą mistyfikacji. Kamienie nazywa się dziś „kamieniami kłamliwymi” (Lügensteine)."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Beringer%27s_Lying_Stones"
+          },
+          {
+            "name": "Archaeology Magazine",
+            "url": "https://archive.archaeology.org/online/features/hoaxes/beringer.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Profesor napisał książkę o skamieniałościach, które wyrzeźbili mu koledzy",
+          "opis": "W 1725 r. Johann Beringer z Würzburga uwierzył w kamienie z dziwnymi zwierzętami. Dziś nazywa się je „kamieniami kłamliwymi”."
+        },
+        "caption": {
+          "credit": "MBq / Wikimedia Commons",
+          "text": "Kamienie Beringera w muzeum Senckenberga. Widać wyrzeźbione w wapieniu postacie, które miały udawać skamieniałości."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Luegensteine_Senckenberg.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Luegensteine_Senckenberg.jpg",
+          "credit": "MBq / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Kamienie z wyrzeźbionymi stworzeniami w gablocie muzeum",
+          "caption": "„Kamienie kłamliwe” Beringera w Muzeum Senckenberga."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-02",
+        "who": "Kosowo",
+        "initials": "KS",
+        "category": "Język",
+        "hype": 3,
+        "title": "W Kosowie chłopców nazywa się Tonibler, na cześć Tony'ego Blaira",
+        "summary": "Po wojnie w Kosowie część rodziców nadawała synom imię Toni albo Tonibler. To podziękowanie dla brytyjskiego premiera za rolę w kampanii NATO w 1999 r.",
+        "body": [
+          "Tony Blair był w Kosowie uważany za jedną z kluczowych postaci, dzięki którym Slobodan Milošević stracił władzę. Chłopcy urodzeni po wojnie dostawali więc czasem imię Toni lub Tonibler.",
+          "W 2010 r. Blair spotkał w Kosowie kilku małych imienników. W czerwcu 2024 r. wrócił i poznał pięciu już dorosłych Toniblerów."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Tonibler"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/10576544"
+          }
+        ],
+        "insta": {
+          "tytul": "W Kosowie są faceci o imieniu Tonibler. Tak, od Tony'ego Blaira",
+          "opis": "Po wojnie z 1999 r. rodzice nadawali synom imię na cześć brytyjskiego premiera. W 2024 r. Blair spotkał pięciu dorosłych imienników."
+        },
+        "caption": {
+          "credit": "Wikimedia Commons",
+          "text": "Tony Blair podczas wizyty w Kosowie z chłopcami nazwanymi jego imieniem. Zdjęcie pokazuje imienników, o których jest ciekawostka."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Tony_Blair_in_Kosovo_with_children_named_after_him2.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Tony_Blair_in_Kosovo_with_children_named_after_him2.jpg",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Tony Blair z imiennikami w Kosowie",
+          "caption": "Tony Blair z imiennikami w Kosowie."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-02",
+        "who": "Futurologia",
+        "initials": "FM",
+        "category": "Ludzie",
+        "hype": 3,
+        "title": "Filozof zmienił nazwisko na FM-2030, bo wierzył, że rok 2030 będzie przełomowy",
+        "summary": "Fereidoun M. Esfandiary, futurysta i transhumanista, przyjął imię FM-2030. Nawiązywał w nim do swoich przewidywań na 2030 rok.",
+        "body": [
+          "FM-2030 urodził się w 1930 r. w Belgii jako Fereidoun M. Esfandiary. Był pisarzem, wykładowcą, futurystą, a nawet olimpijczykiem.",
+          "Rozgłos przyniosła mu książka „Are You a Transhuman?” z 1989 r.. Zmarł w 2000 r."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/FM-2030"
+          },
+          {
+            "name": "New York Public Library Archives",
+            "url": "https://archives.nypl.org/mss/4846"
+          }
+        ],
+        "insta": {
+          "tytul": "Gość zmienił nazwisko na FM-2030, bo tak bardzo czekał na rok 2030",
+          "opis": "Fereidoun Esfandiary był futurystą i transhumanistą. Nowe nazwisko wziął od swoich przewidywań na rok 2030."
+        },
+        "caption": {
+          "credit": "Flora Schnall / Wikimedia Commons",
+          "text": "Portret FM-2030, czyli Fereidouna M. Esfandiary'ego. To on przyjął nazwisko z rokiem 2030."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/FM2030.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:FM2030.jpg",
+          "credit": "Flora Schnall, rekonstrukcja Antonu / Wikimedia Commons, domena publiczna",
+          "alt": "Portret FM-2030",
+          "caption": "FM-2030 na portrecie."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-02",
+        "who": "Wielka Brytania",
+        "initials": "UK",
+        "category": "Święta",
+        "hype": 3,
+        "title": "„Winterval” z Birmingham do dziś uchodzi za próbę „skasowania” świąt. To był tylko festiwal miejski",
+        "summary": "W latach 1997–1999 Birmingham organizowało zimowy cykl wydarzeń o nazwie Winterval. Brytyjskie media zrobiły z niego symbol rzekomej walki z Bożym Narodzeniem.",
+        "body": [
+          "Winterval obejmował wydarzenia świeckie i religijne, w tym bożonarodzeniowe. Miał przyciągnąć ludzi do odnowionego centrum miasta. Pierwsza edycja trwała od 20 listopada do 31 grudnia 1997 r., druga od połowy października 1998 do połowy stycznia 1999 r.",
+          "Mimo to w Wielkiej Brytanii nazwa stała się skrótem dla rzekomych prób „przemianowania” świąt, żeby nie urazić osób innych wyznań. Według źródeł to przeinaczenie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Winterval"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2006/dec/08/religion.communities"
+          }
+        ],
+        "insta": {
+          "tytul": "Birmingham miało „skasować” święta. A to był zwykły zimowy festiwal",
+          "opis": "Winterval z lat 1997–1999 obejmował też wydarzenia bożonarodzeniowe. Media i tak zrobiły z niego symbol walki ze świętami 🎄"
+        },
+        "caption": {
+          "credit": "Trinity Mirror Midlands / Wikimedia Commons",
+          "text": "Plakat „Christmas in Birmingham” z 1998 r. Widać, że w ramach Wintervalu miasto i tak promowało święta."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Christmas_in_Birmingham_-_Winterval_poster_1998.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Christmas_in_Birmingham_-_Winterval_poster_1998.jpg",
+          "credit": "Trinity Mirror Midlands / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Plakat Christmas in Birmingham z 1998 roku",
+          "caption": "Plakat świąteczny Birmingham z czasów Wintervalu, 1998."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-02",
+        "who": "Anglia",
+        "initials": "EN",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Głowę Olivera Cromwella odcięto trzy lata po jego śmierci i wystawiono na palu",
+        "summary": "Trzy lata po śmierci Cromwella jego ciało ekshumowano i symbolicznie stracono. Głowa stała na palu nad Westminster Hall co najmniej do 1684 r.",
+        "body": [
+          "Oliver Cromwell, który rządził Anglią po ścięciu króla Karola I, zmarł śmiercią naturalną w 1658 r. Po powrocie monarchii, w 1661 r., wydobyto jego ciało z Opactwa Westminsterskiego i odcięto głowę.",
+          "Głowę wystawiono na sześciometrowym palu na dachu Westminster Hall, gdzie była co najmniej do 1684 r."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Oliver_Cromwell%27s_head"
+          },
+          {
+            "name": "The Trial of Col. Daniel Axtell",
+            "url": "http://www.axtellfamily.org/axfamous/regicide/DanielAxtellTrial1660.htm"
+          }
+        ],
+        "insta": {
+          "tytul": "Cromwella „stracono” trzy lata po jego śmierci",
+          "opis": "W 1661 r. wykopano ciało byłego władcy Anglii i odcięto głowę. Stała na palu nad Westminster Hall co najmniej do 1684 r."
+        },
+        "caption": {
+          "credit": "Wikimedia Commons",
+          "text": "Zdjęcie prasowe z 1911 r. pokazujące głowę przypisywaną Cromwellowi. Ponad 200 lat po wystawieniu na palu wciąż było o niej głośno."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/Cromwell%27s_Head_-_1911_news_photos_%28better_copy_of_news_photo_cropped%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Cromwell%27s_Head_-_1911_news_photos_(better_copy_of_news_photo_cropped).jpg",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Archiwalne zdjęcie głowy Cromwella z 1911 roku",
+          "caption": "Głowa przypisywana Cromwellowi na zdjęciu z 1911 r."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-02",
