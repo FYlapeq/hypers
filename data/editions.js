@@ -1,5 +1,480 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-03": {
+    "date": "2026-12-03",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Biznes",
+        "hype": 5,
+        "title": "IShowSpeed założył własną markę butów Balun. Pierwszy model to piankowe wsuwane Speedy 01 za ok. 60 dolarów",
+        "summary": "IShowSpeed ogłosił w filmie „HUGE ANNOUNCEMENT.” start własnej marki obuwia Balun. Pierwszym modelem są piankowe wsuwane buty Speedy 01 w 11 kolorach, w cenie ok. 60 dolarów.",
+        "body": [
+          "IShowSpeed wrzucił 2 grudnia na YouTube film zatytułowany „HUGE ANNOUNCEMENT.”. Jak podają serwisy sneakersowe Sole Retriever i HotNewHipHop, streamer ogłosił w nim start własnej, samodzielnej marki obuwia o nazwie Balun.",
+          "Pierwszy model to Speedy 01 (SPD-01): wsuwany but z jednego kawałka formowanej pianki EVA, z otworami wentylacyjnymi z przodu i logo Balun. Ma kosztować ok. 60 dolarów i wyjść w 11 kolorach, m.in. czarnym, białym, czerwonym, różowym i miętowym. Sprzedaż ma ruszyć na stronie marki, a dokładnej daty premiery na razie nie podano.",
+          "Według Sole Retriever nazwa marki nawiązuje do piłki nożnej. Serwis cytuje Speeda, który mówi, że wszystko zaczęło się od tego, że ktoś podał mu piłkę i mógł dołączyć do gry, a teraz buduje firmę wokół tej idei.",
+          "Film miał rano 3 grudnia (ok. 6:15) ponad 1,4 mln wyświetleń. W komentarzach widzowie najczęściej gratulują mu przejścia od streamowania w domu do własnej firmy i chwalą, że buty nie są drogie."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube",
+            "url": "https://www.youtube.com/watch?v=nOi0TmZw6uM",
+            "origin": true
+          },
+          {
+            "name": "Sole Retriever",
+            "url": "https://www.soleretriever.com/news/articles/ishowspeed-balun-speedy-01-slip-on-shoe-release-date"
+          },
+          {
+            "name": "HotNewHipHop",
+            "url": "https://www.hotnewhiphop.com/1017528-ishowspeed-balun-speedy-01-sneaker-news"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=nOi0TmZw6uM",
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "To film, w którym IShowSpeed ogłosił start marki Balun. Szczegóły o modelu Speedy 01, cenie i kolorach podają serwisy sneakersowe."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "IShowSpeed ma własną markę butów. Nazywa się Balun",
+          "opis": "Pierwszy model to piankowe wsuwane Speedy 01 za ok. 60 dolarów, w 11 kolorach. Daty premiery jeszcze nie ma."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/nOi0TmZw6uM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/nOi0TmZw6uM/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/watch?v=nOi0TmZw6uM",
+          "alt": "Miniatura filmu IShowSpeed „HUGE ANNOUNCEMENT.”",
+          "caption": "Miniatura filmu, w którym IShowSpeed ogłosił markę Balun."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-02",
+        "who": "Książulo",
+        "initials": "KS",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "Książulo zrobił test smaku z dziewczyną. Film w kilkanaście godzin przekroczył 680 tys. wyświetleń",
+        "summary": "Na kanale Książula wyszedł „TEST SMAKU Z MOJĄ DZIEWCZYNĄ”. Widzowie chwalą w komentarzach Martę za poprowadzenie odcinka.",
+        "body": [
+          "Książulo opublikował 2 grudnia wieczorem film „TEST SMAKU Z MOJĄ DZIEWCZYNĄ”. To kolejny odcinek z serii testów smaku na jego kanale, trwa ok. 42 minut.",
+          "Rano 3 grudnia (ok. 6:15) film miał ponad 680 tys. wyświetleń, ponad 15 tys. polubień i ponad 1,3 tys. komentarzy.",
+          "W komentarzach widzowie chwalą Martę za to, jak ogarnęła cały test, i proponują kary dla przegranego do kolejnych odcinków. Część żartuje, że ekipa przy niej zachowywała się wyjątkowo kulturalnie."
+        ],
+        "sources": [
+          {
+            "name": "Książulo / YouTube",
+            "url": "https://www.youtube.com/watch?v=K6QTAcG3RzY",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=K6QTAcG3RzY",
+        "caption": {
+          "credit": "Książulo / YouTube",
+          "text": "Omawiany odcinek testu smaku. Opisujemy tytuł, statystyki i reakcje widzów, bo film nie ma napisów."
+        },
+        "insta": {
+          "tytul": "Książulo zrobił test smaku ze swoją dziewczyną",
+          "opis": "W kilkanaście godzin ponad 680 tys. wyświetleń, a w komentarzach wszyscy chwalą Martę za ogarnięcie ekipy."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/K6QTAcG3RzY/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/K6QTAcG3RzY/hqdefault.jpg",
+          "credit": "Książulo / YouTube",
+          "href": "https://www.youtube.com/watch?v=K6QTAcG3RzY",
+          "alt": "Miniatura filmu Książula „TEST SMAKU Z MOJĄ DZIEWCZYNĄ”",
+          "caption": "Miniatura omawianego odcinka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-02",
+        "who": "Kinia Tymoszuk",
+        "initials": "KT",
+        "category": "Osiągnięcia",
+        "hype": 3,
+        "title": "Kinia Tymoszuk ma milion subskrypcji na YouTube i świętuje to krótkim filmem",
+        "summary": "Kinia Tymoszuk wrzuciła shorta „WBILIŚMY MILIOOOON!!!”. Kilka dni wcześniej wydała własną piosenkę.",
+        "body": [
+          "Kinia Tymoszuk opublikowała 2 grudnia krótki film „WBILIŚMY MILIOOOON!!!”, w którym świętuje milion subskrypcji na swoim kanale.",
+          "Rano 3 grudnia (ok. 6:15) short miał prawie 90 tys. wyświetleń i prawie 7 tys. polubień. Widzowie gratulują w komentarzach i wspominają jej niedawną piosenkę „Miałeś Być Na Zawsze”, wydaną pod koniec listopada."
+        ],
+        "sources": [
+          {
+            "name": "Kinia Tymoszuk / YouTube",
+            "url": "https://www.youtube.com/shorts/x-HsacsgBg8",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/x-HsacsgBg8",
+        "caption": {
+          "credit": "Kinia Tymoszuk / YouTube",
+          "text": "Short, którym Kinia Tymoszuk ogłosiła milion subskrypcji."
+        },
+        "ig": [
+          "kiniatymoszuk"
+        ],
+        "insta": {
+          "tytul": "Kinia Tymoszuk wbiła milion subów",
+          "opis": "Świętuje krótkim filmem, a w komentarzach fani przypominają jej świeżą piosenkę 🎉"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/x-HsacsgBg8/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/x-HsacsgBg8/hqdefault.jpg",
+          "credit": "Kinia Tymoszuk / YouTube",
+          "href": "https://www.youtube.com/shorts/x-HsacsgBg8",
+          "alt": "Kadr z shorta Kini Tymoszuk o milionie subskrypcji",
+          "caption": "Kadr z shorta „WBILIŚMY MILIOOOON!!!”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-02",
+        "who": "Kaluch",
+        "initials": "KA",
+        "category": "Gaming",
+        "hype": 3,
+        "title": "Kaluch przetestował wszystkie kody do GTA 6. Film ma ponad 200 tys. wyświetleń",
+        "summary": "W nowym filmie Kaluch sprawdza kody do GTA 6. Widzowie w komentarzach podsuwają mu kolejne pomysły na testy.",
+        "body": [
+          "Kaluch wrzucił 2 grudnia film „TESTUJE WSZYSTKIE KODY do GTA 6!”. To kolejny materiał z jego serii o GTA 6, po niedawnych „Pogromcach mitów”.",
+          "Rano 3 grudnia (ok. 6:15) film miał ponad 200 tys. wyświetleń i ok. 9,5 tys. polubień. W komentarzach widzowie proponują kolejne testy i mity do sprawdzenia, a jeden zakłada się z nim, że nie skończy fabuły do końca roku."
+        ],
+        "sources": [
+          {
+            "name": "Kaluch / YouTube",
+            "url": "https://www.youtube.com/watch?v=jmVdeLeqLw4",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=jmVdeLeqLw4",
+        "caption": {
+          "credit": "Kaluch / YouTube",
+          "text": "Omawiany film o kodach do GTA 6. Opisujemy tytuł, statystyki i reakcje widzów."
+        },
+        "ig": [
+          "kaluch_"
+        ],
+        "insta": {
+          "tytul": "Kaluch sprawdził wszystkie kody do GTA 6",
+          "opis": "Ponad 200 tys. wyświetleń w niecały dzień, a widzowie już podsuwają kolejne rzeczy do przetestowania."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/jmVdeLeqLw4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/jmVdeLeqLw4/hqdefault.jpg",
+          "credit": "Kaluch / YouTube",
+          "href": "https://www.youtube.com/watch?v=jmVdeLeqLw4",
+          "alt": "Miniatura filmu Kalucha o kodach do GTA 6",
+          "caption": "Miniatura omawianego filmu."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-02",
+        "who": "Linus Tech Tips",
+        "initials": "LT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips testował termopad, którego nie da się kupić w sklepie. Przyjechał w klimatyzowanym kontenerze",
+        "summary": "Linus Tech Tips dostał od Boston Materials przemysłowy termopad LMZ1200, niedostępny dla zwykłych klientów. Film jest sponsorowany przez producenta.",
+        "body": [
+          "Linus Tech Tips opublikował 2 grudnia film „Why NO ONE Will Sell You the Best Thermal Paste”. Jak piszą w opisie, dostali termopad LMZ1200 firmy Boston Materials, przeznaczony dla firm i niedostępny na rynku konsumenckim.",
+          "Według opisu materiał jest tak wrażliwy, że trzeba go było wysłać w kontenerze z kontrolowaną temperaturą. Film jest sponsorowany przez Boston Materials.",
+          "Rano 3 grudnia (ok. 6:15) film miał prawie 880 tys. wyświetleń. Widzowie w komentarzach żartują głównie z martwego piksela w kamerze na początku nagrania."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=9Kz-qwby4Ew",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=9Kz-qwby4Ew",
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "Omawiany film o przemysłowym termopadzie. Informacje o produkcie pochodzą z opisu filmu."
+        },
+        "insta": {
+          "tytul": "Linus testował termopad, którego nie kupisz w żadnym sklepie",
+          "opis": "Przyjechał w kontenerze z kontrolowaną temperaturą. Film sponsoruje producent, Boston Materials."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/9Kz-qwby4Ew/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/9Kz-qwby4Ew/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=9Kz-qwby4Ew",
+          "alt": "Miniatura filmu Linus Tech Tips o paście termoprzewodzącej",
+          "caption": "Miniatura omawianego filmu."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "Wikipedia",
+        "initials": "WI",
+        "category": "Internet",
+        "hype": 4,
+        "title": "Przez 10 lat Wikipedia podawała, że toster wynalazł Alan MacMasters. Taki człowiek nigdy nie istniał",
+        "summary": "W 2012 r. brytyjscy studenci dopisali do Wikipedii zmyślonego wynalazcę tostera. Mistyfikację wykryto dopiero w 2022 r.",
+        "body": [
+          "W lutym 2012 r. grupa brytyjskich studentów dopisała do artykułu o tosterze, że wynalazł go w 1893 r. Alan MacMasters. Rok później powstał osobny artykuł o tej zmyślonej postaci, z czasem uzupełniany o kolejne szczegóły.",
+          "Fałszywą informację powtarzały gazety i różne organizacje. Mistyfikację ujawniono w lipcu 2022 r. W rzeczywistości toster powstawał stopniowo, z wynalazków wielu osób i firm z lat 1890–1920."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Alan_MacMasters_hoax"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/the-reporters-63622746"
+          }
+        ],
+        "caption": {
+          "credit": "Gustave.iii (Alex) / Wikimedia Commons",
+          "text": "Przerobione zdjęcie, które w Wikipedii udawało portret „wynalazcy” Alana MacMastersa."
+        },
+        "insta": {
+          "tytul": "Wikipedia przez 10 lat podawała zmyślonego wynalazcę tostera",
+          "opis": "Studenci wymyślili Alana MacMastersa w 2012 r. Powtarzały to nawet gazety, a prawda wyszła dopiero w 2022 r."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Photoshopped_photo_of_Alan_MacMasters.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Photoshopped_photo_of_Alan_MacMasters.jpg",
+          "credit": "Gustave.iii (Alex) / Wikimedia Commons, Public domain",
+          "alt": "Przerobione zdjęcie mężczyzny podpisywane jako Alan MacMasters",
+          "caption": "Fałszywy „portret” Alana MacMastersa używany w mistyfikacji."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "Niemcy",
+        "initials": "NI",
+        "category": "Sport",
+        "hype": 4,
+        "title": "Niemiecki kierowca nie zakwalifikował się do wyścigu F1 w 1977 r., ale i tak w nim wystartował",
+        "summary": "Hans Heyer nie przeszedł kwalifikacji do Grand Prix Niemiec 1977, a mimo to ruszył w wyścigu. To jego jedyny start w Formule 1.",
+        "body": [
+          "Hans Heyer był niemieckim kierowcą, który ścigał się głównie samochodami turystycznymi. W 1977 r. nie zakwalifikował się do Grand Prix Niemiec Formuły 1, ale mimo to wystartował w wyścigu.",
+          "To jego jedyny start w mistrzostwach świata F1. Znakiem rozpoznawczym Heyera był tyrolski kapelusz."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Hans_Heyer"
+          },
+          {
+            "name": "F1 Rejects (archiwum)",
+            "url": "https://web.archive.org/web/20120204174913/http://f1rejects.com/drivers/heyer/biography.html"
+          }
+        ],
+        "caption": {
+          "credit": "Eddi Laumanns aka RX-Guru / Wikimedia Commons",
+          "text": "Hans Heyer pod koniec lat 70., czyli w czasach jego jedynego startu w F1."
+        },
+        "insta": {
+          "tytul": "Nie przeszedł kwalifikacji do F1, ale i tak pojechał w wyścigu",
+          "opis": "Hans Heyer zrobił to na Grand Prix Niemiec w 1977 r. To był jego jedyny start w Formule 1."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/HansHeyerLate1970s.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:HansHeyerLate1970s.jpg",
+          "credit": "Eddi Laumanns aka RX-Guru / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Kierowca Hans Heyer pod koniec lat 70.",
+          "caption": "Hans Heyer pod koniec lat 70."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "USA",
+        "initials": "US",
+        "category": "Nauka",
+        "hype": 4,
+        "title": "Amerykański lekarz w 1954 r. dobrowolnie wytrzymał przeciążenie 46 g na saniach z silnikiem rakietowym",
+        "summary": "John Stapp sam testował na sobie skutki ogromnych przeciążeń. Nazywano go „najszybszym człowiekiem na Ziemi”.",
+        "body": [
+          "John Paul Stapp był lekarzem i oficerem amerykańskich sił powietrznych, który badał, jak przeciążenia działają na ludzkie ciało. Zamiast tylko na manekinach testował je na sobie, jeżdżąc na saniach z napędem rakietowym.",
+          "W 1954 r. wytrzymał przeciążenie 46 g, najwyższe, jakiemu człowiek poddał się dobrowolnie, i na krótko pobił rekord prędkości na lądzie. Przypisuje mu się też nadanie ostatecznej formy prawu Murphy'ego."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/John_Stapp"
+          },
+          {
+            "name": "Improbable Research (archiwum)",
+            "url": "https://web.archive.org/web/20100104035007/http://improb.com/airchives/paperair/volume9/v9i5/murphy/murphy2.html"
+          }
+        ],
+        "caption": {
+          "credit": "US Air Force / Wikimedia Commons",
+          "text": "John Stapp, lekarz sił powietrznych USA, który testował przeciążenia na sobie."
+        },
+        "insta": {
+          "tytul": "Ten lekarz testował na sobie przeciążenie 46 g",
+          "opis": "John Stapp jeździł na saniach z silnikiem rakietowym. W 1954 r. na chwilę pobił nawet rekord prędkości na lądzie."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/John_Stapp.triddle.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:John_Stapp.triddle.jpg",
+          "credit": "US Air Force / Wikimedia Commons, Public domain",
+          "alt": "Portret Johna Stappa w mundurze",
+          "caption": "John Paul Stapp."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "Wielka Brytania",
+        "initials": "WB",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Hiszpański szpieg oszukiwał Niemców w czasie II wojny, wysyłając raporty od nieistniejącej siatki agentów",
+        "summary": "Juan Pujol García udawał niemieckiego szpiega, a pracował dla Brytyjczyków. Jego „siatka” agentów była zmyślona.",
+        "body": [
+          "Juan Pujol García był hiszpańskim podwójnym agentem w czasie II wojny światowej. Niemcy uważali go za swojego szpiega w Wielkiej Brytanii, a w rzeczywistości był lojalny wobec Brytyjczyków.",
+          "Przesyłał Niemcom fikcyjne raporty, rzekomo od całej siatki agentów, która nie istniała. Brytyjczycy nadali mu pseudonim Garbo, Niemcy nazywali go Alaric."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa"
+          },
+          {
+            "name": "Mental Floss",
+            "url": "https://www.mentalfloss.com/article/58468/most-amazing-lie-history"
+          }
+        ],
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Juan Pujol García, podwójny agent o pseudonimie Garbo."
+        },
+        "insta": {
+          "tytul": "Ten szpieg wymyślił całą siatkę agentów i Niemcy w to uwierzyli",
+          "opis": "Juan Pujol García udawał szpiega Niemców, a pracował dla Brytyjczyków. Jego agenci nigdy nie istnieli."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Joan_pujol_garcia.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Joan_pujol_garcia.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Portret Juana Pujola Garcíi",
+          "caption": "Juan Pujol García."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "Titanic",
+        "initials": "TI",
+        "category": "Historia",
+        "hype": 5,
+        "title": "Stewardesa Violet Jessop przeżyła zatonięcie Titanica i jego bliźniaczego statku Britannic",
+        "summary": "Violet Jessop nazywano „Miss Unsinkable”. Była też na pokładzie Olympica, gdy zderzył się z okrętem wojennym.",
+        "body": [
+          "Violet Jessop urodziła się w Argentynie i pracowała jako stewardesa na liniowcach, a w czasie I wojny światowej jako pielęgniarka. Przeżyła zatonięcie Titanica w 1912 r. i jego bliźniaczego statku Britannic w 1916 r.",
+          "W 1911 r. była też na pokładzie trzeciego statku tej klasy, Olympica, gdy zderzył się z brytyjskim okrętem HMS Hawke. Stąd przydomek „Miss Unsinkable”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Violet_Jessop"
+          },
+          {
+            "name": "Biography.com (archiwum)",
+            "url": "https://web.archive.org/web/20120117003457/http://www.biography.com/people/violet-jessop-283646"
+          }
+        ],
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Violet Jessop w mundurze ochotniczej służby pielęgniarskiej z czasów I wojny światowej."
+        },
+        "insta": {
+          "tytul": "Przeżyła zatonięcie Titanica, a potem jego bliźniaka",
+          "opis": "Violet Jessop była też na Olympicu, gdy zderzył się z okrętem. Nazywali ją Miss Unsinkable."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Violet_Jessop_in_Voluntary_Aid_Detachment_Uniform.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Violet_Jessop_in_Voluntary_Aid_Detachment_Uniform.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Violet Jessop w mundurze pielęgniarki",
+          "caption": "Violet Jessop w mundurze Voluntary Aid Detachment."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Wojna secesyjna zaczęła się i skończyła u tego samego człowieka. Uciekł przed nią, a ona go dogoniła",
+        "summary": "Przy domu Wilmera McLeana toczyła się bitwa nad Bull Run w 1861 r. Przeprowadził się, a w 1865 r. w jego nowym domu skapitulował generał Lee.",
+        "body": [
+          "Wilmer McLean był hurtownikiem z Wirginii. Jego dom pod Manassas znalazł się w 1861 r. w rejonie pierwszej bitwy nad Bull Run, jednej z pierwszych dużych bitew wojny secesyjnej.",
+          "Żeby uciec od wojny, przeprowadził się do Appomattox. W 1865 r. właśnie w jego nowym domu generał Robert E. Lee podpisał kapitulację przed Ulyssesem S. Grantem."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Wilmer_McLean"
+          },
+          {
+            "name": "National Park Service",
+            "url": "https://www.nps.gov/apco/kids-rag-doll.htm"
+          }
+        ],
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Wilmer McLean ok. 1860 r., zanim wojna dwa razy trafiła pod jego dom."
+        },
+        "insta": {
+          "tytul": "Uciekł przed wojną secesyjną, a ona skończyła się w jego salonie",
+          "opis": "Przy domu Wilmera McLeana wybuchła jedna z pierwszych bitew. Przeprowadził się, a w 1865 r. generał Lee skapitulował w jego nowym domu."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Wilmer_McLean_ca_1860.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Wilmer_McLean_ca_1860.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Portret Wilmera McLeana z około 1860 roku",
+          "caption": "Wilmer McLean ok. 1860 r."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-02": {
     "date": "2026-12-02",
     "ryby": [],

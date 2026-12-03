@@ -1,5 +1,22 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-03": {
+  "luz": [
+   "artykuly/2026-12-03/ishowspeed-zalozyl-wlasna-marke-butow-balun-pierwszy-model.html",
+   "artykuly/2026-12-03/ksiazulo-zrobil-test-smaku-z-dziewczyna-film-w-kilkanascie-godzin.html",
+   "artykuly/2026-12-03/kinia-tymoszuk-ma-milion-subskrypcji-na-youtube-i-swietuje-to-krotkim.html",
+   "artykuly/2026-12-03/kaluch-przetestowal-wszystkie-kody-do-gta-6-film-ma-ponad-200-tys.html",
+   "artykuly/2026-12-03/linus-tech-tips-testowal-termopad-ktorego-nie-da-sie-kupic-w-sklepie.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-03/przez-10-lat-wikipedia-podawala-ze-toster-wynalazl-alan-macmasters.html",
+   "artykuly/2026-12-03/niemiecki-kierowca-nie-zakwalifikowal-sie-do-wyscigu-f1-w-1977-r-ale.html",
+   "artykuly/2026-12-03/amerykanski-lekarz-w-1954-r-dobrowolnie-wytrzymal-przeciazenie-46.html",
+   "artykuly/2026-12-03/hiszpanski-szpieg-oszukiwal-niemcow-w-czasie-ii-wojny-wysylajac.html",
+   "artykuly/2026-12-03/stewardesa-violet-jessop-przezyla-zatoniecie-titanica-i-jego.html",
+   "artykuly/2026-12-03/wojna-secesyjna-zaczela-sie-i-skonczyla-u-tego-samego-czlowieka.html"
+  ]
+ },
  "2026-12-02": {
   "luz": [
    "artykuly/2026-12-02/lukasyno-wydal-klip-z-gor-po-morze-z-ludowymi-tancerzami-i-spiewem.html",
