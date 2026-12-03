@@ -2,6 +2,8 @@
 window.HYPERS_URLS = {
  "2026-12-03": {
   "luz": [
+   "artykuly/2026-12-03/valve-odwolalo-lutowy-steam-next-fest-remigiusz-maciaszek-omowil.html",
+   "artykuly/2026-12-03/typical-gamer-pokazal-w-gta-6-sekretny-portal-do-starego-vice-city.html",
    "artykuly/2026-12-03/ishowspeed-zalozyl-wlasna-marke-butow-balun-pierwszy-model.html",
    "artykuly/2026-12-03/ksiazulo-zrobil-test-smaku-z-dziewczyna-film-w-kilkanascie-godzin.html",
    "artykuly/2026-12-03/kinia-tymoszuk-ma-milion-subskrypcji-na-youtube-i-swietuje-to-krotkim.html",
@@ -9,6 +11,12 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-03/linus-tech-tips-testowal-termopad-ktorego-nie-da-sie-kupic-w-sklepie.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-03/w-najwazniejszym-meczu-gry-przy-murze-w-eton-ostatniego-gola.html",
+   "artykuly/2026-12-03/jajko-stuletnie-w-chinach-dojrzewa-w-glinie-i-popiele-od-kilku.html",
+   "artykuly/2026-12-03/w-1987-r-ktos-w-masce-maxa-headrooma-dwa-razy-przejal-sygnal.html",
+   "artykuly/2026-12-03/potwor-z-morza-kaspijskiego-to-radziecki-ekranoplan-przez-lata.html",
+   "artykuly/2026-12-03/wyjatkowo-wysoka-kaczka-long-boi-z-uniwersytetu-w-york-ma-wlasny.html",
+   "artykuly/2026-12-03/rodzaj-pajakow-z-kolumbii-nazwano-od-szturmowcow-z-gwiezdnych-wojen.html",
    "artykuly/2026-12-03/przez-10-lat-wikipedia-podawala-ze-toster-wynalazl-alan-macmasters.html",
    "artykuly/2026-12-03/niemiecki-kierowca-nie-zakwalifikowal-sie-do-wyscigu-f1-w-1977-r-ale.html",
    "artykuly/2026-12-03/amerykanski-lekarz-w-1954-r-dobrowolnie-wytrzymal-przeciazenie-46.html",

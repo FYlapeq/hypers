@@ -5,6 +5,104 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "pl",
+        "published": "2026-12-03",
+        "who": "Remigiusz Maciaszek",
+        "initials": "RM",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Valve odwołało lutowy Steam Next Fest. Remigiusz Maciaszek omówił w podcaście, skąd ten problem",
+        "summary": "Valve skreśliło Steam Next Fest zaplanowany na luty 2027 r. Firma tłumaczy to gwałtownym wzrostem liczby gier i demówek, przez który nie nadąża ze sprawdzaniem zgłoszeń. Remigiusz Maciaszek poświęcił temu część nowego odcinka.",
+        "body": [
+          "Valve ogłosiło 30 listopada, że lutowa edycja Steam Next Fest 2027, czyli festiwalu darmowych wersji demonstracyjnych nadchodzących gier, się nie odbędzie. Twórcy, którzy już zgłosili swoje gry, mogą je zgłosić ponownie na edycję czerwcową.",
+          "Według komunikatu firmy przyczyną jest znaczny wzrost liczby gier i towarzyszących im materiałów (dem i dodatków) trafiających na Steam. To wydłużyło proces weryfikacji. Valve pisze też o dużym napływie nowych partnerów przez Steam Direct i o tym, że musi przebudować sposób działania samego festiwalu.",
+          "Firma zapowiada zatrudnienie dodatkowych osób, nowe narzędzia i zmieniony proces zgłoszeń. Kolejne szczegóły dotyczące czerwcowej edycji mają się pojawić na początku 2027 r. Kotaku zwraca uwagę, że Valve nie wskazało wprost na gry tworzone z pomocą AI, o których mówi się w kontekście zalewu nowych tytułów.",
+          "Remigiusz Maciaszek omówił sprawę w odcinku „STEAM odwołuje ważne wydarzenie”, opublikowanym 3 grudnia. W opisie podlinkował komunikat Valve, statystyki premier ze SteamDB i tekst o problemach z moderacją październikowego Next Festu."
+        ],
+        "sources": [
+          {
+            "name": "Remigiusz Maciaszek / YouTube",
+            "url": "https://www.youtube.com/watch?v=MGSWLFnIfw0",
+            "origin": true
+          },
+          {
+            "name": "Kotaku",
+            "url": "https://kotaku.com/valve-is-so-overwhelmed-right-now-its-canceling-the-february-2027-steam-next-fest-2001001983"
+          },
+          {
+            "name": "PC Gamer",
+            "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/"
+          },
+          {
+            "name": "Insider Gaming",
+            "url": "https://insider-gaming.com/steam-cancels-next-fest-february-2027/"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=MGSWLFnIfw0",
+        "caption": {
+          "credit": "Remigiusz Maciaszek / YouTube",
+          "text": "Odcinek podcastu, w którym Maciaszek omawia odwołanie lutowego Next Festu. Problemom Steama poświęcony jest ostatni rozdział, w opisie są linki do komunikatu Valve i danych SteamDB."
+        },
+        "insta": {
+          "tytul": "Steam odwołał lutowy Next Fest, bo nie wyrabia ze sprawdzaniem gier",
+          "opis": "Valve pisze o ogromnym wzroście liczby nowych gier i dem. Następna edycja dopiero w czerwcu."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/MGSWLFnIfw0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/MGSWLFnIfw0/hqdefault.jpg",
+          "credit": "Remigiusz Maciaszek / YouTube",
+          "href": "https://www.youtube.com/watch?v=MGSWLFnIfw0",
+          "alt": "Miniatura odcinka „STEAM odwołuje ważne wydarzenie” na kanale Remigiusza Maciaszka",
+          "caption": "Miniatura odcinka Remigiusza Maciaszka o odwołaniu Steam Next Fest."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-02",
+        "who": "Typical Gamer",
+        "initials": "TG",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Typical Gamer pokazał w GTA 6 sekretny „portal” do starego Vice City z koszulą i motorem Tommy'ego Vercettiego",
+        "summary": "Typical Gamer opublikował film o easter eggu w GTA 6, który ma przenosić gracza do klimatu oryginalnego Vice City. Według opisu można w nim zdobyć koszulę i motocykl Tommy'ego Vercettiego, bohatera GTA: Vice City z 2002 r.",
+        "body": [
+          "Typical Gamer wrzucił 2 grudnia film „How to Find The SECRET PORTAL To The OG VICE CITY in GTA 6! (Easter Egg)”. Według opisu pokazuje w nim, jak „cofnąć się w czasie” do starego Vice City i zdobyć koszulę oraz motocykl Tommy'ego Vercettiego.",
+          "Tommy Vercetti to główny bohater GTA: Vice City z 2002 r., gry osadzonej w tym samym fikcyjnym mieście wzorowanym na Miami, do którego wraca GTA 6.",
+          "Film trwa ponad 40 minut i 3 grudnia o 6:16 miał ponad 84 tys. wyświetleń. Widzowie w komentarzach chwalą nawiązanie do starej części i dopytują, kto zdobył już motor."
+        ],
+        "sources": [
+          {
+            "name": "Typical Gamer / YouTube",
+            "url": "https://www.youtube.com/watch?v=30u0uIhDzYU",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=30u0uIhDzYU",
+        "caption": {
+          "credit": "Typical Gamer / YouTube",
+          "text": "Film Typical Gamera o easter eggu w GTA 6. Tytuł i opis zapowiadają drogę do „starego Vice City” oraz koszulę i motor Tommy'ego Vercettiego."
+        },
+        "ig": [
+          "typicalgamer"
+        ],
+        "insta": {
+          "tytul": "W GTA 6 jest ukryty portal do starego Vice City",
+          "opis": "Typical Gamer pokazał, jak tam trafić i zgarnąć koszulę i motor Tommy'ego Vercettiego z Vice City z 2002 r."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/30u0uIhDzYU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/30u0uIhDzYU/hqdefault.jpg",
+          "credit": "Typical Gamer / YouTube",
+          "href": "https://www.youtube.com/watch?v=30u0uIhDzYU",
+          "alt": "Miniatura filmu Typical Gamera o portalu do starego Vice City w GTA 6",
+          "caption": "Miniatura filmu Typical Gamera o easter eggu z Vice City w GTA 6."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "world",
         "published": "2026-12-03",
         "who": "IShowSpeed",
@@ -227,6 +325,252 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "Wielka Brytania",
+        "initials": "WB",
+        "category": "Sport",
+        "hype": 4,
+        "title": "W najważniejszym meczu „gry przy murze” w Eton ostatniego gola strzelono w 1909 r.",
+        "summary": "Eton wall game to odmiana futbolu rozgrywana przy ceglanym murze w elitarnej szkole Eton. W tradycyjnym meczu w dzień św. Andrzeja od 1909 r. nikt nie zdobył bramki.",
+        "body": [
+          "Gra toczy się na wąskim pasie ziemi przy lekko zakrzywionym ceglanym murze postawionym w 1717 r. Najważniejszy mecz roku odbywa się w dzień św. Andrzeja: stypendyści szkoły grają przeciw reszcie uczniów.",
+          "W tym meczu bramki zdarzają się wyjątkowo rzadko: w spotkaniu św. Andrzeja ostatni gol padł w 1909 r."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Eton_wall_game"
+          },
+          {
+            "name": "The Gentleman's Journal",
+            "url": "https://www.thegentlemansjournal.com/house-note/sam-leith-history-eton-wall-game-sport/"
+          }
+        ],
+        "insta": {
+          "tytul": "Jest mecz, w którym od 1909 r. nikt nie strzelił gola",
+          "opis": "W szkole Eton co roku grają w „wall game” przy ceglanym murze. W meczu na św. Andrzeja ostatnia bramka padła ponad 100 lat temu."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Wallgame_ethon_2005.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Wallgame_ethon_2005.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Uczniowie Eton w przepychance przy ceglanym murze podczas wall game",
+          "caption": "Eton wall game w 2005 r.: zawodnicy przepychają się przy ceglanym murze."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Eton wall game w 2005 r.: zawodnicy przepychają się przy ceglanym murze. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "Chiny",
+        "initials": "CH",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "„Jajko stuletnie” w Chinach dojrzewa w glinie i popiele od kilku tygodni do kilku miesięcy",
+        "summary": "Jaja kacze, kurze albo przepiórcze zatapia się w mieszance gliny, popiołu, soli, wapna palonego i łusek ryżu. Białko robi się brązową galaretką, a żółtko ciemnozielone.",
+        "body": [
+          "Mimo nazwy jajko nie leży sto lat. Konserwuje się je od kilku tygodni do kilku miesięcy, a zasadowa mieszanka podnosi pH jajka do ok. 9–12.",
+          "Białko zmienia się w przezroczystą, ciemnobrązową galaretkę, a żółtko w ciemnozieloną, kremową masę o mocnym zapachu siarkowodoru i amoniaku."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Century_egg"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/magazines/style/people-events/article/3019300/century-eggs-how-are-they-really-made-and-where-are"
+          }
+        ],
+        "insta": {
+          "tytul": "Chińskie „jajko stuletnie” ma czarne białko i zielone żółtko",
+          "opis": "Leży tygodniami albo miesiącami w glinie, popiele i wapnie. Sto lat to tylko nazwa."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Century_egg_sliced_open.jpeg",
+          "href": "https://commons.wikimedia.org/wiki/File:Century_egg_sliced_open.jpeg",
+          "credit": "en:User:Kowloonese / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Przekrojone jajko stuletnie z brązowym galaretowatym białkiem i ciemnym żółtkiem",
+          "caption": "Przekrojone jajko stuletnie: brązowe białko i ciemnozielone żółtko."
+        },
+        "caption": {
+          "credit": "en:User:Kowloonese / Wikimedia Commons",
+          "text": "Przekrojone jajko stuletnie: brązowe białko i ciemnozielone żółtko. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "USA",
+        "initials": "US",
+        "category": "Telewizja",
+        "hype": 4,
+        "title": "W 1987 r. ktoś w masce Maxa Headrooma dwa razy przejął sygnał telewizji w Chicago. Sprawców nie znaleziono",
+        "summary": "22 listopada 1987 r. nieznana osoba przebrana za Maxa Headrooma wdarła się na wizję dwóch stacji w Chicago. Do dziś nie wiadomo, kto za tym stał.",
+        "body": [
+          "Pierwsze przejęcie trafiło w wieczorne wiadomości stacji WGN-TV: na ekranie pojawił się ktoś w masce Maxa Headrooma, wirtualnej postaci telewizyjnej z lat 80., kołyszący się przed metalowym panelem. Dwie godziny później podobna transmisja przerwała program innej stacji.",
+          "Pirackie nadawanie dotarło do tysięcy domów w okolicy Chicago. Sprawców nigdy nie zidentyfikowano."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Max_Headroom_signal_hijackings"
+          },
+          {
+            "name": "Vice",
+            "url": "https://www.vice.com/en/article/headroom-hacker/"
+          }
+        ],
+        "insta": {
+          "tytul": "W 1987 r. ktoś w masce Maxa Headrooma przejął sygnał telewizji. I nikt go nie złapał",
+          "opis": "Dwie stacje w Chicago, jeden wieczór, tysiące widzów. Sprawców nie znaleziono do dziś."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Max_Headroom_broadcast_signal_intrusion.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Max_Headroom_broadcast_signal_intrusion.jpg",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Kadr z pirackiej transmisji: postać w masce Maxa Headrooma na tle metalowego panelu",
+          "caption": "Kadr z pirackiej transmisji z 22 listopada 1987 r."
+        },
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons",
+          "text": "Kadr z pirackiej transmisji z 22 listopada 1987 r. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "ZSRR",
+        "initials": "ZS",
+        "category": "Technika",
+        "hype": 4,
+        "title": "„Potwór z Morza Kaspijskiego” to radziecki ekranoplan, przez lata największy i najcięższy samolot świata",
+        "summary": "KM był eksperymentalnym pojazdem latającym tuż nad wodą, testowanym przez radziecką marynarkę od 1966 do 1980 r. Amerykański wywiad długo próbował ustalić, czym jest.",
+        "body": [
+          "Ekranoplan wykorzystuje efekt przypowierzchniowy: leci nisko nad wodą na poduszce sprężonego powietrza. KM zbudowało w latach 60. radzieckie biuro konstrukcyjne wodolotów.",
+          "Od 1966 do 1988 r. był największym i najcięższym statkiem powietrznym na świecie. Jego odkrycie na zdjęciach przez USA stało się jedną z ciekawszych zagadek szpiegowskich zimnej wojny. W 1980 r. rozbił się na Morzu Kaspijskim."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Caspian_Sea_Monster"
+          },
+          {
+            "name": "Aviation Trivia (archiwum)",
+            "url": "https://web.archive.org/web/20140116113227/http://www.aviationtrivia.info/rcairplane/Caspian-Sea-Monster.php"
+          }
+        ],
+        "insta": {
+          "tytul": "„Potwór z Morza Kaspijskiego” to radziecki samolot latający tuż nad wodą",
+          "opis": "Przez ponad 20 lat był największym i najcięższym statkiem powietrznym świata, a Amerykanie długo nie wiedzieli, co to jest."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/%D0%AD%D0%BA%D1%80%D0%B0%D0%BD%D0%BE%D0%BF%D0%BB%D0%B0%D0%BD_%D0%9A%D0%9C.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:%D0%AD%D0%BA%D1%80%D0%B0%D0%BD%D0%BE%D0%BF%D0%BB%D0%B0%D0%BD_%D0%9A%D0%9C.jpg",
+          "credit": "К.Е.Сергеев / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Radziecki ekranoplan KM nad wodą",
+          "caption": "Ekranoplan KM, nazywany „Potworem z Morza Kaspijskiego”."
+        },
+        "caption": {
+          "credit": "К.Е.Сергеев / Wikimedia Commons",
+          "text": "Ekranoplan KM, nazywany „Potworem z Morza Kaspijskiego”. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "Wielka Brytania",
+        "initials": "WB",
+        "category": "Przyroda",
+        "hype": 3,
+        "title": "Wyjątkowo wysoka kaczka Long Boi z uniwersytetu w York ma własny pomnik",
+        "summary": "Long Boi był najpewniej krzyżówką biegusa indyjskiego z krzyżówką i miał ok. 70 cm wzrostu. W 2021 r. stał się memem, a uczelnia postawiła mu pomnik.",
+        "body": [
+          "Kaczka mieszkała przy Derwent College na Uniwersytecie w York i wyróżniała się wzrostem na tle innych. Na początku 2021 r. post na Reddicie (błędnie) nazwał ją najwyższą krzyżówką na świecie i kaczka obiegła internet.",
+          "Wiosną 2023 r. Long Boi zniknął, a w maju uczelnia uznała, że nie żyje. Po zbiórce, która dała ok. 5,3 tys. funtów, 26 września 2024 r. odsłonięto jego pomnik."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Long_Boi"
+          },
+          {
+            "name": "University of York",
+            "url": "https://www.york.ac.uk/about/history/long-boi/"
+          }
+        ],
+        "insta": {
+          "tytul": "Ta kaczka była tak wysoka, że dostała pomnik",
+          "opis": "Long Boi miał ok. 70 cm wzrostu i był gwiazdą kampusu w York. Uczelnia zebrała pieniądze i postawiła mu statuę 🦆"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Long_Boi_%28geograph_6938927%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Long_Boi_(geograph_6938927).jpg",
+          "credit": "DS Pugh / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Wysoka kaczka Long Boi stojąca na trawie",
+          "caption": "Long Boi na kampusie Uniwersytetu w York."
+        },
+        "caption": {
+          "credit": "DS Pugh / Wikimedia Commons",
+          "text": "Long Boi na kampusie Uniwersytetu w York. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "Kolumbia",
+        "initials": "KO",
+        "category": "Przyroda",
+        "hype": 3,
+        "title": "Rodzaj pająków z Kolumbii nazwano od szturmowców z „Gwiezdnych wojen”",
+        "summary": "Stormtropis opisano w 2019 r. Autorzy wyjaśnili, że te pająki, jak szturmowcy, są do siebie bardzo podobne, potrafią się kamuflować, ale poruszają się niezgrabnie.",
+        "body": [
+          "Nowy rodzaj ptaszników z rodziny Paratropididae opisali w 2019 r. naukowcy w czasopiśmie ZooKeys. Pająki znaleziono w Kordylierze Środkowej i Wschodniej w Kolumbii.",
+          "Nazwa nawiązuje do armii klonów z „Gwiezdnych wojen” i jednocześnie do pokrewnego rodzaju Paratropis. Polska Wikipedia podaje dziś 8 opisanych gatunków."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (PL)",
+            "url": "https://pl.wikipedia.org/wiki/Stormtropis"
+          },
+          {
+            "name": "Sci.News",
+            "url": "https://www.sci.news/biology/stormtropis-06996.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Te pająki nazwano od szturmowców z „Gwiezdnych wojen”",
+          "opis": "Naukowcy tłumaczą: są do siebie bardzo podobne, umieją się maskować, ale ruszają się niezdarnie."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Stormtropis_colima%2C_male%2C_dorsal_view.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Stormtropis_colima,_male,_dorsal_view.jpg",
+          "credit": "Carlos Perafán, William Galvis, Fernando Pérez-Miles / Wikimedia Commons, CC BY 4.0",
+          "alt": "Samiec pająka Stormtropis colima widziany z góry",
+          "caption": "Samiec Stormtropis colima, jednego z gatunków nazwanych od szturmowców."
+        },
+        "caption": {
+          "credit": "Carlos Perafán, William Galvis, Fernando Pérez-Miles / Wikimedia Commons",
+          "text": "Samiec Stormtropis colima, jednego z gatunków nazwanych od szturmowców. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-03",
