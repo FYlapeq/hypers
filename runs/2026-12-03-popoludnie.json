@@ -1,0 +1,1935 @@
+{
+ "run": {
+  "date": "2026-12-03",
+  "slot": "popoludnie",
+  "generated_at": "2026-12-03T13:17:53.902Z",
+  "candidates": 96,
+  "with_free_image": 35,
+  "ready": 12
+ },
+ "status": {
+  "wiki-pl:Szablon:Czy wiesz": "ok 5",
+  "wiki-en:Template:Did you know": "ok 9",
+  "rss:Atlas Obscura": "ok 12",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 7",
+  "wiki-en:Wikipedia:Recent additions": "ok 27",
+  "rss:Mental Floss": "ok 12",
+  "rss:Smithsonian Smart News": "ok 12",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4264",
+  "drugie-zrodlo": "ok 12/30"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…dlaczego wojna angielsko-szwedzka była całkowitą fikcją?",
+   "article": {
+    "title": "Wojna angielsko-szwedzka",
+    "url": "https://pl.wikipedia.org/wiki/Wojna_angielsko-szwedzka",
+    "extract": "Wojna angielsko-szwedzka 1810-1812 – konflikt w ramach wojen napoleońskich, zakończony pokojem w Örebro. W konflikcie tym nie doszło do walk zbrojnych pomiędzy zwaśnionymi stronami.\nW 1809 zakończyła się traktatem we Fredrikshamm wojna rosyjsko-szwedzka. W tym samym roku zawarto też pokój kończący wojnę duńsko-szwedzką, w następnym zaś - Szwecja i Francja zakończyły konflikt o Pomorze."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:Frederna i Örebro 1812.jpg)"
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…ile kilogramów dynamitu zużyto do wyburzenia kominów EC2 w Łodzi?",
+   "article": {
+    "title": "Kominy EC2 w Łodzi",
+    "url": "https://pl.wikipedia.org/wiki/Kominy_EC2_w_%C5%81odzi",
+    "extract": "Kominy EC2 w Łodzi – nieistniejący zespół trzech kominów przemysłowych elektrociepłowni EC-2 przy ul. Walerego Wróblewskiego 26 w Łodzi. Najwyższy z nich miał 160 m, a dwa pozostałe po 120 m wysokości. Przez dziesięciolecia były jedną z najbardziej rozpoznawalnych dominant przemysłowego krajobrazu miasta."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 4.0 (File:3 kominy 10 minut przed wyburzeniem.jpg)"
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…gdzie na Górnym Śląsku zorganizowano wystawę o podboju kosmosu, która przyciągnęła ponad 800 tys. zwiedzających?",
+   "article": {
+    "title": "Pawilon CG",
+    "url": "https://pl.wikipedia.org/wiki/Pawilon_CG",
+    "extract": "Pawilon CG – pawilon wystawowy wzniesiony w latach 1962–1964 w Chorzowie na terenie Ośrodka Postępu Technicznego w Katowicach w obrębie Parku Śląskiego (wówczas Wojewódzkiego Parku Kultury i Wypoczynku), wpisany do rejestru zabytków nieruchomych województwa śląskiego."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Chorzow CG exhibition pavilion.jpg)"
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…dlaczego w 2026 roku powiększono rodzinę helwingiowatych?",
+   "article": {
+    "title": "Helwingiowate",
+    "url": "https://pl.wikipedia.org/wiki/Helwingiowate",
+    "extract": "Helwingiowate (Helwingiaceae Decne.) – rodzina roślin okrytonasiennych z rzędu ostrokrzewowców (Aquifoliales). Obejmuje w zależności od ujęcia jeden (Helwingia) lub dwa rodzaje (+ Phyllonoma). W węższym ujęciu są to rośliny występujące w południowo-wschodniej i wschodniej Azji, w szerszym dodawany jest tu rodzaj o zasięgu obejmującym Amerykę Środkową i północno-zachodnią część Ameryki Południowej."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:Helwingia japonica2.jpg)"
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że pewną grupę zwierząt nazwano od gwiezdnowojennych szturmowców?",
+   "article": {
+    "title": "Stormtropis",
+    "url": "https://pl.wikipedia.org/wiki/Stormtropis",
+    "extract": "Stormtropis – rodzaj pająków z infrarzędu ptaszników i rodziny Paratropididae. Obejmuje 8 opisanych gatunków."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Stormtropis_colima%2C_male%2C_dorsal_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stormtropis_colima,_male,_dorsal_view.jpg",
+    "file": "File:Stormtropis colima, male, dorsal view.jpg",
+    "artist": "Carlos Perafán, William Galvis, Fernando Pérez-Miles",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "width": 480,
+    "height": 688,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 3,
+    "closest": "https://www.irmng.org/aphia.php?p=taxdetails&id=11914932"
+   }
+  },
+  {
+   "id": "c6",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto i po co pisał literaturę dla ludu?",
+   "article": {
+    "title": "Literatura dla ludu",
+    "url": "https://pl.wikipedia.org/wiki/Literatura_dla_ludu",
+    "extract": "Literatura dla ludu – typ piśmiennictwa rozwijający się przede wszystkim w XIX wieku w Polsce, przeznaczony początkowo dla odbiorców chłopskich, a następnie również robotniczych. Obejmował publikacje o charakterze edukacyjnym, moralizatorskim i rozrywkowym, mające służyć podnoszeniu poziomu wiedzy i świadomości społecznej warstw ludowych. Jego twórcami byli przede wszystkim ziemianie, duchowni, nauczyciele i dziennikarze.\nLiteratura dla ludu stanowiła odrębne zjawisko zarówno wobec literatury ludowej (folkloru), z której przejmowała jedynie wybrane motywy, jak i wobec literatury popularnej o charakterze komercyjnym."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/Alexander_Roslin_003.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alexander_Roslin_003.png",
+    "file": "File:Alexander Roslin 003.png",
+    "artist": "Alexander Roslin",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 978,
+    "height": 1186,
+    "ok": true
+   }
+  },
+  {
+   "id": "c7",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że fińskie korwety typu Turunmaa mogły być napędzane siłą odrzutu?",
+   "article": {
+    "title": "Korwety typu Turunmaa",
+    "url": "https://pl.wikipedia.org/wiki/Korwety_typu_Turunmaa",
+    "extract": "Korwety typu Turunmaa – seria dwóch fińskich korwet z okresu zimnej wojny, oficjalnie klasyfikowanych jako kanonierki. Zaprojektowane i zbudowane w Finlandii; służyły w Merivoimat od 1968 do 2001 roku. Jeden okręt „Karjala” został zachowany jako muzeum w Turku.\nWyporność pełna wynosiła 770 ton, a długość ponad 74 metry."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Karjala Turku 173710084.jpg)"
+  },
+  {
+   "id": "c8",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Eufriesea purpurata: An orchid bee that seeks and vigorously collects pesticides.",
+   "article": {
+    "title": "Eufriesea purpurata",
+    "url": "https://en.wikipedia.org/wiki/Eufriesea_purpurata",
+    "extract": "Eufriesea purpurata is a species of eusocial orchid bee common in northeastern South America, particularly in the Amazon basin. It is an important pollinator of various wild plants, and it is noted for its attraction to various synthetic compounds used by humans, including some insecticides. In the late 1970s, males of the species pestered an indigenous Amazonian community whose palm-leaf houses had been sprayed by the government with DDT, which the bees found attractive."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Eufriesea purpurata lat.jpg)"
+  },
+  {
+   "id": "c9",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Sentinel Peak (Arizona): Also known as A Mountain, this hill in Tucson, Arizona, literally has a big letter \"A\" on it.",
+   "article": {
+    "title": "Sentinel Peak (Arizona)",
+    "url": "https://en.wikipedia.org/wiki/Sentinel_Peak_(Arizona)",
+    "extract": "Sentinel Peak is a 2,897 ft (900 m) peak in the Tucson Mountains southwest of downtown Tucson, Arizona, United States.  The valley's first inhabitants grew crops at the mountain's base, along the Santa Cruz River.  The name \"Tucson\" is derived from the O'odham Cuk Ṣon ([tʃʊk ʂɔːn]), meaning \"the base [of the mountain] is black\".  In the 1910s, University of Arizona students used local basalt rock to construct a 160 ft (50 m) tall block \"A\" on the mountain's east face, near its summit, giving the peak its other name, \"A\" Mountain."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 2.0 (File:Sentinel Peak (Arizona).jpg)"
+  },
+  {
+   "id": "c10",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Artist's Shit: A quite literal and humorous meta-art.",
+   "article": {
+    "title": "Artist's Shit",
+    "url": "https://en.wikipedia.org/wiki/Artist%27s_Shit",
+    "extract": "Artist's Shit (Italian: Merda d'artista) is a 1961 anti-artwork by Piero Manzoni."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 3.0 (File:Piero Manzoni - Merda D'artista (1961) - panoramio.jpg)"
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Nataqua Territory: A failed U.S. territory that was, quite literally, beside itself.",
+   "article": {
+    "title": "Nataqua Territory",
+    "url": "https://en.wikipedia.org/wiki/Nataqua_Territory",
+    "extract": "The Nataqua Territory was a short-lived, unofficial territory of the United States.  It consisted of a portion of what is now northeastern California and northwestern Nevada. Nataqua Territory was the first incarnation of the proposed \"State of Jefferson\". In 1849, the border between California and the Utah Territory was defined by geographical coordinates that were not surveyed."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 2.0 (File:Nixon Nevada vicinity.jpg)"
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Vulcan Bridge: A bridge in rural West Virginia whose repairs were almost funded by the Soviet Union after a local mayor, tired of the West Virginia state government ignoring his requests for funding, reached out across the Iron Curtain.",
+   "article": {
+    "title": "Vulcan Bridge",
+    "url": "https://en.wikipedia.org/wiki/Vulcan_Bridge",
+    "extract": "The Vulcan Bridge is a one-lane bridge located in Vulcan, West Virginia, USA. It spans the Tug Fork and the Kentucky–West Virginia border. In 1977, after several failed attempts in contacting the West Virginia government to build a new bridge, the mayor of Vulcan requested aid from the Soviet Union to build the bridge, since the previous one had collapsed. This event placed international attention on the small community, and the state legislature subsequently granted $1.3 million to build the bridge. It was completed in 1980."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC0 (File:Vulcan Bridge - Vulcan, West Virginia.jpg)"
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Hospitaller colonization of the Americas: That time Malta under the Knights Hospitaller bought a few islands in the Caribbean, and set up some colonies.",
+   "article": {
+    "title": "Hospitaller colonization of the Americas",
+    "url": "https://en.wikipedia.org/wiki/Hospitaller_colonization_of_the_Americas",
+    "extract": "The Hospitaller colonization of the Americas occurred during a 14-year period in the 17th century in which the Knights Hospitaller of Malta, at the time a vassal state of the Kingdom of Sicily, commanded by the Italian Grand Master Giovanni Paolo Lascaris, possessed four Caribbean islands: Saint Christopher, Saint Martin, Saint Barthélemy, and Saint Croix. \nThe Knights' presence in the Caribbean Sea region grew out of their order's close relationship with the French nobility and the presence of many members in the Americas as French administrators. The main person involved with their brief foray into colonization was Phillippe de Longvilliers de Poincy, who was both a Knight of Malta and governor of the French colonies in the Caribbean. Poincy convinced the Knights to purchase the islands from the bankrupt Company of the American Islands in 1651 and stayed to govern them until his death "
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Kosher locust: Can Jews eat grasshoppers?",
+   "article": {
+    "title": "Kosher locust",
+    "url": "https://en.wikipedia.org/wiki/Kosher_locust",
+    "extract": "Kosher locusts are types of orthopterans deemed permissible for consumption under the laws of kashrut (Jewish dietary law). While the consumption of most insects is generally forbidden, Leviticus excepts four categories of flying insects (for that reason, the term \"kosher locust\" is somewhat of a misnomer). However, the identity of those species is in dispute. Before their emigration to Israel in the mid-20th century, the Jewish communities of Yemen and parts of northern Africa, ate certain species which they preserved a tradition to be kosher, and they continue to do so occasionally to this day."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Nomadacris_septemfasciata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nomadacris_septemfasciata.jpg",
+    "file": "File:Nomadacris septemfasciata.jpg",
+    "artist": "Christiaan Kooyman",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 762,
+    "height": 1000,
+    "ok": true
+   }
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Kayabukiya Tavern: A Japanese restaurant where guests are served by employed monkeys.",
+   "article": {
+    "title": "Kayabukiya Tavern",
+    "url": "https://en.wikipedia.org/wiki/Kayabukiya_Tavern",
+    "extract": "The Kayabukiya Tavern (居酒屋 かやぶき, izakaya kayabuki) was a traditional-style Japanese \"sake-house\" restaurant (izakaya) that was located in the city of Utsunomiya, north of Tokyo, Japan.\nThe tavern's owner, Kaoru Otsuka, owns two pet macaque monkeys who were employed to work at the location. The first monkey, twelve-year-old \"Yat-chan\", is dressed in a shirt and shorts while he takes customers' drink orders and delivers them to the diners' tables. The younger macaque, named Fuku-chan, is currently four years old and has the main duty of bringing the attendees hot towels to clean their hands before ordering drinks."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Sogen Kato: Believed to be the oldest living man in Tokyo… until the discovery of his 30-year-old mummified corpse.",
+   "article": {
+    "title": "Sogen Kato",
+    "url": "https://en.wikipedia.org/wiki/Sogen_Kato",
+    "extract": "Sogen Kato (加藤 宗現, Katō Sōgen; 22 July 1899 – c. November 1978) was a Japanese man thought to have been Tokyo's oldest man until July 2010, when his mummified corpse was found in his bedroom. It was concluded he had likely died in November 1978, aged 79, and his family had never reported his death. Relatives had rebuffed attempts by ward officials to see Kato in preparations for Respect for the Aged Day later that year, citing many reasons from his being a \"human vegetable\" to becoming a sokushinbutsu (Buddhist mummy). An autopsy could not determine the cause of Kato's death."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Mug shot of Donald Trump: How a photo of the 45th and 47th president of the US getting arrested (and released shortly after) became a source of comedy on the internet.",
+   "article": {
+    "title": "Mug shot of Donald Trump",
+    "url": "https://en.wikipedia.org/wiki/Mug_shot_of_Donald_Trump",
+    "extract": "On August 24, 2023, a mug shot of Donald Trump, then a former president of the United States who went on to win the 2024 presidential election, was taken at the Fulton County Jail in Atlanta, Georgia. The mug shot was taken after Trump was indicted on racketeering and related charges, and voluntarily surrendered himself to authorities at the Fulton County Jail. In the photograph, Trump, wearing a blue suit with a white shirt and a red tie, glowers at the camera in front of a gray backdrop. His face is lit from the side and from above."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Donald_Trump_mugshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_mugshot.jpg",
+    "file": "File:Donald Trump mugshot.jpg",
+    "artist": "Fulton County Sheriff's Office, State of Georgia",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1080,
+    "height": 1080,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20230825043047/https://www.nytimes.com/2023/08/25/style/trump-mugshot.html/",
+    "title": "A Trump Mug Shot for History - The New York Times",
+    "matched": [
+     "47",
+     "donald",
+     "trump",
+     "photo",
+     "president",
+     "arrested",
+     "became",
+     "internet"
+    ]
+   }
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "iPTF14hls: Argh, why won't this star die!?",
+   "article": {
+    "title": "IPTF14hls",
+    "url": "https://en.wikipedia.org/wiki/IPTF14hls",
+    "extract": "iPTF14hls is an unusual supernova star that erupted continuously for about 1,000 days beginning in September 2014 before becoming a remnant nebula.  It had previously erupted in 1954. None of the theories nor proposed hypotheses fully explain all the aspects of the object."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/IPTF14hls.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:IPTF14hls.png",
+    "file": "File:IPTF14hls.png",
+    "artist": "Lithopsian",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 500,
+    "height": 237,
+    "ok": true
+   }
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Nasra Ali Abukar: Possibly the record holder for the slowest ever competitive 100-meter dash, after she got into the University Games by being related to the chair of the Somali Athletics Committee.",
+   "article": {
+    "title": "Nasra Ali Abukar",
+    "url": "https://en.wikipedia.org/wiki/Nasra_Ali_Abukar",
+    "extract": "Nasra Abukar Ali (Somali: Nasra Abuukar Cali; born September 15, 2004) is a Somali university student known for her participation in the 100-meter race at the XXXI FISU World University Games in Chengdu, China, in 2023, where she came last. Her remarkably poor result and perceived lack of athleticism caused international outrage and accusations of nepotism when she was found out to have family ties with the chair of the Somali Athletics Committee."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Nasra_Ali_Abukar_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nasra_Ali_Abukar_2023_(cropped).jpg",
+    "file": "File:Nasra Ali Abukar 2023 (cropped).jpg",
+    "artist": "SONNA",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 510,
+    "height": 741,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20230802234110/https://www.ndtv.com/feature/i-saw-the-potbelly-outrage-over-somali-athletes-100-metre-sprint-4261599",
+    "title": "\"I Saw The Potbelly...\": Outrage Over Somali Athlete's 100-Metre \"Sprint\"",
+    "matched": [
+     "100",
+     "nasra",
+     "abukar",
+     "record",
+     "slowest",
+     "competitive",
+     "university",
+     "games"
+    ]
+   }
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Real-life superhero: All you need is a cape and a dream.",
+   "article": {
+    "title": "Real-life superhero",
+    "url": "https://en.wikipedia.org/wiki/Real-life_superhero",
+    "extract": "A real-life superhero (RLSH) is a person who dresses up in a superhero costume or mask in order to perform community service such as neighborhood watch, or in some cases vigilantism. \nEarly examples of this type of behavior are reported from the 1990s. One example is Mexico City's Superbarrio Gómez, who, in 1997, donned red tights and a red and yellow wrestler's mask in order to organize labor rallies, protest, and file petitions to prevent families from being evicted. A \"real-life superhero community\" in the sense of an online subculture began to develop in the mid-2000s."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Super_Barrio_290706.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Super_Barrio_290706.jpg",
+    "file": "File:Super Barrio 290706.jpg",
+    "artist": "Bernardo Bolaños",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 640,
+    "height": 480,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20201001203847/https://reallifesuperheroes.info/about/faq"
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Piganino: Like a harpsichord, but instead of plucking strings, you're poking pigs. May not have existed, but inspired some good music anyway.",
+   "article": {
+    "title": "Piganino",
+    "url": "https://en.wikipedia.org/wiki/Piganino",
+    "extract": "The Piganino is a conjectural musical instrument using a keyboard as to produce sound from pigs by poking them. Satirical use includes further terms as in German: Schweineorgel (pig organ), French: l’orgue à cochons, and \"Hog Harmonium\", \"Swineway\" (a play on \"Steinway\"), or \"Porko Forte\" (a play on \"pianoforte\") in English."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/La_Piganino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:La_Piganino.jpg",
+    "file": "File:La Piganino.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 800,
+    "height": 602,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 5,
+    "closest": "http://www.porkopolis.org/pig_artist/piganino/"
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "\"Nyah nyah nyah nyah nyah nyah\": If you can see someone's underwear, here's the tune to tell them by.",
+   "article": {
+    "title": "Nyah nyah nyah nyah nyah nyah",
+    "url": "https://en.wikipedia.org/wiki/Nyah_nyah_nyah_nyah_nyah_nyah",
+    "extract": "\"Nyah nyah nyah nyah nyah nyah\" is the lexigraphic representation of a common children's chant. It is a rendering of one common vocalization for a six-note musical figure that is usually associated with children and found in many European-derived cultures, and which is often used in taunting."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Nyah_nyah_nyah_music_notation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nyah_nyah_nyah_music_notation.png",
+    "file": "File:Nyah nyah nyah music notation.png",
+    "artist": "The world's children, presumably",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 343,
+    "height": 115,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://slate.com/culture/2016/08/the-millennial-whoop-the-simple-wa-oh-ing-melodic-sequence-showing-up-all-over-pop.html"
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Genie (feral child): A feral child who was neglected by her father and was locked in a room for the first 13 years of her life.",
+   "article": {
+    "title": "Genie (feral child)",
+    "url": "https://en.wikipedia.org/wiki/Genie_(feral_child)",
+    "extract": "Genie (born 1957) is the pseudonym of an American feral child who was a victim of severe abuse, neglect, and social isolation. Her circumstances are prominently recorded in the annals of linguistics and abnormal child psychology. When she was approximately 20 months old, her father began keeping her in a locked room. During this period, he almost always strapped her to a child's toilet or bound her in a crib with her arms and legs immobilized, forbade anyone to interact with her, provided her with almost no stimulation of any kind, and left her severely malnourished."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Genie_immediately_after_rescue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Genie_immediately_after_rescue.jpg",
+    "file": "File:Genie immediately after rescue.jpg",
+    "artist": "Unknown",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 620,
+    "height": 791,
+    "ok": true
+   },
+   "second_source": {
+    "name": "6abc.com",
+    "url": "http://6abc.com/archive/6130233/",
+    "title": "Wild child &#x27;genie&#x27;: A tortured life | 6abc Philadelphia | 6abc.com - 6abc Philadelphia",
+    "matched": [
+     "13",
+     "genie",
+     "child",
+     "father",
+     "locked"
+    ]
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Richard Paul Pavlick: Plotted to kill then president-elect John F. Kennedy via suicide bombing, but delayed it upon seeing Kennedy with his family.",
+   "article": {
+    "title": "Richard Paul Pavlick",
+    "url": "https://en.wikipedia.org/wiki/Richard_Paul_Pavlick",
+    "extract": "Richard Paul Pavlick (February 13, 1887 – November 11, 1975) was an American postal worker from New Hampshire who stalked U.S. senator and U.S. president-elect John F. Kennedy, with the intent of assassinating him. On December 11, 1960, in Palm Beach, Florida, Pavlick positioned himself to carry out the assassination by blowing up Kennedy and himself with dynamite, but delayed the attempt because Kennedy was with his wife Jacqueline and their two young children.\nHe was arrested before he was able to stage another attempt."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mugshot_of_Richard_Paul_Pavlick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mugshot_of_Richard_Paul_Pavlick.jpg",
+    "file": "File:Mugshot of Richard Paul Pavlick.jpg",
+    "artist": "Palm Beach, Florida police",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 432,
+    "height": 768,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20160303233036/http://www.concordmonitor.com/home/8675656-95/ray-duckler-years-ago-the-belmont-postmaster-delivered",
+    "title": "Ray Duckler: Years ago, the Belmont postmaster delivered | Concord Monitor",
+    "matched": [
+     "richard",
+     "pavlick",
+     "president",
+     "elect",
+     "kennedy",
+     "suicide",
+     "bombing",
+     "family"
+    ]
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Hacks at the Massachusetts Institute of Technology: Large-scale pranks and practical jokes, mostly involving Harvard.",
+   "article": {
+    "title": "Hacks at the Massachusetts Institute of Technology",
+    "url": "https://en.wikipedia.org/wiki/Hacks_at_the_Massachusetts_Institute_of_Technology",
+    "extract": "Hacks at the Massachusetts Institute of Technology are practical jokes and pranks meant to prominently demonstrate technical aptitude and cleverness, and/or to commemorate popular culture and political topics. The pranks are anonymously installed at night by hackers, usually, but not exclusively, undergraduate students. The hackers' actions are governed by an informal yet extensive body of precedent, tradition and ethics.  Hacks can occur anywhere across campus, and occasionally off campus; many make use of the iconic Great Dome, Little Dome, Green Building tower, or other prominent architectural features of the MIT campus."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/MIT_Simmons_Smiles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:MIT_Simmons_Smiles.jpg",
+    "file": "File:MIT Simmons Smiles.jpg",
+    "artist": "No machine-readable author provided. Spitzl assumed (based on copyright claims).",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 640,
+    "height": 420,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://archive.boston.com/news/nation/articles/2006/10/04/at_mit_future_nobelist_not_above_a_prank_or_two/"
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bow-wow theory: Competitors include the pooh-pooh theory, the ding-dong theory, and the yo-he-ho theory.",
+   "article": {
+    "title": "Bow-wow theory",
+    "url": "https://en.wikipedia.org/wiki/Bow-wow_theory",
+    "extract": "A bow-wow theory (or cuckoo theory) is any of the theories by various scholars, including Jean-Jacques Rousseau and Johann Gottfried Herder, on the speculative origins of human language.\nAccording to bow-wow theories, the first human languages developed from onomatopoeia, that is, imitations of natural sounds. The term \"bow-wow theory\" was introduced in English-language literature by the German philologist Max Müller, who was critical of this idea. Despite its simplicity, this theory highlights the human tendency to mimic natural sounds."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Max_Muller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Max_Muller.jpg",
+    "file": "File:Max Muller.jpg",
+    "artist": "The photograph is credited to Walker & Cockerell by the Oxford Dictionary of National Biography in its article about Mul",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 684,
+    "height": 874,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 4,
+    "closest": "https://hdl.handle.net/1794%2F962"
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Century egg: A Chinese dish which involves preserving a duck, chicken or quail egg for several weeks to several months before eating.",
+   "article": {
+    "title": "Century egg",
+    "url": "https://en.wikipedia.org/wiki/Century_egg",
+    "extract": "Century eggs (Chinese: 皮蛋; pinyin: pídàn; Jyutping: pei4 daan2), (also called preserved egg or 100-year egg) also known as alkalized or preserved eggs, is a Chinese dish made by preserving duck, chicken, or quail eggs in a mixture of clay, ash, salt, quicklime, and rice hulls for several weeks to several months, depending on the processing method.\nThrough the process, the yolk becomes dark greenish-grey in color, with a smooth consistency and strong flavor due to the hydrogen sulfide and ammonia present, while the white becomes dark brown in color, with a translucent jelly-like appearance, a gelatinous texture, and a salty and umami flavor. The transforming agent in the century egg is an alkaline salt, which gradually raises the pH of the egg to around 9–12 during the curing process. This chemical process breaks down some of the complex, flavorless proteins and fats, producing a variety "
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Century_egg_sliced_open.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Century_egg_sliced_open.jpeg",
+    "file": "File:Century egg sliced open.jpeg",
+    "artist": "en:User:Kowloonese",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 415,
+    "height": 415,
+    "ok": true
+   },
+   "second_source": {
+    "name": "scmp.com",
+    "url": "https://www.scmp.com/magazines/style/people-events/article/3019300/century-eggs-how-are-they-really-made-and-where-are",
+    "title": "Century eggs: How are they really made, and where are they from? | South China Morning Post",
+    "matched": [
+     "century",
+     "involves",
+     "preserving",
+     "several",
+     "months"
+    ]
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tung Tung Tung Sahur: Where Italian brainrot meets Indonesian religious tradition, in the mind of a large language model, and then enters Fortnite. Me neither.",
+   "article": {
+    "title": "Tung Tung Tung Sahur",
+    "url": "https://en.wikipedia.org/wiki/Tung_Tung_Tung_Sahur",
+    "extract": "Tung Tung Tung Sahur  (/ˈtuːŋ ˌsaˈhur/ TOONG sa-HOOR) is an AI-generated fictional character created in 2025 using DALL-E by the Indonesian TikTok user Fernanda Bagas Indrastata, also known as \"Noxa\" online. Although culturally Indonesian, the character gained initial popularity as a part of a genre broadly termed \"Italian brainrot\", a colloquial designation for a style of absurdist AI-generated internet characters popular among Generation Alpha and to some extent Generation Z.\nThe character is an anthropomorphic kentongan (a traditional Indonesian slit drum) of the type used during the Islamic month of Ramadan as a wake-up call for the pre-dawn meal of sahur. He is depicted carrying a wooden drumstick, or a baseball bat. Despite the popularity of Italian brainrot largely subsiding, the character has remained popular via absurdist shitposting, ironic memes, and its appearance in video ga"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Full_image_of_Tung_Tung_Tung_Sahur.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Full_image_of_Tung_Tung_Tung_Sahur.png",
+    "file": "File:Full image of Tung Tung Tung Sahur.png",
+    "artist": "noxaasht",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1170,
+    "height": 1180,
+    "ok": true
+   },
+   "second_source": {
+    "name": "theguardian.com",
+    "url": "https://www.theguardian.com/technology/2026/oct/06/brain-rot-tung-tung-tung-sahur-noxa-openai-video",
+    "title": "Who owns ‘brain rot’? Inside the international legal drama over a beloved meme | Technology | The Guardian",
+    "matched": [
+     "sahur",
+     "italian",
+     "brainrot",
+     "indonesian",
+     "religious",
+     "large",
+     "fortnite"
+    ]
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Llanfairpwllgwyngyll: Or Llanfair­pwllgwyngyll­gogery­chwyrn­drobwll­llan­tysilio­gogo­goch, if you want to get technical.",
+   "article": {
+    "title": "Llanfairpwllgwyngyll",
+    "url": "https://en.wikipedia.org/wiki/Llanfairpwllgwyngyll",
+    "extract": "Llanfairpwllgwyngyll or Llanfair Pwllgwyngyll (Welsh: [ɬan.ˌvair.puɬˈɡwɨ̞n.ɡɨ̞ɬ]), often shortened to Llanfairpwll and sometimes to Llanfair PG, is a village and community on the Isle of Anglesey, Wales. It is located on the Menai Strait, next to the Britannia Bridge. At the 2011 Census the population was 3,107, of whom 71% could speak Welsh. As of the 2021 census, the population had decreased to 2,900 (rounded to the nearest 100)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Llanfair_Pwllgwyngyll_roofscape_%281%29_-_geograph.org.uk_-_1058331.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Llanfair_Pwllgwyngyll_roofscape_(1)_-_geograph.org.uk_-_1058331.jpg",
+    "file": "File:Llanfair Pwllgwyngyll roofscape (1) - geograph.org.uk - 1058331.jpg",
+    "artist": "Robin Drayton",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 640,
+    "height": 480,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20190207015655/http://www.llanfairpwll.org/community-council/"
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ayds: Ayds was a great way to lose weight, until the mid-1980s…",
+   "article": {
+    "title": "Ayds",
+    "url": "https://en.wikipedia.org/wiki/Ayds",
+    "extract": "Ayds Reducing Plan Candy () was an appetite-suppressant candy introduced around 1940 in the United States."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ayds_1952_advertisement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ayds_1952_advertisement.jpg",
+    "file": "File:Ayds 1952 advertisement.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 455,
+    "height": 600,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20190812073154/https://www.nutriwatch.org/09Reg/FTC/weight.html"
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Dan Saunders ATM glitch: Next time you're drunk in Australia, go to a National Australia Bank ATM. It could bring you fortunes! Note: Do not try this at home. Or anywhere else, for that matter.",
+   "article": {
+    "title": "Dan Saunders ATM glitch",
+    "url": "https://en.wikipedia.org/wiki/Dan_Saunders_ATM_glitch",
+    "extract": "In 2011, Dan Saunders, an Australian man from Wangaratta, found a glitch in National Australia Bank (NAB) ATMs which allowed him to withdraw an unlimited amount of Australian dollars from the machines. Over the next four and half months Saunders obtained AU$1.6 million, before he outed himself on A Current Affair."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Just_an_ATM_%286624824597%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Just_an_ATM_(6624824597).jpg",
+    "file": "File:Just an ATM (6624824597).jpg",
+    "artist": "Michael Coghlan from Adelaide, Australia",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 610,
+    "height": 981,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20210911111924/https://www.oiyo.com.au/news-room/big-four-banks/"
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Symphony No. 45 (Haydn): A symphony where the orchestra all leave one by one, written by Haydn for a visiting prince who he hoped would take the hint.",
+   "article": {
+    "title": "Symphony No. 45 (Haydn)",
+    "url": "https://en.wikipedia.org/wiki/Symphony_No._45_(Haydn)",
+    "extract": "Joseph Haydn's Symphony No. 45 in F♯ minor, known as the \"Farewell\" Symphony (German: Abschieds-Symphonie; modern orthography: Abschiedssinfonie), is a symphony dated 1772 on the autograph score. A typical performance of the symphony lasts around twenty-five minutes.\nThe autograph manuscript of the symphony is preserved in the National Széchényi Library in Budapest, and was published in facsimile editions in 1959 (Akadémiai Kiadó) and 2010 (Laaber-Verlag)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Haydnportrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Haydnportrait.jpg",
+    "file": "File:Haydnportrait.jpg",
+    "artist": "Ludwig Guttenbrunn",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 450,
+    "height": 600,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://d-nb.info/gnd/300070225"
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Caspian Sea Monster: Actually a product of the Cold War.",
+   "article": {
+    "title": "Caspian Sea Monster",
+    "url": "https://en.wikipedia.org/wiki/Caspian_Sea_Monster",
+    "extract": "The KM (Korabl Maket; Russian: Корабль-Макет, literally \"Ship-maquette\" or \"Model-Ship\"), known colloquially as the Caspian Sea Monster, was an experimental ground effect vehicle developed in the Soviet Union in the 1960s by the Central Hydrofoil Design Bureau. The KM began operation in 1966, and was continuously tested by the Soviet Navy until 1980 when it crashed into the Caspian Sea.\nThe KM was the largest and heaviest aircraft in the world from 1966 to 1988, and its surprise discovery by the United States and the subsequent attempts to determine its purpose became a distinctive event of espionage during the Cold War."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/%D0%AD%D0%BA%D1%80%D0%B0%D0%BD%D0%BE%D0%BF%D0%BB%D0%B0%D0%BD_%D0%9A%D0%9C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%D0%AD%D0%BA%D1%80%D0%B0%D0%BD%D0%BE%D0%BF%D0%BB%D0%B0%D0%BD_%D0%9A%D0%9C.jpg",
+    "file": "File:Экраноплан КМ.jpg",
+    "artist": "К.Е.Сергеев",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 580,
+    "height": 295,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20140116113227/http://www.aviationtrivia.info/rcairplane/Caspian-Sea-Monster.php",
+    "title": "Caspian Sea Monster",
+    "matched": [
+     "caspian",
+     "monster",
+     "product"
+    ]
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "KDND: A radio station infamous for hosting the \"Hold Your Wee for a Wii\" contest, where participants had to drink lots of water without pissing themselves, resulting in the death of a participant from water intoxication.",
+   "article": {
+    "title": "KDND",
+    "url": "https://en.wikipedia.org/wiki/KDND",
+    "extract": "KDND (107.9 MHz) was an FM radio station licensed to Sacramento, California, United States. The station first signed on in 1947 as KXOA-FM, an FM simulcast of AM station KXOA, before separating itself with distinct programming, including most prominently soft rock, adult contemporary, and classic hits formats. In July 1998, two years after the sale of the station to Entercom (now Audacy, Inc.), the station switched to its final KDND call letters and contemporary hit radio format branded as 107.9 The End. At the time of the station's closing, KDND's studios were located in North Highlands (though with a Sacramento address)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/KDND.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:KDND.jpg",
+    "file": "File:KDND.jpg",
+    "artist": "KDND",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1080,
+    "height": 716,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20220329213519/https://www.newspapers.com/clip/98619706/kxoa-fourth-radio-station-will-open/"
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Fakemon: Fan-made Pokémon creatures.",
+   "article": {
+    "title": "Fakemon",
+    "url": "https://en.wikipedia.org/wiki/Fakemon",
+    "extract": "Fakemon, also called Fakémon, are unofficial, fanmade fictional creatures based on the Pokémon franchise of monster-taming games. \nWhile many such designs have been created purely as fan art, others are made specifically as hoaxes to fool fans into believing they will appear in future series titles, or as unique creatures added to game mods."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/Fakemon_Parroot_%28transparent%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Fakemon_Parroot_(transparent).png",
+    "file": "File:Fakemon Parroot (transparent).png",
+    "artist": "DarkandWindie",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 504,
+    "height": 504,
+    "ok": true
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "\"Senator, you're no Jack Kennedy\": A roast of JFK wannabe Dan Quayle by his vice-presidential election opponent. Didn't stop Quayle winning…",
+   "article": {
+    "title": "Senator, you're no Jack Kennedy",
+    "url": "https://en.wikipedia.org/wiki/Senator,_you%27re_no_Jack_Kennedy",
+    "extract": "\"Senator, you're no Jack Kennedy\" was a remark made during the 1988 United States vice presidential debate by Democratic nominee Senator Lloyd Bentsen to Republican nominee Senator Dan Quayle in response to Quayle's comparison of his experience in Congress to that of John F. Kennedy, the Democratic 35th president of the United States, whom Bentsen knew from their time as congressmen from the 80th to 82nd Congresses. Since then, the words \"You're no Jack Kennedy,\" or some variation on the remark, have become a part of the political lexicon as a way to deflate politicians or other individuals perceived as thinking too highly of themselves. Michael Dukakis (the Democratic presidential nominee) and Bentsen later went on to lose the 1988 United States presidential election to George H. W. Bush and Quayle, who thus succeeded Bush as vice president of the United States."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Lloyd_Bentsen_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lloyd_Bentsen_(1).jpg",
+    "file": "File:Lloyd Bentsen (1).jpg",
+    "artist": "Unknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1204,
+    "height": 1504,
+    "ok": true
+   },
+   "second_source": {
+    "name": "content.time.com",
+    "url": "https://content.time.com/time/specials/packages/article/0,28804,1844704_1844706_1844605,00.html",
+    "title": "Quayle's Unwelcome Analogy - Top 10 Memorable Debate Moments - TIME",
+    "matched": [
+     "senator",
+     "kennedy",
+     "quayle",
+     "presidential",
+     "opponent"
+    ]
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Florida Man: Superhero native to the state of Florida best known for his frequent run-ins with law enforcement and intoxicating substances.",
+   "article": {
+    "title": "Florida Man",
+    "url": "https://en.wikipedia.org/wiki/Florida_Man",
+    "extract": "Florida Man is an Internet meme first popularized in 2013, referring to an alleged prevalence of people performing irrational, absurd, ridiculous, or maniacal actions in the U.S. state of Florida. Internet users typically submit links to news stories and articles about unusual or strange crimes, actions and other events occurring in Florida, with stories' headlines often beginning with \"Florida Man ...\" followed by the main event of the story. Because of the way news headlines are typically written, they can be creatively interpreted as implying that the subjects of the articles are all a single individual known as \"Florida Man\".\n\nThe Miami New Times claimed that freedom of information laws in Florida make it easier for journalists to acquire information about arrests from the police than in other states and that this is responsible for a large number of news articles."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Florida_Man_headline.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Florida_Man_headline.png",
+    "file": "File:Florida Man headline.png",
+    "artist": "Click Orlando",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 467,
+    "height": 325,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20201105200247/https://socialnewsdaily.com/9473/florida-man-is-twitters-suckiest-superhero/"
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of avian humanoids: The widely recurring motif in legends and fiction of birds who are people, or people who are birds.",
+   "article": {
+    "title": "List of avian humanoids",
+    "url": "https://en.wikipedia.org/wiki/List_of_avian_humanoids",
+    "extract": "Avian humanoids (people with the characteristics of birds) are a common motif in folklore and popular fiction, mainly found in Greek, Roman, Meitei, Hindu, Persian mythology, etc."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Huitzilopochtli_telleriano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Huitzilopochtli_telleriano.jpg",
+    "file": "File:Huitzilopochtli telleriano.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 548,
+    "height": 637,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.theoi.com/Gigante/GiganteGeryon.html"
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Gary McKinnon: How a UFO enthusiast with Asperger syndrome was able to hack into the US government's computers.",
+   "article": {
+    "title": "Gary McKinnon",
+    "url": "https://en.wikipedia.org/wiki/Gary_McKinnon",
+    "extract": "Gary McKinnon (born February 1966) is a Scottish systems administrator and hacker who was accused by a US prosecutor in 2002 of perpetrating the \"biggest military computer hack of all time\". McKinnon said that he was looking for evidence of free energy suppression and a cover-up of UFO activity and other technologies potentially useful to the public. On 16 October 2012, after a series of legal proceedings in Britain, then-Home Secretary Theresa May blocked McKinnon's extradition to the United States."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Gary_McKinnon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Gary_McKinnon.jpg",
+    "file": "File:Gary McKinnon.jpg",
+    "artist": "en:User:Wilsha",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 150,
+    "height": 249,
+    "ok": true
+   },
+   "second_source": {
+    "name": "news.bbc.co.uk",
+    "url": "http://news.bbc.co.uk/2/hi/technology/4715612.stm",
+    "title": "BBC NEWS | Technology | Profile: Gary McKinnon",
+    "matched": [
+     "mckinnon",
+     "enthusiast",
+     "government",
+     "computers"
+    ]
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Trial of the Pyx: Whence the British Pound lands in court every year.",
+   "article": {
+    "title": "Trial of the Pyx",
+    "url": "https://en.wikipedia.org/wiki/Trial_of_the_Pyx",
+    "extract": "The Trial of the Pyx () is a judicial ceremony in the United Kingdom to ensure that newly minted coins from the Royal Mint conform to their required dimensional and fineness specifications. Although modern coin quality is tested throughout the year under laboratory conditions, the event has become an annual historic tradition. Each year, thousands of coins are put on trial, consisting of both those struck for circulation and non-circulating commemorative coins.\nFirst held in the 12th century, the event formerly took place in the Court of Exchequer; since 1870 it has been held in the hall of the Worshipful Company of Goldsmiths in London, where the Deputy Master of the Mint (Chief Executive of the Royal Mint) is in effect put on trial before a High Court judge as metallurgical assayers and selected leaders from the financial world sample coins from the mint's output."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/The_Livery_Hall_at_Goldsmiths%27_Hall-3269860504.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Livery_Hall_at_Goldsmiths%27_Hall-3269860504.jpg",
+    "file": "File:The Livery Hall at Goldsmiths' Hall-3269860504.jpg",
+    "artist": "Matt Brown",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 640,
+    "height": 480,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.ianvisits.co.uk/articles/pyx-and-ceremony-london-hosts-one-of-englands-oldest-legal-rituals-87497/"
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Eton wall game: A sport played annually on St. Andrew's Day on a 5-by-110-metre (16 ft × 361 ft) field. The last goal was scored in 1909.",
+   "article": {
+    "title": "Eton wall game",
+    "url": "https://en.wikipedia.org/wiki/Eton_wall_game",
+    "extract": "The Eton wall game is a game that originated at and is still played at Eton College. It is played on a strip of ground 6 metres wide and 110 metres long (\"The Furrow\") next to a slightly curved brick wall (\"The Wall\") erected in 1717. It is one of two unique forms of football played at Eton, the other being the Eton field game.\nThe traditional and most important match of the year is played on Saint Andrew's Day, as the Collegers (King's Scholars) take on the Oppidans (the rest of the school)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Wallgame_ethon_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wallgame_ethon_2005.jpg",
+    "file": "File:Wallgame ethon 2005.jpg",
+    "artist": "nieznany autor",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 600,
+    "height": 450,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.thegentlemansjournal.com/house-note/sam-leith-history-eton-wall-game-sport/"
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Phallic architecture: Does the Washington Monument, Ypsilanti Water Tower or People's Daily building remind you of something?",
+   "article": {
+    "title": "Phallic architecture",
+    "url": "https://en.wikipedia.org/wiki/Phallic_architecture",
+    "extract": "Phallic architecture consciously or unconsciously creates a symbolic representation of the human penis. Buildings intentionally or unintentionally resembling the human penis are a source of amusement to locals and tourists in various places around the world. Deliberate phallic imagery is found in ancient cultures and in the links to ancient cultures found in traditional artifacts.\nThe ancient Greeks and Romans celebrated phallic festivals and built a shrine with an erect phallus to honor Hermes, messenger of the gods."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Phallic_tombstone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Phallic_tombstone.jpg",
+    "file": "File:Phallic tombstone.jpg",
+    "artist": "Dr. Blofeld at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 315,
+    "height": 585,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://api.semanticscholar.org/CorpusID:161710461"
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Shi Yousan: Early 20th-century Chinese general who seemingly made it his life mission to betray everyone he met.",
+   "article": {
+    "title": "Shi Yousan",
+    "url": "https://en.wikipedia.org/wiki/Shi_Yousan",
+    "extract": "Shi Yousan (1 December 1891 – 1 December 1940), courtesy name Hanzhang, was a Chinese general of the National Revolutionary Army (NRA) who served as the 9th Governor of the Chahar and 3rd Governor of Anhui provinces in the Republic of China.\nShi joined, defected from, then subsequently betrayed the forces of Wu Peifu, Feng Yuxiang, Chiang Kai-shek, Wang Jingwei, Zhang Xueliang, and the Chinese Communist Party (CCP). Due to his numerous betrayals and defections, most notably the triple betrayal of Feng Yuxiang in 1926, 1929, and 1930, he is known as the 'Defector General' (倒戈將軍; Dǎogē Jiāngjūn), 'Shi Sanfan' (石三翻; Shí sānfān; 'Shi [who] turns three times'), and the 'Slave of Six Surnames' (六姓家奴; Liù xìng jiānú).\nIn 1940, while leading the 39th Army Group of the NRA, he planned to defect to the Japanese."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Shi_Yousan2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Shi_Yousan2_(cropped).jpg",
+    "file": "File:Shi Yousan2 (cropped).jpg",
+    "artist": "Unknown; scanned by Internet Archive (https://archive.org/)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 429,
+    "height": 685,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://generals.dk/general/Shi_Yousan/_/China.html"
+   }
+  },
+  {
+   "id": "c44",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Richard Temple-Nugent-Brydges-Chandos-Grenville, 3rd Duke of Buckingham and Chandos: A warning to us all about taking double-barrelled surnames too far…",
+   "article": {
+    "title": "Richard Temple-Nugent-Brydges-Chandos-Grenville, 3rd Duke of Buckingham and Chandos",
+    "url": "https://en.wikipedia.org/wiki/Richard_Temple-Nugent-Brydges-Chandos-Grenville,_3rd_Duke_of_Buckingham_and_Chandos",
+    "extract": "Richard Plantagenet Campbell Temple-Nugent-Brydges-Chandos-Grenville, 3rd Duke of Buckingham and Chandos,  (10 September 1823 – 26 March 1889), styled Earl Temple until 1839 and Marquess of Chandos from 1839 to 1861, was a British soldier, politician and administrator of the 19th century. He was a close friend and subordinate of Benjamin Disraeli and served as the secretary of state for the colonies from 1867 to 1868 and governor of Madras from 1875 to 1880.\nBuckingham was the only son of Richard Temple-Grenville, 2nd Duke of Buckingham and Chandos, and was educated at Eton and Christ Church, Oxford. He joined the British Army, eventually rising to become a colonel."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Richard_Temple-Grenville%2C_3rd_Duke_of_Buckingham_and_Chandos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Richard_Temple-Grenville,_3rd_Duke_of_Buckingham_and_Chandos.jpg",
+    "file": "File:Richard Temple-Grenville, 3rd Duke of Buckingham and Chandos.jpg",
+    "artist": "William Walker",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 408,
+    "height": 562,
+    "ok": true
+   }
+  },
+  {
+   "id": "c45",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Long Boi: An \"exceptionally tall\" duck that lived on the University of York campus before disappearing in 2024.",
+   "article": {
+    "title": "Long Boi",
+    "url": "https://en.wikipedia.org/wiki/Long_Boi",
+    "extract": "Long Boi (before 2018 – April 2023) was an unusually tall male duck that lived by Derwent College, University of York, England. He was thought to be an Indian Runner duck-Mallard cross, standing out among the other ducks on the campus due to his height. He went viral and became an internet meme in 2021. His popularity saw him become an unofficial mascot for the university."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Long_Boi_%28geograph_6938927%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Long_Boi_(geograph_6938927).jpg",
+    "file": "File:Long Boi (geograph 6938927).jpg",
+    "artist": "DS Pugh",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 683,
+    "height": 1024,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.bbc.com/news/uk-england-york-north-yorkshire-66370400"
+   }
+  },
+  {
+   "id": "c46",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Flannan Isles Lighthouse: Located on Eilean Mór, this lighthouse to the west of Scotland is the subject of an enduring mystery over the disappearance of its keepers in 1900.",
+   "article": {
+    "title": "Flannan Isles Lighthouse",
+    "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse",
+    "extract": "Flannan Isles Lighthouse is a lighthouse near the highest point on Eilean Mòr, one of the Flannan Isles in the Outer Hebrides off the west coast of Scotland. In 1900, its three keepers disappeared under mysterious circumstances."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/St._Flannan%27s_Cell_and_Flannan_Isles_Lighthouse_-_geograph.org.uk_-_623920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:St._Flannan%27s_Cell_and_Flannan_Isles_Lighthouse_-_geograph.org.uk_-_623920.jpg",
+    "file": "File:St. Flannan's Cell and Flannan Isles Lighthouse - geograph.org.uk - 623920.jpg",
+    "artist": "JJM",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 634,
+    "height": 429,
+    "ok": true
+   },
+   "second_source": {
+    "name": "ibiblio.org",
+    "url": "https://www.ibiblio.org/lighthouse/heb.htm",
+    "title": "Lighthouses of the United Kingdom: Scotland's Western Isles",
+    "matched": [
+     "1900",
+     "flannan",
+     "isles",
+     "lighthouse",
+     "located",
+     "eilean",
+     "scotland",
+     "mystery",
+     "disappearance",
+     "keepers"
+    ]
+   }
+  },
+  {
+   "id": "c47",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Max Headroom signal hijackings: TV signals in Chicago are twice overpowered on 22 November 1987 by broadcasts featuring a person (possibly a male) disguised as the 1980s virtual TV character Max Headroom. The source of the broadcasts and the people involved remain unknown.",
+   "article": {
+    "title": "Max Headroom signal hijackings",
+    "url": "https://en.wikipedia.org/wiki/Max_Headroom_signal_hijackings",
+    "extract": "On November 22, 1987, two television stations based in Chicago, Illinois, were hijacked two hours apart from one another by unidentified perpetrators. Both hijackings briefly sent pirate broadcasts of an unidentified person wearing a Max Headroom mask and costume to thousands of homes in the Chicago metropolitan area.\nThe first hijacking took place on the independent TV station WGN-TV's nightly newscast. An unidentified person wearing a Max Headroom mask swayed erratically in front of a semi-swiveling metal panel, likely meant to resemble the background often featured in the Max Headroom series."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Max_Headroom_broadcast_signal_intrusion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Max_Headroom_broadcast_signal_intrusion.jpg",
+    "file": "File:Max Headroom broadcast signal intrusion.jpg",
+    "artist": "Unknown, see en:Max Headroom broadcast signal intrusion incident.",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 446,
+    "height": 301,
+    "ok": true
+   },
+   "second_source": {
+    "name": "vice.com",
+    "url": "https://www.vice.com/en/article/headroom-hacker/",
+    "title": "The Mystery of the Creepiest Television Hack",
+    "matched": [
+     "22",
+     "1987",
+     "1980",
+     "headroom",
+     "signal",
+     "hijackings",
+     "signals",
+     "chicago",
+     "twice",
+     "overpowered",
+     "november",
+     "broadcasts",
+     "featuring",
+     "person"
+    ]
+   }
+  },
+  {
+   "id": "c48",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Mary (elephant): Makes the phrase \"hung like an elephant\" take on a whole new meaning.",
+   "article": {
+    "title": "Mary (elephant)",
+    "url": "https://en.wikipedia.org/wiki/Mary_(elephant)",
+    "extract": "Mary (c. 1894 – September 13, 1916), also known as \"Murderous Mary\", was a five-ton Asian elephant who performed in the Sparks World Famous Shows circus. After killing circus employee Walter \"Red\" Eldridge on his second day as her handler in September 1916, in Kingsport, Tennessee, she was hanged in nearby Erwin."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Elephantmary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Elephantmary.jpg",
+    "file": "File:Elephantmary.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 365,
+    "height": 509,
+    "ok": true
+   },
+   "second_source": {
+    "name": "themoonlitroad.com",
+    "url": "https://themoonlitroad.com/murderous-mary/",
+    "title": "Murderous Mary: The Elephant Hanging in Erwin, Tennessee | The Moonlit Road",
+    "matched": [
+     "makes",
+     "elephant",
+     "whole",
+     "meaning"
+    ]
+   }
+  },
+  {
+   "id": "c49",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Yates Mill in Raleigh, North Carolina",
+   "article": {
+    "title": "Yates Mill in Raleigh, North Carolina",
+    "url": "https://www.atlasobscura.com/places/yates-mill",
+    "extract": "Just outside the North Carolina Sate capitol, Raleigh, Yates Mill is a true anachronism as the sole operational example of a working 19th century water-powered grist mill. The original mill was constructed in the 1750s during the colonial period, but the current structure was built in the 1820s. It ground its last commercial grain 1n the 1950s before being rescued and restored to working operation"
+   },
+   "published": "Wed, 02 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c50",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Orrido di Bellano in Bellano, Italy",
+   "article": {
+    "title": "Orrido di Bellano in Bellano, Italy",
+    "url": "https://www.atlasobscura.com/places/orrido-di-bellano",
+    "extract": "The Orrido is a narrow gorge carved by the River Pioverna as it flows toward Lake Como in the town of Bellano. Visitors walk along a pathway anchored to the side of the gorge as the raging torrent of water rushes below. Winding through the narrow canyon, the path eventually reaches the base of a 40-meter waterfall. At night, colored lights illuminate the pathway and gorge. Also at the site is a th"
+   },
+   "published": "Wed, 02 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c51",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "‘Two Cultures in Love’ in Madrid, Spain",
+   "article": {
+    "title": "‘Two Cultures in Love’ in Madrid, Spain",
+    "url": "https://www.atlasobscura.com/places/two-cultures-in-love",
+    "extract": "Although Madrileños had already nicknamed it “The Chinese Arch of Usera” before its inauguration, the structure is officially called 'Two Cultures in Love.' True to its name, it brings together symbols of Madrid and China: a bear representing the city of Madrid and two dragons entwined around the pillars, evoking Chinese culture, which is deeply rooted in the area thanks to the large Chinese commu"
+   },
+   "published": "Wed, 02 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c52",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Discover Prague’s Hidden Secrets",
+   "article": {
+    "title": "Discover Prague’s Hidden Secrets",
+    "url": "https://www.atlasobscura.com/articles/discover-prague-hidden-secrets",
+    "extract": "Since A.D. 870, when Prince Bořivoj I of the Přemyslid dynasty initiated the construction of Prague Castle, Czechia’s largest city has been the subject of innumerable myths, legends, and mysteries. From a hallway full of warped and twisted mirrors to a communist masterwork atop Renaissance vineyards, Prague is a place where secrets hide in plain sight and every street corner tells a story. Take a "
+   },
+   "published": "Wed, 02 Dec 2026 11:30:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c53",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Flessenscheepjes Museum in Enkhuizen, Netherlands",
+   "article": {
+    "title": "Flessenscheepjes Museum in Enkhuizen, Netherlands",
+    "url": "https://www.atlasobscura.com/places/flessenscheepjes-museum",
+    "extract": "Bottled ships are seen by most as a type of decorative item an perhaps a tacky tourist item, but what few people know is that this practice is a centuries old tradition originating from bored sailors. The Flessenscheepjes Museum (ship bottle museum) opened its door in 1991, spawning from the imagination of two bottle ship enthusiasts. The museum is built inside of a 14th century slusse house, orig"
+   },
+   "published": "Wed, 02 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c54",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Roxy Theater in Muskogee, Oklahoma",
+   "article": {
+    "title": "The Roxy Theater in Muskogee, Oklahoma",
+    "url": "https://www.atlasobscura.com/places/the-roxy-theater-muskogee",
+    "extract": "Step back into classic Americana at the Roxy Theater, one of downtown Muskogee, Oklahoma's most beloved landmarks. Originally opening it's doors in 1948 as a movie house, this charming venue has been lovingly restored and reinvented as a vibrant multi-purpose arts entertainment space that still draws crowds from across the region. With seating for about 300 guests, the Roxy is a perfect blend of n"
+   },
+   "published": "Tue, 01 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c55",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Église du Graal (Church of the Grail) in Tréhorenteuc, France",
+   "article": {
+    "title": "Église du Graal (Church of the Grail) in Tréhorenteuc, France",
+    "url": "https://www.atlasobscura.com/places/eglise-du-graal-church-of-the-grail",
+    "extract": "When Abbé Henri Gillard became rector of Tréhorenteuc in 1942, he set out to revive his parish by turning its small church into a place of art and reflection. Over twenty years, he designed every window, painting and mosaic himself, blending Christian symbolism with the Arthurian legends of the surrounding forest: a mosaic of the White Stag, a Round Table window facing the Last Supper, a green Gra"
+   },
+   "published": "Tue, 01 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c56",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "13 Retro Diners Serving Up Classic Americana",
+   "article": {
+    "title": "13 Retro Diners Serving Up Classic Americana",
+    "url": "https://www.atlasobscura.com/articles/retro-diners-classic-americana",
+    "extract": "Few things in life are as reliable as diner food. Whether it’s the crack of dawn halfway through a long road trip or midafternoon the day after a bender, hard-scrambled eggs with greasy hash browns and a big mug of drip coffee will never not hit the spot. And go ahead: Tack on a side of generously buttered toast with jam, or a cherry-topped milkshake in a tall glass. Drink a root beer float throug"
+   },
+   "published": "Tue, 01 Dec 2026 13:45:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Fontaine de Barenton in Paimpont, France",
+   "article": {
+    "title": "Fontaine de Barenton in Paimpont, France",
+    "url": "https://www.atlasobscura.com/places/fontaine-de-barenton",
+    "extract": "Around 1160, the Norman poet Wace described a fountain in the forest of Brocéliande: hunters would scoop up its water and splash it onto a nearby stone slab to make it rain. Wace was curious enough to make the trip himself. He found no marvel, no fairy, no storm, and summed up the outing in a famous couplet: he went there a fool, and came back a fool. His disappointment didn’t stop the legend. Chr"
+   },
+   "published": "Tue, 01 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Cairns of the Fontaine de Jouvence in Paimpont, France",
+   "article": {
+    "title": "Cairns of the Fontaine de Jouvence in Paimpont, France",
+    "url": "https://www.atlasobscura.com/places/cairns-of-the-fontaine-de-jouvence",
+    "extract": "In a clearing on the edge of the forest of Brocéliande, the ground of an old quarry is covered with small cairns. Visitors stack stones to make a wish, sometimes slipping folded notes between them. Some call the place the “sacred esplanade” and walk between the cairns to “capture the energies” of the site. The ritual is barely a few decades old. It grew up beside the Fontaine de Jouvence, a modest"
+   },
+   "published": "Tue, 01 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Jelengrad Castle in Katoličko Selišće, Croatia",
+   "article": {
+    "title": "Jelengrad Castle in Katoličko Selišće, Croatia",
+    "url": "https://www.atlasobscura.com/places/jelengrad-castle",
+    "extract": "Deep in the wooded hills of Moslavačka Gora, near Gornja Jelenska, the stone walls of Jelengrad enclose a long, narrow plateau. Its builders followed the shape of the hill, creating an elongated fortress surrounded by a defensive ditch and earthen banks. The castle’s origins are traced to the 13th century. It belonged to the Čupor family and later passed to other powerful owners, including the Erd"
+   },
+   "published": "Mon, 30 Nov 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Railway Bridge Abutments of St. Catharines in St. Catharines, Ontario",
+   "article": {
+    "title": "Railway Bridge Abutments of St. Catharines in St. Catharines, Ontario",
+    "url": "https://www.atlasobscura.com/places/forgotten-railway-bridge-abutments-of-st-catharines",
+    "extract": "Hidden among the natural landscape of St. Catharines are the surviving stone abutments of a former bridge associated with the Niagara, St. Catharines & Toronto Railway (NS&T). The NS&T was an electric railway that once connected communities throughout the Niagara Region, carrying passengers and freight between cities and towns. During an era before automobiles became the dominant form of transport"
+   },
+   "published": "Mon, 30 Nov 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "What Happened to Women Who Never Married in Jane Austen's England?",
+   "article": {
+    "title": "What Happened to Women Who Never Married in Jane Austen's England?",
+    "url": "https://www.mentalfloss.com/literature/authors/what-happened-women-never-married-jane-austen-england?utm_source=RSS",
+    "extract": "'A single woman, with a very narrow income, must be a ridiculous, disagreeable, old maid!'"
+   },
+   "published": "Thu, 03 Dec 2026 00:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "20 Things From the 1970s That Definitely Shouldn't Make a Comeback",
+   "article": {
+    "title": "20 Things From the 1970s That Definitely Shouldn't Make a Comeback",
+    "url": "https://www.mentalfloss.com/history/things-from-1970s-shouldnt-come-back?utm_source=RSS",
+    "extract": "From dangerous waterbeds to suits that had a tendency to catch fire, the 1970s were full of products that have since, fortunately, been discontinued."
+   },
+   "published": "Wed, 02 Dec 2026 22:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Quiz: Is It a Mario Kart Track or a National Park?",
+   "article": {
+    "title": "Quiz: Is It a Mario Kart Track or a National Park?",
+    "url": "https://www.mentalfloss.com/quizzes/mario-kart-track-or-national-park?utm_source=RSS",
+    "extract": "Can you tell a Mario Kart track from a national park? Take the quiz, check your score, and explore how real-world landscapes inspire iconic courses."
+   },
+   "published": "Wed, 02 Dec 2026 21:21:24 +0000",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The 9 States in America With the Highest Risk of Bed Bugs, Ranked",
+   "article": {
+    "title": "The 9 States in America With the Highest Risk of Bed Bugs, Ranked",
+    "url": "https://www.mentalfloss.com/geography/states/states-most-bed-bugs-america-ranked?utm_source=RSS",
+    "extract": "Is your state the most at risk for a bed bug infestation?"
+   },
+   "published": "Wed, 02 Dec 2026 18:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most—And Least—Festive States for Christmas",
+   "article": {
+    "title": "The Most—And Least—Festive States for Christmas",
+    "url": "https://www.mentalfloss.com/geography/states/most-least-festive-states-christmas?utm_source=RSS",
+    "extract": "See which U.S. states search for Christmas cheer the most—and which rank lowest—in Innerbody Research's holiday trend study, from West Virginia to D.C."
+   },
+   "published": "Wed, 02 Dec 2026 17:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Volturi’s Home in ‘Twilight’ Is a Real Tuscan Village With a Witchy History",
+   "article": {
+    "title": "The Volturi’s Home in ‘Twilight’ Is a Real Tuscan Village With a Witchy History",
+    "url": "https://www.mentalfloss.com/geography/wanderlust/real-italian-town-volturi-twilight?utm_source=RSS",
+    "extract": "Legend has it that Volterra, the real Italian town where the Volturi live in 'The Twilight Saga,' was home to the first-ever witch, Aradia."
+   },
+   "published": "Wed, 02 Dec 2026 15:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Best Christmas Trivia Questions That Might Even Stump Santa",
+   "article": {
+    "title": "The Best Christmas Trivia Questions That Might Even Stump Santa",
+    "url": "https://www.mentalfloss.com/holidays/christmas/best-christmas-trivia-questions?utm_source=RSS",
+    "extract": "Test your holiday IQ with 100 Christmas trivia questions and answers on festive movies, weird history, classic carols, and seasonal traditions."
+   },
+   "published": "Wed, 02 Dec 2026 13:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "20 Famous Songs With Disturbing Meanings You’ve Never Noticed",
+   "article": {
+    "title": "20 Famous Songs With Disturbing Meanings You’ve Never Noticed",
+    "url": "https://www.mentalfloss.com/entertainment/music/famous-songs-disturbing-meanings?utm_source=RSS",
+    "extract": "Whether they feature upbeat melodies or seemingly lighthearted lyrics, these songs actually have very dark meanings."
+   },
+   "published": "Wed, 02 Dec 2026 01:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "One of the Most Beloved Christmas Songs Was Written During a Scorching Summer Afternoon",
+   "article": {
+    "title": "One of the Most Beloved Christmas Songs Was Written During a Scorching Summer Afternoon",
+    "url": "https://www.mentalfloss.com/entertainment/music/christmas-song-written-in-summer?utm_source=RSS",
+    "extract": "This classic Christmas hit, made famous by Nat King Cole, was originally written as a distraction from oppressive heat."
+   },
+   "published": "Tue, 01 Dec 2026 23:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "9 Forgotten Toys Every Kid Wanted for Christmas in the 1990s",
+   "article": {
+    "title": "9 Forgotten Toys Every Kid Wanted for Christmas in the 1990s",
+    "url": "https://www.mentalfloss.com/nostalgia/90s/forgotten-toys-every-kid-wanted-christmas-90s?utm_source=RSS",
+    "extract": "From Floam to Moon Shoes, these were the most desirable kids' gifts of the '90s."
+   },
+   "published": "Tue, 01 Dec 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most Popular Christmas Gift the Year You Were Born",
+   "article": {
+    "title": "The Most Popular Christmas Gift the Year You Were Born",
+    "url": "https://www.mentalfloss.com/holidays/christmas/most-popular-christmas-gift-year-you-were-born?utm_source=RSS",
+    "extract": "These beloved holiday toys topped children's Christmas lists from 1925 to 2015."
+   },
+   "published": "Tue, 01 Dec 2026 19:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "'Slopaganda' Is Oxford’s 2026 Word of the Year—Here's What It Means",
+   "article": {
+    "title": "'Slopaganda' Is Oxford’s 2026 Word of the Year—Here's What It Means",
+    "url": "https://www.mentalfloss.com/language/words/slopaganda-oxford-word-year-2026?utm_source=RSS",
+    "extract": "This word addresses the increasing reality of AI-generated propaganda, and joins a series of Words of the Year that concern the internet's effect on life and culture."
+   },
+   "published": "Tue, 01 Dec 2026 18:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Ten-Foot-Tall 'Vampire' Camel With Fang-Like Teeth Roamed North America 9 Million to 12 Million Years Ago, Fossil Analysis Suggests",
+   "article": {
+    "title": "A Ten-Foot-Tall 'Vampire' Camel With Fang-Like Teeth Roamed North America 9 Million to 12 Million Years Ago, Fossil Analysis Suggests",
+    "url": "https://www.smithsonianmag.com/smart-news/researchers-discover-a-prehistoric-vampire-camel-species-in-an-old-museum-collection-180989970/",
+    "extract": "Researchers unearthed the fossils decades ago in Texas, Oklahoma and Nebraska. Only males seem to have had the giant, curved canines, so the animals probably used them to fight off predators and compete for mates"
+   },
+   "published": "Wed, 02 Dec 2026 20:26:09 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Pantone's 2027 Color of the Year Is 'Aqua Splash,' a Blue-Green Blast From the Past",
+   "article": {
+    "title": "Pantone's 2027 Color of the Year Is 'Aqua Splash,' a Blue-Green Blast From the Past",
+    "url": "https://www.smithsonianmag.com/smart-news/pantone-2027-color-of-the-year-aqua-splash-a-blue-green-blast-from-the-past-180989969/",
+    "extract": "The selection, which comes after last year's controversial choice of a white hue called \"Blank Canvas,\" is just one single chroma digit different from the 2003 selection, \"Aqua Sky\""
+   },
+   "published": "Wed, 02 Dec 2026 18:44:12 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Historically Black Women's College Sold This 1931 Harlem Renaissance Painting of Harriet Tubman for a Record $14.5 Million at Auction, Sparking Debate Among Alumnae",
+   "article": {
+    "title": "A Historically Black Women's College Sold This 1931 Harlem Renaissance Painting of Harriet Tubman for a Record $14.5 Million at Auction, Sparking Debate Among Alumnae",
+    "url": "https://www.smithsonianmag.com/smart-news/a-historically-black-college-sold-this-1931-harlem-renaissance-painting-of-harriet-tubman-for-a-record-145-million-sparking-debate-among-alumnae-180989972/",
+    "extract": "The six-foot-long \"Harriet Tubman\" painting was specially commissioned for Bennett College, where it once hung in a residence hall. The school says the sale will help fund student wellness and campus growth, even as critics lament the artwork's loss"
+   },
+   "published": "Wed, 02 Dec 2026 18:25:39 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "New Analyses Further Fuel Debate Over Whether a Common Weedkiller Can Cause Cancer, Which EPA Previously Said Poses No Health Risks",
+   "article": {
+    "title": "New Analyses Further Fuel Debate Over Whether a Common Weedkiller Can Cause Cancer, Which EPA Previously Said Poses No Health Risks",
+    "url": "https://www.smithsonianmag.com/smart-news/new-analyses-further-fuel-debate-over-whether-a-common-weedkiller-can-cause-cancer-which-epa-previously-said-poses-no-health-risks-180989965/",
+    "extract": "Researchers and government agencies continue to disagree over whether glyphosate—one of the most common herbicides in the United States—should be considered a carcinogen. The EPA is currently reassessing its classification of the chemical"
+   },
+   "published": "Wed, 02 Dec 2026 17:07:28 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Workers Digging Beneath the Streets of Rome Uncovered a Forgotten Ancient Library. Decades Later, It's Finally Open to the Public",
+   "article": {
+    "title": "Workers Digging Beneath the Streets of Rome Uncovered a Forgotten Ancient Library. Decades Later, It's Finally Open to the Public",
+    "url": "https://www.smithsonianmag.com/smart-news/workers-digging-beneath-the-streets-of-rome-uncovered-a-forgotten-ancient-library-decades-later-its-finally-open-to-the-public-180989968/",
+    "extract": "The library was part of Trajan's Forum, a monumental complex inaugurated in 112 C.E. Its thousands of Greek scrolls were lost to time, but visitors can see the niches where they were once stored"
+   },
+   "published": "Wed, 02 Dec 2026 15:19:41 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Did Vermeer Actually Create These Two Paintings? One Expert Is Casting Serious Doubts on the Attribution",
+   "article": {
+    "title": "Did Vermeer Actually Create These Two Paintings? One Expert Is Casting Serious Doubts on the Attribution",
+    "url": "https://www.smithsonianmag.com/smart-news/did-vermeer-actually-create-these-two-paintings-one-expert-is-casting-serious-doubts-on-the-attribution-180989963/",
+    "extract": "A Dutch-born art historian argues that \"The Love Letter\" and \"The Glass of Wine\" diverge from Vermeer's distinctive style. His findings could reduce the generally accepted extent of the Dutch Old Master's already tiny oeuvre"
+   },
+   "published": "Wed, 02 Dec 2026 15:12:22 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Human-Caused Climate Change Made This Year's Record-Breaking 'Super' El Niño Six Times More Likely, Computer Simulations Suggest",
+   "article": {
+    "title": "Human-Caused Climate Change Made This Year's Record-Breaking 'Super' El Niño Six Times More Likely, Computer Simulations Suggest",
+    "url": "https://www.smithsonianmag.com/smart-news/human-caused-climate-change-made-this-years-record-breaking-super-el-nino-six-times-more-likely-computer-simulations-suggest-180989962/",
+    "extract": "The naturally occurring climate swing is extremely strong this season, and our warming world might be partially to blame, according to a new study. But computer models of the climate do not perfectly capture what happens in the real world"
+   },
+   "published": "Wed, 02 Dec 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Fourteen French Runners Allegedly Filmed a Promotional Video on a Hill Bearing an Ancient Geoglyph in Chile. Five Days Later, They Were Arrested",
+   "article": {
+    "title": "Fourteen French Runners Allegedly Filmed a Promotional Video on a Hill Bearing an Ancient Geoglyph in Chile. Five Days Later, They Were Arrested",
+    "url": "https://www.smithsonianmag.com/smart-news/fourteen-french-runners-allegedly-filmed-a-promotional-video-on-a-hill-bearing-an-ancient-geoglyph-in-chile-five-days-later-they-were-arrested-180989967/",
+    "extract": "Ahead of a 310-mile desert relay race, the athletes allegedly walked and waved a flag on Cerro Unita, the protected hillside in the Atacama Desert where Giant of Tarapacá, a massive pre-Hispanic geoglyph, is located"
+   },
+   "published": "Tue, 01 Dec 2026 20:31:29 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "England Launches World-First National Program Offering 'Liquid Biopsies' That Can Help Identify Mystery Cancers Via Blood Samples",
+   "article": {
+    "title": "England Launches World-First National Program Offering 'Liquid Biopsies' That Can Help Identify Mystery Cancers Via Blood Samples",
+    "url": "https://www.smithsonianmag.com/smart-news/england-launches-world-first-national-program-offering-liquid-biopsies-that-can-help-identify-mystery-cancers-via-blood-samples-180989964/",
+    "extract": "The test analyzes fragments of DNA shed by tumors. It's now being offered through the National Health Service in England to patients whose cancer has metastasized—spread to another location in the body—but doctors can't figure out where the disease originated"
+   },
+   "published": "Tue, 01 Dec 2026 19:34:51 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "In 1885, an English Ship Rescued Three Pearl Divers Stranded in the Indian Ocean. A Teenage Sailor's Diary Reveals What Happened Next",
+   "article": {
+    "title": "In 1885, an English Ship Rescued Three Pearl Divers Stranded in the Indian Ocean. A Teenage Sailor's Diary Reveals What Happened Next",
+    "url": "https://www.smithsonianmag.com/smart-news/in-1885-an-english-ship-rescued-three-pearl-divers-stranded-in-the-indian-ocean-a-teenage-sailors-diary-reveals-what-happened-next-180989960/",
+    "extract": "Colin Nicholson recorded his travels between 1880 and 1885 in a leatherbound journal. A London bookseller is offering the newly transcribed manuscript for £1,750"
+   },
+   "published": "Tue, 01 Dec 2026 19:09:13 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Located in a Massive Old Meat Market, the Newly Reopened London Museum Tells the City's Story 'in All Its Grit and Glitter'",
+   "article": {
+    "title": "Located in a Massive Old Meat Market, the Newly Reopened London Museum Tells the City's Story 'in All Its Grit and Glitter'",
+    "url": "https://www.smithsonianmag.com/smart-news/located-in-a-massive-old-meat-market-the-newly-reopened-london-museum-tells-the-citys-story-in-all-its-grit-and-glitter-180989961/",
+    "extract": "At the world's largest city museum, seven million objects—from Roman mosaics to gargantuan sewage clogs and glittering jewels—tell thousands of years of London's history, ranging from the grotesque to the gorgeous"
+   },
+   "published": "Tue, 01 Dec 2026 18:57:27 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Clinical Trial Shows a GLP-1 Can Help Young Kids With Obesity Shed Pounds. But Should Children Take This Type of Medication?",
+   "article": {
+    "title": "A Clinical Trial Shows a GLP-1 Can Help Young Kids With Obesity Shed Pounds. But Should Children Take This Type of Medication?",
+    "url": "https://www.smithsonianmag.com/smart-news/a-clinical-trial-shows-a-glp-1-can-help-young-kids-with-obesity-shed-pounds-but-should-children-take-this-type-of-medication-180989953/",
+    "extract": "A study that tracked kids ages 6 to 11 for two years found that those who took the active ingredient in Ozempic and Wegovy had a greater reduction in body mass index than those who took a placebo. Some experts praise the possibility of a new medical tool, but others worry about unknown effects"
+   },
+   "published": "Tue, 01 Dec 2026 17:45:46 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+   "article": {
+    "title": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/29/krwawa-sched%d0%b0-po-karolu-wielkim-bratobojcza-bitwa-pod-fontenoy/",
+    "extract": "„Ludwik Pobożny zmarł 20 czerwca 840 roku. Niemal dokładnie rok później jego synowie próbowali wzajemnie się pozabijać. Wszystko, co próbował zbudować, zostało zniweczone, a kruki i wilki ucztowały na ciałach Franków”. Ten cytat idealnie oddaje kontekst bitwy pod Fontenoy. The post Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 29 Nov 2026 14:54:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+   "article": {
+    "title": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/pokrzywy-biczowanie-i-upuszczanie-krwi-jak-dawniej-walczono-z-pozadaniem/",
+    "extract": "Przez stulecia pożądanie uważano za niebezpieczną pokusę, którą należało za wszelką cenę poskromić. Święci rzucali się w pokrzywy, duchowni poddawali się bolesnym umartwieniom, a lekarze zalecali upuszczanie krwi, zimne kąpiele i specjalne diety. Niektóre sposoby walki z popędem seksualnym były równie pomysłowe, co przerażające. The post Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczon"
+   },
+   "published": "Mon, 23 Nov 2026 20:29:15 +0000",
+   "image": null
+  },
+  {
+   "id": "c92",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Abstynencja seksualna. Historia kulturowa",
+   "article": {
+    "title": "Abstynencja seksualna. Historia kulturowa",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/abstynencja-seksualna-historia-kulturowa/",
+    "extract": "(…) historia – czy tego chcemy, czy nie – kręci się wokół seksu lub… jego braku. The post Abstynencja seksualna. Historia kulturowa first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Mon, 23 Nov 2026 19:22:51 +0000",
+   "image": null
+  },
+  {
+   "id": "c93",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Konferencja prasowa XXXIV Targów Książki Historycznej",
+   "article": {
+    "title": "Konferencja prasowa XXXIV Targów Książki Historycznej",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/22/konferencja-prasowa-xxxiv-targow-ksiazki-historycznej/",
+    "extract": "Fundacja Historia i Kultura oraz Porozumienie Wydawców Książki Historycznej zapraszają na konferencję prasową XXXIV Targów Książki Historycznej, która odbędzie się 24 listopada (wtorek) 2026 r. o godz. 12.00 w Sali Kinowej Zamku Królewskiego w Warszawie – Muzeum The post Konferencja prasowa XXXIV Targów Książki Historycznej first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 22 Nov 2026 17:07:23 +0000",
+   "image": null
+  },
+  {
+   "id": "c94",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL",
+   "article": {
+    "title": "Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/21/tragedia-pod-otloczynem-najwieksza-katastrofa-kolejowa-w-historii-prl/",
+    "extract": "19 sierpnia 1980 roku, wczesnym rankiem, pod Otłoczynem doszło do największej katastrofy kolejowej w powojennej historii Polski. W czołowym zderzeniu dwóch pociągów zginęło 67 osób, a 64 zostały ranne. Siła uderzenia była tak ogromna, że jeden z wagonów praktycznie przestał istnieć. The post Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL first appeared on CiekawostkiHistory"
+   },
+   "published": "Sat, 21 Nov 2026 09:59:11 +0000",
+   "image": null
+  },
+  {
+   "id": "c95",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?",
+   "article": {
+    "title": "Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/19/jak-ludwik-pobozny-bratanka-oslepil-i-pokute-odbyc-musial/",
+    "extract": "Czy ktoś wprowadził Ludwika Pobożnego w błąd? A może jego bratanek rzeczywiście się zbuntował? Tak czy inaczej, cesarz potraktował go wyjątkowo brutalnie. Dopiero wymowny tekst wizyjny i seria nieszczęść, które dotknęły państwo, skłoniły władcę do odpokutowania za swój czyn. The post Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał? first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Thu, 19 Nov 2026 07:38:49 +0000",
+   "image": null
+  },
+  {
+   "id": "c96",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Nil. Rzeka dziejów",
+   "article": {
+    "title": "Nil. Rzeka dziejów",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/19/nil-rzeka-dziejow/",
+    "extract": "Zapraszamy do niezwykłej podróży The post Nil. Rzeka dziejów first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Thu, 19 Nov 2026 06:43:29 +0000",
+   "image": null
+  }
+ ]
+}
