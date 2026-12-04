@@ -1,5 +1,490 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-04": {
+    "date": "2026-12-04",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-04",
+        "who": "SVM!R",
+        "initials": "SV",
+        "category": "Muzyka",
+        "hype": 4,
+        "title": "SVM!R wydał album „No Competition”. Na płycie jest numer „ATLANTA” z Offsetem",
+        "summary": "O północy SVM!R wrzucił na YouTube serię visualizerów z nowego albumu „No Competition”. Najwięcej uwagi przyciąga „ATLANTA” z gościnnym udziałem amerykańskiego rapera Offseta.",
+        "body": [
+          "SVM!R opublikował w nocy z 3 na 4 grudnia na swoim kanale kilka oficjalnych visualizerów, a w każdym opisie podlinkował nowy album „No Competition”.",
+          "Wśród numerów jest „ATLANTA” z Offsetem, raperem znanym z grupy Migos. W opisie widać, że tekst napisali obaj, a muzykę przygotował CRACKHOUSE. Na kanale są też m.in. „RIP SAMIR”, „PO CO?”, „SNIPER” z Amarem i „INTRO (2LATE)”.",
+          "Kilka godzin po publikacji „ATLANTA” miała ok. 35 tys. wyświetleń i ok. 3,5 tys. polubień (odczyt 4 grudnia, ok. 6:15). Widzowie w komentarzach najczęściej piszą o tym, że zagraniczny feat tej skali to rzadkość na polskiej scenie."
+        ],
+        "sources": [
+          {
+            "name": "SVM!R / YouTube",
+            "url": "https://www.youtube.com/watch?v=Kh6U5RsK7dk",
+            "origin": true
+          },
+          {
+            "name": "SVM!R – RIP SAMIR / YouTube",
+            "url": "https://www.youtube.com/watch?v=1nv4n8W69oo",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Kh6U5RsK7dk",
+        "caption": {
+          "credit": "SVM!R / YouTube",
+          "text": "Visualizer „ATLANTA” to jeden z kilku klipów, które SVM!R wrzucił o północy razem z premierą albumu. W opisie wymienieni są autorzy tekstu: SVM!R i Offset."
+        },
+        "ig": [
+          "samirthegoat"
+        ],
+        "insta": {
+          "tytul": "SVM!R ma na nowym albumie numer z Offsetem z Migos",
+          "opis": "Płyta nazywa się „No Competition”, a o północy poleciała cała seria visualizerów. 🔥"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Kh6U5RsK7dk/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Kh6U5RsK7dk/hqdefault.jpg",
+          "credit": "SVM!R / YouTube",
+          "href": "https://www.youtube.com/watch?v=Kh6U5RsK7dk",
+          "alt": "Kadr z visualizera SVM!R ft. Offset – ATLANTA",
+          "caption": "Miniatura visualizera „ATLANTA” z albumu „No Competition”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Podróże",
+        "hype": 4,
+        "title": "IShowSpeed wraca do Azji. Opublikował oficjalny trailer nowej trasy",
+        "summary": "IShowSpeed wrzucił krótki trailer zatytułowany „The Return to Asia”. W kilkanaście godzin zebrał ponad 860 tys. wyświetleń.",
+        "body": [
+          "IShowSpeed opublikował 3 grudnia na YouTube minutowy film „THE RETURN TO ASIA – OFFICIAL TRAILER”. To zapowiedź jego kolejnej trasy streamów po Azji.",
+          "W opisie nie ma dat ani listy krajów. Do odczytu 4 grudnia ok. 6:15 film miał ok. 861 tys. wyświetleń i ok. 29,5 tys. polubień.",
+          "Widzowie w komentarzach wypytują, które kraje odwiedzi tym razem, a wielu fanów z Indonezji pisze, że czeka na jego powrót."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube",
+            "url": "https://www.youtube.com/watch?v=rb3N-HIODGM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=rb3N-HIODGM",
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "Trailer zapowiada powrót IShowSpeeda do Azji. Konkretnych dat ani krajów na razie nie podał."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "IShowSpeed wraca do Azji, właśnie wrzucił trailer trasy",
+          "opis": "Dat i krajów jeszcze nie ma, ale fani już typują, gdzie pojedzie najpierw."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/rb3N-HIODGM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/rb3N-HIODGM/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/watch?v=rb3N-HIODGM",
+          "alt": "Kadr z trailera The Return to Asia IShowSpeeda",
+          "caption": "Miniatura trailera „The Return to Asia”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-03",
+        "who": "Skrimi",
+        "initials": "SK",
+        "category": "YouTube",
+        "hype": 3,
+        "title": "Skrimi nagrał specjal na 800 tys. subskrypcji. Tym razem odcinek nie jest z gry",
+        "summary": "Skrimi wrzucił „Specjal na 800K!” z podtytułem „Crash test Grzesia”. Widzowie piszą, że czekali na odcinek w realu od lat.",
+        "body": [
+          "Skrimi opublikował 3 grudnia wieczorem film „❄️ SPECJAL NA 800K! CRASH TEST GRZESIA”, którym świętuje 800 tys. subskrypcji. W opisie zachęca, żeby pomóc mu dobić do miliona.",
+          "Według komentarzy widzów to odcinek nagrany poza grą, na co fani czekali kilka lat. Część z nich żartuje, że specjal przyszedł z opóźnieniem.",
+          "Do odczytu 4 grudnia ok. 6:15 film miał prawie 60 tys. wyświetleń i ponad 800 komentarzy."
+        ],
+        "sources": [
+          {
+            "name": "Skrimi / YouTube",
+            "url": "https://www.youtube.com/watch?v=Yj25k8tvpyw",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Yj25k8tvpyw",
+        "caption": {
+          "credit": "Skrimi / YouTube",
+          "text": "Specjal na 800 tys. subskrypcji to film, którym Skrimi świętuje kolejny próg na kanale."
+        },
+        "insta": {
+          "tytul": "Skrimi ma 800 tys. subów i z tej okazji nagrał specjal w realu",
+          "opis": "Fani w komentarzach piszą, że czekali na taki odcinek latami."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Yj25k8tvpyw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Yj25k8tvpyw/hqdefault.jpg",
+          "credit": "Skrimi / YouTube",
+          "href": "https://www.youtube.com/watch?v=Yj25k8tvpyw",
+          "alt": "Miniatura filmu Skrimiego Specjal na 800K",
+          "caption": "Miniatura specjalu na 800 tys. subskrypcji."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-03",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 4,
+        "title": "Arkadikuss: Take-Two w pismach DMCA przyznało, że GTA 6 trafi na PC",
+        "summary": "Take-Two zgłosiło na GitHubie nieoficjalne porty GTA 6 na PC i zniknęło ok. 7,8 tys. repozytoriów. Arkadikuss zwraca uwagę na jedno zdanie z tych pism, które jego zdaniem potwierdza wersję na komputery.",
+        "body": [
+          "Arkadikuss opublikował 3 grudnia film „GTA 6 na PC POTWIERDZONE… w piśmie od prawników Take-Two”. W opisie podaje, że 1 grudnia wydawca złożył na GitHubie 11 zgłoszeń DMCA, z czego 10 dotyczyło nieoficjalnych portów GTA 6 na PC, i razem z kopiami zniknęło ok. 7850 repozytoriów.",
+          "Według Arkadikussa w jednym z pism pada sformułowanie o próbach uruchomienia gry na PC „przed komercyjną premierą”. Uważa to za pierwsze oficjalne potwierdzenie wersji na komputery. Rockstar ani Take-Two nie zapowiedziały jej jednak oficjalnie.",
+          "Notebookcheck również opisuje usunięcie ok. 7,8 tys. repozytoriów z portami GTA 6 jako największą jak dotąd akcję Take-Two na GitHubie. Porty powstały z plików wersji na Xboxa, które wyciekły po premierze."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=RCc1Vwn4mpU",
+            "origin": true
+          },
+          {
+            "name": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html"
+          },
+          {
+            "name": "Decrypt",
+            "url": "https://decrypt.co/383935/take-two-hits-gta-6-pc-port-leonida-with-dmca-taking-down-3007-github-repos"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=RCc1Vwn4mpU",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "W filmie Arkadikuss omawia zgłoszenia DMCA Take-Two na GitHubie i zdanie, które jego zdaniem potwierdza wersję PC. To jego interpretacja, nie oficjalna zapowiedź."
+        },
+        "insta": {
+          "tytul": "Take-Two w piśmie od prawników niechcący „zapowiedziało” GTA 6 na PC?",
+          "opis": "Tak twierdzi Arkadikuss. Wydawca kazał usunąć ok. 7,8 tys. repozytoriów z portami, oficjalnej zapowiedzi PC dalej nie ma."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/RCc1Vwn4mpU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/RCc1Vwn4mpU/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=RCc1Vwn4mpU",
+          "alt": "Miniatura filmu Arkadikussa o GTA 6 na PC",
+          "caption": "Miniatura filmu o zgłoszeniach DMCA Take-Two."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-03",
+        "who": "LootBox",
+        "initials": "LB",
+        "category": "Gry",
+        "hype": 4,
+        "title": "Wiedźmin 4 pojawi się na The Game Awards. LootBox omówił zapowiedź CD Projekt Red",
+        "summary": "CD Projekt Red zapowiedział, że Wiedźmin 4 pokaże się na gali The Game Awards 10 grudnia. LootBox zebrał to w swoim codziennym przeglądzie newsów.",
+        "body": [
+          "LootBox opublikował 3 grudnia odcinek „OFICJALNIE! Pokaz WIEDŹMINA 4 na The Game Awards!”. Jako źródło w opisie podaje post oficjalnego konta The Witcher na X.",
+          "Pokaz Wiedźmina 4 na gali 10 grudnia potwierdzają też zagraniczne serwisy, m.in. Push Square, które pisze o teaserze zapowiadającym ten występ.",
+          "W tym samym odcinku LootBox omawia też m.in. gameplay Metro 2039 i doniesienia o nowej grze FromSoftware."
+        ],
+        "sources": [
+          {
+            "name": "LootBox / YouTube",
+            "url": "https://www.youtube.com/watch?v=j7WdgIeJ2Zc",
+            "origin": true
+          },
+          {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/the-witcher-4-teased-for-the-game-awards-next-week"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=j7WdgIeJ2Zc",
+        "caption": {
+          "credit": "LootBox / YouTube",
+          "text": "Odcinek LootBoxa zbiera zapowiedź pokazu Wiedźmina 4 na The Game Awards i inne newsy z branży."
+        },
+        "ig": [
+          "lootbox_news"
+        ],
+        "insta": {
+          "tytul": "Wiedźmin 4 będzie na The Game Awards 10 grudnia",
+          "opis": "CD Projekt Red potwierdził pokaz na gali. LootBox zebrał wszystko, co wiadomo."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/j7WdgIeJ2Zc/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/j7WdgIeJ2Zc/hqdefault.jpg",
+          "credit": "LootBox / YouTube",
+          "href": "https://www.youtube.com/watch?v=j7WdgIeJ2Zc",
+          "alt": "Miniatura odcinka LootBox o Wiedźminie 4",
+          "caption": "Miniatura odcinka LootBox z 3 grudnia."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-03",
+        "who": "CaseOh",
+        "initials": "CO",
+        "category": "Opinie",
+        "hype": 2,
+        "title": "CaseOh uważa, że zdobycie prawa jazdy powinno być trudniejsze",
+        "summary": "CaseOh wrzucił short, w którym mówi, że egzamin na prawo jazdy powinien być trudniejszy. Pod filmem większość widzów przyznaje mu rację.",
+        "body": [
+          "CaseOh opublikował 3 grudnia krótki klip „CaseOh Thinks Getting A License Should Be Harder”. Już z tytułu wynika, że chodzi o jego opinię o zbyt łatwym zdobywaniu prawa jazdy.",
+          "Do odczytu 4 grudnia ok. 6:15 short miał ok. 36 tys. wyświetleń i ponad 5 tys. polubień.",
+          "Najwyżej oceniane komentarze w większości zgadzają się z nim i narzekają na niebezpiecznych kierowców."
+        ],
+        "sources": [
+          {
+            "name": "CaseOh / YouTube",
+            "url": "https://www.youtube.com/watch?v=VqGLGAq7NCM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=VqGLGAq7NCM",
+        "caption": {
+          "credit": "CaseOh / YouTube",
+          "text": "Short to fragment, w którym CaseOh mówi o prawie jazdy. Widzowie pod filmem w większości się z nim zgadzają."
+        },
+        "insta": {
+          "tytul": "CaseOh: prawo jazdy powinno być trudniej zdobyć",
+          "opis": "Wrzucił o tym shorta, a w komentarzach prawie wszyscy mu przytakują."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/VqGLGAq7NCM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/VqGLGAq7NCM/hqdefault.jpg",
+          "credit": "CaseOh / YouTube",
+          "href": "https://www.youtube.com/watch?v=VqGLGAq7NCM",
+          "alt": "Miniatura shorta CaseOha o prawie jazdy",
+          "caption": "Miniatura shorta CaseOha."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-04",
+        "who": "Biologia",
+        "initials": "BI",
+        "category": "Nauka",
+        "hype": 4,
+        "title": "Pewien enzym skraca reakcję, która trwałaby 78 mln lat, do 18 milisekund",
+        "summary": "Dekarboksylaza OMP to jeden z najsprawniejszych znanych enzymów. Bez niej ta reakcja chemiczna trwałaby dziesiątki milionów lat.",
+        "body": [
+          "Dekarboksylaza orotydyno-5′-monofosforanowa bierze udział w wytwarzaniu nukleotydów pirymidynowych, czyli cegiełek DNA i RNA.",
+          "Naukowcy badają ją głównie dlatego, że przyspiesza reakcję w ekstremalnym stopniu: z ok. 78 mln lat do ok. 18 milisekund."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Orotidine_5%E2%80%B2-phosphate_decarboxylase"
+          },
+          {
+            "name": "rcsb.org",
+            "url": "https://www.rcsb.org/structure/1EIX"
+          }
+        ],
+        "insta": {
+          "tytul": "Ten enzym robi w 18 milisekund coś, co bez niego trwałoby 78 mln lat",
+          "opis": "To dekarboksylaza OMP. Pomaga budować cegiełki DNA i RNA."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/OMP_decarboxylase.png",
+          "href": "https://commons.wikimedia.org/wiki/File:OMP_decarboxylase.png",
+          "credit": "TimVickers at en.wikipedia / Wikimedia Commons, Public domain",
+          "alt": "Model struktury enzymu dekarboksylazy OMP",
+          "caption": "Struktura dekarboksylazy OMP."
+        },
+        "caption": {
+          "credit": "TimVickers at en.wikipedia / Wikimedia Commons",
+          "text": "Model pokazuje budowę dekarboksylazy OMP, enzymu, o którym jest ta ciekawostka. To jej struktura odpowiada za tak ogromne przyspieszenie reakcji."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-04",
+        "who": "NASA",
+        "initials": "NA",
+        "category": "Kosmos",
+        "hype": 3,
+        "title": "W 1970 r. NASA wysłała na orbitę dwie żaby, żeby zbadać ich zmysł równowagi",
+        "summary": "Program Orbiting Frog Otolith wyniósł w kosmos dwie żaby ryczące. Naukowcy chcieli sprawdzić, jak nieważkość działa na ucho wewnętrzne.",
+        "body": [
+          "9 listopada 1970 r. NASA wysłała na orbitę satelitę z dwiema żabami ryczącymi. Program nazwano Orbiting Frog Otolith.",
+          "Otolity to część ucha wewnętrznego, która odpowiada za równowagę. Eksperyment miał pokazać, jak reagują na nieważkość."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Orbiting_Frog_Otolith"
+          },
+          {
+            "name": "NASA (archiwum)",
+            "url": "https://web.archive.org/web/20060929213211/http://lis.arc.nasa.gov/lis/Programs/OFO/OFO_overview/OFO.html"
+          }
+        ],
+        "insta": {
+          "tytul": "W 1970 r. NASA wysłała w kosmos dwie żaby",
+          "opis": "Chodziło o to, jak nieważkość działa na ich zmysł równowagi. 🐸"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Orbiting_Frog_Otolith.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Orbiting_Frog_Otolith.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Satelita z programu Orbiting Frog Otolith",
+          "caption": "Statek z eksperymentem Orbiting Frog Otolith."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Na zdjęciu statek z eksperymentu Orbiting Frog Otolith, w którym dwie żaby poleciały na orbitę w 1970 r."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-04",
+        "who": "USA",
+        "initials": "US",
+        "category": "Internet",
+        "hype": 4,
+        "title": "W 2007 r. ktoś zamówił w Domino's pizzę „bez niczego, z wołowiną po lewej”. I ją dostał",
+        "summary": "Steven Molaro testował nowy system zamówień online Domino's. Jego „None Pizza with Left Beef” stała się memem.",
+        "body": [
+          "W październiku 2007 r. amerykański producent telewizyjny Steven Molaro sprawdzał, na ile pozwala nowy system zamówień internetowych Domino's.",
+          "Zamówił m.in. pizzę bez sosu i sera, z wołowiną tylko na lewej połowie. Zdjęcia opisał na blogu The Sneeze, a „None Pizza with Left Beef” stała się memem."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/None_Pizza_with_Left_Beef"
+          },
+          {
+            "name": "The Sneeze",
+            "url": "https://www.thesneeze.com/2007/the-great-pizza-orientation-test.php"
+          }
+        ],
+        "insta": {
+          "tytul": "Ktoś zamówił pizzę „bez niczego, z wołowiną po lewej”. I przyszła",
+          "opis": "To był test zamówień online Domino's z 2007 r. Wyszedł z tego mem."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ordering_screen_for_%22none_pizza_with_left_beef%22.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Ordering_screen_for_%22none_pizza_with_left_beef%22.jpg",
+          "credit": "Steven Molaro / Wikimedia Commons, Public domain",
+          "alt": "Ekran zamówienia None Pizza with Left Beef",
+          "caption": "Ekran zamówienia słynnej pizzy."
+        },
+        "caption": {
+          "credit": "Steven Molaro / Wikimedia Commons",
+          "text": "To ekran zamówienia, które Steven Molaro złożył w 2007 r. w systemie Domino's. Od niego zaczął się mem."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-04",
+        "who": "Języki",
+        "initials": "JE",
+        "category": "Język",
+        "hype": 3,
+        "title": "Istniała strona ze zdaniem „Mogę jeść szkło, nie szkodzi mi” w ponad 150 językach",
+        "summary": "Strona I Can Eat Glass z lat 90. zbierała tłumaczenia jednego dziwnego zdania. Autor tłumaczył, że turysta, który je wypowie, nie wyjdzie na turystę.",
+        "body": [
+          "W połowie lat 90. student Harvardu Ethan Mollick założył stronę z tłumaczeniami zdania „I can eat glass, it does not hurt me” na ponad 150 języków.",
+          "Uzasadniał, że turyści uczą się zdań typu „gdzie jest łazienka”, które od razu ich zdradzają. Po takim zdaniu, żartował, zostaniesz uznany za szalonego miejscowego. Zestaw do dziś służy do testowania czcionek."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/I_Can_Eat_Glass"
+          },
+          {
+            "name": "UTF-8 Sampler (Columbia, archiwum)",
+            "url": "https://web.archive.org/web/20210224174209/http://www.columbia.edu/~fdc/utf8/index.html#notes"
+          }
+        ],
+        "insta": {
+          "tytul": "Była strona ze zdaniem „mogę jeść szkło” w ponad 150 językach",
+          "opis": "Pomysł: zamiast „gdzie jest łazienka” powiedz to, a nikt nie weźmie cię za turystę."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/GNOME_Font_Viewer_%22I_Can_Eat_Glass%22_Chinese_Font_Sample.png",
+          "href": "https://commons.wikimedia.org/wiki/File:GNOME_Font_Viewer_%22I_Can_Eat_Glass%22_Chinese_Font_Sample.png",
+          "credit": "Wzyboy / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Podgląd chińskiej czcionki ze zdaniem I Can Eat Glass",
+          "caption": "Zdanie „mogę jeść szkło” jako próbka chińskiej czcionki."
+        },
+        "caption": {
+          "credit": "Wzyboy / Wikimedia Commons",
+          "text": "Zdanie z projektu I Can Eat Glass do dziś służy jako próbka tekstu w przeglądarkach czcionek, tu po chińsku."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-04",
+        "who": "Himalaje",
+        "initials": "HI",
+        "category": "Geografia",
+        "hype": 3,
+        "title": "Lodowiec Siachen w Himalajach nazywa się najwyżej położonym polem bitwy na świecie",
+        "summary": "Indie i Pakistan od lat sporzą się o lodowiec Siachen. Ma 76 km długości i zaczyna się na wysokości ponad 5,7 tys. m.",
+        "body": [
+          "Siachen leży we wschodnim Karakorum, w spornym regionie Kaszmiru. To najdłuższy lodowiec Karakorum i drugi najdłuższy poza obszarami polarnymi.",
+          "Spada z wysokości 5753 m n.p.m. do 3620 m. Z powodu sporu o ten teren nazywa się go najwyżej położonym polem bitwy na świecie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Siachen_Glacier"
+          },
+          {
+            "name": "TIME (archiwum)",
+            "url": "https://web.archive.org/web/20090114104526/http://www.time.com/time/magazine/article/0,9171,958254-2,00.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Najwyżej położone pole bitwy świata to lodowiec w Himalajach",
+          "opis": "Siachen ma 76 km i zaczyna się na 5753 m. Spierają się o niego Indie i Pakistan."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Siachen_Glacier_Satellite_Image%2C_1.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Siachen_Glacier_Satellite_Image,_1.jpg",
+          "credit": "Ravi Baghel, Marcus Nüsser / Wikimedia Commons, CC BY 4.0",
+          "alt": "Zdjęcie satelitarne lodowca Siachen",
+          "caption": "Lodowiec Siachen na zdjęciu satelitarnym."
+        },
+        "caption": {
+          "credit": "Ravi Baghel / Wikimedia Commons",
+          "text": "Zdjęcie satelitarne pokazuje lodowiec Siachen w Karakorum, o który spierają się Indie i Pakistan."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-03": {
     "date": "2026-12-03",
     "ryby": [],

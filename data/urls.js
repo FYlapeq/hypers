@@ -1,5 +1,22 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-04": {
+  "luz": [
+   "artykuly/2026-12-04/svm-r-wydal-album-no-competition-na-plycie-jest-numer-atlanta.html",
+   "artykuly/2026-12-04/ishowspeed-wraca-do-azji-opublikowal-oficjalny-trailer-nowej-trasy.html",
+   "artykuly/2026-12-04/skrimi-nagral-specjal-na-800-tys-subskrypcji-tym-razem-odcinek-nie.html",
+   "artykuly/2026-12-04/arkadikuss-take-two-w-pismach-dmca-przyznalo-ze-gta-6-trafi-na-pc.html",
+   "artykuly/2026-12-04/wiedzmin-4-pojawi-sie-na-the-game-awards-lootbox-omowil-zapowiedz.html",
+   "artykuly/2026-12-04/caseoh-uwaza-ze-zdobycie-prawa-jazdy-powinno-byc-trudniejsze.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-04/pewien-enzym-skraca-reakcje-ktora-trwalaby-78-mln-lat-do-18-milisekund.html",
+   "artykuly/2026-12-04/w-1970-r-nasa-wyslala-na-orbite-dwie-zaby-zeby-zbadac-ich-zmysl.html",
+   "artykuly/2026-12-04/w-2007-r-ktos-zamowil-w-domino-s-pizze-bez-niczego-z-wolowina.html",
+   "artykuly/2026-12-04/istniala-strona-ze-zdaniem-moge-jesc-szklo-nie-szkodzi-mi-w-ponad-150.html",
+   "artykuly/2026-12-04/lodowiec-siachen-w-himalajach-nazywa-sie-najwyzej-polozonym-polem.html"
+  ]
+ },
  "2026-12-03": {
   "luz": [
    "artykuly/2026-12-03/valve-odwolalo-lutowy-steam-next-fest-remigiusz-maciaszek-omowil.html",
