@@ -7,6 +7,155 @@ window.HYPERS_EDITIONS = {
       {
         "region": "pl",
         "published": "2026-12-04",
+        "who": "Wersow",
+        "initials": "W",
+        "category": "Podróże",
+        "hype": 3,
+        "title": "Wersow i Karol polecieli na Islandię zobaczyć zorzę polarną. To jedno z marzeń z jej vision boardu",
+        "summary": "W drugim odcinku tegorocznych vlogmasów Wersow zabrała widzów na Islandię. Razem z Karolem polowali na zorzę polarną, którą miała na liście marzeń.",
+        "body": [
+          "Wersow opublikowała drugi odcinek tegorocznych vlogmasów pod tytułem „Spełniłam jego marzenie!”. Film trwa ponad pół godziny i pokazuje wyjazd z Karolem na Islandię.",
+          "Jak pisze w opisie, głównym celem było „polowanie” na zorzę polarną. Zobaczenie jej na żywo to według Wersow jedno z marzeń zapisanych na jej vision boardzie. W planie były też jazdy skuterami śnieżnymi po lodowcu i zwiedzanie islandzkich krajobrazów.",
+          "Widzowie w komentarzach chwalą przede wszystkim nagrania zorzy i rodzinny klimat vlogmasów. Około 14:16 film miał ponad 18 tys. wyświetleń i ok. 1,5 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "Wersow / YouTube",
+            "url": "https://www.youtube.com/watch?v=hYJgMA_-KVw",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=hYJgMA_-KVw",
+        "caption": {
+          "credit": "Wersow / YouTube",
+          "text": "Miniatura drugiego odcinka vlogmasów Wersow. W filmie para jedzie na Islandię, żeby zobaczyć zorzę polarną."
+        },
+        "ig": [
+          "wersow"
+        ],
+        "insta": {
+          "tytul": "Wersow z Karolem polecieli na Islandię polować na zorzę polarną",
+          "opis": "Zobaczyć zorzę na żywo miała na swoim vision boardzie. Do tego skutery śnieżne na lodowcu ❄️"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/hYJgMA_-KVw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/hYJgMA_-KVw/hqdefault.jpg",
+          "credit": "Wersow / YouTube",
+          "href": "https://www.youtube.com/watch?v=hYJgMA_-KVw",
+          "alt": "Miniatura vloga Wersow z wyjazdu na Islandię",
+          "caption": "Kadr z drugiego odcinka vlogmasów Wersow."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-04",
+        "who": "ENZO",
+        "initials": "EN",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "ENZO z Eastern Block Klan wydał klip „STOART” z Chimkiem, Barwim, Sajmonem i Kobrą",
+        "summary": "Na kanale Eastern Block Klan pojawił się klip do singla „STOART”. ENZO nagrał go z czterema gośćmi, a teledysk zrobił og.jerzyk.",
+        "body": [
+          "ENZO z Eastern Block Klan opublikował teledysk do singla „STOART”. Na numerze gościnnie występują Chimek, Barwi, Sajmon i Kobra.",
+          "Według opisu za muzykę odpowiada swizzy, a klip wyreżyserował og.jerzyk. Singiel jest też dostępny w serwisach streamingowych.",
+          "Część widzów pisze w komentarzach, że znała już fragmenty numeru z wcześniejszych zapowiedzi, a inni proszą o całą płytę w takim składzie. Około 14:16 klip miał ok. 1,8 tys. wyświetleń i ok. 350 polubień."
+        ],
+        "sources": [
+          {
+            "name": "Eastern Block Klan / YouTube",
+            "url": "https://www.youtube.com/watch?v=RfKOq1Pb-04",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=RfKOq1Pb-04",
+        "caption": {
+          "credit": "Eastern Block Klan / YouTube",
+          "text": "Miniatura klipu „STOART”. To nowy singiel ENZO z udziałem Chimka, Barwiego, Sajmona i Kobry."
+        },
+        "ig": [
+          "enzo.3bk",
+          "chimek_ebk",
+          "barwi_ebk_uskc",
+          "sajmon_55.300",
+          "kobra_theoutlawz"
+        ],
+        "insta": {
+          "tytul": "ENZO wypuścił „STOART”, a na featach Chimek, Barwi, Sajmon i Kobra",
+          "opis": "Klip zrobił og.jerzyk, bit swizzy. W komentarzach już proszą o całą płytę w tym składzie."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/RfKOq1Pb-04/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/RfKOq1Pb-04/hqdefault.jpg",
+          "credit": "Eastern Block Klan / YouTube",
+          "href": "https://www.youtube.com/watch?v=RfKOq1Pb-04",
+          "alt": "Miniatura klipu ENZO „STOART”",
+          "caption": "Kadr z klipu „STOART”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-04",
+        "who": "Jake Paul",
+        "initials": "JP",
+        "category": "Boks",
+        "hype": 3,
+        "title": "Walka Jake'a Paula z Cedrikiem Doumbe w Wigilię będzie na Prime Video i DAZN",
+        "summary": "Jake Paul wraca na ring 24 grudnia w Dubaju, rok po porażce z Anthonym Joshuą. Jego rywalem będzie francuski kickbokser Cedric Doumbe, a transmisję w USA pokażą Prime Video i DAZN.",
+        "body": [
+          "Jake Paul opublikował krótki film zapowiadający walkę, która odbędzie się w Wigilię i będzie pokazywana „na żywo na DAZN i Prime Video”. Jego rywalem jest Cedric Doumbe.",
+          "Walkę ogłoszono 2 listopada. Odbędzie się w Coca-Cola Arena w Dubaju w kategorii junior ciężkiej, na osiem rund. Organizuje ją firma Paula, Most Valuable Promotions. Doumbe to francuski kickbokser, w zapowiedzi MVP przedstawiony jako dwukrotny mistrz świata GLORY. Słynie m.in. z nokautu w 9 sekund na gali PFL Europe w 2023 r.",
+          "Według Bleacher Report karta główna startuje 24 grudnia o 14:00 czasu wschodnioamerykańskiego (20:00 w Polsce), a gala będzie w systemie pay-per-view. Na Bliskim Wschodzie i w Afryce Północnej pokaże ją STARZPLAY, na większości innych rynków Prime Video albo DAZN.",
+          "To pierwsza walka Paula od grudnia 2025 r., gdy przegrał przez nokaut w szóstej rundzie z Anthonym Joshuą i przeszedł operację złamanej szczęki."
+        ],
+        "sources": [
+          {
+            "name": "Jake Paul / YouTube",
+            "url": "https://www.youtube.com/shorts/Ewdz-gHFBf8",
+            "origin": true
+          },
+          {
+            "name": "Bleacher Report",
+            "url": "https://bleacherreport.com/articles/25541209-jake-paul-vs-cedric-doumbe-live-stream-tv-schedule-start-time-set-christmas-eve-boxing-fight"
+          },
+          {
+            "name": "POST Wrestling",
+            "url": "https://www.postwrestling.com/2026/11/02/jake-paul-to-make-boxing-return-against-cedric-doumbe-on-christmas-eve/"
+          },
+          {
+            "name": "DAZN",
+            "url": "https://www.dazn.com/en-US/news/boxing/jake-paul-cedric-doumbe-mma-christmas-eve-comeback-fight-darren-till/1herv6rh6i29kzwnwvd6zzn6g"
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/Ewdz-gHFBf8",
+        "caption": {
+          "credit": "Jake Paul / YouTube",
+          "text": "Kadr z shorta, w którym Jake Paul zapowiada walkę w Wigilię na DAZN i Prime Video. To jego pierwszy pojedynek od porażki z Joshuą."
+        },
+        "ig": [
+          "jakepaul"
+        ],
+        "insta": {
+          "tytul": "Jake Paul wraca na ring w Wigilię. Rywal: kickbokser Cedric Doumbe",
+          "opis": "Walka w Dubaju, w Polsce start karty głównej ok. 20:00. To jego pierwszy pojedynek od nokautu z rąk Joshuy rok temu 🥊"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Ewdz-gHFBf8/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Ewdz-gHFBf8/hqdefault.jpg",
+          "credit": "Jake Paul / YouTube",
+          "href": "https://www.youtube.com/shorts/Ewdz-gHFBf8",
+          "alt": "Kadr z shorta Jake'a Paula zapowiadającego walkę",
+          "caption": "Kadr z zapowiedzi walki Jake'a Paula."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-04",
         "who": "SVM!R",
         "initials": "SV",
         "category": "Muzyka",
@@ -278,6 +427,211 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-04",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 3,
+        "title": "W 1942 r. Niemcy wysłali do USA ośmiu sabotażystów. Dwóch od razu poszło do FBI i wydało resztę",
+        "summary": "Operacja Pastorius miała uderzyć w amerykańską gospodarkę w czasie II wojny światowej. Skończyła się, zanim się zaczęła.",
+        "body": [
+          "W czerwcu 1942 r. niemiecki wywiad wysłał do Stanów Zjednoczonych ośmiu agentów, którzy wcześniej mieszkali w USA. Mieli przeprowadzić sabotaż na ważnych celach gospodarczych.",
+          "Plan szybko się posypał: dwóch z nich, George John Dasch i Ernest Peter Burger, zgłosiło się do FBI i wydało pozostałą szóstkę. Operację nazwano od Franza Daniela Pastoriusa, założyciela pierwszej niemieckiej osady w Ameryce Północnej."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Operation_Pastorius"
+          },
+          {
+            "name": "flickr.com",
+            "url": "https://www.flickr.com/photos/washington_area_spark/50093850417/"
+          }
+        ],
+        "insta": {
+          "tytul": "Niemcy wysłali do USA 8 sabotażystów. Dwóch od razu poszło do FBI",
+          "opis": "Rok 1942, operacja Pastorius. Ci dwaj wydali całą resztę i po sabotażu nie było śladu."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Nazi_saboteur_trial.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Nazi_saboteur_trial.jpg",
+          "credit": "U.S. Army Signal Corps / Wikimedia Commons, Public domain",
+          "alt": "Proces niemieckich sabotażystów w USA w 1942 r.",
+          "caption": "Proces sabotażystów z operacji Pastorius."
+        },
+        "caption": {
+          "credit": "U.S. Army Signal Corps / Wikimedia Commons",
+          "text": "Proces sabotażystów z operacji Pastorius. Grafika pokazuje dokładnie to, o czym jest ta ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-04",
+        "who": "Niemcy",
+        "initials": "DE",
+        "category": "Historia",
+        "hype": 3,
+        "title": "W 1561 r. mieszkańcy Norymbergi opisali „bitwę” dziwnych obiektów na niebie",
+        "summary": "Ulotka z 1561 r. opisuje masową obserwację niezwykłych zjawisk nad Norymbergą. Ufolodzy widzą w tym statki obcych, sceptycy zjawisko atmosferyczne.",
+        "body": [
+          "W kwietniu 1561 r. Hans Glaser wydał ulotkę z drzeworytem, która opisywała zjawiska na niebie nad Norymbergą, widziane przez wielu mieszkańców.",
+          "Ufolodzy sugerują, że świadkowie mogli zobaczyć statki pozaziemskie. Sceptycy uważają, że było to zjawisko atmosferyczne, na przykład słońce poboczne."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/1561_celestial_phenomenon_over_Nuremberg"
+          },
+          {
+            "name": "Ancient Aliens Debunked (archiwum)",
+            "url": "https://web.archive.org/web/20121214172708/http://ancientaliensdebunked.com/nuremburg-ufo-battle-debunked/"
+          }
+        ],
+        "insta": {
+          "tytul": "W 1561 r. nad Norymbergą ludzie widzieli „bitwę” na niebie",
+          "opis": "Została po tym ulotka z drzeworytem. Ufolodzy mówią o UFO, sceptycy o zjawisku atmosferycznym 🛸"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Himmelserscheinung_%C3%BCber_N%C3%BCrnberg_vom_14._April_1561.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Himmelserscheinung_%C3%BCber_N%C3%BCrnberg_vom_14._April_1561.jpg",
+          "credit": "Hanns Glaser / Wikimedia Commons, Public domain",
+          "alt": "Drzeworyt przedstawiający kule i krzyże na niebie nad Norymbergą",
+          "caption": "Drzeworyt Hansa Glasera z ulotki o zjawisku z 14 kwietnia 1561 r."
+        },
+        "caption": {
+          "credit": "Hanns Glaser / Wikimedia Commons",
+          "text": "Drzeworyt Hansa Glasera z ulotki o zjawisku z 14 kwietnia 1561 r. Grafika pokazuje dokładnie to, o czym jest ta ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-04",
+        "who": "Belgia",
+        "initials": "BE",
+        "category": "Historia",
+        "hype": 2,
+        "title": "W 1914 r. Brytyjczycy wierzyli, że pod Mons bronili ich widmowi łucznicy spod Azincourt",
+        "summary": "Legenda o „aniołach z Mons” mówiła o nadprzyrodzonych istotach, które uratowały armię brytyjską na początku I wojny światowej.",
+        "body": [
+          "Bitwa pod Mons w Belgii odbyła się 23 sierpnia 1914 r. Wkrótce po niej rozeszły się opowieści o nadprzyrodzonych postaciach, które miały chronić brytyjskich żołnierzy przed wojskami Cesarstwa Niemieckiego.",
+          "Jedna z wersji mówiła o widmowych łucznikach z bitwy pod Azincourt z 1415 r. Ilustracje z tą sceną drukowała nawet brytyjska prasa."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Angels_of_Mons"
+          },
+          {
+            "name": "Visions of Bowmen and Angels (archiwum)",
+            "url": "https://web.archive.org/web/20070818132117/http://netowne.com/angels-christian/angels/index.htm/"
+          }
+        ],
+        "insta": {
+          "tytul": "W 1914 r. Brytyjczycy wierzyli, że pomogli im widmowi łucznicy sprzed 500 lat",
+          "opis": "Legenda o „aniołach z Mons” trafiła nawet do gazet z ilustracjami."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Nov_29_1915_-_Illustrated_London_News_The_Ghostly_Bowmen_of_Mons_fight_the_Germans_%28cropped%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Nov_29_1915_-_Illustrated_London_News_The_Ghostly_Bowmen_of_Mons_fight_the_Germans_(cropped).jpg",
+          "credit": "After Amédée Forestier / Wikimedia Commons, Public domain",
+          "alt": "Ilustracja widmowych łuczników nad polem bitwy",
+          "caption": "Ilustracja z „Illustrated London News” z 1915 r. z widmowymi łucznikami spod Mons."
+        },
+        "caption": {
+          "credit": "After Amédée Forestier / Wikimedia Commons",
+          "text": "Ilustracja z „Illustrated London News” z 1915 r. z widmowymi łucznikami spod Mons. Grafika pokazuje dokładnie to, o czym jest ta ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-04",
+        "who": "Weird Al Yankovic",
+        "initials": "WA",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "„Weird Al” Yankovic przerabia hity na polki. Takie składanki są na 12 z jego 14 albumów",
+        "summary": "Amerykański parodysta od lat nagrywa medleye popularnych piosenek w stylu polki, z akordeonem, tubą i efektami dźwiękowymi.",
+        "body": [
+          "Składanki coverów w rytmie polki to znak rozpoznawczy „Weird Ala” Yankovica. Są na 12 z jego 14 albumów, nie ma ich tylko na debiucie i na płycie „Even Worse”.",
+          "Refreny znanych piosenek gra akordeon, banjo, tuba i klarnet, a wulgaryzmy zasłaniają kreskówkowe efekty dźwiękowe."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/List_of_%22Weird_Al%22_Yankovic_polka_medleys"
+          },
+          {
+            "name": "MTV News (archiwum)",
+            "url": "https://web.archive.org/web/20061026150255/http://www.mtv.com/news/articles/1541761/20060926/yankovic_weird_al.jhtml"
+          }
+        ],
+        "insta": {
+          "tytul": "Jest muzyk, który przerabia wielkie hity na polki. Na 12 płytach",
+          "opis": "„Weird Al” Yankovic gra refreny popowych hitów na akordeonie i tubie 🪗"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Yankovic-TheSagaBegins.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Yankovic-TheSagaBegins.jpg",
+          "credit": "pudd_nz / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "„Weird Al” Yankovic na scenie",
+          "caption": "„Weird Al” Yankovic podczas koncertu."
+        },
+        "caption": {
+          "credit": "pudd_nz / Wikimedia Commons",
+          "text": "„Weird Al” Yankovic podczas koncertu. Grafika pokazuje dokładnie to, o czym jest ta ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-04",
+        "who": "Francja",
+        "initials": "FR",
+        "category": "Historia",
+        "hype": 3,
+        "title": "W 1518 r. w Strasburgu nawet kilkaset osób tańczyło tygodniami bez wyraźnego powodu",
+        "summary": "„Taneczna plaga” trwała od lipca do września 1518 r. Do dziś nie wiadomo na pewno, co ją wywołało.",
+        "body": [
+          "Latem 1518 r. w Strasburgu, wtedy w Świętym Cesarstwie Rzymskim, od 50 do 400 osób tańczyło przez wiele tygodni. Zjawisko trwało od lipca do września.",
+          "Najpopularniejsza teoria to masowa histeria wywołana stresem, zaproponowana przez historyka Johna Wallera. Inna wskazuje na zatrucie sporyszem."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+          },
+          {
+            "name": "Discovery News (archiwum)",
+            "url": "https://web.archive.org/web/20121013075434/http://dsc.discovery.com/news/2008/08/01/dancing-death-mystery.html"
+          }
+        ],
+        "insta": {
+          "tytul": "W 1518 r. w Strasburgu ludzie tańczyli tygodniami i nie mogli przestać",
+          "opis": "Nawet 400 osób. Najczęstsza teoria to masowa histeria, inna mówi o zatruciu sporyszem."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Dancingplague2_%28alt%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Dancingplague2_(alt).jpg",
+          "credit": "Nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Dawna rycina przedstawiająca tańczących ludzi",
+          "caption": "Dawna rycina przedstawiająca ofiary „tanecznej plagi”."
+        },
+        "caption": {
+          "credit": "Nieznany autor / Wikimedia Commons",
+          "text": "Dawna rycina przedstawiająca ofiary „tanecznej plagi”. Grafika pokazuje dokładnie to, o czym jest ta ciekawostka."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-04",

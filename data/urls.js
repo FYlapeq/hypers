@@ -2,6 +2,9 @@
 window.HYPERS_URLS = {
  "2026-12-04": {
   "luz": [
+   "artykuly/2026-12-04/wersow-i-karol-polecieli-na-islandie-zobaczyc-zorze-polarna-to-jedno.html",
+   "artykuly/2026-12-04/enzo-z-eastern-block-klan-wydal-klip-stoart-z-chimkiem-barwim.html",
+   "artykuly/2026-12-04/walka-jake-a-paula-z-cedrikiem-doumbe-w-wigilie-bedzie-na-prime-video.html",
    "artykuly/2026-12-04/svm-r-wydal-album-no-competition-na-plycie-jest-numer-atlanta.html",
    "artykuly/2026-12-04/ishowspeed-wraca-do-azji-opublikowal-oficjalny-trailer-nowej-trasy.html",
    "artykuly/2026-12-04/skrimi-nagral-specjal-na-800-tys-subskrypcji-tym-razem-odcinek-nie.html",
@@ -10,6 +13,11 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-04/caseoh-uwaza-ze-zdobycie-prawa-jazdy-powinno-byc-trudniejsze.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-04/w-1942-r-niemcy-wyslali-do-usa-osmiu-sabotazystow-dwoch-od-razu.html",
+   "artykuly/2026-12-04/w-1561-r-mieszkancy-norymbergi-opisali-bitwe-dziwnych-obiektow.html",
+   "artykuly/2026-12-04/w-1914-r-brytyjczycy-wierzyli-ze-pod-mons-bronili-ich-widmowi.html",
+   "artykuly/2026-12-04/weird-al-yankovic-przerabia-hity-na-polki-takie-skladanki-sa-na-12.html",
+   "artykuly/2026-12-04/w-1518-r-w-strasburgu-nawet-kilkaset-osob-tanczylo-tygodniami-bez.html",
    "artykuly/2026-12-04/pewien-enzym-skraca-reakcje-ktora-trwalaby-78-mln-lat-do-18-milisekund.html",
    "artykuly/2026-12-04/w-1970-r-nasa-wyslala-na-orbite-dwie-zaby-zeby-zbadac-ich-zmysl.html",
    "artykuly/2026-12-04/w-2007-r-ktos-zamowil-w-domino-s-pizze-bez-niczego-z-wolowina.html",
