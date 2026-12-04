@@ -1,0 +1,1990 @@
+{
+ "run": {
+  "date": "2026-12-04",
+  "slot": "popoludnie",
+  "generated_at": "2026-12-04T13:17:06.771Z",
+  "candidates": 96,
+  "with_free_image": 34,
+  "ready": 20
+ },
+ "status": {
+  "wiki-pl:Szablon:Czy wiesz": "ok 2",
+  "wiki-en:Template:Did you know": "ok 9",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 7",
+  "wiki-en:Wikipedia:Recent additions": "ok 35",
+  "rss:Atlas Obscura": "ok 12",
+  "rss:Mental Floss": "ok 12",
+  "rss:Smithsonian Smart News": "ok 12",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4264",
+  "drugie-zrodlo": "ok 20/30"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…która piosenka Franka Sinatry była inspiracją dla nazwy postaci Scooby’ego-Doo?",
+   "article": {
+    "title": "Scooby Doo (postać)",
+    "url": "https://pl.wikipedia.org/wiki/Scooby_Doo_(posta%C4%87)",
+    "extract": "Scoobert „Scooby” Doo – postać stworzona przez Iwao Takamoto, główny bohater serii seriali i filmów Scooby Doo."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 2.5 (File:Dog niemiecki arlekin głowa LM980.jpg)"
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…dlaczego wojna angielsko-szwedzka była całkowitą fikcją?",
+   "article": {
+    "title": "Wojna angielsko-szwedzka",
+    "url": "https://pl.wikipedia.org/wiki/Wojna_angielsko-szwedzka",
+    "extract": "Wojna angielsko-szwedzka 1810-1812 – konflikt w ramach wojen napoleońskich, zakończony pokojem w Örebro. W konflikcie tym nie doszło do walk zbrojnych pomiędzy zwaśnionymi stronami.\nW 1809 zakończyła się traktatem we Fredrikshamm wojna rosyjsko-szwedzka. W tym samym roku zawarto też pokój kończący wojnę duńsko-szwedzką, w następnym zaś - Szwecja i Francja zakończyły konflikt o Pomorze."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:Frederna i Örebro 1812.jpg)"
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że fińskie korwety typu Turunmaa mogły być napędzane siłą odrzutu?",
+   "article": {
+    "title": "Korwety typu Turunmaa",
+    "url": "https://pl.wikipedia.org/wiki/Korwety_typu_Turunmaa",
+    "extract": "Korwety typu Turunmaa – seria dwóch fińskich korwet z okresu zimnej wojny, oficjalnie klasyfikowanych jako kanonierki. Zaprojektowane i zbudowane w Finlandii; służyły w Merivoimat od 1968 do 2001 roku. Jeden okręt „Karjala” został zachowany jako muzeum w Turku.\nWyporność pełna wynosiła 770 ton, a długość ponad 74 metry."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Karjala Turku 173710084.jpg)"
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak dosłowne odczytanie frazeologizmu „poszedł po rozum do głowy” zamienia go w żart?",
+   "article": {
+    "title": "Deleksykalizacja",
+    "url": "https://pl.wikipedia.org/wiki/Deleksykalizacja",
+    "extract": "Deleksykalizacja – w językoznawstwie proces odwrotny do leksykalizacji, a w stylistyce chwyt stylistyczny polegający na użyciu wyrazu lub frazeologizmu w znaczeniu wynikającym z jego budowy. Odwołanie to może opierać się na rzeczywistej albo tylko pozornej etymologii. Zabieg bywa stosowany świadomie, zwłaszcza w literaturze i w dowcipach językowych, gdzie często daje efekt humorystyczny, ale może też być skutkiem błędu logicznego."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kiedy rozwinęło się kino akcji?",
+   "article": {
+    "title": "Film akcji",
+    "url": "https://pl.wikipedia.org/wiki/Film_akcji",
+    "extract": "Film akcji – gatunek filmowy, w którym fabułę organizują przede wszystkim dynamiczne sekwencje fizycznego konfliktu: pościgi, bijatyki, strzelaniny, wybuchy oraz wyczyny kaskaderskie. Główny bohater filmu akcji działa na rzecz zmiany świata, przekraczając przy tym normy ustanowione przez społeczeństwo. Choć motywy pościgów i walki towarzyszą kinu od jego początków, film akcji jako odrębny, rozpoznawalny gatunek wykształcił się dopiero w drugiej połowie XX wieku, a termin ten zaczął być rutynowo stosowany w praktyce promocyjnej i recenzenckiej na przełomie lat 70. i 80."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:John Rambo.jpg)"
+  },
+  {
+   "id": "c6",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że w fantastyce naukowej awatar może być nie tylko wirtualną postacią, ale także fizycznym ciałem zawierającym kopię ludzkiej osobowości?",
+   "article": {
+    "title": "Awatar (rzeczywistość wirtualna)",
+    "url": "https://pl.wikipedia.org/wiki/Awatar_(rzeczywisto%C5%9B%C4%87_wirtualna)",
+    "extract": "Awatar – cyfrowa reprezentacja użytkownika lub innego podmiotu w środowisku wirtualnym. Może przyjmować postać ikony użytkownika na forum internetowym lub postaci występującej w grze komputerowej albo rzeczywistości wirtualnej."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Wikipe-tan_avatar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wikipe-tan_avatar.png",
+    "file": "File:Wikipe-tan avatar.png",
+    "artist": "User:Kasuga~commonswiki and User:Ashibaka",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 100,
+    "height": 100,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://sf-encyclopedia.com/entry/avatars"
+   }
+  },
+  {
+   "id": "c7",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto już w 1912 roku wyśmiewał zarówno patetyczne opisy górskich krajobrazów, jak i specjalistyczny język literatury górskiej?",
+   "article": {
+    "title": "Literatura górska",
+    "url": "https://pl.wikipedia.org/wiki/Literatura_g%C3%B3rska",
+    "extract": "Literatura górska – zbiorcze określenie utworów literackich poświęconych górom, życiu w środowisku górskim oraz różnym formom poznawania i zdobywania gór. Obejmuje zarówno literaturę piękną, jak i literaturę faktu, w szczególności relacje podróżnicze, wspomnienia i reportaże alpinistyczne. W szerokim rozumieniu termin bywa odnoszony również do literatury naukowej, popularnonaukowej i specjalistycznej dotyczącej gór.\nWedług Jacka Kolbuszewskiego o przynależności utworu do literatury górskiej decyduje przede wszystkim znaczenie tematyki górskiej w jego strukturze."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c8",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "2026 Alberta independence referendum: This was not a Canadian province voting for independence, but voting about whether to have a vote for independence.",
+   "article": {
+    "title": "2026 Alberta independence referendum",
+    "url": "https://en.wikipedia.org/wiki/2026_Alberta_independence_referendum",
+    "extract": "The independence question of the 2026 Alberta referendum was one of 10 questions of the 2026 Alberta referendum election, which took place on October 19, 2026. The question was a choice of two options: whether to remain in Canada or for the province of Alberta to take steps toward holding a binding referendum on separating from Canada."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:2026 Alberta Referendum - Question 10 - By Provincial Riding.svg)"
+  },
+  {
+   "id": "c9",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "My Way killings: There's one song you shouldn't sing in a Filipino karaoke bar.",
+   "article": {
+    "title": "My Way killings",
+    "url": "https://en.wikipedia.org/wiki/My_Way_killings",
+    "extract": "The  \"My Way\" killings were a social phenomenon in the Philippines, involving a number of fatal disputes that arose from the singing of the song \"My Way\", popularized by Frank Sinatra, in karaoke bars (more commonly known as \"videoke\" in the Philippines). A New York Times article estimated the number of killings to be at least six as of 2010. Between 2002 and 2012, numerous people were killed for singing the song. \nExplanations for these incidents differ, from the song simply being a popular choice in the nation's karaoke bars, where violence is common, to perceived aggression in the lyrics of the song."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c10",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Banquet of Chestnuts: Enough to make even the most committed and diehard Roman Catholic agree that the church was in a pretty poor state at the time of the Reformation.",
+   "article": {
+    "title": "Banquet of Chestnuts",
+    "url": "https://en.wikipedia.org/wiki/Banquet_of_Chestnuts",
+    "extract": "The Banquet of Chestnuts (sometimes the Ballet of Chestnuts, the Festival of Chestnuts, or the Joust of Whores) was a supper purportedly held at the Papal Palace in Rome and hosted by former Cardinal Cesare Borgia, son of Pope Alexander VI, on 31 October 1501."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Harryplax: A genus of crab named in part after the titular character of the Harry Potter franchise. The sole species of this genus is named after the coldly hostile, yet emotion-concealing character from the same franchise.",
+   "article": {
+    "title": "Harryplax",
+    "url": "https://en.wikipedia.org/wiki/Harryplax",
+    "extract": "Harryplax is a genus of crab containing the sole species Harryplax severus, native to Guam, where it is found in offshore coral rubble. Measuring 7.9 by 5.6 mm (0.31 by 0.22 in), H. severus occurs at depths of 1 to 7.6 m (3.3 to 24.9 ft). First collected in 1998 and described in 2017, the genus name honors collector Harry T. Conley, as well as the literary character Harry Potter, an allusion to Conley's \"uncanny ability to collect rare and interesting creatures as if by magic.\" The species name alludes to Severus Snape, also from the Harry Potter series."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 4.0 (File:Harryplax severus, male paratype dorsal.jpg)"
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Henry the Hexapus: An octopus missing two arms due to an unfortunate birth defect.",
+   "article": {
+    "title": "Henry the Hexapus",
+    "url": "https://en.wikipedia.org/wiki/Henry_the_Hexapus",
+    "extract": "Henry the Hexapus was a six-limbed lesser octopus found by British marine scientists in 2008. The name alludes to King Henry VIII, who had six wives. While the name Hexapus is descriptive, Henry the Hexapus should not be confused with Hexapus, a recognized genus of crabs.\nThe octopus was found off the coast of North Wales in a lobster pot, and was held in captivity at the Blackpool Sea Life Centre in North West England."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of animals awarded human credentials: Animals getting so-called diplomas from diploma mills.",
+   "article": {
+    "title": "List of animals awarded human credentials",
+    "url": "https://en.wikipedia.org/wiki/List_of_animals_awarded_human_credentials",
+    "extract": "This list of animals awarded human credentials includes nonhuman animals who have been submitted as applicants to suspected diploma mills, and have been awarded a diploma. On occasion, they have been admitted and granted a degree, as reported in reliable sources. Animals are often used as a device to clearly demonstrate the lax standards or fraudulent activities of the awarding institutions. In at least one case, a cat's degree helped lead to a successful fraud prosecution against the institution that had issued it."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Kenzō Okuzaki: A WW2 Japanese army veteran whose attempts to hold the Emperor responsible for the hardships of the war involved obscenity, murder and pachinko balls.",
+   "article": {
+    "title": "Kenzō Okuzaki",
+    "url": "https://en.wikipedia.org/wiki/Kenz%C5%8D_Okuzaki",
+    "extract": "Kenzō Okuzaki (Japanese: 奥崎 謙三, Hepburn: Okuzaki Kenzō; 1 February 1920 – 16 June 2005) was a former Imperial Japanese Army soldier, writer, actor, anti-monarchist and anarchist. He was known for an attempted assault on Emperor Shōwa, and his starring role in the documentary The Emperor's Naked Army Marches On (1987)."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "In the Aftermath: A B-movie studio gets the rights to a surrealist anime and re-edits it into a post-apocalyptic thriller.",
+   "article": {
+    "title": "In the Aftermath",
+    "url": "https://en.wikipedia.org/wiki/In_the_Aftermath",
+    "extract": "In the Aftermath: Angels Never Sleep is a 1988 post-apocalyptic science fantasy film directed by Carl Colpaert, and released by New World Pictures. The film is notable for being loosely based on, as well as using footage from, Mamoru Oshii's 1985 OVA, Angel's Egg.\nAn angel (portrayed by Rainbow Dolan and voiced Katie Leigh) is sent to post-nuclear apocalypse earth to evaluate humanity's worthiness. Unwittingly following her is a soldier, Frank (Tony Markes), who has been scouring for any way to survive."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Operation Pastorius: Hitler's disastrous attempt to sabotage America from the inside, including one guy who left his confidential documents on a train, two others who accidentally revealed they were secret agents, and two who just turned themselves in.",
+   "article": {
+    "title": "Operation Pastorius",
+    "url": "https://en.wikipedia.org/wiki/Operation_Pastorius",
+    "extract": "Operation Pastorius was a failed German intelligence plan for sabotage inside the United States during World War II. The operation was staged in June 1942 and was to be directed against strategic American economic targets. The operation was named for Francis Daniel Pastorius, the founder of the first organized settlement of Germans in North America. The plan involved eight German saboteurs who had previously spent time in the United States.\nThe plan quickly failed after two of the agents, George John Dasch and Ernest Peter Burger, defected to the Federal Bureau of Investigation shortly after being deployed, betraying the other six."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Nazi_saboteur_trial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nazi_saboteur_trial.jpg",
+    "file": "File:Nazi saboteur trial.jpg",
+    "artist": "U.S. Army Signal Corps",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 557,
+    "height": 422,
+    "ok": true
+   },
+   "second_source": {
+    "name": "flickr.com",
+    "url": "https://www.flickr.com/photos/washington_area_spark/50093850417/",
+    "title": "Nazi saboteur Neubauer after his arrest: 1942 | Hermann Otto… | Flickr",
+    "matched": [
+     "operation",
+     "pastorius",
+     "hitler",
+     "attempt",
+     "sabotage",
+     "america",
+     "inside",
+     "including",
+     "documents",
+     "train"
+    ]
+   }
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of animals displaying homosexual behavior: Everything from salmon to seagulls to dragonflies.",
+   "article": {
+    "title": "List of animals displaying homosexual behavior",
+    "url": "https://en.wikipedia.org/wiki/List_of_animals_displaying_homosexual_behavior",
+    "extract": "For these animals, there is documented evidence of homosexual behavior of one or more of the following kinds: sex, courtship, affection, pair bonding, or parenting, as noted in researcher and author Bruce Bagemihl's 1999 book Biological Exuberance: Animal Homosexuality and Natural Diversity.\nBagemihl writes that the presence of same-sex sexual behavior was not \"officially\" observed on a large scale until the 1990s due to observer bias caused by social attitudes towards nonheterosexual people, making the homosexual theme taboo. Bagemihl devotes three chapters, \"Two Hundred Years at Looking at Homosexual Wildlife\", \"Explaining (Away) Animal Homosexuality\" and \"Not For Breeding Only\" in his 1999 book Biological Exuberance to the \"documentation of systematic prejudices\" where he notes \"the present ignorance of biology lies precisely in its single-minded attempt to find reproductive (or other"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Manchot_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Manchot_01.jpg",
+    "file": "File:Manchot 01.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 700,
+    "height": 666,
+    "ok": true
+   },
+   "second_source": {
+    "name": "ncbi.nlm.nih.gov",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10547684",
+    "title": "The evolution of same-sex sexual behaviour in mammals - PMC",
+    "matched": [
+     "animals",
+     "displaying",
+     "homosexual",
+     "behavior"
+    ]
+   }
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Jumbo: An elephant with gigantism and legendary circus attraction, who gave his name to large things everywhere.",
+   "article": {
+    "title": "Jumbo",
+    "url": "https://en.wikipedia.org/wiki/Jumbo",
+    "extract": "Jumbo (December 25, 1860 – September 15, 1885), also known as Jumbo the Elephant and Jumbo the Circus Elephant, was a 19th-century male African bush elephant born in Sudan. Jumbo was exported to Jardin des Plantes, a zoo in Paris, and then transferred in 1865 to London Zoo in England. Despite public protest, Jumbo was sold to P. T. Barnum, who took him to the United States for exhibition in March 1882.\nThe elephant's name spawned the common word \"jumbo\", meaning large in size."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Jumbo_poster_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jumbo_poster_1.jpg",
+    "file": "File:Jumbo poster 1.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 768,
+    "height": 1024,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20170909052747/http://www.etymonline.com/index.php?term=jumbo"
+   }
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Prester John: Asia's only Christian king.",
+   "article": {
+    "title": "Prester John",
+    "url": "https://en.wikipedia.org/wiki/Prester_John",
+    "extract": "Prester John (Latin: Presbyter Ioannes) was a postulated Christian patriarch, presbyter, and king. Stories popular in Europe in the 12th to the 17th centuries told of a Nestorian patriarch and king who was said to rule over a Christian nation lost amid the pagans and Muslims in the Orient. The accounts were often embellished with various tropes of medieval popular literature, depicting Prester John as a descendant of the Three Magi, ruling a kingdom full of riches, marvels, and strange creatures.\nAt first, Prester John was thought to reside in India."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Prester_John.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Prester_John.jpg",
+    "file": "File:Prester John.jpg",
+    "artist": "Diogo Homem",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1110,
+    "height": 1164,
+    "ok": true
+   }
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that Velma Grant received a construction loan of more than $2 million for a Los Angeles County housing development for African Americans?",
+   "article": {
+    "title": "Velma Grant",
+    "url": "https://en.wikipedia.org/wiki/Velma_Grant",
+    "extract": "Velma Grant (1899–1984) was an American housing developer after World War II. She was responsible for over 600 houses being built in different California subdivisions including the Carverdale development in San Bernardino and the Paul R. Williams-designed Carver Manor in Willowbrook (Los Angeles County). She built middle-class homes specifically for black Americans to buy because redlining was preventing them from home ownership in the post-WWII era."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Cdnc.ucr.edu_page_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cdnc.ucr.edu_page_14.jpg",
+    "file": "File:Cdnc.ucr.edu page 14.jpg",
+    "artist": "Harbor News",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 187,
+    "height": 262,
+    "ok": true
+   },
+   "second_source": {
+    "name": "paulrwilliamsproject.org",
+    "url": "https://www.paulrwilliamsproject.org/gallery-posts/carver-manor-los-angeles-ca/",
+    "title": "Carver Manor, Los Angeles, CA – Paul Revere Williams Project",
+    "matched": [
+     "velma",
+     "grant",
+     "construction",
+     "angeles",
+     "housing",
+     "development",
+     "african",
+     "americans"
+    ]
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Zeppelin LZ 66: Real-life sky pirates.",
+   "article": {
+    "title": "Zeppelin LZ 66",
+    "url": "https://en.wikipedia.org/wiki/Zeppelin_LZ_66",
+    "extract": "Zeppelin LZ 66, Imperial German Navy serial  L 23, took part in 51 reconnaissance missions during World War I and on 21 August 1917 it was shot down by Second Lt Bernard A. Smart, flying a Sopwith Pup."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/LZ-66_Zeppelin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:LZ-66_Zeppelin.jpg",
+    "file": "File:LZ-66 Zeppelin.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 891,
+    "height": 500,
+    "ok": true
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Punjabi Mexican Americans: Two groups discriminated against in 1910s California intermarried, creating a unique, dynamic community and a delectable new fusion cuisine.",
+   "article": {
+    "title": "Punjabi Mexican Americans",
+    "url": "https://en.wikipedia.org/wiki/Punjabi_Mexican_Americans",
+    "extract": "Punjabi Mexican Americans or Punjabi Chicanos, originally Punjabi Mexicans, are a distinctive ethnicity holding its roots in a migration pattern that occurred since the British Raj. The first conglomeration of these cultures occurred in the Imperial and Central Valleys in 1907, near the largest irrigation system in the Western Hemisphere. The majority of them localized to Yuba City, California."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/SinghYubaCity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SinghYubaCity.jpg",
+    "file": "File:SinghYubaCity.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 614,
+    "height": 412,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20070609180326/http://www.sikhpioneers.org/cpma.html",
+    "title": "California's Punjabi Mexican Americans",
+    "matched": [
+     "1910",
+     "punjabi",
+     "mexican",
+     "americans",
+     "groups",
+     "discriminated",
+     "against",
+     "1910s",
+     "california",
+     "creating"
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Faggot (food): The only food you can't say you don't like.",
+   "article": {
+    "title": "Faggot (food)",
+    "url": "https://en.wikipedia.org/wiki/Faggot_(food)",
+    "extract": "Faggots, or savoury ducks, are meatballs made from minced off-cuts and offal (especially pork, and traditionally pig's heart, liver and fatty belly meat or bacon) mixed with herbs and sometimes bread crumbs. It is a traditional dish in the United Kingdom, especially South and Mid Wales and the English Midlands.\nFaggots originated as a traditional cheap food consumed by country people in Western England, particularly west Wiltshire and the West Midlands. Their popularity spread from there, especially to South Wales in the mid-nineteenth century, when many agricultural workers left the land to work in the rapidly expanding industry and mines of that area."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Faggots-and-gravy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Faggots-and-gravy.jpg",
+    "file": "File:Faggots-and-gravy.jpg",
+    "artist": "w:en:User:Judgej",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1024,
+    "height": 769,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "za mało słów kluczowych w haczyku"
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Gerbilling: An urban legend about a sexual practice purportedly conducted. It was made popular by South Park.",
+   "article": {
+    "title": "Gerbilling",
+    "url": "https://en.wikipedia.org/wiki/Gerbilling",
+    "extract": "Gerbilling, also known as gerbil stuffing or gerbil shooting, is the alleged sexual practice of inserting a gerbil or other small rodent into one's rectum to obtain stimulation. Gerbilling is considered an urban legend and there is no evidence that the practice has ever occurred in real life. Its existence remains highly dubious, as all rodents have long nails and teeth for digging or burrowing and naturally try to burrow out of any small spaces."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/2008-02-16_Mongolian_gerbil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2008-02-16_Mongolian_gerbil.jpg",
+    "file": "File:2008-02-16 Mongolian gerbil.jpg",
+    "artist": "Gophi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1280,
+    "height": 960,
+    "ok": true
+   },
+   "second_source": {
+    "name": "snopes.com",
+    "url": "http://www.snopes.com/risque/homosex/gerbil.asp",
+    "title": "Richard Gere and the Gerbil | Snopes.com",
+    "matched": [
+     "gerbilling",
+     "urban",
+     "legend",
+     "sexual",
+     "practice",
+     "purportedly",
+     "popular"
+    ]
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of \"Weird Al\" Yankovic polka medleys: Popular songs turned into polka melodies.",
+   "article": {
+    "title": "List of \"Weird Al\" Yankovic polka medleys",
+    "url": "https://en.wikipedia.org/wiki/List_of_%22Weird_Al%22_Yankovic_polka_medleys",
+    "extract": "Polka-style medleys of cover songs are a distinguishing part of American musician, satirist, parodist, and songwriter \"Weird Al\" Yankovic's catalog. Twelve of his fourteen albums contain them; his self-titled debut and Even Worse omit them.\n\nThe medleys are composed of various popular songs, each one reinterpreted as a polka (generally an instrumentation of accordion, banjo, tuba, clarinet, and muted brass interspersed with sound effects) with the choruses or memorable lines of various songs juxtaposed for humorous effect and profane lyrics are covered with cartoon sound effects. Yankovic has been known to say that converting these songs to polka was \"...the way God intended\"."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Yankovic-TheSagaBegins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Yankovic-TheSagaBegins.jpg",
+    "file": "File:Yankovic-TheSagaBegins.jpg",
+    "artist": "pudd_nz",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 435,
+    "height": 663,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20061026150255/http://www.mtv.com/news/articles/1541761/20060926/yankovic_weird_al.jhtml",
+    "title": "MTV News | Music News, Movie News, Features and Interviews, Artist Photos",
+    "matched": [
+     "weird",
+     "yankovic",
+     "polka",
+     "medleys",
+     "songs"
+    ]
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Battle of Tanga: A World War I battle where 8,000 British troops were defeated by a German-led force of 1,100 Askaris – aided by swarms of angry bees.",
+   "article": {
+    "title": "Battle of Tanga",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Tanga",
+    "extract": "The Battle of Tanga, also known as the Battle of the Bees, was an unsuccessful invasion of the Port of Tanga in German East Africa by the British Indian Expeditionary Force \"B\" on 3–5 November 1914 during World War I. Under the command of the Major-General Arthur Aitken, British forces attacked Tanga in concert with Indian Expeditionary Force \"C\", which concomitantly attempted to capture Longido. The battle was the first major engagement of the East African campaign and saw Aitken's troops defeated by a smaller force of German Schutztruppen under Paul von Lettow-Vorbeck and forced to retreat. Lettow-Vorbeck's men captured weapons, medical supplies, tents, blankets, rations and several Maxim guns after the battle, which played a major role in allowing his troops to resist the Entente for the rest of the world conflict."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Battle_of_tanga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Battle_of_tanga.jpg",
+    "file": "File:Battle of tanga.jpg",
+    "artist": "Martin Frost",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 739,
+    "height": 442,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 5,
+    "closest": "https://openlibrary.org/books/OL7107291M"
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Shaggy defense: Caught committing a crime, but don't know what to do? Say it wasn't you.",
+   "article": {
+    "title": "Shaggy defense",
+    "url": "https://en.wikipedia.org/wiki/Shaggy_defense",
+    "extract": "A Shaggy defense is an informal phrase used to describe a legal defense strategy in which the defendant categorically denies any accusations with the simple defense of \"it wasn't me\", despite overwhelming evidence to the contrary. The phrase is derived from reggae musician Shaggy's 2000 single \"It Wasn't Me\", and was coined by Slate writer Josh Levin in 2008 to describe the defense tactics used by singer R. Kelly while on trial for child pornography charges."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Shaggy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Shaggy.jpg",
+    "file": "File:Shaggy.jpg",
+    "artist": "https://www.flickr.com/people/adamj4282/",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 454,
+    "height": 561,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://news.bbc.co.uk/2/hi/entertainment/1730365.stm"
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Russian warship, go fuck yourself: An eternalized catchphrase of the Russo-Ukrainian war.",
+   "article": {
+    "title": "Russian warship, go fuck yourself",
+    "url": "https://en.wikipedia.org/wiki/Russian_warship,_go_fuck_yourself",
+    "extract": "\"Russian warship, go fuck yourself\"  was the final communication made on 24 February, the first day of the 2022 Snake Island campaign, by Ukrainian border guard Roman Hrybov to the Russian missile cruiser Moskva. The phrase was widely adopted as a slogan during the Russian invasion of Ukraine, as well as in pro-Ukrainian protests and demonstrations in the West. Weeks later, the phrase was commemorated on a postage stamp by Ukrposhta, the Ukrainian postal service.\nThe Ukrainian border guards were originally believed to have been all killed, but Hrybov was later confirmed by the Ukrainian Navy to be \"alive and well\" and had surrendered to the Russian Navy in the attack."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Russian_ship%2C_go_f_yourself._Bright._2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Russian_ship,_go_f_yourself._Bright._2.jpg",
+    "file": "File:Russian ship, go f yourself. Bright. 2.jpg",
+    "artist": "Alex Blokha",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1042,
+    "height": 1014,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20220312051931/https://www.economist.com/1843/2022/03/11/fighters-with-ukraines-foreign-legion-are-being-asked-to-sign-indefinite-contracts-some-have-refused",
+    "title": "Fighters with Ukraine’s foreign legion are being asked to sign indefinite contracts. Some have refused | The Economist",
+    "matched": [
+     "russian",
+     "warship",
+     "yourself",
+     "ukrainian"
+    ]
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Máel Brigte of Moray: A Pictish nobleman who somehow managed to bite a man to death despite being long-dead himself.",
+   "article": {
+    "title": "Máel Brigte of Moray",
+    "url": "https://en.wikipedia.org/wiki/M%C3%A1el_Brigte_of_Moray",
+    "extract": "Máel Brigte, also known as Máel Brigte the Bucktoothed or Máel Brigte Tusk was a 9th-century Pictish nobleman, most probably a mormaer of Moray.  He was responsible – in a bizarre posthumous incident – for the death of Earl Sigurd the Mighty of Orkney."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Sigurd_Eysteinsson%27s_Scotland.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sigurd_Eysteinsson%27s_Scotland.png",
+    "file": "File:Sigurd Eysteinsson's Scotland.png",
+    "artist": "User:DrKay",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 540,
+    "height": 720,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 3,
+    "closest": "https://web.archive.org/web/20080516081857/http://www.northvegr.org/lore/orkney/001.php"
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Cagot: A group that were a persecuted minority in France and Spain into the 20th century, and nobody really knows why.",
+   "article": {
+    "title": "Cagot",
+    "url": "https://en.wikipedia.org/wiki/Cagot",
+    "extract": "The Cagots (pronounced [ka.ɡo]) were a persecuted minority who lived in the west of France and northern Spain: the Navarrese Pyrenees, Basque provinces, Béarn, Aragón, Gascony and Brittany. Evidence of the group exists as far back as 1000 CE. The name they were known by varied across the regions where they lived.\nThe origins of the Cagots remain uncertain, with various hypotheses proposed throughout history. Some theories suggest they were descendants of biblical or legendary figures cursed by God, or the descendants of medieval lepers, while others propose they were related to the Cathars or even a fallen guild of carpenters."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Agotes_Navarre_espagnole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Agotes_Navarre_espagnole.jpg",
+    "file": "File:Agotes Navarre espagnole.jpg",
+    "artist": "Jmenj",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 500,
+    "height": 1000,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20201020235639/https://newrepublic.com/article/61993/bicycle-history",
+    "title": "David A. Bell: Bicycle History | The New Republic",
+    "matched": [
+     "20",
+     "cagot",
+     "group",
+     "france",
+     "spain",
+     "century",
+     "really",
+     "knows"
+    ]
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tachanka: Twentieth century chariot used in combat.",
+   "article": {
+    "title": "Tachanka",
+    "url": "https://en.wikipedia.org/wiki/Tachanka",
+    "extract": "A tachanka (Russian and Ukrainian: тачанка) is an open horse-drawn wagon with a heavy machine gun mounted on the rear side. A tachanka requires a crew of two or three (one driver and a machine gun crew) and must be pulled by two to four horses."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Taczanka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Taczanka.jpg",
+    "file": "File:Taczanka.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 510,
+    "height": 276,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.sovmusic.ru/english/text.php?fname=tachanka"
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Abel Ramírez Águilar: A Mexican sculptor who made a name for himself in ice and snow sculpture after winning gold at the 1992 Winter Olympics.",
+   "article": {
+    "title": "Abel Ramírez Águilar",
+    "url": "https://en.wikipedia.org/wiki/Abel_Ram%C3%ADrez_%C3%81guilar",
+    "extract": "Abel Ramírez Águilar (22 May 1943 – 19 July 2021)  was a Mexican sculptor who won many prizes not only for traditional pieces in wood, stone and metal, but also for ice and snow sculptures in the United States, Canada, Japan and Europe. He was trained as a sculptor in Mexico and the Netherlands and has exhibited his work individually and collectively since the 1960s. He discovered snow and ice sculpting while visiting Quebec in the 1980s, first experiencing snow in his forties. The challenge intrigued him and he began sculpting this medium as an amateur."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Abel_Ram%C3%ADrez_%C3%81guilar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Abel_Ram%C3%ADrez_%C3%81guilar.jpg",
+    "file": "File:Abel Ramírez Águilar.jpg",
+    "artist": "MarianaPA, Escasalv, erickdavid_perez",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 447,
+    "height": 555,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20130820172358/http://abelmex.com/cv.htm",
+    "title": "ESCULTOR ABEL RAMIREZ AGUILAR",
+    "matched": [
+     "1992",
+     "ramirez",
+     "aguilar",
+     "mexican",
+     "sculptor",
+     "sculpture",
+     "olympics"
+    ]
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "The Conqueror (1956 film): John Wayne IS Genghis Khan! The filming location IS radioactive!",
+   "article": {
+    "title": "The Conqueror (1956 film)",
+    "url": "https://en.wikipedia.org/wiki/The_Conqueror_(1956_film)",
+    "extract": "The Conqueror is a 1956 American epic historical adventure film directed and produced by Dick Powell and written by Oscar Millard. It stars John Wayne as the Mongol conqueror Genghis Khan and co-stars Susan Hayward, Agnes Moorehead and Pedro Armendáriz. Co-produced by entrepreneur Howard Hughes, the film was principally shot near St. George, Utah."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_Conqueror_%281956%29_film_poster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Conqueror_(1956)_film_poster.jpg",
+    "file": "File:The Conqueror (1956) film poster.jpg",
+    "artist": "Reynold Brown",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 754,
+    "height": 1154,
+    "ok": true
+   },
+   "second_source": {
+    "name": "the-numbers.com",
+    "url": "https://www.the-numbers.com/movie/Conqueror-The",
+    "title": "The Conqueror (1956) - Box Office and Financial Information",
+    "matched": [
+     "1956",
+     "conqueror",
+     "wayne",
+     "genghis"
+    ]
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Poena cullei: Taking a fatal trip down the river with a dog, snake, monkey, and rooster (none of whom did anything wrong).",
+   "article": {
+    "title": "Poena cullei",
+    "url": "https://en.wikipedia.org/wiki/Poena_cullei",
+    "extract": "Poena cullei (Latin, 'penalty of the sack') under Roman law was a type of death penalty imposed on a subject who had been found guilty of parricide. The punishment consisted of being sewn up in a leather sack, with an assortment of live animals including a dog, snake, monkey, and a chicken or rooster, and then being thrown into water.\nThe punishment may have varied widely in its frequency and precise form during the Roman period. For example, the earliest fully documented case is from ca."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ertr%C3%A4nken_im_Fass_oder_Sack_1560.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ertr%C3%A4nken_im_Fass_oder_Sack_1560.jpg",
+    "file": "File:Ertränken im Fass oder Sack 1560.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1280,
+    "height": 1106,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Exsilium.html"
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Interactive urinal: A talking urinal made for advertising purposes.",
+   "article": {
+    "title": "Interactive urinal",
+    "url": "https://en.wikipedia.org/wiki/Interactive_urinal",
+    "extract": "An interactive urinal is a device that allows users to play video games or control interactive displays while urinating. Several designs have been produced to date, usually comprising a urinal fitted with a pressure sensor to measure the strength and position of the urine flow and an LCD screen mounted above the urinal to provide animated graphics."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Global_Warming.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Global_Warming.jpg",
+    "file": "File:Global Warming.jpg",
+    "artist": "Ricardo Carvalho",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 466,
+    "height": 620,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20110101061849/http://www.yankodesign.com/2006/03/21/on-target-by-marcel-neundorfer/",
+    "title": "On Target by Marcel Neundorfer &raquo; Yanko Design",
+    "matched": [
+     "interactive",
+     "urinal",
+     "advertising",
+     "purposes"
+    ]
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Elmer McCurdy: A dead criminal whose mummified body was bought by carnies and used as a prop for decades, its later owners not even knowing the corpse was real.",
+   "article": {
+    "title": "Elmer McCurdy",
+    "url": "https://en.wikipedia.org/wiki/Elmer_McCurdy",
+    "extract": "Elmer J. McCurdy (January 1, 1880 – October 7, 1911) was an American outlaw who was killed in a shoot-out with police after robbing a train in Oklahoma in October 1911. Dubbed \"The Bandit Who Wouldn't Give Up\", his mummified body was first put on display at an Oklahoma funeral home and then became a fixture on the traveling carnival and sideshow circuit during the 1920s through the 1960s. After changing hands several times (it is not possible under U.S. law to own a human cadaver), McCurdy's remains eventually wound up at The Pike amusement zone in Long Beach, California, where they were discovered by crew members for the television series The Six Million Dollar Man and positively identified in December 1976.\nIn April 1977, McCurdy's body was buried at the Summit View Cemetery in Guthrie, Oklahoma."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Elmer_McCurdy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Elmer_McCurdy.jpg",
+    "file": "File:Elmer McCurdy.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 180,
+    "height": 200,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20150111113315/http://www.npr.org/2015/01/09/376097471/the-long-strange-60-year-trip-of-elmer-mccurdy",
+    "title": "The Long, Strange, 60-Year Trip of Elmer McCurdy : NPR",
+    "matched": [
+     "elmer",
+     "mccurdy",
+     "mummified",
+     "later",
+     "owners",
+     "corpse"
+    ]
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Cerne Abbas Giant: A very interesting hill figure in the English countryside.",
+   "article": {
+    "title": "Cerne Abbas Giant",
+    "url": "https://en.wikipedia.org/wiki/Cerne_Abbas_Giant",
+    "extract": "The Cerne Abbas Giant, or Cerne Giant, is a hill figure near the village of Cerne Abbas, in Dorset, England. It is currently owned by the National Trust, and listed as a scheduled monument of England. Measuring 55 metres (180 ft) in length, the hill figure depicts a bald, nude male with a prominent erection, holding his left hand out to the side and wielding a large club in his right hand. Like many other hill figures, the Cerne Giant is formed by shallow trenches cut into the turf and backfilled with chalk rubble."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Cerne-abbas-giant-2001-cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cerne-abbas-giant-2001-cropped.jpg",
+    "file": "File:Cerne-abbas-giant-2001-cropped.jpg",
+    "artist": "PeteHarlow",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 223,
+    "height": 267,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://archive.org/stream/proceedings22dorsuoft#page/108/mode/2up"
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Symphony No. 94 (Haydn): Another Haydn oddity, which features a surprise loud chord to make sure you haven't fallen asleep in the middle.",
+   "article": {
+    "title": "Symphony No. 94 (Haydn)",
+    "url": "https://en.wikipedia.org/wiki/Symphony_No._94_(Haydn)",
+    "extract": "The Symphony No. 94 in G major (H. 1/94) is the second of the twelve London symphonies written by Joseph Haydn. It is popularly known as the Surprise Symphony. Haydn wrote the symphony in 1791 in London for a concert series he gave during the first of his visits to England (1791–1792)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Joseph_Haydn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Joseph_Haydn.jpg",
+    "file": "File:Joseph Haydn.jpg",
+    "artist": "Thomas Hardy",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1000,
+    "height": 1264,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.donaldswann.co.uk/instrumental.html#instrumental"
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "\"Gloomy Sunday\": A Hungarian dirge from the 1930s that the press of the time claimed was linked to over 100 suicides, earning it the moniker of the \"Hungarian Suicide Song\".",
+   "article": {
+    "title": "Gloomy Sunday",
+    "url": "https://en.wikipedia.org/wiki/Gloomy_Sunday",
+    "extract": "\"Gloomy Sunday\" (Hungarian: Szomorú Vasárnap) is a song composed by Hungarian pianist and composer Rezső Seress and published in 1933.\nThe original lyrics were titled \"Vége a világnak\" ('The World Is Ending') and were about despair caused by war, ending in a quiet prayer about people's sins. Poet László Jávor wrote his own lyrics to the song, titled \"Szomorú vasárnap\" ('Sad Sunday'), in which the protagonist wants to kill himself after his lover ends their relationship. The latter lyrics ended up becoming more popular while the former were essentially forgotten."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/Okeh_gloomy_sunday_6451.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Okeh_gloomy_sunday_6451.png",
+    "file": "File:Okeh gloomy sunday 6451.png",
+    "artist": "Okeh Records",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 500,
+    "height": 500,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20120425145013/http://www.thetwentyfirstfloor.com/?p=1041",
+    "title": "The 21st Floor &raquo; Blog Archive &raquo; It May Be Freaky Friday, But Sunday Is Gloomy",
+    "matched": [
+     "1930",
+     "gloomy",
+     "sunday",
+     "hungarian",
+     "1930s",
+     "press",
+     "linked",
+     "suicides",
+     "suicide"
+    ]
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Confederados: A small group of white Brazilians with roots in the southern United States.",
+   "article": {
+    "title": "Confederados",
+    "url": "https://en.wikipedia.org/wiki/Confederados",
+    "extract": "Confederados (Brazilian Portuguese: [kõfedeˈɾadus]) is the Portuguese name for Confederate immigrants, all White Southerners who fled the Southern United States during the Reconstruction era, and their Brazilian descendants. They were enticed to Brazil by offers of cheap land from Emperor Pedro II, who had hoped to gain expertise in cotton farming. The regime in Brazil had a number of features that attracted the Confederados, namely the continued legality of slavery, but also political decentralization and a relatively high commitment to free trade.\nIt is estimated that up to 20,000 American Confederates immigrated to the Empire of Brazil from the Southern United States after the American Civil War."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Festa-confederada-brasil-estados-unidos-santa-b%C3%A1rbara-doeste.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Festa-confederada-brasil-estados-unidos-santa-b%C3%A1rbara-doeste.JPG",
+    "file": "File:Festa-confederada-brasil-estados-unidos-santa-bárbara-doeste.JPG",
+    "artist": "Felipeattilio",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 600,
+    "height": 450,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20110216141150/http://www.washingtontimes.com/news/2009/dec/17/confederados-forge-new-cultural-identity/",
+    "title": "Confederados forge new cultural identity - Washington Times",
+    "matched": [
+     "confederados",
+     "brazilians",
+     "southern",
+     "united",
+     "states"
+    ]
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bake-danuki: Uses its testicles as a weapon.",
+   "article": {
+    "title": "Bake-danuki",
+    "url": "https://en.wikipedia.org/wiki/Bake-danuki",
+    "extract": "Bake-danuki (化け狸) are a kind of yōkai (supernatural beings) found in the classics and in the folklore and legends of various places in Japan, commonly associated with the Japanese raccoon dog or tanuki.\nAlthough the tanuki is a real, extant animal, the bake-danuki that appears in literature has always been depicted as a strange, even supernatural animal. In some regions of Japan, bake-danuki are reputed to have abilities similar to those attributed to kitsune (foxes): they can shapeshift into other things or people, and can possess human beings.\nMany legends of tanuki exist in the Sado Islands of Niigata Prefecture and in Shikoku, and among them, like the Danzaburou-danuki of Sado, the Kinchō-tanuki and Rokuemon-tanuki of Awa Province (Tokushima Prefecture), and the Yashima no Hage-tanuki of Kagawa Prefecture, the tanuki that possessed special abilities were given names, and even became "
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SekienTanuki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SekienTanuki.jpg",
+    "file": "File:SekienTanuki.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 384,
+    "height": 512,
+    "ok": true
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "States Rights Gist: A Confederate general during the American Civil War. (Hey, maybe it was about…)",
+   "article": {
+    "title": "States Rights Gist",
+    "url": "https://en.wikipedia.org/wiki/States_Rights_Gist",
+    "extract": "States Rights Gist (September 3, 1831 – November 30, 1864) was a lawyer and militia general in South Carolina, and later a Confederate Army brigadier general during the American Civil War. He gained prominence during the war but was killed at the Battle of Franklin on November 30, 1864. Gist was named after the Southern states' rights doctrine of nullification, reflecting the political beliefs of his father, Nathaniel Gist, a follower of John C. Calhoun."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/StatesRightsGist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:StatesRightsGist.jpg",
+    "file": "File:StatesRightsGist.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 610,
+    "height": 782,
+    "ok": true
+   },
+   "second_source": {
+    "name": "news.harvard.edu",
+    "url": "https://news.harvard.edu/gazette/story/2012/03/blue-gray-and-crimson/",
+    "title": "Blue, gray, and Crimson — Harvard Gazette",
+    "matched": [
+     "states",
+     "rights",
+     "confederate",
+     "general",
+     "american",
+     "civil"
+    ]
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Jar'Edo Wens hoax: A Wikipedia hoax about a fictional Australian Aboriginal deity that lasted for nearly a decade.",
+   "article": {
+    "title": "Jar'Edo Wens hoax",
+    "url": "https://en.wikipedia.org/wiki/Jar%27Edo_Wens_hoax",
+    "extract": "Jar'Edo Wens was a deliberately fictitious Wikipedia article which existed for almost ten years before being spotted in November 2014 and deleted in March 2015. At the time, it was the longest-lasting hoax article discovered in the history of Wikipedia, although it has since been surpassed."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/Jar%27Edo_Wens_contributor.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jar%27Edo_Wens_contributor.png",
+    "file": "File:Jar'Edo Wens contributor.png",
+    "artist": "PseudoSkull",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1075,
+    "height": 544,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20150419001603/http://www.washingtonpost.com/news/the-intersect/wp/2015/04/15/the-great-wikipedia-hoax/",
+    "title": "The story behind Jar’Edo Wens, the longest-running hoax in Wikipedia history - The Washington Post",
+    "matched": [
+     "wikipedia",
+     "fictional",
+     "australian",
+     "aboriginal",
+     "deity",
+     "decade"
+    ]
+   }
+  },
+  {
+   "id": "c44",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "4′33″: The world's greatest musical composition.",
+   "article": {
+    "title": "4′33″",
+    "url": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3",
+    "extract": "4′33″ is a modernist composition by American experimental composer John Cage. It was composed in 1952 for any instrument or combination of instruments; the score instructs performers not to play their instruments throughout the three movements. It is divided into three movements, lasting 30 seconds, 2 minutes and 23 seconds, and 1 minute and 40 seconds, respectively, although Cage later stated that the movements' durations can be determined by the musician. As suggested by the title, the composition lasts 4 minutes and 33 seconds."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/4%2733%27_%28John_Cage%29_Original_Cover.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:4%2733%27_(John_Cage)_Original_Cover.webp",
+    "file": "File:4'33' (John Cage) Original Cover.webp",
+    "artist": "John Cage",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 600,
+    "height": 784,
+    "ok": true
+   }
+  },
+  {
+   "id": "c45",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Dancing plague of 1518: In 1518, around 400 people took to dancing for days without rest, and, over the period of about one month, some of those affected died of heart attack, stroke, or exhaustion.",
+   "article": {
+    "title": "Dancing plague of 1518",
+    "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+    "extract": "The dancing plague of 1518, or dance epidemic of 1518 (French: Épidémie dansante de 1518; German: Straßburger Tanzwut), was a case of dancing mania that occurred in Strasbourg, Alsace (modern-day France), in the Holy Roman Empire from July 1518 to September 1518. Somewhere between 50 and 400 people took to dancing for weeks. There are many theoretical theories behind the phenomenon, the most popular being stress-induced mass hysteria, suggested by John Waller. Other theories include ergot poisoning."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Dancingplague2_%28alt%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dancingplague2_(alt).jpg",
+    "file": "File:Dancingplague2 (alt).jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1260,
+    "height": 927,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20121013075434/http://dsc.discovery.com/news/2008/08/01/dancing-death-mystery.html",
+    "title": "'Dancing Plague' and Other Odd Afflictions Explained : Discovery News",
+    "matched": [
+     "1518",
+     "400",
+     "dancing",
+     "plague",
+     "people",
+     "month",
+     "heart",
+     "attack",
+     "stroke",
+     "exhaustion"
+    ]
+   }
+  },
+  {
+   "id": "c46",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Amtrak paint schemes: Various colors of the National Railroad Passenger Corporation.",
+   "article": {
+    "title": "Amtrak paint schemes",
+    "url": "https://en.wikipedia.org/wiki/Amtrak_paint_schemes",
+    "extract": "Amtrak has used a variety of paint schemes (liveries) on its rolling stock since taking over intercity passenger rail service in the United States in 1971. A series of seven schemes termed Phases, first introduced in 1972, have seen the widest use. Phases primarily use geometric arrangements of red, white, and blue – the national colors of the United States – part of Amtrak's patriotic visual identity.\nAmtrak began operations in May 1971 with a mixture of equipment still painted in the distinct colored liveries of the private railroads that relinquished their passenger service to Amtrak."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/AMTK_536_with_568_Train_14_San_Jose_77xRP_-_Flickr_-_drewj1946.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:AMTK_536_with_568_Train_14_San_Jose_77xRP_-_Flickr_-_drewj1946.jpg",
+    "file": "File:AMTK 536 with 568 Train 14 San Jose 77xRP - Flickr - drewj1946.jpg",
+    "artist": "Drew Jacksich from San Jose, CA, The Republic of California",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 1008,
+    "height": 658,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20080602150701/http://trains.com/ctr/default.aspx?c=a&id=54",
+    "title": "Classic Trains Magazine - Railroading History, Train Travel, Steam Locomotives - Amtrak's beginnings",
+    "matched": [
+     "amtrak",
+     "paint",
+     "schemes",
+     "various",
+     "colors",
+     "national",
+     "railroad",
+     "passenger",
+     "corporation"
+    ]
+   }
+  },
+  {
+   "id": "c47",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "1561 celestial phenomenon over Nuremberg: Perhaps one of the first \"alien\" sightings in recorded history.",
+   "article": {
+    "title": "1561 celestial phenomenon over Nuremberg",
+    "url": "https://en.wikipedia.org/wiki/1561_celestial_phenomenon_over_Nuremberg",
+    "extract": "In April 1561, a broadsheet by Hans Glaser described a mass sighting of celestial phenomena or unidentified flying objects (UFO) above Nuremberg, then a Free Imperial City of the Holy Roman Empire. Ufologists have speculated that contemporary observers may have witnessed extraterrestrial spacecraft. Skeptics assert that the incident was likely to have been an atmospheric event, such as a sun dog."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Himmelserscheinung_%C3%BCber_N%C3%BCrnberg_vom_14._April_1561.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Himmelserscheinung_%C3%BCber_N%C3%BCrnberg_vom_14._April_1561.jpg",
+    "file": "File:Himmelserscheinung über Nürnberg vom 14. April 1561.jpg",
+    "artist": "Hanns Glaser (print)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 800,
+    "height": 900,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20121214172708/http://ancientaliensdebunked.com/nuremburg-ufo-battle-debunked/",
+    "title": "Nuremburg UFO “Battle” Debunked | Ancient Aliens Debunked",
+    "matched": [
+     "1561",
+     "phenomenon",
+     "nuremberg",
+     "perhaps",
+     "alien",
+     "sightings",
+     "recorded"
+    ]
+   }
+  },
+  {
+   "id": "c48",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Angels of Mons: Phantom bowmen from the Battle of Agincourt rose up from the dead to enact justice on the invading German Empire during the Battle of Mons… supposedly.",
+   "article": {
+    "title": "Angels of Mons",
+    "url": "https://en.wikipedia.org/wiki/Angels_of_Mons",
+    "extract": "The legend of the Angels of Mons (German: Die Legende der Engel von Mons, or simply Die Engel von Mons) is one of many stories of the appearance of a variety of supernatural entities which protected the British Army from defeat by the invading forces of the German Empire at the beginning of World War I during the Battle of Mons in Belgium on 23 August 1914."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Nov_29_1915_-_Illustrated_London_News_The_Ghostly_Bowmen_of_Mons_fight_the_Germans_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nov_29_1915_-_Illustrated_London_News_The_Ghostly_Bowmen_of_Mons_fight_the_Germans_(cropped).jpg",
+    "file": "File:Nov 29 1915 - Illustrated London News The Ghostly Bowmen of Mons fight the Germans (cropped).jpg",
+    "artist": "After Amédée Forestier",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 996,
+    "height": 618,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20070818132117/http://netowne.com/angels-christian/angels/index.htm/",
+    "title": "Visions of Bowmen and Angels",
+    "matched": [
+     "angels",
+     "phantom",
+     "bowmen",
+     "battle",
+     "agincourt",
+     "german",
+     "supposedly"
+    ]
+   }
+  },
+  {
+   "id": "c49",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Julian’s Bower Medieval Labyrinth in Alkborough, England",
+   "article": {
+    "title": "Julian’s Bower Medieval Labyrinth in Alkborough, England",
+    "url": "https://www.atlasobscura.com/places/julian-s-bower-medieval-labyrinth",
+    "extract": "Perched on the edge of the Lincolnshire Wolds overlooking the meeting of the River Trent and Humber, Julian’s Bower is a rare surviving medieval turf labyrinth, around 13 metres across with a single winding path passing through 11 concentric rings to the centre. Unlike a maze, it has no dead ends or choices, only one continuous route. Its exact age is uncertain, with the earliest surviving written"
+   },
+   "published": "Thu, 03 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c50",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Dolly’s House in Ketchikan, Alaska",
+   "article": {
+    "title": "Dolly’s House in Ketchikan, Alaska",
+    "url": "https://www.atlasobscura.com/places/dollys-house",
+    "extract": "Dolly’s House Museum is a wild glimpse into the seedy underbelly of Alaska’s Gold Rush era — back when there were no video games, no streaming, and apparently no shortage of ways for a single man to get himself into trouble. After long days working the woods, gold camps, and icy waters, Alaska’s loggers, miners, and fishermen came back to town looking for a little entertainment. And Creek Street w"
+   },
+   "published": "Thu, 03 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c51",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Hôtel Cornavin’s Giant Pendulum Clock in Geneva, Switzerland",
+   "article": {
+    "title": "Hôtel Cornavin’s Giant Pendulum Clock in Geneva, Switzerland",
+    "url": "https://www.atlasobscura.com/places/hotel-cornavins-giant-pendulum-clock",
+    "extract": "When you land at the Geneva airport you're immediately confronted by two realities: this city has a lot of banks and they love their clocks. Most of the clocks come in wrist watch form, the kind you spend a mortgage payment on (or several mortgage payments). But there's one clock that won't fit on anyone's wrist. I'm talking about the world's largest mechanical clock, an 8 story behemoth in a simp"
+   },
+   "published": "Thu, 03 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c52",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Swinery in Bedford, Pennsylvania",
+   "article": {
+    "title": "The Swinery in Bedford, Pennsylvania",
+    "url": "https://www.atlasobscura.com/places/the-swinery",
+    "extract": "The Swinery stands as a quirky testament to small-town agricultural heritage and, well, pigs. Tucked into an unassuming building behind a winery in downtown Bedford, PA, artist Barry Haver has transformed \"The Swinery Behind the Winery\" into a local curiosity that is truly a hidden gem. Visitors are greeted by an unabashed celebration of Haver's unique art: marvelous stained glass that tells the s"
+   },
+   "published": "Thu, 03 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c53",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Yates Mill in Raleigh, North Carolina",
+   "article": {
+    "title": "Yates Mill in Raleigh, North Carolina",
+    "url": "https://www.atlasobscura.com/places/yates-mill",
+    "extract": "Just outside the North Carolina Sate capitol, Raleigh, Yates Mill is a true anachronism as the sole operational example of a working 19th century water-powered grist mill. The original mill was constructed in the 1750s during the colonial period, but the current structure was built in the 1820s. It ground its last commercial grain 1n the 1950s before being rescued and restored to working operation"
+   },
+   "published": "Wed, 02 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c54",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Orrido di Bellano in Bellano, Italy",
+   "article": {
+    "title": "Orrido di Bellano in Bellano, Italy",
+    "url": "https://www.atlasobscura.com/places/orrido-di-bellano",
+    "extract": "The Orrido is a narrow gorge carved by the River Pioverna as it flows toward Lake Como in the town of Bellano. Visitors walk along a pathway anchored to the side of the gorge as the raging torrent of water rushes below. Winding through the narrow canyon, the path eventually reaches the base of a 40-meter waterfall. At night, colored lights illuminate the pathway and gorge. Also at the site is a th"
+   },
+   "published": "Wed, 02 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c55",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "‘Two Cultures in Love’ in Madrid, Spain",
+   "article": {
+    "title": "‘Two Cultures in Love’ in Madrid, Spain",
+    "url": "https://www.atlasobscura.com/places/two-cultures-in-love",
+    "extract": "Although Madrileños had already nicknamed it “The Chinese Arch of Usera” before its inauguration, the structure is officially called 'Two Cultures in Love.' True to its name, it brings together symbols of Madrid and China: a bear representing the city of Madrid and two dragons entwined around the pillars, evoking Chinese culture, which is deeply rooted in the area thanks to the large Chinese commu"
+   },
+   "published": "Wed, 02 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c56",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Discover Prague’s Hidden Secrets",
+   "article": {
+    "title": "Discover Prague’s Hidden Secrets",
+    "url": "https://www.atlasobscura.com/articles/discover-prague-hidden-secrets",
+    "extract": "Since A.D. 870, when Prince Bořivoj I of the Přemyslid dynasty initiated the construction of Prague Castle, Czechia’s largest city has been the subject of innumerable myths, legends, and mysteries. From a hallway full of warped and twisted mirrors to a communist masterwork atop Renaissance vineyards, Prague is a place where secrets hide in plain sight and every street corner tells a story. Take a "
+   },
+   "published": "Wed, 02 Dec 2026 11:30:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Flessenscheepjes Museum in Enkhuizen, Netherlands",
+   "article": {
+    "title": "Flessenscheepjes Museum in Enkhuizen, Netherlands",
+    "url": "https://www.atlasobscura.com/places/flessenscheepjes-museum",
+    "extract": "Bottled ships are seen by most as a type of decorative item an perhaps a tacky tourist item, but what few people know is that this practice is a centuries old tradition originating from bored sailors. The Flessenscheepjes Museum (ship bottle museum) opened its door in 1991, spawning from the imagination of two bottle ship enthusiasts. The museum is built inside of a 14th century slusse house, orig"
+   },
+   "published": "Wed, 02 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Roxy Theater in Muskogee, Oklahoma",
+   "article": {
+    "title": "The Roxy Theater in Muskogee, Oklahoma",
+    "url": "https://www.atlasobscura.com/places/the-roxy-theater-muskogee",
+    "extract": "Step back into classic Americana at the Roxy Theater, one of downtown Muskogee, Oklahoma's most beloved landmarks. Originally opening it's doors in 1948 as a movie house, this charming venue has been lovingly restored and reinvented as a vibrant multi-purpose arts entertainment space that still draws crowds from across the region. With seating for about 300 guests, the Roxy is a perfect blend of n"
+   },
+   "published": "Tue, 01 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Église du Graal (Church of the Grail) in Tréhorenteuc, France",
+   "article": {
+    "title": "Église du Graal (Church of the Grail) in Tréhorenteuc, France",
+    "url": "https://www.atlasobscura.com/places/eglise-du-graal-church-of-the-grail",
+    "extract": "When Abbé Henri Gillard became rector of Tréhorenteuc in 1942, he set out to revive his parish by turning its small church into a place of art and reflection. Over twenty years, he designed every window, painting and mosaic himself, blending Christian symbolism with the Arthurian legends of the surrounding forest: a mosaic of the White Stag, a Round Table window facing the Last Supper, a green Gra"
+   },
+   "published": "Tue, 01 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "13 Retro Diners Serving Up Classic Americana",
+   "article": {
+    "title": "13 Retro Diners Serving Up Classic Americana",
+    "url": "https://www.atlasobscura.com/articles/retro-diners-classic-americana",
+    "extract": "Few things in life are as reliable as diner food. Whether it’s the crack of dawn halfway through a long road trip or midafternoon the day after a bender, hard-scrambled eggs with greasy hash browns and a big mug of drip coffee will never not hit the spot. And go ahead: Tack on a side of generously buttered toast with jam, or a cherry-topped milkshake in a tall glass. Drink a root beer float throug"
+   },
+   "published": "Tue, 01 Dec 2026 13:45:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "What Being “Out” Meant for the Young Women in ‘Pride and Prejudice’",
+   "article": {
+    "title": "What Being “Out” Meant for the Young Women in ‘Pride and Prejudice’",
+    "url": "https://www.mentalfloss.com/literature/books/what-does-out-mean-pride-and-prejudice?utm_source=RSS",
+    "extract": "Making a debut as a young woman in the Regency Era was one of the biggest events in one’s life."
+   },
+   "published": "Fri, 04 Dec 2026 01:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Gwen Stefani's Favorite (and Least Favorite) Gwen Stefani Songs",
+   "article": {
+    "title": "Gwen Stefani's Favorite (and Least Favorite) Gwen Stefani Songs",
+    "url": "https://www.mentalfloss.com/entertainment/music/gwen-stefani-favorite-least-favorite-gwen-stefani-songs?utm_source=RSS",
+    "extract": "Inside Gwen Stefani’s favorite and least favorite songs, featuring live stories from her performance at the Borgata Event Center."
+   },
+   "published": "Thu, 03 Dec 2026 23:35:47 +0000",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "10 Words From Jane Austen's 'Pride and Prejudice' You Should Know",
+   "article": {
+    "title": "10 Words From Jane Austen's 'Pride and Prejudice' You Should Know",
+    "url": "https://www.mentalfloss.com/language/words/pride-and-prejudice-words-to-know?utm_source=RSS",
+    "extract": "From 'blowsy' to 'shoe-roses,' these words from 'Pride and Prejudice' will help you understand the world of Regency-era England a bit better."
+   },
+   "published": "Thu, 03 Dec 2026 23:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The 20 Best Christmas Movies of All Time, According to Rotten Tomatoes",
+   "article": {
+    "title": "The 20 Best Christmas Movies of All Time, According to Rotten Tomatoes",
+    "url": "https://www.mentalfloss.com/entertainment/movies/20-best-christmas-movies-of-all-time-rotten-tomatoes?utm_source=RSS",
+    "extract": "Did your must-watch holiday classics make the list, or did Rotten Tomatoes leave out a few of your favorites?"
+   },
+   "published": "Thu, 03 Dec 2026 19:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "What Happened to Women Who Never Married in Jane Austen's England?",
+   "article": {
+    "title": "What Happened to Women Who Never Married in Jane Austen's England?",
+    "url": "https://www.mentalfloss.com/literature/authors/what-happened-women-never-married-jane-austen-england?utm_source=RSS",
+    "extract": "'A single woman, with a very narrow income, must be a ridiculous, disagreeable, old maid!'"
+   },
+   "published": "Thu, 03 Dec 2026 00:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Real Marriage Law That Makes Lydia's Story in 'Pride and Prejudice' So Scandalous",
+   "article": {
+    "title": "The Real Marriage Law That Makes Lydia's Story in 'Pride and Prejudice' So Scandalous",
+    "url": "https://www.mentalfloss.com/history/real-marriage-law-lydia-pride-and-prejudice-scandalous?utm_source=RSS",
+    "extract": "How Lord Hardwicke’s 1753 Marriage Act, Gretna Green loopholes, and Regency property laws turn Lydia Bennet’s elopement into a family-ruining scandal."
+   },
+   "published": "Thu, 03 Dec 2026 17:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "10 Old-Fashioned Words for Being Angry",
+   "article": {
+    "title": "10 Old-Fashioned Words for Being Angry",
+    "url": "https://www.mentalfloss.com/language/words/old-fashioned-words-being-angry?utm_source=RSS",
+    "extract": "Do these words make you discommoded, or, perhaps, grame?"
+   },
+   "published": "Thu, 03 Dec 2026 15:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "20 Things From the 1970s That Definitely Shouldn't Make a Comeback",
+   "article": {
+    "title": "20 Things From the 1970s That Definitely Shouldn't Make a Comeback",
+    "url": "https://www.mentalfloss.com/history/things-from-1970s-shouldnt-come-back?utm_source=RSS",
+    "extract": "From dangerous waterbeds to suits that had a tendency to catch fire, the 1970s were full of products that have since, fortunately, been discontinued."
+   },
+   "published": "Wed, 02 Dec 2026 22:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Quiz: Is It a Mario Kart Track or a National Park?",
+   "article": {
+    "title": "Quiz: Is It a Mario Kart Track or a National Park?",
+    "url": "https://www.mentalfloss.com/quizzes/mario-kart-track-or-national-park?utm_source=RSS",
+    "extract": "Can you tell a Mario Kart track from a national park? Take the quiz, check your score, and explore how real-world landscapes inspire iconic courses."
+   },
+   "published": "Wed, 02 Dec 2026 21:21:24 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The 9 States in America With the Highest Risk of Bed Bugs, Ranked",
+   "article": {
+    "title": "The 9 States in America With the Highest Risk of Bed Bugs, Ranked",
+    "url": "https://www.mentalfloss.com/geography/states/states-most-bed-bugs-america-ranked?utm_source=RSS",
+    "extract": "Is your state the most at risk for a bed bug infestation?"
+   },
+   "published": "Wed, 02 Dec 2026 18:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most—And Least—Festive States for Christmas",
+   "article": {
+    "title": "The Most—And Least—Festive States for Christmas",
+    "url": "https://www.mentalfloss.com/geography/states/most-least-festive-states-christmas?utm_source=RSS",
+    "extract": "See which U.S. states search for Christmas cheer the most—and which rank lowest—in Innerbody Research's holiday trend study, from West Virginia to D.C."
+   },
+   "published": "Wed, 02 Dec 2026 17:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Volturi’s Home in ‘Twilight’ Is a Real Tuscan Village With a Witchy History",
+   "article": {
+    "title": "The Volturi’s Home in ‘Twilight’ Is a Real Tuscan Village With a Witchy History",
+    "url": "https://www.mentalfloss.com/geography/wanderlust/real-italian-town-volturi-twilight?utm_source=RSS",
+    "extract": "Legend has it that Volterra, the real Italian town where the Volturi live in 'The Twilight Saga,' was home to the first-ever witch, Aradia."
+   },
+   "published": "Wed, 02 Dec 2026 15:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "The Remains of 39 Indigenous Naga Ancestors Were Once on Display in an Oxford Museum. After 80 Years, They've Returned to India to Be Laid to Rest",
+   "article": {
+    "title": "The Remains of 39 Indigenous Naga Ancestors Were Once on Display in an Oxford Museum. After 80 Years, They've Returned to India to Be Laid to Rest",
+    "url": "https://www.smithsonianmag.com/smart-news/the-remains-of-39-indigenous-naga-ancestors-were-once-on-display-in-an-oxford-museum-after-80-years-they-have-returned-to-india-to-be-laid-to-rest-180989979/",
+    "extract": "The remains were collected by British colonial administrators and anthropologists during the first half of the 20th century. After six years of negotiations, the Pitt Rivers Museum repatriated them to members of the Naga, an Indigenous group from northeast India and Myanmar"
+   },
+   "published": "Thu, 03 Dec 2026 21:01:54 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Researchers Released 32 Million Lab-Bred Mosquitoes in Brazil, Which Helped Reduce Cases of Dengue and Other Diseases Among Kids",
+   "article": {
+    "title": "Researchers Released 32 Million Lab-Bred Mosquitoes in Brazil, Which Helped Reduce Cases of Dengue and Other Diseases Among Kids",
+    "url": "https://www.smithsonianmag.com/smart-news/researchers-released-32-million-lab-bred-mosquitoes-in-brazil-which-helped-reduce-cases-of-dengue-and-other-diseases-among-kids-180989975/",
+    "extract": "Mosquitoes spread several viruses, including those that cause dengue, chikungunya and Zika in humans. But infecting the insects with a special bacterium can lower disease transmission"
+   },
+   "published": "Thu, 03 Dec 2026 20:21:16 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "On These Greek Islands, Cheesemaking Is 'Life Itself.' The Centuries-Old Tradition Just Earned a Spot on UNESCO's Intangible Cultural Heritage List",
+   "article": {
+    "title": "On These Greek Islands, Cheesemaking Is 'Life Itself.' The Centuries-Old Tradition Just Earned a Spot on UNESCO's Intangible Cultural Heritage List",
+    "url": "https://www.smithsonianmag.com/smart-news/on-these-greek-islands-cheesemaking-is-life-itself-the-centuries-old-tradition-just-earned-a-spot-on-unesco-intangible-cultural-heritage-list-180989976/",
+    "extract": "The number of cheese varieties in the Cyclades likely outnumbers the islands themselves. The UNESCO designation is meant to both honor and safeguard the practices, which are threatened by tourism and climate change"
+   },
+   "published": "Thu, 03 Dec 2026 18:51:28 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Anthropic Says Its A.I. Found a Theoretical Way to Crack Certain Advanced Encryption Systems. Here's What to Know",
+   "article": {
+    "title": "Anthropic Says Its A.I. Found a Theoretical Way to Crack Certain Advanced Encryption Systems. Here's What to Know",
+    "url": "https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encryption-systems-heres-what-to-know-180989971/",
+    "extract": "Encryption protects much of the internet. But the systems that can, in principle, be broken by the A.I. company's algorithm are not widely used, as they're meant for a world that relies on quantum computers"
+   },
+   "published": "Thu, 03 Dec 2026 17:01:14 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Chimps Seem to Steal Snacks Less Often From Their Friends, Hinting They Have Social Expectations of One Another, Just Like Humans",
+   "article": {
+    "title": "Chimps Seem to Steal Snacks Less Often From Their Friends, Hinting They Have Social Expectations of One Another, Just Like Humans",
+    "url": "https://www.smithsonianmag.com/smart-news/chimps-seem-to-steal-less-often-from-their-friends-hinting-they-have-social-expectations-of-one-another-just-like-humans-180989947/",
+    "extract": "Researchers say the findings shed light on the evolutionary origins of human friendship, suggesting that the primates' social expectations might form the basis of our own moral principles"
+   },
+   "published": "Thu, 03 Dec 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Can Ambitious Public Art Turn Air Travel Into a Joy? This New York City Airport Is Betting $67 Million That It Can",
+   "article": {
+    "title": "Can Ambitious Public Art Turn Air Travel Into a Joy? This New York City Airport Is Betting $67 Million That It Can",
+    "url": "https://www.smithsonianmag.com/smart-news/can-ambitious-public-art-turn-air-travel-into-a-joy-this-new-york-city-airport-is-betting-67-million-that-it-can-180989973/",
+    "extract": "John F. Kennedy Airport's new Terminal 6 showcases dozens of site-specific works from internationally acclaimed artists, as well as contributions from some of New York City’s most iconic museums"
+   },
+   "published": "Thu, 03 Dec 2026 13:10:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Ten-Foot-Tall 'Vampire' Camel With Fang-Like Teeth Roamed North America 9 Million to 12 Million Years Ago, Fossil Analysis Suggests",
+   "article": {
+    "title": "A Ten-Foot-Tall 'Vampire' Camel With Fang-Like Teeth Roamed North America 9 Million to 12 Million Years Ago, Fossil Analysis Suggests",
+    "url": "https://www.smithsonianmag.com/smart-news/researchers-discover-a-prehistoric-vampire-camel-species-in-an-old-museum-collection-180989970/",
+    "extract": "Researchers unearthed the fossils decades ago in Texas, Oklahoma and Nebraska. Only males seem to have had the giant, curved canines, so the animals probably used them to fight off predators and compete for mates"
+   },
+   "published": "Wed, 02 Dec 2026 20:26:09 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Pantone's 2027 Color of the Year Is 'Aqua Splash,' a Blue-Green Blast From the Past",
+   "article": {
+    "title": "Pantone's 2027 Color of the Year Is 'Aqua Splash,' a Blue-Green Blast From the Past",
+    "url": "https://www.smithsonianmag.com/smart-news/pantone-2027-color-of-the-year-aqua-splash-a-blue-green-blast-from-the-past-180989969/",
+    "extract": "The selection, which comes after last year's controversial choice of a white hue called \"Cloud Dancer,\" is just one single chroma digit different from the 2003 selection, \"Aqua Sky\""
+   },
+   "published": "Wed, 02 Dec 2026 18:44:12 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Historically Black Women's College Sold This 1931 Harlem Renaissance Painting of Harriet Tubman for a Record $14.5 Million at Auction, Sparking Debate Among Alumnae",
+   "article": {
+    "title": "A Historically Black Women's College Sold This 1931 Harlem Renaissance Painting of Harriet Tubman for a Record $14.5 Million at Auction, Sparking Debate Among Alumnae",
+    "url": "https://www.smithsonianmag.com/smart-news/a-historically-black-college-sold-this-1931-harlem-renaissance-painting-of-harriet-tubman-for-a-record-145-million-sparking-debate-among-alumnae-180989972/",
+    "extract": "The six-foot-long \"Harriet Tubman\" painting was specially commissioned for Bennett College, where it once hung in a residence hall. The school says the sale will help fund student wellness and campus growth, even as critics lament the artwork's loss"
+   },
+   "published": "Wed, 02 Dec 2026 18:25:39 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "New Analyses Further Fuel Debate Over Whether a Common Weedkiller Can Cause Cancer, Which EPA Previously Said Poses No Health Risks",
+   "article": {
+    "title": "New Analyses Further Fuel Debate Over Whether a Common Weedkiller Can Cause Cancer, Which EPA Previously Said Poses No Health Risks",
+    "url": "https://www.smithsonianmag.com/smart-news/new-analyses-further-fuel-debate-over-whether-a-common-weedkiller-can-cause-cancer-which-epa-previously-said-poses-no-health-risks-180989965/",
+    "extract": "Researchers and government agencies continue to disagree over whether glyphosate—one of the most common herbicides in the United States—should be considered a carcinogen. The EPA is currently reassessing its classification of the chemical"
+   },
+   "published": "Wed, 02 Dec 2026 17:07:28 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Workers Digging Beneath the Streets of Rome Uncovered a Forgotten Ancient Library. Decades Later, It's Finally Open to the Public",
+   "article": {
+    "title": "Workers Digging Beneath the Streets of Rome Uncovered a Forgotten Ancient Library. Decades Later, It's Finally Open to the Public",
+    "url": "https://www.smithsonianmag.com/smart-news/workers-digging-beneath-the-streets-of-rome-uncovered-a-forgotten-ancient-library-decades-later-its-finally-open-to-the-public-180989968/",
+    "extract": "The library was part of Trajan's Forum, a monumental complex inaugurated in 112 C.E. Its thousands of Greek scrolls were lost to time, but visitors can see the niches where they were once stored"
+   },
+   "published": "Wed, 02 Dec 2026 15:19:41 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Did Vermeer Actually Create These Two Paintings? One Expert Is Casting Serious Doubts on the Attribution",
+   "article": {
+    "title": "Did Vermeer Actually Create These Two Paintings? One Expert Is Casting Serious Doubts on the Attribution",
+    "url": "https://www.smithsonianmag.com/smart-news/did-vermeer-actually-create-these-two-paintings-one-expert-is-casting-serious-doubts-on-the-attribution-180989963/",
+    "extract": "A Dutch-born art historian argues that \"The Love Letter\" and \"The Glass of Wine\" diverge from Vermeer's distinctive style. His findings could reduce the generally accepted extent of the Dutch Old Master's already tiny oeuvre"
+   },
+   "published": "Wed, 02 Dec 2026 15:12:22 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+   "article": {
+    "title": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/29/krwawa-sched%d0%b0-po-karolu-wielkim-bratobojcza-bitwa-pod-fontenoy/",
+    "extract": "„Ludwik Pobożny zmarł 20 czerwca 840 roku. Niemal dokładnie rok później jego synowie próbowali wzajemnie się pozabijać. Wszystko, co próbował zbudować, zostało zniweczone, a kruki i wilki ucztowały na ciałach Franków”. Ten cytat idealnie oddaje kontekst bitwy pod Fontenoy. The post Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 29 Nov 2026 14:54:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+   "article": {
+    "title": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/pokrzywy-biczowanie-i-upuszczanie-krwi-jak-dawniej-walczono-z-pozadaniem/",
+    "extract": "Przez stulecia pożądanie uważano za niebezpieczną pokusę, którą należało za wszelką cenę poskromić. Święci rzucali się w pokrzywy, duchowni poddawali się bolesnym umartwieniom, a lekarze zalecali upuszczanie krwi, zimne kąpiele i specjalne diety. Niektóre sposoby walki z popędem seksualnym były równie pomysłowe, co przerażające. The post Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczon"
+   },
+   "published": "Mon, 23 Nov 2026 20:29:15 +0000",
+   "image": null
+  },
+  {
+   "id": "c92",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Abstynencja seksualna. Historia kulturowa",
+   "article": {
+    "title": "Abstynencja seksualna. Historia kulturowa",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/abstynencja-seksualna-historia-kulturowa/",
+    "extract": "(…) historia – czy tego chcemy, czy nie – kręci się wokół seksu lub… jego braku. The post Abstynencja seksualna. Historia kulturowa first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Mon, 23 Nov 2026 19:22:51 +0000",
+   "image": null
+  },
+  {
+   "id": "c93",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Konferencja prasowa XXXIV Targów Książki Historycznej",
+   "article": {
+    "title": "Konferencja prasowa XXXIV Targów Książki Historycznej",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/22/konferencja-prasowa-xxxiv-targow-ksiazki-historycznej/",
+    "extract": "Fundacja Historia i Kultura oraz Porozumienie Wydawców Książki Historycznej zapraszają na konferencję prasową XXXIV Targów Książki Historycznej, która odbędzie się 24 listopada (wtorek) 2026 r. o godz. 12.00 w Sali Kinowej Zamku Królewskiego w Warszawie – Muzeum The post Konferencja prasowa XXXIV Targów Książki Historycznej first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 22 Nov 2026 17:07:23 +0000",
+   "image": null
+  },
+  {
+   "id": "c94",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL",
+   "article": {
+    "title": "Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/21/tragedia-pod-otloczynem-najwieksza-katastrofa-kolejowa-w-historii-prl/",
+    "extract": "19 sierpnia 1980 roku, wczesnym rankiem, pod Otłoczynem doszło do największej katastrofy kolejowej w powojennej historii Polski. W czołowym zderzeniu dwóch pociągów zginęło 67 osób, a 64 zostały ranne. Siła uderzenia była tak ogromna, że jeden z wagonów praktycznie przestał istnieć. The post Tragedia pod Otłoczynem. Największa katastrofa kolejowa w historii PRL first appeared on CiekawostkiHistory"
+   },
+   "published": "Sat, 21 Nov 2026 09:59:11 +0000",
+   "image": null
+  },
+  {
+   "id": "c95",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?",
+   "article": {
+    "title": "Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/19/jak-ludwik-pobozny-bratanka-oslepil-i-pokute-odbyc-musial/",
+    "extract": "Czy ktoś wprowadził Ludwika Pobożnego w błąd? A może jego bratanek rzeczywiście się zbuntował? Tak czy inaczej, cesarz potraktował go wyjątkowo brutalnie. Dopiero wymowny tekst wizyjny i seria nieszczęść, które dotknęły państwo, skłoniły władcę do odpokutowania za swój czyn. The post Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał? first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Thu, 19 Nov 2026 07:38:49 +0000",
+   "image": null
+  },
+  {
+   "id": "c96",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Nil. Rzeka dziejów",
+   "article": {
+    "title": "Nil. Rzeka dziejów",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/19/nil-rzeka-dziejow/",
+    "extract": "Zapraszamy do niezwykłej podróży The post Nil. Rzeka dziejów first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Thu, 19 Nov 2026 06:43:29 +0000",
+   "image": null
+  }
+ ]
+}
