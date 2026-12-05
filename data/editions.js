@@ -1,5 +1,350 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-04",
+        "who": "ReZigiusz",
+        "initials": "RZ",
+        "category": "Seria",
+        "hype": 4,
+        "title": "ReZigiusz zakończył serię „100h na pustyni”. Finał na marokańskiej Saharze ma ponad 180 tys. wyświetleń",
+        "summary": "W piątek wyszedł czwarty, ostatni odcinek serii, w której ReZigiusz przez 100 godzin próbował przetrwać na Saharze. Widzowie w komentarzach już proponują kolejne miejsca.",
+        "body": [
+          "ReZigiusz opublikował 4 grudnia odcinek „NIE MÓGŁ SIĘ UWOLNIĆ 🐪 100h na pustyni odc. 4/4”. To finał serii, w której przez 100 godzin próbował przetrwać na marokańskiej Saharze.",
+          "Jak pisze w opisie, zadanie polegało na zbudowaniu bazy, zdobywaniu wody i jedzenia oraz znalezieniu części do auta, które miało być jedyną drogą powrotu do cywilizacji. Odcinek trwa ponad 50 minut.",
+          "W sobotę rano (ok. 6:15) film miał ok. 180 tys. wyświetleń i ponad 7,5 tys. polubień. Widzowie chwalą zdjęcia i montaż, część zwraca uwagę, że seria była mocno wyreżyserowana. Najpopularniejsze komentarze to propozycje kolejnych wyzwań, m.in. 100 godzin na Antarktydzie albo w Amazonii."
+        ],
+        "sources": [
+          {
+            "name": "ReZigiusz / YouTube",
+            "url": "https://www.youtube.com/watch?v=sQp29BJwufQ",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=sQp29BJwufQ",
+        "caption": {
+          "credit": "ReZigiusz / YouTube",
+          "text": "Miniatura finałowego odcinka serii „100h na pustyni”. To ten film zamyka czteroodcinkowe wyzwanie na Saharze."
+        },
+        "ig": [
+          "rezigiusz"
+        ],
+        "insta": {
+          "tytul": "ReZigiusz skończył 100 godzin na Saharze. Finał serii już jest",
+          "opis": "Baza, woda, jedzenie i szukanie części do auta, żeby w ogóle wrócić. Widzowie już chcą wersji na Antarktydzie 🐪"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/sQp29BJwufQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/sQp29BJwufQ/hqdefault.jpg",
+          "credit": "ReZigiusz / YouTube",
+          "href": "https://www.youtube.com/watch?v=sQp29BJwufQ",
+          "alt": "Miniatura odcinka „100h na pustyni odc. 4/4” ReZigiusza",
+          "caption": "Kadr z finałowego odcinka serii „100h na pustyni”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-04",
+        "who": "To Znowu Oni",
+        "initials": "TZ",
+        "category": "Gry",
+        "hype": 3,
+        "title": "To Znowu Oni zwiedzili Polskę w Microsoft Flight Simulator. Sprawdzali, jak wygląda nowa, dokładniejsza mapa kraju",
+        "summary": "Szymon Liebert z kanału To Znowu Oni wyruszył w podróż po Polsce w Microsoft Flight Simulator, który niedawno dostał dopracowaną mapę naszego kraju. Film nazwali „najbardziej realistyczną mapą Polski w grach”.",
+        "body": [
+          "Kanał To Znowu Oni opublikował 4 grudnia film „TAK WYGLĄDA NAJBARDZIEJ REALISTYCZNA MAPA POLSKI W GRACH”.",
+          "W opisie twórcy piszą, że Microsoft Flight Simulator pozwala zwiedzić każdy zakątek Polski, a ostatnio dostał jeszcze bardziej dopracowaną mapę kraju. W podróż po niej ruszył Szymon Liebert. Odcinek trwa ok. 25 minut i jest współpracą reklamową z Media Expert.",
+          "W sobotę rano (ok. 6:15) film miał ok. 97 tys. wyświetleń. Widzowie chwalą pomysł na materiał eksploracyjny, a kilka osób przyznaje, że spodziewało się odcinka o innej grze."
+        ],
+        "sources": [
+          {
+            "name": "To Znowu Oni / YouTube",
+            "url": "https://www.youtube.com/watch?v=y8Wax924hfo",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=y8Wax924hfo",
+        "caption": {
+          "credit": "To Znowu Oni / YouTube",
+          "text": "Miniatura filmu, w którym twórcy zwiedzają Polskę w Microsoft Flight Simulator. To o tym materiale piszemy."
+        },
+        "ig": [
+          "toznowuoni"
+        ],
+        "insta": {
+          "tytul": "To Znowu Oni zwiedzili Polskę w Flight Simulatorze",
+          "opis": "Gra dostała dokładniejszą mapę Polski, więc Szymon Liebert ruszył sprawdzić, jak to wygląda z bliska."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/y8Wax924hfo/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/y8Wax924hfo/hqdefault.jpg",
+          "credit": "To Znowu Oni / YouTube",
+          "href": "https://www.youtube.com/watch?v=y8Wax924hfo",
+          "alt": "Miniatura filmu To Znowu Oni o mapie Polski w grach",
+          "caption": "Kadr z filmu To Znowu Oni o mapie Polski w Microsoft Flight Simulator."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-04",
+        "who": "PlayStation",
+        "initials": "PS",
+        "category": "Gry",
+        "hype": 4,
+        "title": "Marvel's Iron Man ma pierwszy trailer. Gra ma wyjść w 2027 roku",
+        "summary": "PlayStation pokazało zwiastun gry Marvel's Iron Man. Według opisu czeka nas oryginalna historia Tony'ego Starka, latanie po świecie i rozbudowa zbroi. Premiera w 2027 roku.",
+        "body": [
+          "Na kanale PlayStation 4 grudnia pojawił się „Marvel's Iron Man - Reveal Trailer”. W opisie gra ma datę „2027”, a prawa do kodu gry ma Electronic Arts.",
+          "Opis zapowiada oryginalną historię Iron Mana ze znanymi sojusznikami i złoczyńcami, połączenie latania z walką oraz projektowanie, ulepszanie i modyfikowanie zbroi.",
+          "W sobotę rano (ok. 6:15) trailer miał ok. 1,27 mln wyświetleń. W komentarzach najczęściej powtarza się żart „Jarvis, …” i pytanie, czy gra wyjdzie na płycie."
+        ],
+        "sources": [
+          {
+            "name": "PlayStation / YouTube",
+            "url": "https://www.youtube.com/watch?v=jHyhsnjXM08",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=jHyhsnjXM08",
+        "caption": {
+          "credit": "PlayStation / YouTube",
+          "text": "Miniatura oficjalnego trailera Marvel's Iron Man. To pierwszy pokaz gry, o którym piszemy."
+        },
+        "insta": {
+          "tytul": "Iron Man dostaje własną grę. Pierwszy trailer już jest",
+          "opis": "Latanie, walka i budowanie własnej zbroi. Premiera w 2027, a widzowie głównie pytają: będzie na płycie?"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/jHyhsnjXM08/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/jHyhsnjXM08/hqdefault.jpg",
+          "credit": "PlayStation / YouTube",
+          "href": "https://www.youtube.com/watch?v=jHyhsnjXM08",
+          "alt": "Miniatura trailera Marvel's Iron Man",
+          "caption": "Kadr z oficjalnego trailera Marvel's Iron Man."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-04",
+        "who": "MrBeast",
+        "initials": "MB",
+        "category": "Współpraca",
+        "hype": 3,
+        "title": "MrBeast odtworzył Angry Birds w prawdziwym życiu. To akcja przed filmem, który wchodzi do kin 23 grudnia",
+        "summary": "MrBeast wrzucił shorta „Angry Birds in Real Life” z wielką procą i wieżą do zburzenia. W opisie zachęca do kupowania biletów na film Angry Birds w kinach od 23 grudnia.",
+        "body": [
+          "MrBeast opublikował 4 grudnia krótki film „Angry Birds in Real Life”. Jedyny tekst w opisie to zachęta do kupna biletów: film trafia do kin 23 grudnia.",
+          "Komentarze z oznaczeniem partnerstwa Angry Birds wskazują, że to współpraca promocyjna. Widzowie piszą o kilkumetrowej wieży, która po jednym strzale rozsypuje się na kolorowe kawałki.",
+          "W sobotę rano (ok. 6:15) short miał ok. 2,7 mln wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "MrBeast / YouTube",
+            "url": "https://www.youtube.com/shorts/34zsuyQn_W0",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/34zsuyQn_W0",
+        "caption": {
+          "credit": "MrBeast / YouTube",
+          "text": "Miniatura shorta MrBeasta z Angry Birds na żywo. Film promuje kinową premierę z 23 grudnia."
+        },
+        "ig": [
+          "mrbeast"
+        ],
+        "insta": {
+          "tytul": "MrBeast zrobił Angry Birds na serio. Z prawdziwą procą",
+          "opis": "To promocja filmu Angry Birds, który wchodzi do kin 23 grudnia. Short ma już 2,7 mln wyświetleń."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/34zsuyQn_W0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/34zsuyQn_W0/hqdefault.jpg",
+          "credit": "MrBeast / YouTube",
+          "href": "https://www.youtube.com/shorts/34zsuyQn_W0",
+          "alt": "Miniatura shorta MrBeasta „Angry Birds in Real Life”",
+          "caption": "Kadr z shorta MrBeasta „Angry Birds in Real Life”."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-05",
+        "who": "Alaska",
+        "initials": "AK",
+        "category": "Zwierzęta",
+        "hype": 4,
+        "title": "Kot Stubbs przez prawie 20 lat był honorowym burmistrzem miasteczka Talkeetna na Alasce",
+        "summary": "Stubbs „rządził” Talkeetną od 1997 do śmierci w 2017 roku. Codziennie przyciągał po kilkudziesięciu turystów.",
+        "body": [
+          "Stubbs był honorowym burmistrzem Talkeetny na Alasce od lipca 1997 roku aż do śmierci w lipcu 2017. Funkcja była czysto honorowa, bo Talkeetna formalnie jest tylko dzielnicą historyczną.",
+          "Kot stał się atrakcją turystyczną: dostawał kartki i listy, a codziennie przychodziło 30–40 turystów, żeby poznać „burmistrza”. Po południu chodził do pobliskiej restauracji, gdzie pił wodę z kocimiętką z kieliszka."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Stubbs_(cat)"
+          },
+          {
+            "name": "KTUU (archiwum)",
+            "url": "https://web.archive.org/web/20120715073829/http://articles.ktuu.com/2012-07-13/honorary-mayor_32667690"
+          }
+        ],
+        "insta": {
+          "tytul": "Na Alasce przez prawie 20 lat burmistrzem był kot",
+          "opis": "Stubbs był honorowym burmistrzem Talkeetny. Codziennie przychodziło do niego po 30–40 turystów 🐈"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Mayor_Stubbs.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Mayor_Stubbs.jpg",
+          "credit": "Jenni Konrad / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Rudy kot Stubbs, honorowy burmistrz Talkeetny",
+          "caption": "Stubbs, kot-burmistrz Talkeetny na Alasce."
+        },
+        "caption": {
+          "credit": "Jenni Konrad / Wikimedia Commons",
+          "text": "Zdjęcie przedstawia samego kota Stubbsa, bohatera tej ciekawostki."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-05",
+        "who": "Meksyk",
+        "initials": "MX",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Meksykanin przez 30 lat startował w wyborach prezydenckich, przegrywał i ogłaszał się prawowitym prezydentem",
+        "summary": "Nicolás Zúñiga y Miranda kandydował w wyborach od 1896 do 1924 roku. Nigdy nie wygrał, ale uważał się za prawdziwego prezydenta Meksyku.",
+        "body": [
+          "Nicolás Zúñiga y Miranda (1865–1925) był meksykańskim ekscentrykiem, który startował w wielu wyborach prezydenckich w latach 1896–1924. Nie wygrał żadnych, a mimo to uważał się za prawowitego prezydenta kraju.",
+          "Zanim zajął się polityką, przepowiadał trzęsienia ziemi."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Z%C3%BA%C3%B1iga_y_Miranda"
+          },
+          {
+            "name": "Mexico News Daily",
+            "url": "https://mexiconewsdaily.com/culture/huckster-madman-candidate-the-unusual-life-of-nicolas-zuniga/"
+          }
+        ],
+        "insta": {
+          "tytul": "Przegrywał wybory przez 30 lat i za każdym razem mówił, że wygrał",
+          "opis": "Nicolás Zúñiga y Miranda startował na prezydenta Meksyku od 1896 do 1924. Wcześniej przepowiadał trzęsienia ziemi."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Nicol%C3%A1s_Zu%C3%B1iga_y_Miranda.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Zu%C3%B1iga_y_Miranda.jpg",
+          "credit": "Agustín Casasola / Wikimedia Commons, Public domain",
+          "alt": "Archiwalne zdjęcie Nicolása Zúñigi y Mirandy",
+          "caption": "Nicolás Zúñiga y Miranda na zdjęciu Agustína Casasoli."
+        },
+        "caption": {
+          "credit": "Agustín Casasola / Wikimedia Commons",
+          "text": "Archiwalne zdjęcie Zúñigi y Mirandy, wiecznego kandydata na prezydenta Meksyku."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-05",
+        "who": "USA",
+        "initials": "US",
+        "category": "Motoryzacja",
+        "hype": 4,
+        "title": "W 1957 r. w Tulsie zakopano nowe auto jako kapsułę czasu. Po 50 latach wykopano je zalane wodą",
+        "summary": "Plymouth Belvedere z 1957 roku spędził pół wieku w betonowym bunkrze. Bunkier przeciekał i auto stało w wodzie.",
+        "body": [
+          "15 czerwca 1957 roku w Tulsie (Oklahoma) zamknięto w podziemnym bunkrze przy sądzie nowego Plymoutha Belvedere z kilkoma milami na liczniku. Miał być kapsułą czasu na 50 lat, a bunkier reklamowano jako odporny nawet na atak jądrowy.",
+          "W czerwcu 2007 roku auto, nazwane „Miss Belvedere”, wydobyto. Okazało się, że bunkier przeciekał i samochód przez lata stał w wodzie, mimo że owinięto go wielką plastikową płachtą."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Miss_Belvedere"
+          },
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org/2007/06/15/11104639/a-half-century-underground-in-tulsa"
+          }
+        ],
+        "insta": {
+          "tytul": "Zakopali nowe auto na 50 lat. Wykopali je całe w wodzie",
+          "opis": "Tulsa, 1957: Plymouth trafił do bunkra jako kapsuła czasu. W 2007 okazało się, że bunkier przeciekał."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Miss_Belvedere_burial_1957.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Miss_Belvedere_burial_1957.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Plymouth Belvedere opuszczany do podziemnego bunkra w Tulsie w 1957 roku",
+          "caption": "Zakopywanie Miss Belvedere w Tulsie w 1957 roku."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Zdjęcie z 1957 roku pokazuje moment zakopywania auta, które wykopano po 50 latach."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-05",
+        "who": "Język maoryski",
+        "initials": "ZZ",
+        "category": "Język",
+        "hype": 3,
+        "title": "Słowo „zzxjoanw” przez dekady uchodziło za maoryską nazwę bębna. Zostało zmyślone",
+        "summary": "Hasło było ostatnim w encyklopedii muzycznej Ruperta Hughesa z 1903 roku. Oszustwo wyszło na jaw dopiero w 1976 roku.",
+        "body": [
+          "„Zzxjoanw” to ostatnie hasło w kilku wydaniach „The Music Lovers' Encyclopedia” Ruperta Hughesa, wydanej po raz pierwszy w 1903 roku. Według niego miała to być maoryska nazwa bębna.",
+          "Przez lata słowo nabierało miłośników słownych ciekawostek, aż w 1976 roku wykazano, że to fałszywka. Najprostszy dowód: w języku maoryskim nie ma liter z, x ani j."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Zzxjoanw"
+          },
+          {
+            "name": "World Wide Words",
+            "url": "https://www.worldwidewords.org/ww-nih1.html"
+          }
+        ],
+        "insta": {
+          "tytul": "„Zzxjoanw” miało być maoryskim bębnem. Ktoś to po prostu wymyślił",
+          "opis": "Fałszywe hasło siedziało w encyklopedii od 1903. Wydało się w 1976, a w maoryskim nie ma nawet z, x ani j."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Zzxjoanw.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Zzxjoanw.png",
+          "credit": "Rupert Hughes / Wikimedia Commons, Public domain",
+          "alt": "Fragment strony encyklopedii z hasłem Zzxjoanw",
+          "caption": "Hasło „Zzxjoanw” w encyklopedii Ruperta Hughesa."
+        },
+        "caption": {
+          "credit": "Rupert Hughes / Wikimedia Commons",
+          "text": "To skan prawdziwej strony encyklopedii z fałszywym hasłem."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-04": {
     "date": "2026-12-04",
     "ryby": [],

@@ -1,5 +1,19 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-05": {
+  "luz": [
+   "artykuly/2026-12-05/rezigiusz-zakonczyl-serie-100h-na-pustyni-final-na-marokanskiej.html",
+   "artykuly/2026-12-05/to-znowu-oni-zwiedzili-polske-w-microsoft-flight-simulator-sprawdzali.html",
+   "artykuly/2026-12-05/marvel-s-iron-man-ma-pierwszy-trailer-gra-ma-wyjsc-w-2027-roku.html",
+   "artykuly/2026-12-05/mrbeast-odtworzyl-angry-birds-w-prawdziwym-zyciu-to-akcja-przed.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-05/kot-stubbs-przez-prawie-20-lat-byl-honorowym-burmistrzem-miasteczka.html",
+   "artykuly/2026-12-05/meksykanin-przez-30-lat-startowal-w-wyborach-prezydenckich-przegrywal.html",
+   "artykuly/2026-12-05/w-1957-r-w-tulsie-zakopano-nowe-auto-jako-kapsule-czasu-po-50-latach.html",
+   "artykuly/2026-12-05/slowo-zzxjoanw-przez-dekady-uchodzilo-za-maoryska-nazwe-bebna-zostalo.html"
+  ]
+ },
  "2026-12-04": {
   "luz": [
    "artykuly/2026-12-04/wersow-i-karol-polecieli-na-islandie-zobaczyc-zorze-polarna-to-jedno.html",
