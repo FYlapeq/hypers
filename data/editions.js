@@ -5,6 +5,102 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "world",
+        "published": "2026-12-05",
+        "who": "Fortnite",
+        "initials": "FN",
+        "category": "Gry",
+        "hype": 4,
+        "title": "Fortnite kończy dziś rozdział 7. Finałowy event „Out of Time” startuje o 20:00 polskiego czasu",
+        "summary": "Epic Games zamyka dziś rozdział 7 Fortnite jednorazowym eventem „Out of Time”. Przed startem oficjalny kanał gry wrzucił dwuminutowe streszczenie fabuły nagrane z Top5Gaming.",
+        "body": [
+          "Event „Out of Time” zaczyna się w sobotę 5 grudnia o 14:00 czasu wschodnioamerykańskiego, czyli o 20:00 w Polsce. Według zapowiedzi na stronie Fortnite to jednorazowy występ muzyczny, w którym ma się wyjaśnić, kim jest Captain X. Epic opisuje go jako koniec rozdziału 7 i początek „czegoś nowego”.",
+          "Wejście do playlisty „Out of Time” otwiera się 40 minut wcześniej, o 19:20 naszego czasu. Od tego momentu pozostałe tryby od Epic są niedostępne aż do końca eventu, więc mecze trzeba skończyć wcześniej.",
+          "Za udział w evencie gracze dostaną losowy złoty strój kapitana z tego sezonu, którego jeszcze nie mają, oraz ekran wczytywania „Out of Time”. Dodatkowe nagrody są za zalogowanie się w sobotę i za oglądanie streamów Fortnite na Twitchu do poniedziałku.",
+          "Dzień przed finałem oficjalny kanał Fortnite na YouTube opublikował film „Countdown to Out of Time”, w którym w dwie minuty streszcza dotychczasową historię. Materiał powstał we współpracy z kanałem Top5Gaming i do soboty po południu miał ponad 330 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Fortnite / YouTube",
+            "url": "https://www.youtube.com/watch?v=nnjL5iUmucU",
+            "origin": true
+          },
+          {
+            "name": "Fortnite.com",
+            "url": "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5",
+            "origin": true
+          },
+          {
+            "name": "Beebom",
+            "url": "https://beebom.com/fortnite-chapter-7-finale-out-of-time-live-event-announced/"
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/nnjL5iUmucU",
+        "caption": {
+          "credit": "Fortnite / YouTube",
+          "text": "Oficjalne streszczenie fabuły rozdziału 7 przygotowane razem z Top5Gaming. Epic wypuścił je dzień przed finałowym eventem."
+        },
+        "insta": {
+          "tytul": "Fortnite zamyka dziś rozdział 7. Finał o 20:00",
+          "opis": "Event „Out of Time” jest jednorazowy, a lobby otwiera się o 19:20. Za udział wpada złoty strój kapitana."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/nnjL5iUmucU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/nnjL5iUmucU/hqdefault.jpg",
+          "credit": "Fortnite / YouTube",
+          "href": "https://www.youtube.com/watch?v=nnjL5iUmucU",
+          "alt": "Kadr z filmu Fortnite „Countdown to Out of Time”",
+          "caption": "Kadr z oficjalnego filmu zapowiadającego finał rozdziału 7."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-05",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 2,
+        "title": "Arkadikuss obejrzał 18 minut rozgrywki z Metro 2039. Gra ma wyjść 4 lutego 2027 roku",
+        "summary": "Arkadikuss nagrał prawie godzinny materiał z pierwszymi wrażeniami po 18-minutowym gameplayu Metro 2039. Mówi w nim o życiu na stacjach, craftingu i o tym, czym nowa część różni się od Exodusa.",
+        "body": [
+          "Arkadikuss opublikował w sobotę film „Metro 2039 wygląda ŚWIETNIE”. To reakcja na blisko 18-minutowy materiał z rozgrywki, który pojawił się na oficjalnym kanale serii. Jak sam zaznacza w opisie, to nie analiza klatka po klatce, tylko wrażenia fana uniwersum.",
+          "W opisie filmu wymienia tematy: książki Dmitrija Głuchowskiego, dlaczego jego zdaniem Metro 2033 wciąż wypada najlepiej, polityka stacji metra, broń składana z czego się da, crafting, wyjście na powierzchnię, skradanie i system moralny. Grafikę ocenia jako klimatyczną i szczegółową, ale nie przełomową.",
+          "Metro 2039 tworzy ukraińskie studio 4A Games. Gra trafi na PC, PS5 i Xbox Series X/S. Twórcy pokazali ją po raz pierwszy w czerwcu na Xbox Games Showcase i zapowiedzieli premierę na luty 2027 roku. Arkadikuss podaje datę 4 lutego.",
+          "Widzowie w komentarzach piszą głównie o czekaniu na premierę i o obawach co do dubbingu."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=pQZNLVAWm5M",
+            "origin": true
+          },
+          {
+            "name": "TechRadar",
+            "url": "https://www.techradar.com/gaming/there-is-a-liar-in-these-tunnels-metro-2039-gets-new-action-packed-trailer-teasing-first-person-stealth-action-gameplay-a-new-stealth-weapon-and-a-february-2027-release-window"
+          }
+        ],
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu, w którym Arkadikuss komentuje 18 minut rozgrywki z Metro 2039. Materiał trwa prawie 50 minut."
+        },
+        "insta": {
+          "tytul": "Arkadikuss sprawdził 18 minut gameplayu z Metro 2039",
+          "opis": "Grafika według niego klimatyczna, ale nie przełomowa. Premiera ma być 4 lutego 2027."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/pQZNLVAWm5M/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/pQZNLVAWm5M/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=pQZNLVAWm5M",
+          "alt": "Miniatura filmu Arkadikussa o Metro 2039",
+          "caption": "Miniatura filmu „Metro 2039 wygląda ŚWIETNIE”."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "pl",
         "published": "2026-12-04",
         "who": "ReZigiusz",
@@ -179,6 +275,293 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-05",
+        "who": "Babilonia",
+        "initials": "BA",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Babilończycy wierzyli w demona, który mieszkał w toaletach i atakował ludzi podczas załatwiania się",
+        "summary": "Demon Šulak miał czaić się w toaletach. Babilończycy i Asyryjczycy wierzyli, że atakuje siedzących i zsyła udary oraz padaczkę.",
+        "body": [
+          "W babilońskiej medycynie i religii Šulak był demonem żyjącym w toaletach. Wyobrażano go sobie jako lwa chodzącego na dwóch nogach.",
+          "Przed nim miał chronić duch Urmahlullu, pół lew, pół człowiek. Podobny toaletowy demon pojawia się też w Talmudzie babilońskim."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/%C5%A0ulak"
+          },
+          {
+            "name": "Cambridge Core (Iraq)",
+            "url": "https://www.cambridge.org/core/journals/iraq/article/abs/on-babylonian-lavatories-and-sewers/8FCABF72C58BBFA6BC58BEB253A46FDF"
+          }
+        ],
+        "insta": {
+          "tytul": "Babilończycy bali się demona, który siedział w toalecie",
+          "opis": "Nazywał się Šulak i podobno atakował ludzi w trakcie załatwiania się. Obwiniano go m.in. o udary."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Middle_Assyrian_cylinder-seal_depicting_a_Lion_Centaur_and_the_demon_%C5%A0ulak_in_combat.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Middle_Assyrian_cylinder-seal_depicting_a_Lion_Centaur_and_the_demon_%C5%A0ulak_in_combat.png",
+          "credit": "George, A.R. / Wikimedia Commons, Public domain",
+          "alt": "Rysunek odcisku asyryjskiej pieczęci z walką lwa-centaura z demonem Šulakiem",
+          "caption": "Odcisk średnioasyryjskiej pieczęci cylindrycznej: lew-centaur walczy z demonem Šulakiem."
+        },
+        "caption": {
+          "credit": "George",
+          "text": "Odcisk średnioasyryjskiej pieczęci cylindrycznej: lew-centaur walczy z demonem Šulakiem. To ilustracja do faktu z ciekawostki."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-05",
+        "who": "Rękopis Wojnicza",
+        "initials": "RW",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Rękopis Wojnicza ma około 600 lat i do dziś nikt nie umie go przeczytać",
+        "summary": "Ilustrowaną księgę napisano nieznanym alfabetem. Datowanie radiowęglowe wskazuje na początek XV wieku.",
+        "body": [
+          "Pismo z rękopisu nazywa się „voynichese” i wciąż nie zostało odczytane. Badania datują księgę na lata 1404–1438, a powstała prawdopodobnie na terenach dzisiejszych południowych Niemiec, Szwajcarii albo północnych Włoch.",
+          "Nie wiadomo, kto ją napisał ani po co. Naukowcom brakuje kontekstu, żeby potwierdzić lub odrzucić którąkolwiek z hipotez."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Voynich_manuscript"
+          },
+          {
+            "name": "Phys.org",
+            "url": "http://www.physorg.com/news/2011-02-experts-age.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Ta księga ma 600 lat i nikt nie potrafi jej przeczytać",
+          "opis": "Rękopis Wojnicza jest napisany alfabetem, którego nikt nie rozszyfrował. Nie wiadomo też, kto go stworzył."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Voynich_Manuscript_%2832%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(32).jpg",
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Strona rękopisu Wojnicza z rysunkiem rośliny i nieznanym pismem",
+          "caption": "Strona z rękopisu Wojnicza: rysunek rośliny otoczony nieodczytanym pismem."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Strona z rękopisu Wojnicza: rysunek rośliny otoczony nieodczytanym pismem. To ilustracja do faktu z ciekawostki."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-05",
+        "who": "Księżyc",
+        "initials": "KS",
+        "category": "Kosmos",
+        "hype": 3,
+        "title": "Morze na Księżycu nazwano od Moskwy. Zgoda przyszła, gdy astronom uznał Moskwę za „stan umysłu”",
+        "summary": "Mare Moscoviense leży na niewidocznej z Ziemi stronie Księżyca. Księżycowe morza nazywa się zwykle od stanów umysłu, stąd ten argument.",
+        "body": [
+          "Mare Moscoviense, czyli Morze Moskiewskie, to jedno z bardzo nielicznych mórz księżycowych na niewidocznej stronie Księżyca.",
+          "Morza na Księżycu tradycyjnie mają nazwy w rodzaju Morza Spokoju czy Morza Jasności. Nazwę od Moskwy przyjęto dopiero, gdy jeden z astronomów przekonywał, że Moskwa to też „stan umysłu”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Mare_Moscoviense"
+          },
+          {
+            "name": "USGS Gazetteer of Planetary Nomenclature",
+            "url": "https://planetarynames.wr.usgs.gov/Feature/3682"
+          }
+        ],
+        "insta": {
+          "tytul": "Na Księżycu jest Morze Moskiewskie. Przeszło, bo Moskwa to „stan umysłu”",
+          "opis": "Morza księżycowe nazywa się od stanów umysłu, jak Morze Spokoju. Ktoś więc przekonał, że Moskwa też się łapie."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Mare_Moscoviense_-_Clementine.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Mare_Moscoviense_-_Clementine.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Zdjęcie Mare Moscoviense z sondy Clementine",
+          "caption": "Mare Moscoviense na zdjęciu z sondy Clementine."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Mare Moscoviense na zdjęciu z sondy Clementine. To ilustracja do faktu z ciekawostki."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-05",
+        "who": "USA",
+        "initials": "US",
+        "category": "Popkultura",
+        "hype": 4,
+        "title": "Telefony Barta do baru Moe w „Simpsonach” wzięły się z prawdziwych żartów telefonicznych z lat 70.",
+        "summary": "W latach 1975–1978 dwóch dowcipnisiów dzwoniło do Tube Bar w Jersey City i prosiło o rozmowę z wymyślonymi klientami. Nagrania krążyły na kasetach.",
+        "body": [
+          "Jim Davidson i John Elmo pytali właściciela baru, zwanego „Red”, czy mogą rozmawiać z klientami, których nie było. Nazwiska były grami słów, często obraźliwymi, np. „Al Coholic”.",
+          "Nagrania kopiowano na kasetach i puszczano dalej. Stały się inspiracją dla powracającego gagu w „Simpsonach”, w którym Bart dzwoni do baru Moe."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Tube_Bar_prank_calls"
+          },
+          {
+            "name": "Hudson Reporter (archiwum)",
+            "url": "https://web.archive.org/web/20080925085614/http://www.hudsonreporter.com/site/news.cfm?newsid=15354520&BRD=1291&PAG=461&dept_id=523586&rfi=6"
+          }
+        ],
+        "insta": {
+          "tytul": "Telefony Barta do Moe mają prawdziwy pierwowzór z lat 70.",
+          "opis": "Dwóch gości dzwoniło do baru w Jersey City i prosiło o „Al Coholica”. Kasety z nagraniami zainspirowały „Simpsonów”."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tube_Bar_prank_calls_for_the_Wikimedia_Foundation.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Tube_Bar_prank_calls_for_the_Wikimedia_Foundation.jpg",
+          "credit": "Zac Naoum and Punkey Doodles for the Wikimedia Foundation / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Ilustracja o żartach telefonicznych do Tube Bar",
+          "caption": "Ilustracja przygotowana dla Wikimedia Foundation o żartach telefonicznych do Tube Bar."
+        },
+        "caption": {
+          "credit": "Zac Naoum and Punkey Doodles for the Wikimedia Foundation / Wikimedia Commons",
+          "text": "Ilustracja przygotowana dla Wikimedia Foundation o żartach telefonicznych do Tube Bar. To ilustracja do faktu z ciekawostki."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-05",
+        "who": "Indie",
+        "initials": "IN",
+        "category": "Kultura",
+        "hype": 3,
+        "title": "W 1995 r. miliony ludzi „karmiły” mlekiem posągi Ganeśi. W kilka godzin zabrakło mleka w sklepach",
+        "summary": "21 września 1995 r. wierni na całym świecie twierdzili, że posągi boga Ganeśi piją podawane mleko. Mleko wyprzedało się w ciągu godzin.",
+        "body": [
+          "Wieść rozeszła się błyskawicznie i hindusi w Indiach, Nepalu, Malezji, Europie i Ameryce Północnej próbowali podawać mleko posągom Ganeśi.",
+          "Wydarzenie uchodzi za jeden z największych rzekomych masowych cudów w nowożytnej historii."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Ganesha_drinking_milk_miracle"
+          },
+          {
+            "name": "Hinduism Today",
+            "url": "https://www.hinduismtoday.com/1995-11-it-s-a-miracle-rejoice-millions-as-lord-ganesha-receives-milk/"
+          }
+        ],
+        "insta": {
+          "tytul": "W 1995 r. ludzie wierzyli, że posągi Ganeśi piją mleko",
+          "opis": "Działo się to w wielu krajach jednego dnia. Mleko w sklepach skończyło się w kilka godzin."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ganesh_with_flower.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Ganesh_with_flower.jpg",
+          "credit": "Greg Kidd from Oakland, USA / Wikimedia Commons, CC BY 2.0",
+          "alt": "Posąg Ganeśi z kwiatem",
+          "caption": "Posąg Ganeśi, boga, którego figury miały „pić” mleko w 1995 r."
+        },
+        "caption": {
+          "credit": "Greg Kidd from Oakland",
+          "text": "Posąg Ganeśi, boga, którego figury miały „pić” mleko w 1995 r. To ilustracja do faktu z ciekawostki."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-05",
+        "who": "Bach",
+        "initials": "JB",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Ostatnia fuga Bacha urywa się po tym, jak wplótł w nią swoje nazwisko zapisane nutami",
+        "summary": "„Sztuka fugi” to niedokończone dzieło Bacha. Według przekazu zmarł nad fugą, w której właśnie wprowadził temat B-A-C-H.",
+        "body": [
+          "„Sztukę fugi” Bach pisał w ostatniej dekadzie życia. Składa się z czternastu fug i czterech kanonów w d-moll, opartych na jednym temacie.",
+          "Ostatnia, potrójna fuga urywa się wkrótce po wejściu tematu z nut B-A-C-H. Tradycja głosi, że kompozytor zmarł przy pracy nad nią."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/The_Art_of_Fugue"
+          },
+          {
+            "name": "Barshai Memorial",
+            "url": "http://barshaimemorial.com/en/articles/bwv2015"
+          }
+        ],
+        "insta": {
+          "tytul": "Ostatnia fuga Bacha kończy się w pół zdania",
+          "opis": "Bach wpisał w nią swoje nazwisko jako melodię B-A-C-H. Według przekazu zaraz potem zmarł."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Title_page_of_The_Art_of_Fugue.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Title_page_of_The_Art_of_Fugue.jpg",
+          "credit": "Editor Johann Heinrich Schübler / Wikimedia Commons, Public domain",
+          "alt": "Strona tytułowa „Die Kunst der Fuge”",
+          "caption": "Strona tytułowa pierwszego wydania „Sztuki fugi” Bacha."
+        },
+        "caption": {
+          "credit": "Editor Johann Heinrich Schübler / Wikimedia Commons",
+          "text": "Strona tytułowa pierwszego wydania „Sztuki fugi” Bacha. To ilustracja do faktu z ciekawostki."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-05",
+        "who": "Zeppo Marx",
+        "initials": "ZM",
+        "category": "Kino",
+        "hype": 3,
+        "title": "Najmłodszy z braci Marx rzucił aktorstwo po pięciu filmach i został inżynierem",
+        "summary": "Zeppo Marx grał z braćmi w pierwszych pięciu filmach z lat 1929–1933. Po „Kaczej zupie” zajął się inżynierią i pracą agenta.",
+        "body": [
+          "Zeppo był najmłodszym z pięciu braci Marx i przeżył ich wszystkich. W filmach grał zwykle spokojniejszego amanta albo „poważnego” partnera do żartów.",
+          "Po „Kaczej zupie” z 1933 r. porzucił aktorstwo. Został inżynierem i agentem teatralnym."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Zeppo_Marx"
+          },
+          {
+            "name": "ibras.dk",
+            "url": "http://www.ibras.dk/comedy/marx.htm"
+          }
+        ],
+        "insta": {
+          "tytul": "Jeden z braci Marx rzucił kino i został inżynierem",
+          "opis": "Zeppo zagrał z braćmi w pięciu filmach, a po „Kaczej zupie” w 1933 r. zmienił branżę."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Zeppo_Marx.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Zeppo_Marx.jpg",
+          "credit": "Ralph F. Stitt / Wikimedia Commons, Public domain",
+          "alt": "Portret Zeppo Marxa",
+          "caption": "Zeppo Marx, najmłodszy z braci Marx."
+        },
+        "caption": {
+          "credit": "Ralph F. Stitt / Wikimedia Commons",
+          "text": "Zeppo Marx, najmłodszy z braci Marx. To ilustracja do faktu z ciekawostki."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-05",

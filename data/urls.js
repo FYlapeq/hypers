@@ -2,12 +2,21 @@
 window.HYPERS_URLS = {
  "2026-12-05": {
   "luz": [
+   "artykuly/2026-12-05/fortnite-konczy-dzis-rozdzial-7-finalowy-event-out-of-time-startuje.html",
+   "artykuly/2026-12-05/arkadikuss-obejrzal-18-minut-rozgrywki-z-metro-2039-gra-ma-wyjsc-4.html",
    "artykuly/2026-12-05/rezigiusz-zakonczyl-serie-100h-na-pustyni-final-na-marokanskiej.html",
    "artykuly/2026-12-05/to-znowu-oni-zwiedzili-polske-w-microsoft-flight-simulator-sprawdzali.html",
    "artykuly/2026-12-05/marvel-s-iron-man-ma-pierwszy-trailer-gra-ma-wyjsc-w-2027-roku.html",
    "artykuly/2026-12-05/mrbeast-odtworzyl-angry-birds-w-prawdziwym-zyciu-to-akcja-przed.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-05/babilonczycy-wierzyli-w-demona-ktory-mieszkal-w-toaletach-i-atakowal.html",
+   "artykuly/2026-12-05/rekopis-wojnicza-ma-okolo-600-lat-i-do-dzis-nikt-nie-umie.html",
+   "artykuly/2026-12-05/morze-na-ksiezycu-nazwano-od-moskwy-zgoda-przyszla-gdy-astronom-uznal.html",
+   "artykuly/2026-12-05/telefony-barta-do-baru-moe-w-simpsonach-wziely-sie-z-prawdziwych.html",
+   "artykuly/2026-12-05/w-1995-r-miliony-ludzi-karmily-mlekiem-posagi-ganesi-w-kilka-godzin.html",
+   "artykuly/2026-12-05/ostatnia-fuga-bacha-urywa-sie-po-tym-jak-wplotl-w-nia-swoje-nazwisko.html",
+   "artykuly/2026-12-05/najmlodszy-z-braci-marx-rzucil-aktorstwo-po-pieciu-filmach-i-zostal.html",
    "artykuly/2026-12-05/kot-stubbs-przez-prawie-20-lat-byl-honorowym-burmistrzem-miasteczka.html",
    "artykuly/2026-12-05/meksykanin-przez-30-lat-startowal-w-wyborach-prezydenckich-przegrywal.html",
    "artykuly/2026-12-05/w-1957-r-w-tulsie-zakopano-nowe-auto-jako-kapsule-czasu-po-50-latach.html",
