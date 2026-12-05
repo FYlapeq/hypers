@@ -1,0 +1,1951 @@
+{
+ "run": {
+  "date": "2026-12-05",
+  "slot": "popoludnie",
+  "generated_at": "2026-12-05T13:16:54.152Z",
+  "candidates": 95,
+  "with_free_image": 31,
+  "ready": 20
+ },
+ "status": {
+  "wiki-pl:Szablon:Czy wiesz": "ok 5",
+  "wiki-en:Template:Did you know": "ok 9",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 10",
+  "wiki-en:Wikipedia:Recent additions": "ok 44",
+  "rss:Atlas Obscura": "ok 12",
+  "rss:Mental Floss": "ok 12",
+  "rss:Smithsonian Smart News": "ok 12",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4264",
+  "drugie-zrodlo": "ok 20/31"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że w fantastyce naukowej awatar może być nie tylko wirtualną postacią, ale także fizycznym ciałem zawierającym kopię ludzkiej osobowości?",
+   "article": {
+    "title": "Awatar (rzeczywistość wirtualna)",
+    "url": "https://pl.wikipedia.org/wiki/Awatar_(rzeczywisto%C5%9B%C4%87_wirtualna)",
+    "extract": "Awatar – cyfrowa reprezentacja użytkownika lub innego podmiotu w środowisku wirtualnym. Może przyjmować postać ikony użytkownika na forum internetowym lub postaci występującej w grze komputerowej albo rzeczywistości wirtualnej."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Wikipe-tan_avatar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wikipe-tan_avatar.png",
+    "file": "File:Wikipe-tan avatar.png",
+    "artist": "User:Kasuga~commonswiki and User:Ashibaka",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 100,
+    "height": 100,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://sf-encyclopedia.com/entry/avatars"
+   }
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto już w 1912 roku wyśmiewał zarówno patetyczne opisy górskich krajobrazów, jak i specjalistyczny język literatury górskiej?",
+   "article": {
+    "title": "Literatura górska",
+    "url": "https://pl.wikipedia.org/wiki/Literatura_g%C3%B3rska",
+    "extract": "Literatura górska – zbiorcze określenie utworów literackich poświęconych górom, życiu w środowisku górskim oraz różnym formom poznawania i zdobywania gór. Obejmuje zarówno literaturę piękną, jak i literaturę faktu, w szczególności relacje podróżnicze, wspomnienia i reportaże alpinistyczne. W szerokim rozumieniu termin bywa odnoszony również do literatury naukowej, popularnonaukowej i specjalistycznej dotyczącej gór.\nWedług Jacka Kolbuszewskiego o przynależności utworu do literatury górskiej decyduje przede wszystkim znaczenie tematyki górskiej w jego strukturze."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…która piosenka Franka Sinatry była inspiracją dla nazwy postaci Scooby’ego-Doo?",
+   "article": {
+    "title": "Scooby Doo (postać)",
+    "url": "https://pl.wikipedia.org/wiki/Scooby_Doo_(posta%C4%87)",
+    "extract": "Scoobert „Scooby” Doo – postać stworzona przez Iwao Takamoto, główny bohater serii seriali i filmów Scooby Doo."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 2.5 (File:Dog niemiecki arlekin głowa LM980.jpg)"
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kiedy rozwinęło się kino akcji?",
+   "article": {
+    "title": "Film akcji",
+    "url": "https://pl.wikipedia.org/wiki/Film_akcji",
+    "extract": "Film akcji – gatunek filmowy, w którym fabułę organizują przede wszystkim dynamiczne sekwencje fizycznego konfliktu: pościgi, bijatyki, strzelaniny, wybuchy oraz wyczyny kaskaderskie. Główny bohater filmu akcji działa na rzecz zmiany świata, przekraczając przy tym normy ustanowione przez społeczeństwo. Choć motywy pościgów i walki towarzyszą kinu od jego początków, film akcji jako odrębny, rozpoznawalny gatunek wykształcił się dopiero w drugiej połowie XX wieku, a termin ten zaczął być rutynowo stosowany w praktyce promocyjnej i recenzenckiej na przełomie lat 70. i 80."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:John Rambo.jpg)"
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak dosłowne odczytanie frazeologizmu „poszedł po rozum do głowy” zamienia go w żart?",
+   "article": {
+    "title": "Deleksykalizacja",
+    "url": "https://pl.wikipedia.org/wiki/Deleksykalizacja",
+    "extract": "Deleksykalizacja – w językoznawstwie proces odwrotny do leksykalizacji, a w stylistyce chwyt stylistyczny polegający na użyciu wyrazu lub frazeologizmu w znaczeniu wynikającym z jego budowy. Odwołanie to może opierać się na rzeczywistej albo tylko pozornej etymologii. Zabieg bywa stosowany świadomie, zwłaszcza w literaturze i w dowcipach językowych, gdzie często daje efekt humorystyczny, ale może też być skutkiem błędu logicznego."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c6",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…ile materiałów wykorzystano do budowy bazy rybackiej w Świnoujściu?",
+   "article": {
+    "title": "Przedsiębiorstwo Połowów Dalekomorskich i Usług Rybackich „Odra”",
+    "url": "https://pl.wikipedia.org/wiki/Przedsi%C4%99biorstwo_Po%C5%82ow%C3%B3w_Dalekomorskich_i_Us%C5%82ug_Rybackich_%E2%80%9EOdra%E2%80%9D",
+    "extract": "Przedsiębiorstwo Połowów Dalekomorskich i Usług Rybackich „Odra” (PPDiUR Odra) – jedno z większych polskich przedsiębiorstw zajmujących się rybołówstwem dalekomorskim. W okresie działalności zatrudniało nawet około 6 tysięcy osób i dysponowało flotą liczącą ponad 30 trawlerów. Jednostki przedsiębiorstwa prowadziły połowy między innymi u wybrzeży Afryki i Ameryki Południowej."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Świnoujście - logo PPDiUR ODRA - 04.11.2026 13-19-09.jpg)"
+  },
+  {
+   "id": "c7",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…które przedsiębiorstwo przemysłu włókien chemicznych przez lata uchodziło za najbardziej uciążliwy dla środowiska zakład w Łodzi?",
+   "article": {
+    "title": "Zakłady Włókien Chemicznych Chemitex-Anilana",
+    "url": "https://pl.wikipedia.org/wiki/Zak%C5%82ady_W%C5%82%C3%B3kien_Chemicznych_Chemitex-Anilana",
+    "extract": "Zakłady Włókien Chemicznych „Chemitex-Anilana” (w skrócie ZWCh „Chemitex-Anilana”, potocznie Anilana) – nieistniejące przedsiębiorstwo przemysłu włókien chemicznych, działające w Łodzi na Widzewie, przy obecnej al. marsz. Józefa Piłsudskiego 141. Zakład powstał na terenie dawnej Widzewskiej Manufaktury, w budynkach wykorzystywanych w czasie II wojny światowej przez niemiecką spółkę Zellgarn AG. Nazwę przedsiębiorstwo zawdzięczało produkowanemu w nim włóknu poliakrylonitrylowemu, sprzedawanemu pod nazwą handlową anilana."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 4.0 (File:Laboratorium Anilany.jpg)"
+  },
+  {
+   "id": "c8",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że Friedrich Georg Jünger, niemiecki poeta i eseista, był młodszym bratem pisarza Ernsta Jüngera?",
+   "article": {
+    "title": "Friedrich Georg Jünger",
+    "url": "https://pl.wikipedia.org/wiki/Friedrich_Georg_J%C3%BCnger",
+    "extract": "Friedrich Georg Jünger (ur. 1 września 1898 w Hanowerze, zm. 20 lipca 1977 w Überlingen) – niemiecki pisarz, poeta i eseista, autor utworów poetyckich, prozy refleksyjnej oraz prac z zakresu filozofii kultury."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 3.0 (File:Friedrich Georg Jünger - panoramio.jpg)"
+  },
+  {
+   "id": "c9",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto łączy techno z góralską muzyką ludową?",
+   "article": {
+    "title": "Gooral",
+    "url": "https://pl.wikipedia.org/wiki/Gooral",
+    "extract": "Gooral (Dobry Gooral), właśc. Mateusz Górny (ur. 1982 w Bielsku-Białej) – polski muzyk, producent muzyczny, DJ, współzałożyciel zespołu Psio Crew. W swojej twórczości łączy muzykę elektroniczną z góralską muzyką ludową."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Gooral Katowice 2026.jpg)"
+  },
+  {
+   "id": "c10",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Unearthed: Trail of Ibn Battuta: The Uncharted we have at home, an episodic video game with the absolutely massive amount of ONE episode. (Also see the previously mentioned The Last Hope: Dead Zone Survival.)",
+   "article": {
+    "title": "Unearthed: Trail of Ibn Battuta",
+    "url": "https://en.wikipedia.org/wiki/Unearthed:_Trail_of_Ibn_Battuta",
+    "extract": "Unearthed: Trail of Ibn Battuta (Arabic: الرّكاز: في أثر ابنِ بطّوطة) is a 2013 episodic action-adventure video game developed by Saudi Arabian game developer Semaphore, and published by parent company Semanoor International. Episode 1 of the game was released between 2013 and 2014 on the PlayStation 3 (via PSN), Microsoft Windows, Mac OS X (both via Steam, and the latter also via Mac App Store), as well as on iOS, and Android devices, including Ouya.\nFollowing overwhelmingly negative reviews of Episode 1, in April 2018, Semaphore announced a full sequel to the game entitled Al Rekaz is in development, which is built from the ground up using Unreal Engine 4. As of 2026, no updates have been made of the sequel's release date."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ochomogo War: In 1823, Costa Rica had a civil war to join a country that they didn't yet know had disappeared some days ago.",
+   "article": {
+    "title": "Ochomogo War",
+    "url": "https://en.wikipedia.org/wiki/Ochomogo_War",
+    "extract": "The Ochomogo War was a civil war fought in Costa Rica, the first in its history, and was fought shortly after the country became independent from Spain.\nThe most important event was the Battle of Ochomogo (5 April 1823) which was fought on Ochomogo Hill, from which it takes it name, to the west of Cartago, Costa Rica. Republican militia from San José and Alajuela led by Gregorio José Ramírez defeated conservative forces from Cartago, the colonial capital, who supported making Costa Rica part of the new Mexican Empire. The Republicans won the battle and San José became capital of the country, which remained independent within the Federal Republic of Central America."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:Batalla de Ochomogo.png)"
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "New Testament athletic metaphors: Blessed are the healthy in heart…",
+   "article": {
+    "title": "New Testament athletic metaphors",
+    "url": "https://en.wikipedia.org/wiki/New_Testament_athletic_metaphors",
+    "extract": "The New Testament uses several athletic metaphors in discussing Christianity, especially in the Pauline epistles and the Epistle to the Hebrews. Such metaphors also appear in the writings of contemporary philosophers, such as Epictetus and Philo, drawing on the tradition of the Olympic Games."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 2.5 (File:Greek vase with runners at the panathenaic games 530 bC.jpg)"
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Curse of the Colonel: Colonel Harland Sanders wreaks revenge from beyond the grave on a Japanese baseball team.",
+   "article": {
+    "title": "Curse of the Colonel",
+    "url": "https://en.wikipedia.org/wiki/Curse_of_the_Colonel",
+    "extract": "The Curse of the Colonel or alternatively the Curse of Colonel Sanders (Japanese: カーネルサンダースの呪い, romanisation: Kāneru Sandāsu no Noroi) is a Japanese urban legend that held that the ghost of the KFC founder, Colonel Sanders, placed a curse on the Hanshin Tigers baseball team.\nThe curse was said to be placed on the team because of the Colonel's anger over treatment of one of his store-front statues, which was thrown into the Dōtonbori River by Hanshin fans before their team's 1985 Central League pennant. As is common with sports curses, the Curse of the Colonel was used to explain the team's failures in subsequent years. Some fans believed the team would never win another Japan Series until the statue was recovered."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:Curse of the Colonel DSCN7774 20090921.JPG)"
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ninja of Heisei: An elderly Japanese man who successfully committed over 250 burglaries while disguised in a ninja outfit.",
+   "article": {
+    "title": "Ninja of Heisei",
+    "url": "https://en.wikipedia.org/wiki/Ninja_of_Heisei",
+    "extract": "Mitsuaki Tanigawa (谷川満昭, Tanigawa Mitsuaki; born 1943), also known as the Ninja of Heisei (平成の忍者, Heisei no ninja), is a Japanese criminal who gained notoriety for conducting a series of more than 254 break-ins in Osaka, Japan, while wearing a ninja outfit. Operating from March 2009 to June 2017, Tanigawa successfully executed over 250 break-ins. Initially thought to be younger, he was caught in July 2017 at the age of 74. His ninja persona gained significant public interest and was reported by various local and international news outlets at the time."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Nakhchivan Autonomous Republic: A landlocked exclave of Azerbaijan (it is surrounded by three different countries rather than only one, so it is not an enclave).",
+   "article": {
+    "title": "Nakhchivan Autonomous Republic",
+    "url": "https://en.wikipedia.org/wiki/Nakhchivan_Autonomous_Republic",
+    "extract": "The Nakhchivan Autonomous Republic (Azerbaijani: Naxçıvan Muxtar Respublikası, pronounced [nɑxtʃɯˈvɑn muxˈtɑɾ ɾesˈpublikɑsɯ]) is a landlocked exclave of the Republic of Azerbaijan. The region covers 5,502.75 km2 (2,124.62 sq mi) with a population of 459,600. It is bordered by Armenia to the east and north, Iran to the southwest, and Turkey to the northwest. It is the sole autonomous republic of Azerbaijan, governed by its own elected legislature."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 de (File:Nakhchivan Autonomous Republic of Azerbaijan.svg)"
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Red Hook Society for the Apprehension and Detention of Horse Thieves: Dates back to 1796. In all those years, have they ever caught a horse thief? Well...",
+   "article": {
+    "title": "Red Hook Society for the Apprehension and Detention of Horse Thieves",
+    "url": "https://en.wikipedia.org/wiki/Red_Hook_Society_for_the_Apprehension_and_Detention_of_Horse_Thieves",
+    "extract": "The Red Hook Society for the Apprehension and Detention of Horse Thieves is the oldest operating horse thief apprehension society in the United States, formed on October 10, 1796 in the town of Red Hook, New York. It has caught very few, if any, horse thieves throughout its history.\nThe society remains active, with about 100 members (called \"riders\") who pay $5 dues each year. An annual meeting is held on the first Tuesday in October, featuring dinner and a horse-related presentation, and prospective riders may be inducted into the society giving a successful speech about horses."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Gaylord Silly: The article on this French-Seychellois runner does not discuss his sexual orientation, or wherever or not he is whimsical.",
+   "article": {
+    "title": "Gaylord Silly",
+    "url": "https://en.wikipedia.org/wiki/Gaylord_Silly",
+    "extract": "Gaylord Lucien D. Silly (French pronunciation: [siji]; born 20 February 1986) is a French-Seychellois long-distance runner who represents Seychelles internationally.  Born in Vendôme, France, to a Seychelloise mother and a French father, he holds dual nationality.\nHis first regional event came in 2007 when he finished fourth in the 3000 metres steeplechase at the 2007 Indian Ocean Island Games. After finishing 49th at the 2008 Cross Ouest France, he took part in the 2008 IAAF World Cross Country Championships as the sole representative of the Seychelles."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "ISIS-chan: Created by Japanese internet users to purposely offset search results for… the actual thing it was referencing.",
+   "article": {
+    "title": "ISIS-chan",
+    "url": "https://en.wikipedia.org/wiki/ISIS-chan",
+    "extract": "ISIS-chan (ISIS（アイシス）ちゃん, Aishisuchan) is a fictional manga character that originated on the Japanese internet textboard 2channel and was created in 2015 after a series of incidents in which Japanese nationals were kidnapped and beheaded by ISIS.  The character is portrayed as a moe-style girl."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/ISIS_Chan_by_Ellie_Smiley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:ISIS_Chan_by_Ellie_Smiley.jpg",
+    "file": "File:ISIS Chan by Ellie Smiley.jpg",
+    "artist": "Ellie Smiley",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 800,
+    "height": 800,
+    "ok": true
+   },
+   "second_source": {
+    "name": "thetimes.com",
+    "url": "https://www.thetimes.com/article/manga-girl-takes-on-isis-with-a-slice-of-melon-7plckhmgpg3",
+    "title": "Manga girl takes on Isis with a slice of melon",
+    "matched": [
+     "created",
+     "japanese",
+     "internet",
+     "search",
+     "results",
+     "thing"
+    ]
+   }
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Voree plates: A set of plates discovered by James Strang (see above). These plates were allegedly written by \"Rajah Manchou of Vorito\". And surprisingly, there's more evidence that these existed than the Golden Plates.",
+   "article": {
+    "title": "Voree plates",
+    "url": "https://en.wikipedia.org/wiki/Voree_plates",
+    "extract": "The Voree plates, also called The Record of Rajah Manchou of Vorito, or the Voree Record, were a set of three tiny metal plates allegedly discovered by James Strang, a leader of the Latter Day Saint movement, in Voree, Wisconsin, United States, in 1845.\nPurportedly the final testament of an ancient American ruler named \"Rajah Manchou of Vorito\", Strang asserted that this discovery vindicated his claims to be the true successor of Joseph Smith, founder of the Latter Day Saint movement—as opposed to Brigham Young, whom most Latter Day Saints accepted as Smith's successor in 1844. The plates also lent credence to Strang's claim that Voree, not the Salt Lake Valley, was to be the new \"gathering place\" of the Latter Day Saints. His purported translation of this text is accepted as scripture by his church and some other bodies descending from it, but not by any other Latter Day Saint organizat"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Voree_Plates.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Voree_Plates.jpg",
+    "file": "File:Voree Plates.jpg",
+    "artist": "James J. Strang",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 500,
+    "height": 920,
+    "ok": true
+   },
+   "second_source": {
+    "name": "strangite.org",
+    "url": "http://www.strangite.org/Plates.htm",
+    "title": "The Voree Plates · Church of Jesus Christ of Latter Day Saints",
+    "matched": [
+     "voree",
+     "plates",
+     "discovered",
+     "james",
+     "strang",
+     "written",
+     "rajah",
+     "manchou",
+     "vorito",
+     "surprisingly",
+     "there"
+    ]
+   }
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "History of military ballooning: Aerial warfare had to start somewhere.",
+   "article": {
+    "title": "History of military ballooning",
+    "url": "https://en.wikipedia.org/wiki/History_of_military_ballooning",
+    "extract": "Balloons and kites were the first inventions used in aerial warfare and their primary role was reconnaissance. Balloons provided a reliable and stable means of elevating an observer high over the battlefield to obtain a birds-eye view of troop positions and movements. An early instrument of aerial intelligence collection, they were also useful for creating accurate battlefield maps, an important ingredient for battlefield success. Incendiary balloons also have a long history."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Early_flight_02562u_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Early_flight_02562u_(10).jpg",
+    "file": "File:Early flight 02562u (10).jpg",
+    "artist": "Created/published: Paris : Romanet & Cie., imp. edit.,",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 972,
+    "height": 1422,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20101202223810/http://www.westernfrontassociation.com/great-war-on-land/73-weapons-equipment-uniforms/313-ob-bal-west.html",
+    "title": "Observation Balloons On The Western Front",
+    "matched": [
+     "history",
+     "military",
+     "ballooning",
+     "aerial",
+     "warfare",
+     "somewhere"
+    ]
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Wesley Willis: A musician and visual artist who recorded songs about topics such as his home town of Chicago, his schizophrenia, violent confrontations with cartoon superheroes, and bestiality, was fond of headbutting fans, and often ended his songs with \"Rock over London, rock on, Chicago\" followed by a product slogan.",
+   "article": {
+    "title": "Wesley Willis",
+    "url": "https://en.wikipedia.org/wiki/Wesley_Willis",
+    "extract": "Wesley Lawrence Willis (May 31, 1963 – August 21, 2003) was an American musician and visual artist. Diagnosed with schizophrenia in 1989, Willis began a career as an underground singer-songwriter in the outsider music tradition. Willis' songs are typically partially spoken in an MC style, and partially sung in a nasal and out-of-tune manner reminiscent of punk rock vocals. They feature bizarre, humorous and sometimes obscene or absurd lyrics sung over backing created by using the auto accompaniment feature on his Technics KN keyboard."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Wesley_Willis_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wesley_Willis_(cropped).jpg",
+    "file": "File:Wesley Willis (cropped).jpg",
+    "artist": "Greg from New York, NY, America",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 179,
+    "height": 259,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20131004231454/http://wesleywillissjoyrides.com/WesleyWillisBio.htm",
+    "title": "Wesley Willis’s Joy Rides &middot; Wesley Willis Bio",
+    "matched": [
+     "wesley",
+     "willis",
+     "artist",
+     "recorded",
+     "songs",
+     "chicago",
+     "schizophrenia"
+    ]
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tung Tung Tung Sahur: Where Italian brainrot meets Indonesian religious tradition, in the mind of a large language model, and then enters Fortnite. Me neither.",
+   "article": {
+    "title": "Tung Tung Tung Sahur",
+    "url": "https://en.wikipedia.org/wiki/Tung_Tung_Tung_Sahur",
+    "extract": "Tung Tung Tung Sahur  (/ˈtuːŋ ˌsaˈhur/ TOONG sa-HOOR) is an AI-generated fictional character created in 2025 using DALL-E by the Indonesian TikTok user Fernanda Bagas Indrastata, also known as \"Noxa\" online. Although culturally Indonesian, the character gained initial popularity as a part of a genre broadly termed \"Italian brainrot\", a colloquial designation for a style of absurdist AI-generated internet characters popular among Generation Alpha and to some extent Generation Z.\nThe character is an anthropomorphic kentongan (a traditional Indonesian slit drum) of the type used during the Islamic month of Ramadan as a wake-up call for the pre-dawn meal of sahur. He is depicted carrying a wooden drumstick, or a baseball bat. Despite the popularity of Italian brainrot largely subsiding, the character has remained popular via absurdist shitposting, ironic memes, and its appearance in video ga"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Full_image_of_Tung_Tung_Tung_Sahur.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Full_image_of_Tung_Tung_Tung_Sahur.png",
+    "file": "File:Full image of Tung Tung Tung Sahur.png",
+    "artist": "noxaasht",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1170,
+    "height": 1180,
+    "ok": true
+   },
+   "second_source": {
+    "name": "theguardian.com",
+    "url": "https://www.theguardian.com/technology/2026/oct/06/brain-rot-tung-tung-tung-sahur-noxa-openai-video",
+    "title": "Who owns ‘brain rot’? Inside the international legal drama over a beloved meme | Technology | The Guardian",
+    "matched": [
+     "sahur",
+     "italian",
+     "brainrot",
+     "indonesian",
+     "religious",
+     "large",
+     "fortnite"
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Year 2000 problem: A possible computing problem in the 1990's that was supposed to have occurred when the 21st century and 3rd millennium arrived. Of course, that never happened.",
+   "article": {
+    "title": "Year 2000 problem",
+    "url": "https://en.wikipedia.org/wiki/Year_2000_problem",
+    "extract": "The Year 2000 problem (Y2K) was the potential for computer errors on the Gregorian calendar related to the formatting and storage of calendar data for dates in and after the year 2000. Many programs represented four-digit years with only the final two digits, e.g. 1985 as 85, making the year 2000 indistinguishable from 1900. Computer systems' inability to distinguish dates correctly had the potential to bring down worldwide infrastructures for computer-reliant industries."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Bug_de_l%27an_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bug_de_l%27an_2000.jpg",
+    "file": "File:Bug de l'an 2000.jpg",
+    "artist": "Bug de l'an 2000",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 640,
+    "height": 480,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20210930045430/https://time.com/5752129/y2k-bug-history/",
+    "title": "20 Years Later, the Y2K bug seems like a joke. That&#x27;s because those behind the scenes then took it seriously | Time",
+    "matched": [
+     "2000",
+     "21",
+     "problem",
+     "possible",
+     "computing",
+     "century",
+     "millennium",
+     "happened"
+    ]
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Zeppo Marx: The often forgotten fourth Marx Brother who only ever appeared in five films with his brothers, always playing the role of a straight man. In his spare time, he was also a billionaire businessman, a nuclear engineer and a street fighter.",
+   "article": {
+    "title": "Zeppo Marx",
+    "url": "https://en.wikipedia.org/wiki/Zeppo_Marx",
+    "extract": "Herbert Manfred \"Zeppo\" Marx (February 25, 1901 – November 30, 1979) was an American comedic actor and businessman. He was the youngest, and last survivor, of the five Marx Brothers. He appeared with his brothers on Broadway during the 1920s and in the first five Marx Brothers feature films from 1929 to 1933, usually performing in a more subdued style than his brothers and serving as a romantic lead and/or straight man. After Duck Soup (1933), he abandoned acting for subsequent careers as an engineer and theatrical agent."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Zeppo_Marx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Zeppo_Marx.jpg",
+    "file": "File:Zeppo Marx.jpg",
+    "artist": "Ralph F. Stitt",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 885,
+    "height": 1122,
+    "ok": true
+   },
+   "second_source": {
+    "name": "ibras.dk",
+    "url": "http://www.ibras.dk/comedy/marx.htm",
+    "title": "An Evening With Groucho Marx",
+    "matched": [
+     "zeppo",
+     "often",
+     "brother",
+     "appeared",
+     "brothers",
+     "always",
+     "playing"
+    ]
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ganesha drinking milk miracle: Hindu statues drinking milk.",
+   "article": {
+    "title": "Ganesha drinking milk miracle",
+    "url": "https://en.wikipedia.org/wiki/Ganesha_drinking_milk_miracle",
+    "extract": "The Ganesha drinking milk miracle was a phenomenon which occurred on 21 September 1995, in which statues of the Hindu deity Ganesha were observed to be drinking milk offerings. The event is considered one of the largest claimed mass miracle events in modern history, so much so that milk was sold out within hours.\nThe news spread very quickly as Hindus around the world tried to feed idols of Ganesha with milk, which attracted significant attention in Indian media. The phenomenon involved millions of Hindus worldwide, and was seen in India, Nepal, Malaysia, Europe, North America, Kenya, the UAE, and Fiji, amongst other regions."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ganesh_with_flower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ganesh_with_flower.jpg",
+    "file": "File:Ganesh with flower.jpg",
+    "artist": "Greg Kidd from Oakland, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 960,
+    "height": 1280,
+    "ok": true
+   },
+   "second_source": {
+    "name": "hinduismtoday.com",
+    "url": "https://www.hinduismtoday.com/1995-11-it-s-a-miracle-rejoice-millions-as-lord-ganesha-receives-milk/",
+    "title": "“It’s a Miracle!” Rejoice Millions As Lord Ganesha Receives Milk — Hinduism Today",
+    "matched": [
+     "ganesha",
+     "drinking",
+     "miracle",
+     "hindu"
+    ]
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tía Pikachu: A Chilean preschool teacher who wore an inflatable Pikachu costume in the country's 2019 protests, who was later elected to a board to rewrite the country's constitution.",
+   "article": {
+    "title": "Tía Pikachu",
+    "url": "https://en.wikipedia.org/wiki/T%C3%ADa_Pikachu",
+    "extract": "Giovanna Jazmín Grandón Caro (born 6 May 1975), also known as Tía Pikachu (Auntie Pikachu) or Baila Pikachu (Dancing Pikachu), is a Chilean preschool teacher, political activist, and politician. She obtained great attention during the 2019 Chilean protests due to her wearing a costume of Pikachu from the Japanese franchise Pokémon. On 16 May 2021, she was elected as a member of the Chilean assembly that will write the new Chilean constitution as a response to the 2019 protests."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Giovanna_Grandon_Caro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Giovanna_Grandon_Caro.jpg",
+    "file": "File:Giovanna Grandon Caro.jpg",
+    "artist": "Biblioteca del Congreso Nacional de Chile",
+    "license": "CC BY 3.0 cl",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/cl/deed.en",
+    "width": 250,
+    "height": 333,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.vice.com/es/article/asi-baila-tia-pikachu-simbolo-del-estallido-social-chileno/"
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Voynich manuscript: An undeciphered illustrated book written six hundred or so years ago by an anonymous author using an unidentified alphabet.",
+   "article": {
+    "title": "Voynich manuscript",
+    "url": "https://en.wikipedia.org/wiki/Voynich_manuscript",
+    "extract": "The Voynich manuscript (, VOY-nitch) is an illustrated codex, hand-written in an undeciphered script referred to as \"Voynichese\". Carbon dating and stylistic analyses indicate it may have been composed in the early 15th century (1404–1438) by someone in or from the area around modern-day Southern Germany, Switzerland and Northern Italy (at the time all part of the Holy Roman Empire). However, scholars currently lack the translation and context needed to either properly entertain or eliminate any of the possibilities regarding its origin, authorship and purpose. Hypotheses range from a script for a natural language or constructed language, an unreadable code, cipher, or other form of cryptography, or perhaps a hoax, reference work (i.e."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Voynich_Manuscript_%2832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(32).jpg",
+    "file": "File:Voynich Manuscript (32).jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1143,
+    "height": 1536,
+    "ok": true
+   },
+   "second_source": {
+    "name": "physorg.com",
+    "url": "http://www.physorg.com/news/2011-02-experts-age.html",
+    "title": "Experts determine age of book 'nobody can read'",
+    "matched": [
+     "voynich",
+     "manuscript",
+     "illustrated",
+     "written",
+     "author",
+     "using"
+    ]
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Phallic architecture: Does the Washington Monument, Ypsilanti Water Tower or People's Daily building remind you of something?",
+   "article": {
+    "title": "Phallic architecture",
+    "url": "https://en.wikipedia.org/wiki/Phallic_architecture",
+    "extract": "Phallic architecture consciously or unconsciously creates a symbolic representation of the human penis. Buildings intentionally or unintentionally resembling the human penis are a source of amusement to locals and tourists in various places around the world. Deliberate phallic imagery is found in ancient cultures and in the links to ancient cultures found in traditional artifacts.\nThe ancient Greeks and Romans celebrated phallic festivals and built a shrine with an erect phallus to honor Hermes, messenger of the gods."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Phallic_tombstone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Phallic_tombstone.jpg",
+    "file": "File:Phallic tombstone.jpg",
+    "artist": "Dr. Blofeld at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 315,
+    "height": 585,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://api.semanticscholar.org/CorpusID:161710461"
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Rangoon bombing: A relatively unknown case of North Korean violence aimed at South Korean representatives in Burma.",
+   "article": {
+    "title": "Rangoon bombing",
+    "url": "https://en.wikipedia.org/wiki/Rangoon_bombing",
+    "extract": "The Rangoon bombing of 9 October 1983 was an assassination attempt orchestrated by North Korea against Chun Doo-hwan, the fifth president of South Korea, in Rangoon, Burma. Although Chun survived, 21 people died in the attack and 46 were injured. One suspect was later killed, and the two other suspected bombers were captured, one of whom confessed to being a North Korean military officer."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Chun_Doo-hwan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chun_Doo-hwan.png",
+    "file": "File:Chun Doo-hwan.png",
+    "artist": "TEMPLETON",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 800,
+    "height": 1000,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20211006141249/https://www.irrawaddy.com/news/burma/north-korean-bombing-rocked-yangon.html",
+    "title": "When a North Korean Bombing Rocked Yangon",
+    "matched": [
+     "bombing",
+     "relatively",
+     "north",
+     "korean",
+     "violence",
+     "south",
+     "burma"
+    ]
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Black Volga: The car that makes people disappear in the Eastern Bloc. Its equivalent on the other side of the Iron Curtain is the black helicopter.",
+   "article": {
+    "title": "Black Volga",
+    "url": "https://en.wikipedia.org/wiki/Black_Volga",
+    "extract": "Black Volga (Polish: czarna wołga) refers to an urban legend widespread in Italy, Poland, Romania, Hungary, Russia, Belarus, Ukraine, Greece and Mongolia, mainly in the 1960s and 1970s. The legend refers to a black (or in some versions red) GAZ-21 or GAZ-24 vehicle that was allegedly used to abduct and murder people. According to different versions, it was driven by communist secret police, Russian mafia, Satanists or Satan himself. The car is described as having white wheel rims, white curtains or other white elements."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/GAZ-21_%22Volga%22_%28front_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:GAZ-21_%22Volga%22_(front_view).jpg",
+    "file": "File:GAZ-21 \"Volga\" (front view).jpg",
+    "artist": "Oliver Tank",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "width": 1136,
+    "height": 752,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20090219201220/http://serwisy.gazeta.pl/kultura/1,34169,1853428.html"
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Svalbard Global Seed Vault: If a global famine occurs, you better hope you live in Svalbard.",
+   "article": {
+    "title": "Svalbard Global Seed Vault",
+    "url": "https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault",
+    "extract": "The Svalbard Global Seed Vault (Norwegian: Svalbard globale frøhvelv) is a secure backup facility for the Earth's crop diversity on the Norwegian island of Spitsbergen in the remote Arctic Svalbard archipelago. The Seed Vault provides long-term storage for duplicates of seeds from around the world, conserved in gene banks. The Seed Vault is managed under terms spelled out in a tripartite agreement among the Norwegian government, the Crop Trust, and the Nordic Genetic Resource Center (NordGen).\nThe Norwegian government entirely funded the Seed Vault's approximately 45 million kr (US$8.8 million in 2008) construction cost."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Logo_Svalbard_Global_Seed_Vault.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Logo_Svalbard_Global_Seed_Vault.png",
+    "file": "File:Logo Svalbard Global Seed Vault.png",
+    "artist": "Svalbard Global Seed Vault",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 800,
+    "height": 764,
+    "ok": true
+   },
+   "second_source": {
+    "name": "news.bbc.co.uk",
+    "url": "http://news.bbc.co.uk/1/hi/sci/tech/5094450.stm",
+    "title": "BBC NEWS | Science/Nature | Work begins on Arctic seed vault",
+    "matched": [
+     "svalbard",
+     "global",
+     "vault"
+    ]
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Political interpretations of The Wonderful Wizard of Oz: The context of U.S. politics of the mid-to-late 1890s gives a different understanding of the gold, silver and emerald symbolism, among other things.",
+   "article": {
+    "title": "Political interpretations of The Wonderful Wizard of Oz",
+    "url": "https://en.wikipedia.org/wiki/Political_interpretations_of_The_Wonderful_Wizard_of_Oz",
+    "extract": "Political interpretations of The Wonderful Wizard of Oz include treatments of the modern fairy tale (written by L. Frank Baum and first published in 1900) as an allegory or metaphor for the political, economic, and social events of America in the 1890s. Scholars have examined four quite different versions of Oz: the novel of 1900, the Broadway play of 1902, the Hollywood film of 1939, and the numerous follow-up Oz novels written after 1900 by Baum and others.\nThe political interpretations focus on the first three, and emphasize the close relationship between the visual images and the storyline to the political interests of the day. Biographers report that Baum had been a political activist in the 1890s with a special interest in the money question of gold and silver (bimetallism), and the illustrator William Wallace Denslow was a full-time editorial cartoonist for a major daily newspaper"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Hearst_1906_Wizard_of_Ooze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hearst_1906_Wizard_of_Ooze.jpg",
+    "file": "File:Hearst 1906 Wizard of Ooze.jpg",
+    "artist": "William Allen Rogers",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 720,
+    "height": 922,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20130925125738/http://www.halcyon.com/piglet/Populism.htm",
+    "title": "Oz Populism Theory",
+    "matched": [
+     "1890",
+     "political",
+     "interpretations",
+     "wonderful",
+     "wizard",
+     "context",
+     "politics",
+     "different",
+     "understanding",
+     "silver",
+     "emerald"
+    ]
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "The Art of Fugue: A musical work by J.S. Bach noted for the Fuga a 3 Soggetti, in which the composer allegedly died after introducing his name as a countersubject, leaving the work unfinished.",
+   "article": {
+    "title": "The Art of Fugue",
+    "url": "https://en.wikipedia.org/wiki/The_Art_of_Fugue",
+    "extract": "The Art of Fugue, or The Art of the Fugue (German: Die Kunst der Fuge), BWV 1080, is an incomplete musical work of unspecified instrumentation by Johann Sebastian Bach. Written in the last decade of his life, The Art of Fugue is the culmination of Bach's experimentation with monothematic instrumental works.\nThis work consists of fourteen fugues and four canons in D minor, each using some variation of a single principal subject, and generally ordered to increase in complexity. \"The governing idea of the work\", as put by Bach specialist Christoph Wolff, \"was an exploration in depth of the contrapuntal possibilities inherent in a single musical subject.\" The word \"contrapunctus\" is often used for each fugue."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Title_page_of_The_Art_of_Fugue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Title_page_of_The_Art_of_Fugue.jpg",
+    "file": "File:Title page of The Art of Fugue.jpg",
+    "artist": "Editor Johann Heinrich Schübler",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1098,
+    "height": 694,
+    "ok": true
+   },
+   "second_source": {
+    "name": "barshaimemorial.com",
+    "url": "http://barshaimemorial.com/en/articles/bwv2015",
+    "title": "“The Art of Fugue” | Памяти Рудольфа Баршая",
+    "matched": [
+     "fugue",
+     "musical",
+     "composer",
+     "introducing",
+     "countersubject"
+    ]
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Šulak: A demon from Babylonian mythology believed to live in toilets and attack people while they poop, giving them strokes and epilepsy.",
+   "article": {
+    "title": "Šulak",
+    "url": "https://en.wikipedia.org/wiki/%C5%A0ulak",
+    "extract": "In ancient Babylonian medicine and religion, Šulak (Akkadian: 𒀭𒋗𒋃, dšu-lak, or 𒀭𒋗𒆷𒀝, dšu-la-ak) was a demon that lived within toilets. It was believed by Babylonians and Assyrians to attack those who sat on toilets while they defecated, striking them or possessing them and inflicting maladies such as stroke and epilepsy. Šulak was described as resembling a bipedal lion, and Babylonians invoked the lion-centaur spirit Urmahlullu to ward off the demon. A similar demon, Bar Širiqa, appears in the Babylonian Talmud and has been theorized to derive from Babylonian beliefs surrounding Šulak."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Middle_Assyrian_cylinder-seal_depicting_a_Lion_Centaur_and_the_demon_%C5%A0ulak_in_combat.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Middle_Assyrian_cylinder-seal_depicting_a_Lion_Centaur_and_the_demon_%C5%A0ulak_in_combat.png",
+    "file": "File:Middle Assyrian cylinder-seal depicting a Lion Centaur and the demon Šulak in combat.png",
+    "artist": "George, A.R.",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1088,
+    "height": 558,
+    "ok": true
+   },
+   "second_source": {
+    "name": "cambridge.org",
+    "url": "https://www.cambridge.org/core/journals/iraq/article/abs/on-babylonian-lavatories-and-sewers/8FCABF72C58BBFA6BC58BEB253A46FDF",
+    "title": "ON BABYLONIAN LAVATORIES AND SEWERS* | IRAQ | Cambridge Core",
+    "matched": [
+     "sulak",
+     "demon",
+     "babylonian",
+     "mythology",
+     "toilets",
+     "strokes",
+     "epilepsy"
+    ]
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tube Bar prank calls: A series of prank calls to a bar in Jersey City, New Jersey during the 1970s, where two pranksters would call for double-entendre names, such as \"Al Coholic\" and \"Phil Mypockets\". A recording of it inspired a running gag in the Simpsons.",
+   "article": {
+    "title": "Tube Bar prank calls",
+    "url": "https://en.wikipedia.org/wiki/Tube_Bar_prank_calls",
+    "extract": "The Tube Bar prank calls are a series of prank calls made from 1975 until 1977 or 1978 to the Tube Bar in Jersey City, New Jersey, in which Jim Davidson and John Elmo would ask \"Red\", the proprietor of the bar, if they could speak to various non-existent customers. The gag names given by the pranksters were puns and homophones for often offensive phrases. Recordings of the calls were circulated widely on duplicated cassette tapes and were the inspiration for a long-running gag in The Simpsons."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tube_Bar_prank_calls_for_the_Wikimedia_Foundation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tube_Bar_prank_calls_for_the_Wikimedia_Foundation.jpg",
+    "file": "File:Tube Bar prank calls for the Wikimedia Foundation.jpg",
+    "artist": "Zac Naoum and Punkey Doodles for the Wikimedia Foundation",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1079,
+    "height": 1006,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20080925085614/http://www.hudsonreporter.com/site/news.cfm?newsid=15354520&BRD=1291&PAG=461&dept_id=523586&rfi=6",
+    "title": "The Hudson Reporter - Joke on 'Simpsons' started in JCFamed crank calls originated in Tube Bar",
+    "matched": [
+     "1970",
+     "calls",
+     "series",
+     "jersey",
+     "1970s",
+     "names",
+     "coholic"
+    ]
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Latrinalia: The sage and insightful scribblings on your local public bathroom wall.",
+   "article": {
+    "title": "Latrinalia",
+    "url": "https://en.wikipedia.org/wiki/Latrinalia",
+    "extract": "Latrinalia are deliberately inscribed or etched markings made on the walls of lavatorial facilities. They can take the form of words, including poetry and personal reflections, drawings, or other forms of art. Other types of latrinalia include political commentary and notes on love as well as derogatory comments and pictures. Humor is also common, such as the phenomenon observed on some college campuses of writing puns about grout in the grouted spaces between tiles."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Peoples_cafe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Peoples_cafe.jpg",
+    "file": "File:Peoples cafe.jpg",
+    "artist": "Winterwoo at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 960,
+    "height": 1280,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20170620181244/http://www.nytimes.com/2008/01/03/garden/03punk.html",
+    "title": "Anarchy Rules: The Dishes Stay Dirty - The New York Times",
+    "matched": [
+     "scribblings",
+     "public",
+     "bathroom"
+    ]
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "On Bullshit: A very serious essay by Harry Frankfurt sketching a philosophical theory of, well, bullshit.",
+   "article": {
+    "title": "On Bullshit",
+    "url": "https://en.wikipedia.org/wiki/On_Bullshit",
+    "extract": "On Bullshit is a 1986 essay, published as a book in 2005, by the American philosopher Harry G. Frankfurt which presents a theory of bullshit that defines the concept and analyzes the applications of bullshit in the context of communication.  Frankfurt determines that bullshit is speech intended to persuade without regard for truth.  The liar cares about the truth and attempts to hide it; the bullshitter doesn't care whether what they say is true or false. Frankfurt's philosophical analysis of bullshit has been analyzed, criticized and adopted by academics since its publication."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/On_Bullshit_cover.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:On_Bullshit_cover.jpeg",
+    "file": "File:On Bullshit cover.jpeg",
+    "artist": "Harry Frankfurt / Princeton University Press",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1240,
+    "height": 1872,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20151205033530/http://www.cc.com/video-clips/zz9jnz/the-daily-show-with-jon-stewart-harry-g--frankfurt"
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Town of fools: Whether you're joking about Abderites, Schildbürger, Molboes, Chelmers, Kocourkovites, Kampers, Moidekars, or even the \"Wise Men of Gotham\" above, you're participating in a tradition that stretches back millennia.",
+   "article": {
+    "title": "Town of fools",
+    "url": "https://en.wikipedia.org/wiki/Town_of_fools",
+    "extract": "A town of fools is the base of a number of joke cycles found in various cultures. Jokes of these cycles poke fun at the stupidity of the inhabitants of a real or fictional populated place (village, town, region, etc.). In English folklore the best known butt of jokes of this type are the Wise Men of Gotham. A number of works of satire are set in a town of fools."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Drawing_by_Alfred_Schmidt_1887.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Drawing_by_Alfred_Schmidt_1887.jpg",
+    "file": "File:Drawing by Alfred Schmidt 1887.jpg",
+    "artist": "Alfred Schmidt",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 613,
+    "height": 885,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.ruthenia.ru/folklore/thompson/j.htm"
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Mare Moscoviense: A lunar geological feature whose name was accepted only when an astronomer argued that Moscow is a \"state of mind\".",
+   "article": {
+    "title": "Mare Moscoviense",
+    "url": "https://en.wikipedia.org/wiki/Mare_Moscoviense",
+    "extract": "Mare Moscoviense (Latin for 'Sea of Moscovy';  MOSK-ə-vee-EN-see) is a lunar mare that sits in the Moscoviense basin. It is one of the very few maria on the far side of the Moon."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Mare_Moscoviense_-_Clementine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mare_Moscoviense_-_Clementine.jpg",
+    "file": "File:Mare Moscoviense - Clementine.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 350,
+    "height": 382,
+    "ok": true
+   },
+   "second_source": {
+    "name": "planetarynames.wr.usgs.gov",
+    "url": "https://planetarynames.wr.usgs.gov/Feature/3682",
+    "title": "Planetary Names",
+    "matched": [
+     "moscoviense",
+     "lunar",
+     "geological",
+     "feature",
+     "astronomer",
+     "state"
+    ]
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bull of Heaven (band): A group that is known for their extremely long albums. Most known for 210: Like a Wall in Which An Insect Lives and Gnaws at a runtime of 5.7 years; their longest album is 310: ΩΣPx0(2^18×5^18)p*k*k*k at 3.343 quindecillion years long.",
+   "article": {
+    "title": "Bull of Heaven (band)",
+    "url": "https://en.wikipedia.org/wiki/Bull_of_Heaven_(band)",
+    "extract": "Bull of Heaven is an American experimental music project formed in Denver, Colorado in 2008. The project originally consisted of Neil Keener and Clayton Counts with help from various contributors. Since Counts' death in 2016, Keener has been the only member.\nBull of Heaven is mainly known for their extremely and exaggeratedly long pieces of music, mainly produced by Counts, with several pieces in their discography ranging from milliseconds to many millions of years long."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Photograph_of_Bull_of_Heaven.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Photograph_of_Bull_of_Heaven.jpg",
+    "file": "File:Photograph of Bull of Heaven.jpg",
+    "artist": "Clayton Counts",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 640,
+    "height": 423,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://bubblesofvenus.blogspot.com/2022/07/interview-with-neil-keener-of-bull-of.html"
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Yukio Mishima: The only Literature Nobel nominee to attempt a bloody coup of his government (with only four supporters). It's still unclear exactly why.",
+   "article": {
+    "title": "Yukio Mishima",
+    "url": "https://en.wikipedia.org/wiki/Yukio_Mishima",
+    "extract": "Kimitake Hiraoka (平岡 公威, Hiraoka Kimitake; 14 January 1925 – 25 November 1970), known by his pen name Yukio Mishima (三島 由紀夫, Mishima Yukio), was a Japanese novelist, playwright, critic, and political activist. He is considered one of the most important postwar stylists of the Japanese language.\nMishima was nominated for the Nobel Prize in Literature five times in the 1960s—including in 1968 when the award went to his countryman and benefactor Yasunari Kawabata. Mishima's works include the novels Confessions of a Mask and The Temple of the Golden Pavilion, and the autobiographical essay Sun and Steel."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Yukio_Mishima%2C_1955_%28cropped_850%C3%97950_px%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Yukio_Mishima,_1955_(cropped_850%C3%97950_px).jpg",
+    "file": "File:Yukio Mishima, 1955 (cropped 850×950 px).jpg",
+    "artist": "Ken Domon",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 850,
+    "height": 950,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20190601154550/https://www.collinsdictionary.com/dictionary/english/mishima"
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "KDND: A radio station infamous for hosting the \"Hold Your Wee for a Wii\" contest, where participants had to drink lots of water without pissing themselves, resulting in the death of a participant from water intoxication.",
+   "article": {
+    "title": "KDND",
+    "url": "https://en.wikipedia.org/wiki/KDND",
+    "extract": "KDND (107.9 MHz) was an FM radio station licensed to Sacramento, California, United States. The station first signed on in 1947 as KXOA-FM, an FM simulcast of AM station KXOA, before separating itself with distinct programming, including most prominently soft rock, adult contemporary, and classic hits formats. In July 1998, two years after the sale of the station to Entercom (now Audacy, Inc.), the station switched to its final KDND call letters and contemporary hit radio format branded as 107.9 The End. At the time of the station's closing, KDND's studios were located in North Highlands (though with a Sacramento address)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/KDND.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:KDND.jpg",
+    "file": "File:KDND.jpg",
+    "artist": "KDND",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1080,
+    "height": 716,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://web.archive.org/web/20220329213519/https://www.newspapers.com/clip/98619706/kxoa-fourth-radio-station-will-open/"
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Law of holes: If you find yourself in a hole, stop digging!",
+   "article": {
+    "title": "Law of holes",
+    "url": "https://en.wikipedia.org/wiki/Law_of_holes",
+    "extract": "The law of holes, or the first law of holes, is an adage that states: \"If you find yourself in a hole, stop digging.\" It is used as a metaphor, warning that when in an untenable position, it is best to stop making the situation worse."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Stop_Digging_%5E_-_geograph.org.uk_-_195319.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stop_Digging_%5E_-_geograph.org.uk_-_195319.jpg",
+    "file": "File:Stop Digging ^ - geograph.org.uk - 195319.jpg",
+    "artist": "Chris Wimbush",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 561,
+    "height": 429,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 4,
+    "closest": "https://web.archive.org/web/20210913004123/https://www.newspapers.com/clip/85226045/letting-bryan-down-easy/"
+   }
+  },
+  {
+   "id": "c44",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Wise Men of Gotham: So-named after they acted like idiots so the king would go away.",
+   "article": {
+    "title": "Wise Men of Gotham",
+    "url": "https://en.wikipedia.org/wiki/Wise_Men_of_Gotham",
+    "extract": "Wise Men of Gotham is the early name given to the people of the village of Gotham, Nottinghamshire, in allusion to an incident where they supposedly feigned idiocy to avoid a Royal visit."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wise_Men_of_Gotham_1_-_WW_Denslow_-_Project_Gutenberg_etext_18546.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wise_Men_of_Gotham_1_-_WW_Denslow_-_Project_Gutenberg_etext_18546.jpg",
+    "file": "File:Wise Men of Gotham 1 - WW Denslow - Project Gutenberg etext 18546.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 385,
+    "height": 500,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 3,
+    "closest": "https://www.bbc.co.uk/news/uk-england-nottinghamshire-24760791"
+   }
+  },
+  {
+   "id": "c45",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of hazing deaths in the United States: A frankly enormous list of people in the United States alone who have died due to hazing.",
+   "article": {
+    "title": "List of hazing deaths in the United States",
+    "url": "https://en.wikipedia.org/wiki/List_of_hazing_deaths_in_the_United_States",
+    "extract": "This is a list of hazing deaths in the United States. This is not an exhaustive list. An exact list is not available because there is no central system for tracking hazing deaths, and the role of hazing in some deaths is subject to disagreement. Inclusion in this list requires that the incident be described as a hazing-related death by the media."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Stuart_Pierson%2C_hazing_casualty_%281905%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stuart_Pierson,_hazing_casualty_(1905).jpg",
+    "file": "File:Stuart Pierson, hazing casualty (1905).jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1144,
+    "height": 1252,
+    "ok": true
+   },
+   "second_source": {
+    "name": "hanknuwer.com",
+    "url": "http://www.hanknuwer.com/articles/hazing-deaths/",
+    "title": "U.S. Hazing Deaths: 1838-1999 – Hank Nuwer, Author; Hazing Deaths Database",
+    "matched": [
+     "hazing",
+     "deaths",
+     "united",
+     "states",
+     "frankly",
+     "people",
+     "alone"
+    ]
+   }
+  },
+  {
+   "id": "c46",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Televisora de la Fuerza Armada Nacional Bolivariana: The Venezuelan armed forces' channel. Oh, does that sound boring? Don't worry—they also broadcast anime illegally!",
+   "article": {
+    "title": "Televisora de la Fuerza Armada Nacional Bolivariana",
+    "url": "https://en.wikipedia.org/wiki/Televisora_de_la_Fuerza_Armada_Nacional_Bolivariana",
+    "extract": "Televisora de la Fuerza Armada Nacional Bolivariana (better known for its abbreviation TVFANB) is a Venezuelan over-the-air television channel, operated by the Media Company of the National Bolivarian Armed Forces of Venezuela (Empresa de Sistemas de Comunicaciones de la Fuerza Armada Nacional Bolivariana, EMCOFANB), being owned by the Venezuelan state, starting its broadcasts on December 28, 2013, its programming consists largely of programs dedicated to the National Bolivarian Armed Forces of Venezuela."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/TVFANB_Logo_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:TVFANB_Logo_2021.png",
+    "file": "File:TVFANB Logo 2021.png",
+    "artist": "Televisora de la Fuerza Armada Nacional Bolivariana",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 386,
+    "height": 340,
+    "ok": true
+   },
+   "second_source": {
+    "name": "web.archive.org",
+    "url": "https://web.archive.org/web/20131112021803/http://www.noticias24.com/venezuela/noticia/205207/fue-autorizada-la-creacion-de-tvfanb-el-canal-de-television-de-la-fuerza-armada-nacional/",
+    "title": "Fue autorizada la creación de TVFanb, el canal de televisión de la Fuerza Armada Nacional Bolivariana",
+    "matched": [
+     "televisora",
+     "fuerza",
+     "armada",
+     "nacional",
+     "bolivariana",
+     "venezuelan"
+    ]
+   }
+  },
+  {
+   "id": "c47",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Cursed image: Low quality images with a mysterious aura, sometimes with a comedic effect.",
+   "article": {
+    "title": "Cursed image",
+    "url": "https://en.wikipedia.org/wiki/Cursed_image",
+    "extract": "A cursed image refers to a picture (usually a photograph) that is perceived as mysterious or disturbing due to its content, poor quality, or a combination of the two. A cursed image is intended to make a person question the reason for the image's existence in the first place. The term was coined on social media in 2015 and popularised the following year."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Mychtar_and_his_Snowdog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mychtar_and_his_Snowdog.jpg",
+    "file": "File:Mychtar and his Snowdog.jpg",
+    "artist": "Deb",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 918,
+    "height": 727,
+    "ok": true
+   },
+   "second_source": {
+    "name": "mashable.com",
+    "url": "https://mashable.com/article/cursed-images-twitter-accounts-toilets-dark-stock-photos",
+    "title": "The complex allure of cursed images | Mashable",
+    "matched": [
+     "cursed",
+     "image",
+     "quality",
+     "images",
+     "sometimes"
+    ]
+   }
+  },
+  {
+   "id": "c48",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Crypt of St. Sophrony in Tolleshunt Knights, England",
+   "article": {
+    "title": "Crypt of St. Sophrony in Tolleshunt Knights, England",
+    "url": "https://www.atlasobscura.com/places/crypt-of-st-sophrony",
+    "extract": "Elder - now Saint - Sophrony Sakharov founded the Monastery of St John the Baptist in Essex in the 1950s. It is the oldest Orthodox monastic community in Britain. It is rare due to the fact that monks and nuns live together on its grounds, on top of that, being open to visitors. Being a living link to the Mount Athos hesychast tradition of St Silouan the Athonite, the monastery's liturgical life c"
+   },
+   "published": "Fri, 04 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c49",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Son Long Pagoda in Quy Nhơn, Vietnam",
+   "article": {
+    "title": "Son Long Pagoda in Quy Nhơn, Vietnam",
+    "url": "https://www.atlasobscura.com/places/son-long-pagoda",
+    "extract": "Tucked quietly at the base of Truong Uc Mountain, Son Long Pagoda, reverently called the Cave Pagoda by local residents, stands as a profound spiritual refuge with a history spanning over three hundred years. Long rooted in regional history, the temple derives its popular name from its most extraordinary physical feature: a cavernous mountain alcove seamlessly integrated into the sacred grounds to"
+   },
+   "published": "Fri, 04 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c50",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Tantiusques in Sturbridge, Massachusetts",
+   "article": {
+    "title": "Tantiusques in Sturbridge, Massachusetts",
+    "url": "https://www.atlasobscura.com/places/tantiusques",
+    "extract": "It’s something almost anyone who’s been in a school or office has probably seen; a yellow pencil with green accents boldly labeled “Dixon Ticonderoga”. The company manufactures around 700 million pencils annually and can be found all over the world. The Dixon Ticonderoga brand is undeniably a titan in the pencil industry, but the company had its origins in an incredibly obscure corner in southwest"
+   },
+   "published": "Fri, 04 Dec 2026 12:02:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c51",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Julian’s Bower Medieval Labyrinth in Alkborough, England",
+   "article": {
+    "title": "Julian’s Bower Medieval Labyrinth in Alkborough, England",
+    "url": "https://www.atlasobscura.com/places/julian-s-bower-medieval-labyrinth",
+    "extract": "Perched on the edge of the Lincolnshire Wolds overlooking the meeting of the River Trent and Humber, Julian’s Bower is a rare surviving medieval turf labyrinth, around 13 metres across with a single winding path passing through 11 concentric rings to the centre. Unlike a maze, it has no dead ends or choices, only one continuous route. Its exact age is uncertain, with the earliest surviving written"
+   },
+   "published": "Thu, 03 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c52",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Dolly’s House in Ketchikan, Alaska",
+   "article": {
+    "title": "Dolly’s House in Ketchikan, Alaska",
+    "url": "https://www.atlasobscura.com/places/dollys-house",
+    "extract": "Dolly’s House Museum is a wild glimpse into the seedy underbelly of Alaska’s Gold Rush era — back when there were no video games, no streaming, and apparently no shortage of ways for a single man to get himself into trouble. After long days working the woods, gold camps, and icy waters, Alaska’s loggers, miners, and fishermen came back to town looking for a little entertainment. And Creek Street w"
+   },
+   "published": "Thu, 03 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c53",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Hôtel Cornavin’s Giant Pendulum Clock in Geneva, Switzerland",
+   "article": {
+    "title": "Hôtel Cornavin’s Giant Pendulum Clock in Geneva, Switzerland",
+    "url": "https://www.atlasobscura.com/places/hotel-cornavins-giant-pendulum-clock",
+    "extract": "When you land at the Geneva airport you're immediately confronted by two realities: this city has a lot of banks and they love their clocks. Most of the clocks come in wrist watch form, the kind you spend a mortgage payment on (or several mortgage payments). But there's one clock that won't fit on anyone's wrist. I'm talking about the world's largest mechanical clock, an 8 story behemoth in a simp"
+   },
+   "published": "Thu, 03 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c54",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Swinery in Bedford, Pennsylvania",
+   "article": {
+    "title": "The Swinery in Bedford, Pennsylvania",
+    "url": "https://www.atlasobscura.com/places/the-swinery",
+    "extract": "The Swinery stands as a quirky testament to small-town agricultural heritage and, well, pigs. Tucked into an unassuming building behind a winery in downtown Bedford, PA, artist Barry Haver has transformed \"The Swinery Behind the Winery\" into a local curiosity that is truly a hidden gem. Visitors are greeted by an unabashed celebration of Haver's unique art: marvelous stained glass that tells the s"
+   },
+   "published": "Thu, 03 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c55",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Yates Mill in Raleigh, North Carolina",
+   "article": {
+    "title": "Yates Mill in Raleigh, North Carolina",
+    "url": "https://www.atlasobscura.com/places/yates-mill",
+    "extract": "Just outside the North Carolina Sate capitol, Raleigh, Yates Mill is a true anachronism as the sole operational example of a working 19th century water-powered grist mill. The original mill was constructed in the 1750s during the colonial period, but the current structure was built in the 1820s. It ground its last commercial grain 1n the 1950s before being rescued and restored to working operation"
+   },
+   "published": "Wed, 02 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c56",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Orrido di Bellano in Bellano, Italy",
+   "article": {
+    "title": "Orrido di Bellano in Bellano, Italy",
+    "url": "https://www.atlasobscura.com/places/orrido-di-bellano",
+    "extract": "The Orrido is a narrow gorge carved by the River Pioverna as it flows toward Lake Como in the town of Bellano. Visitors walk along a pathway anchored to the side of the gorge as the raging torrent of water rushes below. Winding through the narrow canyon, the path eventually reaches the base of a 40-meter waterfall. At night, colored lights illuminate the pathway and gorge. Also at the site is a th"
+   },
+   "published": "Wed, 02 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "‘Two Cultures in Love’ in Madrid, Spain",
+   "article": {
+    "title": "‘Two Cultures in Love’ in Madrid, Spain",
+    "url": "https://www.atlasobscura.com/places/two-cultures-in-love",
+    "extract": "Although Madrileños had already nicknamed it “The Chinese Arch of Usera” before its inauguration, the structure is officially called 'Two Cultures in Love.' True to its name, it brings together symbols of Madrid and China: a bear representing the city of Madrid and two dragons entwined around the pillars, evoking Chinese culture, which is deeply rooted in the area thanks to the large Chinese commu"
+   },
+   "published": "Wed, 02 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Discover Prague’s Hidden Secrets",
+   "article": {
+    "title": "Discover Prague’s Hidden Secrets",
+    "url": "https://www.atlasobscura.com/articles/discover-prague-hidden-secrets",
+    "extract": "Since A.D. 870, when Prince Bořivoj I of the Přemyslid dynasty initiated the construction of Prague Castle, Czechia’s largest city has been the subject of innumerable myths, legends, and mysteries. From a hallway full of warped and twisted mirrors to a communist masterwork atop Renaissance vineyards, Prague is a place where secrets hide in plain sight and every street corner tells a story. Take a "
+   },
+   "published": "Wed, 02 Dec 2026 11:30:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Flessenscheepjes Museum in Enkhuizen, Netherlands",
+   "article": {
+    "title": "Flessenscheepjes Museum in Enkhuizen, Netherlands",
+    "url": "https://www.atlasobscura.com/places/flessenscheepjes-museum",
+    "extract": "Bottled ships are seen by most as a type of decorative item an perhaps a tacky tourist item, but what few people know is that this practice is a centuries old tradition originating from bored sailors. The Flessenscheepjes Museum (ship bottle museum) opened its door in 1991, spawning from the imagination of two bottle ship enthusiasts. The museum is built inside of a 14th century slusse house, orig"
+   },
+   "published": "Wed, 02 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "6 Forgotten '80s Christmas Specials That Feel Like a Fever Dream",
+   "article": {
+    "title": "6 Forgotten '80s Christmas Specials That Feel Like a Fever Dream",
+    "url": "https://www.mentalfloss.com/entertainment/tv/strange-forgotten-80s-christmas-specials?utm_source=RSS",
+    "extract": "From Pac-Man to He-Man, these are some of the most surreal and unusual Christmas specials of the '80s."
+   },
+   "published": "Sat, 05 Dec 2026 01:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Difference Between an Acquaintance, Attachment, and Engagement in Jane Austen's World",
+   "article": {
+    "title": "The Difference Between an Acquaintance, Attachment, and Engagement in Jane Austen's World",
+    "url": "https://www.mentalfloss.com/literature/authors/difference-between-acquaintance-attachment-engagement-jane-austens-world?utm_source=RSS",
+    "extract": "In Jane Austen's time, dating was divided into different stages and couples had to follow the rules for each stage to the letter."
+   },
+   "published": "Fri, 04 Dec 2026 23:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "7 Songs You May Not Know Leonard Cohen Wrote",
+   "article": {
+    "title": "7 Songs You May Not Know Leonard Cohen Wrote",
+    "url": "https://www.mentalfloss.com/entertainment/music/songs-you-might-not-know-leonard-cohen-wrote?utm_source=RSS",
+    "extract": "You may know 'Hallelujah,' but the songwriter also occasionally lent his meditations on faith and lust to other artists without ever releasing them himself."
+   },
+   "published": "Fri, 04 Dec 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Original Lyrics to 'Have Yourself a Merry Little Christmas' Were Surprisingly Dark",
+   "article": {
+    "title": "The Original Lyrics to 'Have Yourself a Merry Little Christmas' Were Surprisingly Dark",
+    "url": "https://www.mentalfloss.com/entertainment/music/original-lyrics-have-yourself-a-merry-little-christmas-surprisingly-dark?utm_source=RSS",
+    "extract": "The holiday favorite had a much gloomier tone before one actress intervened."
+   },
+   "published": "Fri, 04 Dec 2026 19:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "13 Major Adaptations of ‘A Christmas Carol,’ Ranked by Rotten Tomatoes",
+   "article": {
+    "title": "13 Major Adaptations of ‘A Christmas Carol,’ Ranked by Rotten Tomatoes",
+    "url": "https://www.mentalfloss.com/entertainment/movies/a-christmas-carol-adaptations-ranked-rotten-tomatoes?utm_source=RSS",
+    "extract": "Alastair Sim may be everybody’s idea of the definitive Scrooge, but according to the critics, he comes in fourth."
+   },
+   "published": "Fri, 04 Dec 2026 17:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most Popular Christmas Movie the Year You Were Born",
+   "article": {
+    "title": "The Most Popular Christmas Movie the Year You Were Born",
+    "url": "https://www.mentalfloss.com/holidays/christmas/most-popular-christmas-movie-year-born?utm_source=RSS",
+    "extract": "Find the standout Christmas or holiday movie from your birth year between 1942 and 2012, featuring Golden Age musicals, stop-motion TV specials, and modern holiday classics."
+   },
+   "published": "Fri, 04 Dec 2026 15:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "10 Words From Jane Austen's 'Pride and Prejudice' You Should Know",
+   "article": {
+    "title": "10 Words From Jane Austen's 'Pride and Prejudice' You Should Know",
+    "url": "https://www.mentalfloss.com/language/words/pride-and-prejudice-words-to-know?utm_source=RSS",
+    "extract": "From 'blowsy' to 'shoe-roses,' these words from 'Pride and Prejudice' will help you understand the world of Regency-era England a bit better."
+   },
+   "published": "Thu, 03 Dec 2026 23:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "What Being “Out” Meant for the Young Women in ‘Pride and Prejudice’",
+   "article": {
+    "title": "What Being “Out” Meant for the Young Women in ‘Pride and Prejudice’",
+    "url": "https://www.mentalfloss.com/literature/books/what-does-out-mean-pride-and-prejudice?utm_source=RSS",
+    "extract": "Making a debut as a young woman in the Regency Era was one of the biggest events in one’s life."
+   },
+   "published": "Fri, 04 Dec 2026 01:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Gwen Stefani's Favorite (and Least Favorite) Gwen Stefani Songs",
+   "article": {
+    "title": "Gwen Stefani's Favorite (and Least Favorite) Gwen Stefani Songs",
+    "url": "https://www.mentalfloss.com/entertainment/music/gwen-stefani-favorite-least-favorite-gwen-stefani-songs?utm_source=RSS",
+    "extract": "Inside Gwen Stefani’s favorite and least favorite songs, featuring live stories from her performance at the Borgata Event Center."
+   },
+   "published": "Thu, 03 Dec 2026 23:35:47 +0000",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The 20 Best Christmas Movies of All Time, According to Rotten Tomatoes",
+   "article": {
+    "title": "The 20 Best Christmas Movies of All Time, According to Rotten Tomatoes",
+    "url": "https://www.mentalfloss.com/entertainment/movies/20-best-christmas-movies-of-all-time-rotten-tomatoes?utm_source=RSS",
+    "extract": "Did your must-watch holiday classics make the list, or did Rotten Tomatoes leave out a few of your favorites?"
+   },
+   "published": "Thu, 03 Dec 2026 19:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "What Happened to Women Who Never Married in Jane Austen's England?",
+   "article": {
+    "title": "What Happened to Women Who Never Married in Jane Austen's England?",
+    "url": "https://www.mentalfloss.com/literature/authors/what-happened-women-never-married-jane-austen-england?utm_source=RSS",
+    "extract": "'A single woman, with a very narrow income, must be a ridiculous, disagreeable, old maid!'"
+   },
+   "published": "Thu, 03 Dec 2026 00:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Real Marriage Law That Makes Lydia's Story in 'Pride and Prejudice' So Scandalous",
+   "article": {
+    "title": "The Real Marriage Law That Makes Lydia's Story in 'Pride and Prejudice' So Scandalous",
+    "url": "https://www.mentalfloss.com/history/real-marriage-law-lydia-pride-and-prejudice-scandalous?utm_source=RSS",
+    "extract": "How Lord Hardwicke’s 1753 Marriage Act, Gretna Green loopholes, and Regency property laws turn Lydia Bennet’s elopement into a family-ruining scandal."
+   },
+   "published": "Thu, 03 Dec 2026 17:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "While Excavating the Site of a Future Wind Farm, Archaeologists in Germany Unearthed a Bronze Age Skeleton With an Arrowhead Embedded in His Ribs",
+   "article": {
+    "title": "While Excavating the Site of a Future Wind Farm, Archaeologists in Germany Unearthed a Bronze Age Skeleton With an Arrowhead Embedded in His Ribs",
+    "url": "https://www.smithsonianmag.com/smart-news/while-excavating-the-future-site-of-a-wind-farm-archeologists-in-germany-unearthed-a-bronze-age-skeleton-with-an-arrowhead-embedded-in-his-ribs-180989985/",
+    "extract": "The remains of a possible murder mystery were among several unusual discoveries at the excavation site in central Germany, including a rare \"antenna sword\" that may have belonged to a warrior and elaborate jewelry"
+   },
+   "published": "Fri, 04 Dec 2026 20:24:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Nine-Word Telegram Reporting the Pearl Harbor Attack Has Been Discovered, 85 Years After the 'Date Which Will Live in Infamy'",
+   "article": {
+    "title": "A Nine-Word Telegram Reporting the Pearl Harbor Attack Has Been Discovered, 85 Years After the 'Date Which Will Live in Infamy'",
+    "url": "https://www.smithsonianmag.com/smart-news/a-nine-word-telegram-reporting-the-pearl-harbor-attack-has-been-discovered-85-years-after-the-date-which-will-live-in-infamy-180989984/",
+    "extract": "Ahead of the attack's 85th anniversary, the National Archives has recovered the historic message, which arrived in Washington, D.C. on the afternoon of December 7, 1941"
+   },
+   "published": "Fri, 04 Dec 2026 20:17:40 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "This Ancient City Was Once the Sculpture Capital of the Roman Empire. Archaeologists Excavating Its Ruins Just Discovered a Life-Size Statue of a Mysterious Woman",
+   "article": {
+    "title": "This Ancient City Was Once the Sculpture Capital of the Roman Empire. Archaeologists Excavating Its Ruins Just Discovered a Life-Size Statue of a Mysterious Woman",
+    "url": "https://www.smithsonianmag.com/smart-news/this-ancient-city-was-once-the-sculpture-capital-of-the-roman-empire-archaeologists-excavating-its-ruins-just-discovered-a-life-size-statue-of-a-mysterious-woman-180989989/",
+    "extract": "A dig in southwestern Turkey unearthed a marble sculpture that may depict a prominent aristocrat who lived in Perge during the second century C.E."
+   },
+   "published": "Fri, 04 Dec 2026 20:13:36 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "The World's Largest Wildlife Bridge Opens Near Los Angeles. It Should Help Pumas Bounce Back From the Brink of Local Extinction",
+   "article": {
+    "title": "The World's Largest Wildlife Bridge Opens Near Los Angeles. It Should Help Pumas Bounce Back From the Brink of Local Extinction",
+    "url": "https://www.smithsonianmag.com/smart-news/the-worlds-largest-wildlife-bridge-opens-near-los-angeles-it-should-help-pumas-bounce-back-from-the-brink-of-local-extinction-180989982/",
+    "extract": "The Wallis Annenberg Wildlife Crossing is a nearly 13-acre bridge that will help animals travel across a deadly eight-lane stretch of Highway 101 around 33 miles from downtown L.A."
+   },
+   "published": "Fri, 04 Dec 2026 18:58:41 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Forget Snowmen and Reindeer. These Surreal Victorian Christmas Cards Featured Killer Frogs, Dead Robins and Roasted Rats",
+   "article": {
+    "title": "Forget Snowmen and Reindeer. These Surreal Victorian Christmas Cards Featured Killer Frogs, Dead Robins and Roasted Rats",
+    "url": "https://www.smithsonianmag.com/smart-news/forget-snowmen-and-reindeer-these-surreal-victorian-christmas-cards-featured-killer-frogs-dead-robins-and-roasted-rats-180989986/",
+    "extract": "A set of reprinted 19th-century card designs shows that in Victorian England, seasons greetings could be gruesome, macabre and violent, a far cry from the festive warmth associated with the holidays today"
+   },
+   "published": "Fri, 04 Dec 2026 18:25:52 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "European Space Agency Unveils Unprecedented Catalog of Stars, Black Holes and Potential Exoplanets Spotted by Its Gaia Spacecraft",
+   "article": {
+    "title": "European Space Agency Unveils Unprecedented Catalog of Stars, Black Holes and Potential Exoplanets Spotted by Its Gaia Spacecraft",
+    "url": "https://www.smithsonianmag.com/smart-news/european-space-agency-unveils-unprecedented-catalog-of-stars-black-holes-and-potential-exoplanets-spotted-by-its-gaia-spacecraft-180989978/",
+    "extract": "Gaia retired in early 2025, but researchers have just released half the data it captured during its nearly 11-year mission. The observations will help shed light on our galaxy's origin, structure and evolutionary history"
+   },
+   "published": "Fri, 04 Dec 2026 16:59:20 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Government Approves SpaceX's Plan to Launch One Million Satellites to Support Space-Based Data Centers—and Scientists Are Worried",
+   "article": {
+    "title": "Government Approves SpaceX's Plan to Launch One Million Satellites to Support Space-Based Data Centers—and Scientists Are Worried",
+    "url": "https://www.smithsonianmag.com/smart-news/government-approves-spacexs-plan-to-launch-one-million-satellites-to-support-space-based-data-centers-and-scientists-are-worried-180989977/",
+    "extract": "The proposed megaconstellation would clutter the night sky, disrupting telescope observations and raising the risk of an orbital traffic jam, experts say. What’s more, the launches and re-entries into the atmosphere would pollute the air"
+   },
+   "published": "Fri, 04 Dec 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "After Lorenzo de' Medici's Death in 1492, His Art Collection Was Scattered Around the World. This Florence Exhibition Is Bringing It Back Together for the First Time in Centuries",
+   "article": {
+    "title": "After Lorenzo de' Medici's Death in 1492, His Art Collection Was Scattered Around the World. This Florence Exhibition Is Bringing It Back Together for the First Time in Centuries",
+    "url": "https://www.smithsonianmag.com/smart-news/after-his-death-in-1492-lorenzo-de-medici-art-collection-was-scattered-across-the-world-this-florence-exhibition-is-bringing-it-back-together-for-the-first-time-in-centuries-180989980/",
+    "extract": "\"Magnifico 1492\" reunites more than 100 treasures—including an epic triptych divided between Paris, London and Florence—that once adorned the Medici palace, revealing how the family staged its home as a monument to banking wealth and political influence"
+   },
+   "published": "Fri, 04 Dec 2026 13:10:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "The Remains of 39 Indigenous Naga Ancestors Were Once on Display in an Oxford Museum. After 80 Years, They've Returned to India to Be Laid to Rest",
+   "article": {
+    "title": "The Remains of 39 Indigenous Naga Ancestors Were Once on Display in an Oxford Museum. After 80 Years, They've Returned to India to Be Laid to Rest",
+    "url": "https://www.smithsonianmag.com/smart-news/the-remains-of-39-indigenous-naga-ancestors-were-once-on-display-in-an-oxford-museum-after-80-years-they-have-returned-to-india-to-be-laid-to-rest-180989979/",
+    "extract": "The remains were collected by British colonial administrators and anthropologists during the first half of the 20th century. After six years of negotiations, the Pitt Rivers Museum repatriated them to members of the Naga, an Indigenous group from northeast India and Myanmar"
+   },
+   "published": "Thu, 03 Dec 2026 21:01:54 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Researchers Released 32 Million Lab-Bred Mosquitoes in Brazil, Which Helped Reduce Cases of Dengue and Other Diseases Among Kids",
+   "article": {
+    "title": "Researchers Released 32 Million Lab-Bred Mosquitoes in Brazil, Which Helped Reduce Cases of Dengue and Other Diseases Among Kids",
+    "url": "https://www.smithsonianmag.com/smart-news/researchers-released-32-million-lab-bred-mosquitoes-in-brazil-which-helped-reduce-cases-of-dengue-and-other-diseases-among-kids-180989975/",
+    "extract": "Mosquitoes spread several viruses, including those that cause dengue, chikungunya and Zika in humans. But infecting the insects with a special bacterium can lower disease transmission"
+   },
+   "published": "Thu, 03 Dec 2026 20:21:16 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "On These Greek Islands, Cheesemaking Is 'Life Itself.' The Centuries-Old Tradition Just Earned a Spot on UNESCO's Intangible Cultural Heritage List",
+   "article": {
+    "title": "On These Greek Islands, Cheesemaking Is 'Life Itself.' The Centuries-Old Tradition Just Earned a Spot on UNESCO's Intangible Cultural Heritage List",
+    "url": "https://www.smithsonianmag.com/smart-news/on-these-greek-islands-cheesemaking-is-life-itself-the-centuries-old-tradition-just-earned-a-spot-on-unesco-intangible-cultural-heritage-list-180989976/",
+    "extract": "The number of cheese varieties in the Cyclades likely outnumbers the islands themselves. The UNESCO designation is meant to both honor and safeguard the practices, which are threatened by tourism and climate change"
+   },
+   "published": "Thu, 03 Dec 2026 18:51:28 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Anthropic Says Its A.I. Found a Theoretical Way to Crack Certain Advanced Encryption Systems. Here's What to Know",
+   "article": {
+    "title": "Anthropic Says Its A.I. Found a Theoretical Way to Crack Certain Advanced Encryption Systems. Here's What to Know",
+    "url": "https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encryption-systems-heres-what-to-know-180989971/",
+    "extract": "Encryption protects much of the internet. But the systems that can, in principle, be broken by the A.I. company's algorithm are not widely used, as they're meant for a world that relies on quantum computers"
+   },
+   "published": "Thu, 03 Dec 2026 17:01:14 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+   "article": {
+    "title": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/seks-zakazany-przez-kosciol-kiedy-malzonkowie-musieli-zachowac-wstrzemiezliwosc/",
+    "extract": "W średniowieczu nawet małżonkowie nie mogli cieszyć się pełną swobodą w sypialni. Kościół określał, kiedy, w jaki sposób i w jakim celu wolno było współżyć. Lista zakazów i zaleceń była tak długa, że według niektórych historyków okresy wstrzemięźliwości mogły obejmować nawet osiem miesięcy w roku. The post Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość? first appe"
+   },
+   "published": "Sat, 05 Dec 2026 10:43:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+   "article": {
+    "title": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/cia-pomogla-zestrzelic-samolot-z-misjonarzami-potem-probowala-ukryc-prawde/",
+    "extract": "W kwietniu 2001 roku nad amazońską dżunglą doszło do tragedii. W ramach walki z przemytem narkotyków zestrzelono samolot, którym podróżowała rodzina amerykańskich misjonarzy. Początkowo CIA przedstawiała zdarzenie jako nieszczęśliwy wyjątek w doskonale prowadzonej operacji. W rzeczywistości za tragedią kryła się znacznie mroczniejsza historia. The post CIA pomogła zestrzelić samolot z misjonarzami"
+   },
+   "published": "Fri, 04 Dec 2026 17:19:37 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+   "article": {
+    "title": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/sowieckie-wyzwolenie-kulisy-agresji-na-polske-w-1939-roku/",
+    "extract": "17 września 1939 roku Armia Czerwona wkroczyła na terytorium Polski bez wypowiedzenia wojny. Sowiecka propaganda przedstawiała agresję jako misję wyzwoleńczą, która miała przynieść ludności pokój i bezpieczeństwo. Jednak już na kilka dni przed przekroczeniem polskiej granicy Stalin dysponował potężnymi siłami przygotowanymi do inwazji. Jak wyglądały kulisy tej rzekomo pokojowej operacji? The post "
+   },
+   "published": "Fri, 04 Dec 2026 16:40:05 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+   "article": {
+    "title": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/29/krwawa-sched%d0%b0-po-karolu-wielkim-bratobojcza-bitwa-pod-fontenoy/",
+    "extract": "„Ludwik Pobożny zmarł 20 czerwca 840 roku. Niemal dokładnie rok później jego synowie próbowali wzajemnie się pozabijać. Wszystko, co próbował zbudować, zostało zniweczone, a kruki i wilki ucztowały na ciałach Franków”. Ten cytat idealnie oddaje kontekst bitwy pod Fontenoy. The post Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 29 Nov 2026 14:54:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c92",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  },
+  {
+   "id": "c93",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+   "article": {
+    "title": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/pokrzywy-biczowanie-i-upuszczanie-krwi-jak-dawniej-walczono-z-pozadaniem/",
+    "extract": "Przez stulecia pożądanie uważano za niebezpieczną pokusę, którą należało za wszelką cenę poskromić. Święci rzucali się w pokrzywy, duchowni poddawali się bolesnym umartwieniom, a lekarze zalecali upuszczanie krwi, zimne kąpiele i specjalne diety. Niektóre sposoby walki z popędem seksualnym były równie pomysłowe, co przerażające. The post Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczon"
+   },
+   "published": "Mon, 23 Nov 2026 20:29:15 +0000",
+   "image": null
+  },
+  {
+   "id": "c94",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Abstynencja seksualna. Historia kulturowa",
+   "article": {
+    "title": "Abstynencja seksualna. Historia kulturowa",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/abstynencja-seksualna-historia-kulturowa/",
+    "extract": "(…) historia – czy tego chcemy, czy nie – kręci się wokół seksu lub… jego braku. The post Abstynencja seksualna. Historia kulturowa first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Mon, 23 Nov 2026 19:22:51 +0000",
+   "image": null
+  },
+  {
+   "id": "c95",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Konferencja prasowa XXXIV Targów Książki Historycznej",
+   "article": {
+    "title": "Konferencja prasowa XXXIV Targów Książki Historycznej",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/22/konferencja-prasowa-xxxiv-targow-ksiazki-historycznej/",
+    "extract": "Fundacja Historia i Kultura oraz Porozumienie Wydawców Książki Historycznej zapraszają na konferencję prasową XXXIV Targów Książki Historycznej, która odbędzie się 24 listopada (wtorek) 2026 r. o godz. 12.00 w Sali Kinowej Zamku Królewskiego w Warszawie – Muzeum The post Konferencja prasowa XXXIV Targów Książki Historycznej first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 22 Nov 2026 17:07:23 +0000",
+   "image": null
+  }
+ ]
+}
