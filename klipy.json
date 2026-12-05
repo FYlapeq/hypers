@@ -1349,21 +1349,15 @@
    "kiedy": "2026-12-04T21:48:47.855Z",
    "url": "https://www.twitch.tv/dahlia/clip/ShortHonestGuanacoItsBoshyTime-oOlVWmBtFmuvtJLu",
    "razy": 1
+  },
+  "twitch:BloodyRealHamsterCeilingCat-VwnaIVB6y2rn5pID": {
+   "media_id": "18405042967200108",
+   "kiedy": "2026-12-05T08:48:13.861Z",
+   "url": "https://www.twitch.tv/saber2080/clip/BloodyRealHamsterCeilingCat-VwnaIVB6y2rn5pID",
+   "razy": 1
   }
  },
  "posty": [
-  {
-   "media_id": "18128645774004999",
-   "kiedy": "2026-11-19T14:22:16.079Z",
-   "kanaly": [
-    "jerma985",
-    "wendelbolol"
-   ],
-   "klucze": [
-    "twitch:HedonisticCloudyGrass4Head-7PMwqIK9TEv6tyLY",
-    "twitch:CharmingDependableDelicataRuleFive-7CP5iBbX4HWUAs3q"
-   ]
-  },
   {
    "media_id": "17955398691301141",
    "kiedy": "2026-11-19T15:21:03.255Z",
@@ -3640,6 +3634,17 @@
     "twitch:ShortHonestGuanacoItsBoshyTime-oOlVWmBtFmuvtJLu"
    ],
    "rolka": true
+  },
+  {
+   "media_id": "18405042967200108",
+   "kiedy": "2026-12-05T08:48:13.861Z",
+   "kanaly": [
+    "saber2080"
+   ],
+   "klucze": [
+    "twitch:BloodyRealHamsterCeilingCat-VwnaIVB6y2rn5pID"
+   ],
+   "rolka": true
   }
  ],
  "naglowki": {
@@ -4835,6 +4840,10 @@
   "twitch:ShortHonestGuanacoItsBoshyTime-oOlVWmBtFmuvtJLu": {
    "media_id": "18022479737746183",
    "kiedy": "2026-12-04T21:48:47.855Z"
+  },
+  "twitch:BloodyRealHamsterCeilingCat-VwnaIVB6y2rn5pID": {
+   "media_id": "18405042967200108",
+   "kiedy": "2026-12-05T08:48:13.861Z"
   }
  }
 }
