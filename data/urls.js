@@ -1,5 +1,20 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-06": {
+  "luz": [
+   "artykuly/2026-12-06/twitch-zmienia-szefa-arkadikuss-omowil-co-czeka-nowego-prezesa.html",
+   "artykuly/2026-12-06/jacksepticeye-wrocil-z-thankmas-ponad-8-godzinny-stream-zbieral.html",
+   "artykuly/2026-12-06/fortnite-konczy-z-rozdzialami-po-evencie-out-of-time-wystartowal.html",
+   "artykuly/2026-12-06/drwal-obejrzal-caly-serial-pierscienie-wladzy-za-jednym-podejsciem.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-06/w-xviii-wieku-we-francji-zbudowano-mechaniczna-kaczke-ktora-jadla.html",
+   "artykuly/2026-12-06/w-tajlandii-jest-swiatynny-ogrod-piekla-z-rzezbami-potepionych-dusz.html",
+   "artykuly/2026-12-06/do-1921-r-trzy-stany-usa-spieraly-sie-o-kawalek-ziemi-ktory-powstal.html",
+   "artykuly/2026-12-06/naukowcy-skladaja-dna-jak-origami-i-robia-z-niego-ksztalty-w-skali.html",
+   "artykuly/2026-12-06/w-kalifornii-powstala-spolecznosc-pendzabsko-meksykanska-imigranci.html"
+  ]
+ },
  "2026-12-05": {
   "luz": [
    "artykuly/2026-12-05/fortnite-konczy-dzis-rozdzial-7-finalowy-event-out-of-time-startuje.html",

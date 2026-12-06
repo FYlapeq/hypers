@@ -1,5 +1,418 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-06": {
+    "date": "2026-12-06",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-05",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Platformy",
+        "hype": 3,
+        "title": "Twitch zmienia szefa. Arkadikuss omówił, co czeka nowego prezesa Stephena Gilletta",
+        "summary": "Dan Clancy ogłosił 2 grudnia, że po prawie czterech latach przestaje kierować Twitchem. Jego następcą zostaje Stephen Gillett, a Arkadikuss poświęcił temu nowy film.",
+        "body": [
+          "Dan Clancy 2 grudnia ogłosił na blogu Twitcha, że odchodzi ze stanowiska prezesa platformy. Do Twitcha dołączył w 2019 roku, a firmą kierował od 2023 roku, po odejściu Emmetta Sheara. Jak napisał, zostanie do czasu przyjścia następcy i pomoże mu w przejęciu obowiązków, a potem chce mieć więcej czasu na własne streamy.",
+          "Nowym szefem Twitcha zostaje Stephen Gillett, były menedżer Google. Według PC Gamer i Arkadikussa przewodniczy on radzie dyrektorów Discorda.",
+          "Arkadikuss w filmie „Co się dzieje z Twitchem?” wymienia sprawy, które czekają na nowego prezesa: spory o podział przychodów z subskrypcji, reklamy, domyślną zgodę na wykorzystywanie treści do trenowania AI i bezpieczeństwo twórców po incydencie na TwitchConie. Omawia też reakcje streamerów na nominację, m.in. Asmongolda.",
+          "Jego wniosek: o tym, jakim szefem będzie Gillett, zdecydują jego decyzje w sprawie wypłat, reklam i moderacji, a nie to, jakich streamerów oglądał."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=KMOKHNhKKv0",
+            "origin": true
+          },
+          {
+            "name": "PC Gamer",
+            "url": "https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/"
+          },
+          {
+            "name": "Variety",
+            "url": "https://au.variety.com/2026/digital/news/twitch-ceo-dan-clancy-steps-down-43159/"
+          },
+          {
+            "name": "Blog Twitcha",
+            "url": "https://blog.twitch.tv/en/2026/12/02/thank-you-twitch/"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=KMOKHNhKKv0",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Arkadikuss zebrał w jednym filmie odejście Dana Clancy'ego i pierwsze reakcje na nowego prezesa. Pokazuje też, jakie nierozwiązane sprawy Gillett przejmuje razem z platformą."
+        },
+        "insta": {
+          "tytul": "Twitch ma nowego szefa. Dan Clancy odchodzi po prawie 4 latach",
+          "opis": "Zastąpi go Stephen Gillett, były menedżer Google. Arkadikuss rozpisał, z czym nowy prezes będzie musiał się zmierzyć: wypłaty, reklamy i AI."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/KMOKHNhKKv0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/KMOKHNhKKv0/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=KMOKHNhKKv0",
+          "alt": "Miniatura filmu Arkadikussa „Co się dzieje z Twitchem?”",
+          "caption": "Kadr z filmu Arkadikussa o zmianie prezesa Twitcha."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-06",
+        "who": "jacksepticeye",
+        "initials": "JS",
+        "category": "Charytatywnie",
+        "hype": 3,
+        "title": "Jacksepticeye wrócił z Thankmas. Ponad 8-godzinny stream zbierał pieniądze dla Make-A-Wish",
+        "summary": "Irlandzki youtuber poprowadził 5 grudnia Thankmas 2026, charytatywny stream z gośćmi. Pieniądze idą do Make-A-Wish, a cel całej akcji to 3 mln dolarów.",
+        "body": [
+          "Seán McLoughlin, czyli jacksepticeye, 5 grudnia poprowadził na YouTube tegoroczny Thankmas, swój doroczny świąteczny stream charytatywny. Zapis transmisji trwa ponad 8,5 godziny, a w tytule wymienieni są goście, m.in. Courtney, Shayne, Spencer, Alanah, Arin, Berleezy i Mythical Chef Josh.",
+          "W 2025 roku Thankmas miał przerwę. W tym roku akcja wróciła w nowej formie: od lipca trwała półroczna zbiórka „Wishmas” na rzecz Make-A-Wish, zakończona właśnie grudniowym streamem. Według Variety celem było 3 mln dolarów.",
+          "Make-A-Wish spełnia życzenia ciężko chorych dzieci. Według fundacji jacksepticeye pomógł już spełnić ponad 30 takich życzeń.",
+          "W kilka godzin po publikacji zapis streamu miał ponad 1,5 mln wyświetleń (odczyt 6 grudnia, ok. 6:15). Widzowie w komentarzach dziękują gościom i darczyńcom, część pisze, że to był ich pierwszy Thankmas."
+        ],
+        "sources": [
+          {
+            "name": "jacksepticeye / YouTube",
+            "url": "https://www.youtube.com/watch?v=J9izIPnVZCQ",
+            "origin": true
+          },
+          {
+            "name": "Make-A-Wish",
+            "url": "https://wish.org/thankmas-2026-launch"
+          },
+          {
+            "name": "Variety (przedruk TheATDB)",
+            "url": "https://www.theatdb.com/news/youtube-star-jacksepticeye-expands-annual-thankmas-charity-event-into-6-month-make-a-wish-partnership-with-3-million-goal-exclusive"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=J9izIPnVZCQ",
+        "caption": {
+          "credit": "jacksepticeye / YouTube",
+          "text": "To pełny zapis tegorocznego Thankmas z gośćmi. Stream zamykał półroczną zbiórkę jacksepticeye'a dla Make-A-Wish."
+        },
+        "insta": {
+          "tytul": "Jacksepticeye znowu zrobił Thankmas, tym razem dla Make-A-Wish",
+          "opis": "Ponad 8 godzin streamu z gośćmi, a cel całej zbiórki to 3 mln dolarów na spełnianie życzeń chorych dzieci ❤️"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/J9izIPnVZCQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/J9izIPnVZCQ/hqdefault.jpg",
+          "credit": "jacksepticeye / YouTube",
+          "href": "https://www.youtube.com/watch?v=J9izIPnVZCQ",
+          "alt": "Miniatura streamu Thankmas 2026 na kanale jacksepticeye",
+          "caption": "Kadr z zapisu streamu Thankmas 2026."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-05",
+        "who": "Fortnite",
+        "initials": "FN",
+        "category": "Gry",
+        "hype": 4,
+        "title": "Fortnite kończy z rozdziałami. Po evencie „Out of Time” wystartował Fortnite Infinite",
+        "summary": "Sobotni event zamknął rozdział 7, a Epic od razu opublikował zwiastun premierowy Fortnite Infinite. Nowa era ma inną zasadę: wygrana w battle royale otwiera tzw. Run.",
+        "body": [
+          "W sobotę 5 grudnia o 20:00 polskiego czasu w Fortnite odbył się finałowy event „Out of Time”. Epic zapowiadał go jako koniec rozdziału 7 i „początek czegoś nowego”, z jednorazowym występem muzycznym, który miał zdradzić, kim jest Kapitan X.",
+          "Zaraz potem Epic opublikował zwiastun premierowy Fortnite Infinite. Według opisu na oficjalnym kanale zwycięstwo w meczu battle royale robi z gracza „Infinite” i zaczyna Run: gracz zrzuca się w środek trwającego meczu z zestawem z wygranej. W zwiastunie pojawia się też Stormbreaker, topór Thora z uniwersum Marvela.",
+          "Serwisy o grach, m.in. GosuGamers, pisały przed eventem, że Infinite ma zastąpić dotychczasowy system corocznych rozdziałów.",
+          "Zapis całego eventu na kanale Fortnite miał rano ponad 1,3 mln wyświetleń, a zwiastun Infinite ponad 1,1 mln (odczyt 6 grudnia, ok. 6:15). Za udział w evencie gracze dostawali losowy złoty strój."
+        ],
+        "sources": [
+          {
+            "name": "Fortnite / YouTube",
+            "url": "https://www.youtube.com/watch?v=fK9Yatl18Rk",
+            "origin": true
+          },
+          {
+            "name": "Fortnite / YouTube (zwiastun Infinite)",
+            "url": "https://www.youtube.com/shorts/pPCOSEjlSkg",
+            "origin": true
+          },
+          {
+            "name": "Fortnite.com",
+            "url": "https://www.fortnite.com/news/out-of-time-chapter-finale-event-or-december-5"
+          },
+          {
+            "name": "GosuGamers",
+            "url": "https://www.gosugamers.net/entertainment/news/79550-everything-we-know-about-fortnite-s-out-of-time-event-and-fortnite-infinite"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=fK9Yatl18Rk",
+        "caption": {
+          "credit": "Fortnite / YouTube",
+          "text": "Oficjalny zapis eventu „Out of Time”, który zamknął rozdział 7. Po nim Epic przeszedł do nowej formuły Fortnite Infinite."
+        },
+        "insta": {
+          "tytul": "Fortnite kończy z rozdziałami. Wjeżdża Fortnite Infinite",
+          "opis": "Sobotni event zamknął rozdział 7. Teraz wygrana w battle royale odpala tzw. Run i wskakujesz do kolejnego meczu w trakcie."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/fK9Yatl18Rk/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/fK9Yatl18Rk/hqdefault.jpg",
+          "credit": "Fortnite / YouTube",
+          "href": "https://www.youtube.com/watch?v=fK9Yatl18Rk",
+          "alt": "Miniatura zapisu eventu Fortnite „Out of Time”",
+          "caption": "Kadr z oficjalnego zapisu eventu „Out of Time”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-05",
+        "who": "DRWAL Rębajło",
+        "initials": "DR",
+        "category": "Seriale",
+        "hype": 2,
+        "title": "Drwal obejrzał cały serial „Pierścienie Władzy” za jednym podejściem",
+        "summary": "DRWAL Rębajło zrobił maraton serialu Amazona i nagrał z niego film. W niecałą dobę materiał przekroczył 48 tys. wyświetleń.",
+        "body": [
+          "DRWAL Rębajło opublikował film „Obejrzałem całe RINGS OF POWER za jednym podejściem”. Jak mówi tytuł, youtuber przeszedł przez serial „Władca Pierścieni: Pierścienie Władzy” od Amazona w jednym maratonie.",
+          "Film nie ma napisów, więc nie opisujemy jego treści. W komentarzach widzowie dyskutują o samym serialu i o tym, ile wytrzymałości wymaga taki maraton.",
+          "Materiał miał ponad 48 tys. wyświetleń i ponad 1,5 tys. polubień (odczyt 6 grudnia, ok. 6:15)."
+        ],
+        "sources": [
+          {
+            "name": "DRWAL Rębajło / YouTube",
+            "url": "https://www.youtube.com/watch?v=BMjInrpDqtI",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=BMjInrpDqtI",
+        "caption": {
+          "credit": "DRWAL Rębajło / YouTube",
+          "text": "W tym filmie Drwal relacjonuje swój maraton „Pierścieni Władzy”. To jego nowy materiał z 5 grudnia."
+        },
+        "insta": {
+          "tytul": "Drwal obejrzał całe „Pierścienie Władzy” na jedno posiedzenie",
+          "opis": "Cały serial Amazona w jednym maratonie, a potem film z wrażeniami. Ktoś jeszcze dałby radę?"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/BMjInrpDqtI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/BMjInrpDqtI/hqdefault.jpg",
+          "credit": "DRWAL Rębajło / YouTube",
+          "href": "https://www.youtube.com/watch?v=BMjInrpDqtI",
+          "alt": "Miniatura filmu Drwala o maratonie „Pierścieni Władzy”",
+          "caption": "Kadr z filmu DRWAL Rębajło o maratonie serialu."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-06",
+        "who": "Francja",
+        "initials": "FR",
+        "category": "Historia techniki",
+        "hype": 3,
+        "title": "W XVIII wieku we Francji zbudowano mechaniczną kaczkę, która „jadła” ziarno i „robiła kupę”",
+        "summary": "Kaczka Vaucansona udawała trawienie: ziarno trafiało do jednego pojemnika, a „odchody” były przygotowane wcześniej w drugim.",
+        "body": [
+          "Automat Jacques'a de Vaucansona, zwany Canard Digérateur, czyli kaczką trawiącą, wyglądał, jakby zjadał ziarno, trawił je i wydalał. W rzeczywistości nic nie trawił: jedzenie trafiało do ukrytego pojemnika, a „efekt końcowy” wychodził z drugiego, napełnionego zawczasu.",
+          "Wolter pisał, że bez kaczki Vaucansona nic nie przypominałoby o chwale Francji. Sam automat najpewniej spłonął w 1879 roku w pożarze prywatnego muzeum."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Digesting_Duck"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/books/2002/feb/16/extract.gabywood"
+          }
+        ],
+        "insta": {
+          "tytul": "W XVIII wieku zbudowano mechaniczną kaczkę, która udawała, że robi kupę",
+          "opis": "Jadła ziarno, a potem „wydalała”. Haczyk: odchody były schowane w środku wcześniej. Wolter i tak był zachwycony."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Vaucanson_Automata.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Vaucanson_Automata.jpg",
+          "credit": "Jacques de Vaucanson / Wikimedia Commons, Public domain",
+          "alt": "Rycina z automatami Vaucansona, w tym mechaniczną kaczką",
+          "caption": "Dawna rycina przedstawiająca automaty Vaucansona z kaczką trawiącą."
+        },
+        "caption": {
+          "credit": "Jacques de Vaucanson / Wikimedia Commons",
+          "text": "Rycina pokazuje automaty Vaucansona, w tym słynną kaczkę. To ten sam mechanizm, który udawał jedzenie i trawienie."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-06",
+        "who": "Tajlandia",
+        "initials": "TH",
+        "category": "Podróże",
+        "hype": 3,
+        "title": "W Tajlandii jest świątynny „ogród piekła” z rzeźbami potępionych dusz",
+        "summary": "Wang Saen Suk w prowincji Chonburi pokazuje w rzeźbach buddyjskie piekło. Jest popularną atrakcją turystyczną.",
+        "body": [
+          "Wat Saen Suk, znany też jako Wang Saen Suk Hell Garden, to buddyjska świątynia w mieście Bang Saen w prowincji Chonburi. Jej ogród przedstawia Narakę, czyli buddyjskie piekło: figury pokazują kary czekające na grzeszników i wygłodniałe duchy zwane pretami.",
+          "Miejsce ma przestrzegać przed złymi uczynkami, a jednocześnie przyciąga turystów, którzy przyjeżdżają zobaczyć te makabryczne rzeźby."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Wang_Saen_Suk"
+          },
+          {
+            "name": "Atlas Obscura",
+            "url": "http://www.atlasobscura.com/places/the-wang-saen-suk-hell-garden"
+          }
+        ],
+        "insta": {
+          "tytul": "W Tajlandii jest „ogród piekła” pełen rzeźb potępionych dusz",
+          "opis": "To ogród buddyjskiej świątyni w Bang Saen. Pokazuje kary za grzechy i ma odstraszać od złych uczynków."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/The_central_area_of_Wang_Saen_Suk%2C_featuring_the_Pretas_and_tortured_souls%2C_June_2013.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:The_central_area_of_Wang_Saen_Suk,_featuring_the_Pretas_and_tortured_souls,_June_2013.jpg",
+          "credit": "Qormyach / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Rzeźby pretów i dręczonych dusz w ogrodzie Wang Saen Suk",
+          "caption": "Centralna część ogrodu Wang Saen Suk z figurami pretów i potępionych dusz."
+        },
+        "caption": {
+          "credit": "Qormyach / Wikimedia Commons",
+          "text": "Na zdjęciu centralna część ogrodu Wang Saen Suk. Widać figury pretów i dręczonych dusz, które mają pokazywać buddyjskie piekło."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-06",
+        "who": "USA",
+        "initials": "US",
+        "category": "Geografia",
+        "hype": 3,
+        "title": "Do 1921 r. trzy stany USA spierały się o kawałek ziemi, który powstał przez błąd mierniczych",
+        "summary": "„Klin Delaware” to niecałe 3 km² na styku Delaware, Marylandu i Pensylwanii. Dziś należy do Delaware.",
+        "body": [
+          "The Wedge, czyli Klin Delaware, to skrawek ziemi o powierzchni ok. 2,77 km² na granicy Delaware, Marylandu i Pensylwanii. Powstał w XVIII wieku, bo ówczesne metody pomiarów nie pozwoliły dokładnie dopasować do siebie linii Masona-Dixona i łuku wyznaczonego wokół miasta New Castle.",
+          "Spór o to, czyj jest ten teren, trwał aż do 1921 roku. Dziś Klin jest uznawany za część Delaware."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Delaware_Wedge"
+          },
+          {
+            "name": "Mental Floss",
+            "url": "http://mentalfloss.com/article/27065/livin%E2%80%99-wedge-long-strange-history-disputed-border"
+          }
+        ],
+        "insta": {
+          "tytul": "Trzy stany USA kłóciły się do 1921 r. o kawałek ziemi z błędu mierniczych",
+          "opis": "Klin Delaware ma niecałe 3 km². Powstał, bo w XVIII wieku granice nie chciały się ze sobą zgrać."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/The_Wedge.png",
+          "href": "https://commons.wikimedia.org/wiki/File:The_Wedge.png",
+          "credit": "Exterioramoeba / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Mapa granic Delaware, Marylandu i Pensylwanii z zaznaczonym Klinem",
+          "caption": "Mapa pokazująca Klin Delaware na styku trzech stanów."
+        },
+        "caption": {
+          "credit": "Exterioramoeba / Wikimedia Commons",
+          "text": "Mapa pokazuje, gdzie dokładnie leży Klin. Widać, jak linia Masona-Dixona i łuk wokół New Castle zostawiły sporny skrawek ziemi."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-06",
+        "who": "Nauka",
+        "initials": "NA",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "Naukowcy składają DNA jak origami i robią z niego kształty w skali nano",
+        "summary": "DNA origami pozwala złożyć nić DNA w niemal dowolny dwu- lub trójwymiarowy kształt. W 2006 r. trafiło na okładkę „Nature”.",
+        "body": [
+          "DNA origami to składanie DNA w skali nanometrów tak, żeby powstawały zaplanowane kształty, płaskie albo przestrzenne. Działa to dzięki temu, że zasady w DNA łączą się w pary w ściśle określony sposób, więc odpowiednio zaprojektowana sekwencja sama układa się w docelową formę.",
+          "Z takich konstrukcji buduje się rusztowania, które trzymają inne cząsteczki na miejscu. Temat był główną historią na okładce „Nature” 16 marca 2006 roku."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/DNA_origami"
+          },
+          {
+            "name": "PMC / NCBI",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3523823"
+          }
+        ],
+        "insta": {
+          "tytul": "Naukowcy składają DNA jak origami. Kształty są w skali nano",
+          "opis": "Odpowiednio zaprojektowana nić DNA sama składa się w zaplanowany kształt. W 2006 r. trafiło to na okładkę „Nature”."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/DNA_Origami.png",
+          "href": "https://commons.wikimedia.org/wiki/File:DNA_Origami.png",
+          "credit": "Origamimonkey / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Schemat dwóch rodzajów struktur DNA origami",
+          "caption": "Grafika pokazująca dwa typy struktur DNA origami."
+        },
+        "caption": {
+          "credit": "Origamimonkey / Wikimedia Commons",
+          "text": "Grafika pokazuje dwa rodzaje struktur DNA origami. Tak wyglądają kształty, w które naukowcy składają nić DNA."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-06",
+        "who": "Kalifornia",
+        "initials": "KA",
+        "category": "Historia",
+        "hype": 2,
+        "title": "W Kalifornii powstała społeczność pendżabsko-meksykańska. Imigranci z Indii żenili się tam z Meksykankami",
+        "summary": "Na początku XX wieku imigranci z Pendżabu i Meksykanki w Kalifornii zakładali wspólne rodziny. Tak powstała osobna społeczność z własną kuchnią.",
+        "body": [
+          "Na początku XX wieku do kalifornijskich dolin Imperial i Central przyjeżdżali do pracy na farmach mężczyźni z Pendżabu. Obie grupy, Pendżabczycy i Meksykanie, były wtedy w Kalifornii dyskryminowane, a mieszane małżeństwa dały początek społeczności nazywanej Punjabi Mexican Americans.",
+          "Pierwsze takie rodziny pojawiły się ok. 1907 roku, a większość osiadła w Yuba City. Z połączenia dwóch kultur wzięła się też mieszana, pendżabsko-meksykańska kuchnia."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Punjabi_Mexican_Americans"
+          },
+          {
+            "name": "Sikh Pioneers (archiwum)",
+            "url": "https://web.archive.org/web/20070609180326/http://www.sikhpioneers.org/cpma.html"
+          }
+        ],
+        "insta": {
+          "tytul": "W Kalifornii powstała społeczność pendżabsko-meksykańska",
+          "opis": "Ponad 100 lat temu imigranci z Pendżabu żenili się z Meksykankami. Wyszła z tego osobna społeczność i własna kuchnia 🌮"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/SinghYubaCity.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:SinghYubaCity.jpg",
+          "credit": "autor nieznany / Wikimedia Commons, Public domain",
+          "alt": "Archiwalne zdjęcie z Yuba City w Kalifornii",
+          "caption": "Archiwalne zdjęcie z Yuba City, gdzie osiadła większość pendżabsko-meksykańskich rodzin."
+        },
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons",
+          "text": "Archiwalne zdjęcie z Yuba City, gdzie osiadła większość pendżabsko-meksykańskich rodzin. To miasto było centrum tej społeczności."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-05": {
     "date": "2026-12-05",
     "ryby": [],
