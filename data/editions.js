@@ -6,6 +6,176 @@ window.HYPERS_EDITIONS = {
     "luz": [
       {
         "region": "pl",
+        "published": "2026-12-06",
+        "who": "EKIPA WK",
+        "initials": "WK",
+        "category": "YouTube",
+        "hype": 3,
+        "title": "Ekipa WK szuka „największego idioty na YouTube”. Nowy film ma prawie 170 tys. wyświetleń w kilka godzin",
+        "summary": "Ekipa WK opublikowała w niedzielę rano ponad 40-minutowy film „Szukamy największego idioty na YouTube”. Do popołudnia obejrzało go prawie 170 tys. osób.",
+        "body": [
+          "Ekipa WK wrzuciła na swój kanał nowy odcinek pod tytułem „Szukamy największego idioty na YouTube”. Film trwa ponad 41 minut i pojawił się w niedzielę, 6 grudnia, przed 10:00.",
+          "Około 14:15 materiał miał blisko 167 tys. wyświetleń, prawie 9,8 tys. polubień i ponad 360 komentarzy.",
+          "W opisie twórcy promują swoją markę DZIK i zachęcają do współtworzenia sieci darmowych siłowni DZIK GYM. Widzowie w komentarzach dyskutują głównie o gościach odcinka i dopingują kanał w drodze do miliona subskrypcji."
+        ],
+        "sources": [
+          {
+            "name": "EKIPA WK / YouTube",
+            "url": "https://www.youtube.com/watch?v=t-ttQuXhhZU",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=t-ttQuXhhZU",
+        "caption": {
+          "credit": "EKIPA WK / YouTube",
+          "text": "Miniatura nowego filmu Ekipy WK, w którym twórcy „szukają największego idioty na YouTube”. To ich niedzielny odcinek, który w kilka godzin zbliżył się do 170 tys. wyświetleń."
+        },
+        "ig": [
+          "wkdzik"
+        ],
+        "insta": {
+          "tytul": "Ekipa WK szuka największego idioty na YouTube",
+          "opis": "Nowy, ponad 40-minutowy odcinek wleciał w niedzielę rano i w kilka godzin zebrał prawie 170 tys. wyświetleń."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/t-ttQuXhhZU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/t-ttQuXhhZU/hqdefault.jpg",
+          "credit": "EKIPA WK / YouTube",
+          "href": "https://www.youtube.com/watch?v=t-ttQuXhhZU",
+          "alt": "Miniatura filmu Ekipy WK „Szukamy największego idioty na YouTube”",
+          "caption": "Kadr z filmu Ekipy WK."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-06",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gaming",
+        "hype": 2,
+        "title": "Arkadikuss o pierwszym zwiastunie Iron Mana: zbroja wygląda dobrze, ale Chicago jest puste",
+        "summary": "Arkadikuss nagrał reakcję na pierwszy zwiastun gry Marvel's Iron Man od EA Motive. Chwali model postaci, ale zarzuca zwiastunowi pustą panoramę miasta i sztywną walkę.",
+        "body": [
+          "Arkadikuss opublikował 25-minutowy film „Marvel's Iron Man – zwiastun mnie NIE przekonał”, w którym ocenia pierwszy zwiastun gry od studia EA Motive.",
+          "Jak sam streszcza w opisie, zbroja i model Tony'ego Starka wyglądają dobrze, ale panorama Chicago wydaje mu się kanciasta i pusta, a fragmenty walki sztywne i schematyczne. Latanie trudno według niego porównać z bujaniem się na sieci w Spider-Manie od Insomniac.",
+          "Twórca dodaje, że Motive mimo wszystko budzi zaufanie dzięki remake'owi Dead Space. Omawia też szczegóły, które według doniesień pojawiły się w sieci, m.in. personalizację zbroi i pokaz rozgrywki w styczniu; wydawca ich nie potwierdził. Gra ma ukazać się w 2027 roku."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=tN1z80AtPDw",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=tN1z80AtPDw",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura reakcji Arkadikussa na pierwszy zwiastun Marvel's Iron Man. W filmie twórca ocenia zwiastun i porównuje latanie z Spider-Manem od Insomniac."
+        },
+        "insta": {
+          "tytul": "Arkadikuss obejrzał zwiastun Iron Mana i nie jest przekonany",
+          "opis": "Zbroja wygląda dobrze, ale Chicago według niego jest puste, a walka sztywna. Gra ma wyjść w 2027."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/tN1z80AtPDw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/tN1z80AtPDw/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=tN1z80AtPDw",
+          "alt": "Miniatura filmu Arkadikussa o zwiastunie Marvel's Iron Man",
+          "caption": "Kadr z filmu Arkadikussa."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-06",
+        "who": "SmileSlow",
+        "initials": "SS",
+        "category": "YouTube",
+        "hype": 2,
+        "title": "SmileSlow kupił swojemu psu wszystkie „porzucone” produkty ze sklepu",
+        "summary": "SmileSlow wrzucił film, w którym kupuje dla swojego psa wszystkie porzucone produkty. Widzowie w komentarzach proszą o kolejne spotkania z fanami.",
+        "body": [
+          "SmileSlow opublikował w niedzielę rano 17-minutowy film „Kupuje wszystkie porzucone produkty dla mojego psa!”.",
+          "Około 14:15 film miał prawie 20 tys. wyświetleń i ponad 570 polubień.",
+          "W komentarzach widzowie chwalą odcinek i proszą twórcę o spotkania z fanami w kolejnych miastach, m.in. w Poznaniu i Wrocławiu."
+        ],
+        "sources": [
+          {
+            "name": "SmileSlow / YouTube",
+            "url": "https://www.youtube.com/watch?v=Pp73rnZpkKY",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Pp73rnZpkKY",
+        "caption": {
+          "credit": "SmileSlow / YouTube",
+          "text": "Miniatura nowego filmu SmileSlowa, w którym robi zakupy dla swojego psa. To jego niedzielny odcinek na głównym kanale."
+        },
+        "ig": [
+          "smilesloww"
+        ],
+        "insta": {
+          "tytul": "SmileSlow kupił psu wszystkie porzucone produkty",
+          "opis": "Nowy odcinek wleciał w niedzielę, a fani w komentarzach dopominają się o spotkania w Poznaniu i Wrocławiu 🐶"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Pp73rnZpkKY/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Pp73rnZpkKY/hqdefault.jpg",
+          "credit": "SmileSlow / YouTube",
+          "href": "https://www.youtube.com/watch?v=Pp73rnZpkKY",
+          "alt": "Miniatura filmu SmileSlowa o zakupach dla psa",
+          "caption": "Kadr z filmu SmileSlowa."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-06",
+        "who": "Jynxzi",
+        "initials": "JY",
+        "category": "Streaming",
+        "hype": 3,
+        "title": "Jynxzi streamuje z Las Vegas. Drugi dzień IRL ma ponad 1,3 mln wyświetleń",
+        "summary": "Jynxzi wrzucił na YouTube zapis drugiego dnia streamu IRL z Las Vegas. Ponad 6,5-godzinne nagranie w kilka godzin przekroczyło 1,3 mln wyświetleń.",
+        "body": [
+          "Jynxzi, jeden z największych streamerów w USA, kontynuuje serię streamów na żywo z Las Vegas. Na YouTube trafił zapis drugiego dnia, „Las Vegas IRL Stream Day 2”.",
+          "Nagranie trwa ponad 6,5 godziny. Około 14:15 polskiego czasu miało ponad 1,3 mln wyświetleń i ok. 10,7 tys. polubień.",
+          "Widzowie w komentarzach piszą, że streamy tej paczki znajomych są coraz lepsze, i najczęściej wspominają scenę, w której jeden z uczestników wszedł do basenu w bluzie."
+        ],
+        "sources": [
+          {
+            "name": "Jynxzi / YouTube",
+            "url": "https://www.youtube.com/watch?v=flhibZHL_R0",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=flhibZHL_R0",
+        "caption": {
+          "credit": "Jynxzi / YouTube",
+          "text": "Miniatura zapisu drugiego dnia streamu IRL Jynxziego z Las Vegas. To ponad 6,5-godzinne nagranie, które w kilka godzin przebiło 1,3 mln wyświetleń."
+        },
+        "insta": {
+          "tytul": "Jynxzi streamuje z Las Vegas, drugi dzień ma już 1,3 mln wyświetleń",
+          "opis": "Ponad 6,5 godziny na żywo z Vegas. Widzowie najbardziej zapamiętali skok do basenu w bluzie."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/flhibZHL_R0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/flhibZHL_R0/hqdefault.jpg",
+          "credit": "Jynxzi / YouTube",
+          "href": "https://www.youtube.com/watch?v=flhibZHL_R0",
+          "alt": "Miniatura streamu Jynxziego z Las Vegas",
+          "caption": "Kadr z nagrania Jynxziego."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
         "published": "2026-12-05",
         "who": "Arkadikuss",
         "initials": "AR",
@@ -206,6 +376,215 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-06",
+        "who": "Londyn",
+        "initials": "LO",
+        "category": "Historia",
+        "hype": 2,
+        "title": "Najstarszy klub dżentelmenów w Londynie zaczynał w 1693 r. jako pijalnia czekolady",
+        "summary": "Klub White's w Londynie założył w 1693 r. Włoch Francesco Bianco. Na początku był to lokal z gorącą czekoladą.",
+        "body": [
+          "White's to najstarszy londyński klub dżentelmenów, uważany za najstarszy prywatny klub na świecie. Zaczynał w Mayfair w 1693 r. jako „Mrs White's Chocolate House”, którą założył włoski imigrant Francesco Bianco.",
+          "W 1778 r. klub przeniósł się do budynku przy St James's Street, w którym działa do dziś."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/White%27s"
+          },
+          {
+            "name": "Historic UK",
+            "url": "https://www.historic-uk.com/CultureUK/Gentlemens-Clubs"
+          }
+        ],
+        "caption": {
+          "credit": "Paul Farmer / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje siedzibę klubu White's przy St James's Street. Klub działa tu od 1778 r."
+        },
+        "insta": {
+          "tytul": "Najstarszy klub dżentelmenów w Londynie zaczynał jako pijalnia czekolady",
+          "opis": "W 1693 r. założył go Włoch Francesco Bianco. Dziś to najstarszy prywatny klub na świecie ☕"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/White%27s_Club_St_James%27s_Street_-_geograph.org.uk_-_1375768.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:White%27s_Club_St_James%27s_Street_-_geograph.org.uk_-_1375768.jpg",
+          "credit": "Paul Farmer / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Fasada budynku klubu White's przy St James's Street w Londynie",
+          "caption": "Siedziba klubu White's przy St James's Street."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-06",
+        "who": "Dania",
+        "initials": "DK",
+        "category": "Rozrywka",
+        "hype": 3,
+        "title": "W duńskim parku rozrywki jest rollercoaster o psich bąkach",
+        "summary": "W parku BonBon-Land w Danii działa kolejka górska „Hundeprutten”, czyli „Psi bąk”. Cały jej motyw kręci się wokół psich gazów.",
+        "body": [
+          "Hundeprutterutchebane, potocznie „Hundeprutten”, to stalowa kolejka górska w parku BonBon-Land na południu Zelandii. Nazwa znaczy dosłownie „kolejka psiego bąka”, a park zrobił z tego cały motyw atrakcji.",
+          "BonBon-Land słynie z takiego humoru, dlatego kolejka regularnie trafia na listy najdziwniejszych parków rozrywki na świecie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Hundeprutterutchebane"
+          },
+          {
+            "name": "Gadling",
+            "url": "https://gadling.com/2007/05/27/very-weird-amusement-parks/"
+          }
+        ],
+        "caption": {
+          "credit": "EosKøge / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje kolejkę Hundeprutten w BonBon-Landzie. Widać na nim atrakcję, o której jest ciekawostka."
+        },
+        "insta": {
+          "tytul": "W Danii jest rollercoaster o psich bąkach. Serio",
+          "opis": "Kolejka w parku BonBon-Land nazywa się dosłownie „psi bąk” i cały jej motyw to psie gazy 🐕"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/BonBon-Lands_forlystelse_Hundeprutterutschebanen_og_Henry.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:BonBon-Lands_forlystelse_Hundeprutterutschebanen_og_Henry.jpg",
+          "credit": "EosKøge at da.wikipedia / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Kolejka górska Hundeprutten w parku BonBon-Land",
+          "caption": "Kolejka Hundeprutten w BonBon-Landzie w Danii."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-06",
+        "who": "Słowenia",
+        "initials": "SI",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Pierwszym zachodnim zespołem, który zagrał w Korei Północnej, był słoweński Laibach",
+        "summary": "Słoweński zespół Laibach, znany z parodiowania totalitarnej estetyki, w 2015 r. jako pierwszy zachodni zespół wystąpił w Korei Północnej.",
+        "body": [
+          "Laibach powstał w 1980 r. w górniczym Trbovlju, jeszcze w Jugosławii. Od początku łączy industrial z parodią symboli totalitaryzmu i militaryzmu, przez co w ojczyźnie bywał cenzurowany. Nagrywał też marszowe przeróbki Beatlesów i Queen.",
+          "W 2015 r. władze Korei Północnej pozwoliły mu zagrać w Pjongjangu. BBC pisało wtedy o pierwszym zagranicznym zespole, który dostał taką zgodę."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Laibach"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/world-asia-33530538"
+          }
+        ],
+        "caption": {
+          "credit": "Gruppe LAIBACH / Wikimedia Commons",
+          "text": "Zdjęcie prasowe zespołu Laibach z 2011 r. To grupa, która kilka lat później zagrała w Korei Północnej."
+        },
+        "insta": {
+          "tytul": "Pierwszy zachodni zespół w Korei Północnej? Słoweński Laibach",
+          "opis": "Grają industrial i parodiują totalitarną estetykę. W 2015 r. dostali zgodę na koncert w Pjongjangu."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/LAIBACH_Press_Photo_2011.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:LAIBACH_Press_Photo_2011.jpg",
+          "credit": "Gruppe LAIBACH / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Członkowie zespołu Laibach na zdjęciu prasowym",
+          "caption": "Zespół Laibach na zdjęciu prasowym z 2011 r."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-06",
+        "who": "Kanada i Dania",
+        "initials": "HI",
+        "category": "Geografia",
+        "hype": 3,
+        "title": "Kanada i Dania przez dekady toczyły „wojnę na whisky” o pustą arktyczną wyspę",
+        "summary": "O wyspę Hansa spierały się Kanada i Dania. Zamiast strzałów zostawiały na niej butelki alkoholu, a w 2022 r. podzieliły ją na pół.",
+        "body": [
+          "Wyspa Hansa to niezamieszkana skała o powierzchni ok. 1,3 km² w cieśninie między kanadyjską Wyspą Ellesmere'a a Grenlandią. Od lat 80. odwiedzający ją Kanadyjczycy i Duńczycy zostawiali tam butelki kanadyjskiej whisky albo duńskiego sznapsa, dlatego spór nazwano „wojną na whisky”.",
+          "W 2022 r. oba kraje podzieliły wyspę mniej więcej na pół, wzdłuż szczeliny biegnącej z północy na południe. Przy podpisaniu umowy strony wymieniły się alkoholem, a Kanada zyskała lądową granicę z Królestwem Danii."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Hans_Island"
+          },
+          {
+            "name": "CBC News",
+            "url": "https://www.cbc.ca/news/politics/canada-denmark-reach-hans-island-deal-after-50-year-dispute-1.6487325"
+          },
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2022/06/15/europe-and-canada-have-their-first-land-border-after-whisky-war-deal"
+          }
+        ],
+        "caption": {
+          "credit": "Toubletap / Wikimedia Commons",
+          "text": "Grafika pokazuje położenie wyspy Hansa między Kanadą a Grenlandią. To o nią toczyła się „wojna na whisky”."
+        },
+        "insta": {
+          "tytul": "Kanada i Dania walczyły o wyspę… butelkami whisky",
+          "opis": "Zostawiali sobie na niej alkohol przez dekady. W 2022 r. po prostu podzielili wyspę na pół 🥃"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/HansIsland.png",
+          "href": "https://commons.wikimedia.org/wiki/File:HansIsland.png",
+          "credit": "Toubletap / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Wyspa Hansa w cieśninie Naresa między Kanadą a Grenlandią",
+          "caption": "Wyspa Hansa w cieśninie między Kanadą a Grenlandią."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-06",
+        "who": "USA",
+        "initials": "TU",
+        "category": "Historia",
+        "hype": 2,
+        "title": "Amerykańscy piloci z II wojny założyli „Zakon Żółwi”, klub pijący z zagadkami",
+        "summary": "Zakon Żółwi zaczął się jako nieformalny klub pilotów z II wojny światowej. Zapytany „Jesteś żółwiem?” członek musiał głośno odpowiedzieć ustaloną formułką albo stawiał drinka.",
+        "body": [
+          "Ancient and Honorable Order of Turtles powstał wśród amerykańskich pilotów w czasie II wojny światowej, dla żartu i koleżeństwa. Każdy członek zapytany, czy jest „żółwiem”, musiał głośno odpowiedzieć dosadną formułką, a jeśli tego nie zrobił, stawiał pytającemu drinka.",
+          "Żeby dołączyć, trzeba odpowiedzieć na kilka zagadek, które brzmią wulgarnie, ale mają niewinne rozwiązania."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Ancient_and_Honorable_Order_of_Turtles"
+          },
+          {
+            "name": "Phoenix Masonry (archiwum)",
+            "url": "https://web.archive.org/web/20080828133644/http://www.phoenixmasonry.org/masonicmuseum/fraternalism/turtles.htm"
+          }
+        ],
+        "caption": {
+          "credit": "CoolUsername07 / Wikimedia Commons",
+          "text": "Przypinka Zakonu Żółwi z żółwiem. Taki znaczek nosili członkowie klubu."
+        },
+        "insta": {
+          "tytul": "Piloci z II wojny mieli „Zakon Żółwi”. Kto nie odpowiedział, stawiał drinka",
+          "opis": "Pytanie „jesteś żółwiem?” wymagało głośnej, dosadnej odpowiedzi. Inaczej płaciłeś za kolejkę 🐢"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Y.B.Y.S.A.I.A._Turtle_Pin.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Y.B.Y.S.A.I.A._Turtle_Pin.png",
+          "credit": "CoolUsername07 / Wikimedia Commons, CC0",
+          "alt": "Przypinka w kształcie żółwia z literami Zakonu Żółwi",
+          "caption": "Przypinka Zakonu Żółwi."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-06",

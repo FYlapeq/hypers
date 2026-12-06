@@ -2,12 +2,21 @@
 window.HYPERS_URLS = {
  "2026-12-06": {
   "luz": [
+   "artykuly/2026-12-06/ekipa-wk-szuka-najwiekszego-idioty-na-youtube-nowy-film-ma-prawie-170.html",
+   "artykuly/2026-12-06/arkadikuss-o-pierwszym-zwiastunie-iron-mana-zbroja-wyglada-dobrze-ale.html",
+   "artykuly/2026-12-06/smileslow-kupil-swojemu-psu-wszystkie-porzucone-produkty-ze-sklepu.html",
+   "artykuly/2026-12-06/jynxzi-streamuje-z-las-vegas-drugi-dzien-irl-ma-ponad-1-3-mln.html",
    "artykuly/2026-12-06/twitch-zmienia-szefa-arkadikuss-omowil-co-czeka-nowego-prezesa.html",
    "artykuly/2026-12-06/jacksepticeye-wrocil-z-thankmas-ponad-8-godzinny-stream-zbieral.html",
    "artykuly/2026-12-06/fortnite-konczy-z-rozdzialami-po-evencie-out-of-time-wystartowal.html",
    "artykuly/2026-12-06/drwal-obejrzal-caly-serial-pierscienie-wladzy-za-jednym-podejsciem.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-06/najstarszy-klub-dzentelmenow-w-londynie-zaczynal-w-1693-r-jako.html",
+   "artykuly/2026-12-06/w-dunskim-parku-rozrywki-jest-rollercoaster-o-psich-bakach.html",
+   "artykuly/2026-12-06/pierwszym-zachodnim-zespolem-ktory-zagral-w-korei-polnocnej-byl.html",
+   "artykuly/2026-12-06/kanada-i-dania-przez-dekady-toczyly-wojne-na-whisky-o-pusta-arktyczna.html",
+   "artykuly/2026-12-06/amerykanscy-piloci-z-ii-wojny-zalozyli-zakon-zolwi-klub-pijacy.html",
    "artykuly/2026-12-06/w-xviii-wieku-we-francji-zbudowano-mechaniczna-kaczke-ktora-jadla.html",
    "artykuly/2026-12-06/w-tajlandii-jest-swiatynny-ogrod-piekla-z-rzezbami-potepionych-dusz.html",
    "artykuly/2026-12-06/do-1921-r-trzy-stany-usa-spieraly-sie-o-kawalek-ziemi-ktory-powstal.html",
