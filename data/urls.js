@@ -1,5 +1,21 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-07": {
+  "luz": [
+   "artykuly/2026-12-07/ksiazulo-obszedl-swiateczne-jarmarki-i-nie-zostawil-suchej-nitki.html",
+   "artykuly/2026-12-07/sidemen-zagrali-w-chowanego-z-30-youtuberami-na-torze-formuly-1.html",
+   "artykuly/2026-12-07/wiedzmin-moze-dostac-ulice-w-warszawie-radni-pragi-polnoc-sa-za.html",
+   "artykuly/2026-12-07/blowek-kupil-najdziwniejsze-rzeczy-z-tiktok-shopa-i-je-przetestowal.html",
+   "artykuly/2026-12-07/sony-patentuje-system-ktory-przewidzi-ze-chcesz-porzucic-gre.html",
+   "artykuly/2026-12-07/linus-tech-tips-pokazal-od-srodka-chinska-fabryke-projektorow.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-07/zmyslony-bog-aborygenow-przetrwal-na-wikipedii-prawie-10-lat-zanim.html",
+   "artykuly/2026-12-07/amerykanski-pisarz-urodzony-w-1870-r-nazywal-sie-curtis-hidden-page.html",
+   "artykuly/2026-12-07/na-twitchu-przez-prawie-dwa-miesiace-bez-przerwy-lecial-seinfeld.html",
+   "artykuly/2026-12-07/jednym-z-najwiekszych-zagrozen-dla-wielorybow-sa-dzis-zaplatane-w-nie.html"
+  ]
+ },
  "2026-12-06": {
   "luz": [
    "artykuly/2026-12-06/ekipa-wk-szuka-najwiekszego-idioty-na-youtube-nowy-film-ma-prawie-170.html",

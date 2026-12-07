@@ -1,5 +1,444 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-07": {
+    "date": "2026-12-07",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-06",
+        "who": "Książulo",
+        "initials": "KS",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "Książulo obszedł świąteczne jarmarki i nie zostawił suchej nitki na części stoisk",
+        "summary": "Nowy film Książula o jarmarkach bożonarodzeniowych w kilkanaście godzin zebrał ponad 940 tys. wyświetleń. Do tego doszły krótkie filmy o chlebie za 50 zł, szaszłyku za 85 zł i pierogu za 10 zł.",
+        "body": [
+          "Książulo wrzucił w sobotę wieczorem ponad 70-minutowy film „Przez takie stoiska ludzie nie lubią jarmarków. Co to ma być?!”. Tytuł mówi wprost, że recenzent nie był zachwycony tym, co zastał na świątecznych stoiskach.",
+          "Równolegle na kanale pojawiły się trzy shortsy z jarmarkowymi cenami: chleb za 50 zł, „suchy szaszłyk” za 85 zł oraz jeden pieróg za 10 zł, który według tytułu kupił na jarmarku Magdy Gessler.",
+          "Według odczytu z 7 grudnia, godz. 6:16, główny film miał ok. 942 tys. wyświetleń, prawie 17 tys. polubień i ponad 1,6 tys. komentarzy. Widzowie w komentarzach najczęściej żartują z obsługi, która przy stoisku rozmawiała przez telefon.",
+          "Jarmarki świąteczne co roku wracają do dyskusji o cenach, a filmy Książula o drogim jedzeniu należą do jego najchętniej oglądanych formatów."
+        ],
+        "sources": [
+          {
+            "name": "Książulo / YouTube",
+            "url": "https://www.youtube.com/watch?v=1ttUSj1nttk",
+            "origin": true
+          },
+          {
+            "name": "Książulo / YouTube (short o pierogu)",
+            "url": "https://www.youtube.com/shorts/XIHvwIvkfdU",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=1ttUSj1nttk",
+        "caption": {
+          "credit": "Książulo / YouTube",
+          "text": "Miniatura filmu, w którym Książulo ocenia stoiska na świątecznych jarmarkach. To z tego materiału pochodzą opisane ceny i reakcje widzów."
+        },
+        "insta": {
+          "tytul": "Książulo poszedł na jarmarki świąteczne i mocno się zdziwił cenami",
+          "opis": "Chleb za 50 zł, szaszłyk za 85 zł i pieróg za dychę. Film w niecałą dobę zrobił ponad 900 tys. wyświetleń."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/1ttUSj1nttk/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/1ttUSj1nttk/hqdefault.jpg",
+          "credit": "Książulo / YouTube",
+          "href": "https://www.youtube.com/watch?v=1ttUSj1nttk",
+          "alt": "Miniatura filmu Książula o jarmarkach świątecznych",
+          "caption": "Kadr z filmu Książula o stoiskach na jarmarkach."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-06",
+        "who": "Sidemen",
+        "initials": "SD",
+        "category": "YouTube",
+        "hype": 3,
+        "ig": [
+          "sidemen"
+        ],
+        "title": "Sidemen zagrali w chowanego z 30 youtuberami na torze Formuły 1",
+        "summary": "Nowy odcinek Sidemen Sunday to prawie dwugodzinna zabawa w chowanego na torze F1. W niecałą dobę film obejrzało prawie 1,5 mln osób.",
+        "body": [
+          "Brytyjska grupa Sidemen opublikowała w niedzielę film „Sidemen Hide & Seek vs 30 YouTubers at F1 Race Track”. Odcinek trwa niemal dwie godziny.",
+          "Według odczytu z 7 grudnia, godz. 6:16, film miał ok. 1,47 mln wyświetleń, ponad 36 tys. polubień i prawie 2 tys. komentarzy.",
+          "Widzowie najczęściej wspominają w komentarzach okrzyki „Sidemen” w wykonaniu Simona i jednego z uczestników, który ukrywał się na widoku i długo marzł. Jeden z zaproszonych twórców podziękował w komentarzu za zaproszenie i napisał, że był blisko wygranej."
+        ],
+        "sources": [
+          {
+            "name": "Sidemen / YouTube",
+            "url": "https://www.youtube.com/watch?v=9VRqCrC_FRA",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=9VRqCrC_FRA",
+        "caption": {
+          "credit": "Sidemen / YouTube",
+          "text": "Miniatura niedzielnego odcinka Sidemen, w którym grupa bawi się w chowanego na torze wyścigowym. Statystyki i reakcje w newsie dotyczą tego filmu."
+        },
+        "insta": {
+          "tytul": "Sidemen zrobili chowanego z 30 youtuberami na torze F1",
+          "opis": "Prawie dwie godziny szukania ludzi po całym torze. W niecałą dobę prawie 1,5 mln wyświetleń."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/9VRqCrC_FRA/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/9VRqCrC_FRA/hqdefault.jpg",
+          "credit": "Sidemen / YouTube",
+          "href": "https://www.youtube.com/watch?v=9VRqCrC_FRA",
+          "alt": "Miniatura filmu Sidemen z chowanym na torze F1",
+          "caption": "Kadr z filmu Sidemen Hide & Seek na torze F1."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-06",
+        "who": "LootBox",
+        "initials": "LB",
+        "category": "Miasto",
+        "hype": 3,
+        "ig": [
+          "lootbox_news"
+        ],
+        "title": "Wiedźmin może dostać ulicę w Warszawie. Radni Pragi-Północ są za",
+        "summary": "Radni Pragi-Północ poparli nazwanie jednej z ulic na Golędzinowie imieniem Geralta. Ostatnie słowo należy do Rady Warszawy. Temat omówił LootBox.",
+        "body": [
+          "Propozycja dotyczy trzech odcinków ulic na osiedlu Golędzinów na Pradze-Północ, w pobliżu ul. Jagiellońskiej, gdzie siedzibę ma CD Projekt RED. Według Spider's Web mają się nazywać Kaponiery, Esplanady oraz Geralta.",
+          "W listopadzie projekt wstępnie zaopiniowała Warszawska Komisja ds. Nazewnictwa, a radni dzielnicy poparli go stosunkiem głosów 10 do 0 przy 2 wstrzymujących się. TVP Info pisze o pozytywnej opinii radnych dla ulicy Geralta z Rivii.",
+          "To jeszcze nie przesądza sprawy: decyzję podejmie Rada Warszawy. Termin głosowania nie jest znany.",
+          "Nieopodal rośnie ponad stuletni dąb, który zainspirował twórców Drzewem Wisielców z „Wiedźmina 3”. LootBox opowiedział o sprawie w sobotnim przeglądzie newsów."
+        ],
+        "sources": [
+          {
+            "name": "LootBox / YouTube",
+            "url": "https://www.youtube.com/watch?v=FqaMVj59VpY",
+            "origin": true
+          },
+          {
+            "name": "Spider's Web",
+            "url": "https://spidersweb.pl/2026/12/ulica-geralta-coraz-blizej-wiedzmin-bedzie-obok-drzewa-wisielcow.html"
+          },
+          {
+            "name": "TVP Info",
+            "url": "https://www.tvp.info/96871593/warszawa-ulica-geralta-z-riwii-wiedzmin-bedzie-mial-swoja-ulice-na-pradze-polnoc"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=FqaMVj59VpY",
+        "caption": {
+          "credit": "LootBox / YouTube",
+          "text": "Miniatura przeglądu LootBoxa, w którym jeden z tematów to ulica Geralta w Warszawie. Szczegóły decyzji radnych potwierdzają Spider's Web i TVP Info."
+        },
+        "insta": {
+          "tytul": "Geralt może mieć swoją ulicę w Warszawie",
+          "opis": "Radni Pragi-Północ są za, ulica byłaby blisko siedziby CD Projekt RED. Teraz decyduje Rada Warszawy."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/FqaMVj59VpY/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/FqaMVj59VpY/hqdefault.jpg",
+          "credit": "LootBox / YouTube",
+          "href": "https://www.youtube.com/watch?v=FqaMVj59VpY",
+          "alt": "Miniatura przeglądu newsów LootBoxa",
+          "caption": "Kadr z przeglądu LootBoxa z 6 grudnia."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-06",
+        "who": "Blowek",
+        "initials": "BL",
+        "category": "Zakupy",
+        "hype": 3,
+        "title": "Blowek kupił najdziwniejsze rzeczy z TikTok Shopa i je przetestował",
+        "summary": "Blowek sprawdził produkty, które TikTok Shop wciska użytkownikom w każdym scrollu. Zapowiada też, że przy 20 tys. łapek kupi 100 kolejnych rzeczy.",
+        "body": [
+          "W opisie filmu Blowek pisze, że TikTok Shop „zalał tiktoka” i nie da się przeglądać platformy bez trafienia na kogoś, kto sprzedaje produkt, który rzekomo odmieni życie. Dlatego postanowił kupić i przetestować takie rzeczy.",
+          "Film trwa ok. 20 minut. Według odczytu z 7 grudnia, godz. 6:16, miał prawie 99 tys. wyświetleń i ok. 1,6 tys. polubień.",
+          "Twórca zapowiedział kontynuację: jeśli film zbierze 20 tys. łapek w górę, kupi 100 produktów z TikTok Shopa. Widzowie w komentarzach podsuwają, żeby zamawiał z innego konta, by sprawdzić, czy sklepy nie wysyłają mu lepszych egzemplarzy."
+        ],
+        "sources": [
+          {
+            "name": "Blowek / YouTube",
+            "url": "https://www.youtube.com/watch?v=6w5K6nVw6Pc",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=6w5K6nVw6Pc",
+        "caption": {
+          "credit": "Blowek / YouTube",
+          "text": "Miniatura filmu, w którym Blowek testuje produkty z TikTok Shopa. Opis i zapowiedź kontynuacji pochodzą z tego materiału."
+        },
+        "insta": {
+          "tytul": "Blowek kupił najdziwniejsze rzeczy z TikTok Shopa",
+          "opis": "Chciał sprawdzić, czy te produkty z reklam naprawdę coś zmieniają. Przy 20 tys. łapek obiecuje kupić kolejne 100."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/6w5K6nVw6Pc/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/6w5K6nVw6Pc/hqdefault.jpg",
+          "credit": "Blowek / YouTube",
+          "href": "https://www.youtube.com/watch?v=6w5K6nVw6Pc",
+          "alt": "Miniatura filmu Blowka o TikTok Shopie",
+          "caption": "Kadr z filmu Blowka o zakupach z TikTok Shopa."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-06",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gaming",
+        "hype": 3,
+        "title": "Sony patentuje system, który przewidzi, że chcesz porzucić grę. Arkadikuss omówił zgłoszenie",
+        "summary": "Według zgłoszenia patentowego Sony system ma wyczuć moment, w którym gracz może rzucić grę, i podsunąć mu pomoc, nawet niższy poziom trudności. Arkadikuss opisał też zmiany Xboxa dla twórców gier.",
+        "body": [
+          "W nowym materiale Arkadikuss omawia zgłoszenie patentowe Sony. Opisany w nim system miałby przewidywać, kiedy gracz może porzucić grę, i proponować mu przedmioty, poradniki, inne zadania albo czasowe obniżenie poziomu trudności. Twórca zwraca uwagę, że kluczowe jest, czy gracz sam o tym zdecyduje.",
+          "Druga część filmu dotyczy Xboxa. 2 grudnia Microsoft ogłosił zmiany dla twórców gier: znika wymóg wstępnego zatwierdzania pomysłu na grę, co według firmy skraca procedurę nawet o 14 dni roboczych, a w programie Playtest można organizować prywatne testy dla maksymalnie 10 tys. osób.",
+          "Arkadikuss przywołuje też doniesienia Toma Warrena z The Verge, że Microsoft jest blisko sprzedaży studia Arkane Lyon. Umowy jeszcze nie podpisano. Widzowie w komentarzach przypominają, że propozycję obniżenia trudności po kilku porażkach znają już z wielu gier."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=CCy4OoNogeg",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=CCy4OoNogeg",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu Arkadikussa o patencie Sony i zmianach Xboxa. Opisane szczegóły pochodzą z opisu tego materiału."
+        },
+        "insta": {
+          "tytul": "Sony chce wiedzieć, kiedy masz dość gry, zanim ją rzucisz",
+          "opis": "W zgłoszeniu patentowym system podsuwa wtedy pomoc, a nawet obniża poziom trudności. Arkadikuss rozłożył to na części."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/CCy4OoNogeg/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/CCy4OoNogeg/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=CCy4OoNogeg",
+          "alt": "Miniatura filmu Arkadikussa o patencie Sony",
+          "caption": "Kadr z filmu Arkadikussa z 6 grudnia."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-06",
+        "who": "Linus Tech Tips",
+        "initials": "LT",
+        "category": "Technologia",
+        "hype": 2,
+        "title": "Linus Tech Tips pokazał od środka chińską fabrykę projektorów",
+        "summary": "Ekipa Linus Tech Tips pojechała do Chin do fabryki XGIMI i pokazała, jak powstają projektory: od składania silnika świetlnego po kontrolę jakości. Film jest sponsorowany przez producenta.",
+        "body": [
+          "Nowy film kanału Linus Tech Tips to wizyta w fabryce firmy XGIMI w Chinach. Jak czytamy w opisie, ekipa pokazuje montaż silnika świetlnego, precyzyjną optykę, produkcję soczewek i kontrolę jakości. Materiał jest sponsorowany przez XGIMI.",
+          "Przy okazji twórcy testują inne produkty firmy: inteligentne okulary MemoMind i grawerki laserowe MakeZen.",
+          "Według odczytu z 7 grudnia, godz. 6:16, film miał prawie 590 tys. wyświetleń. Widzowie w komentarzach chwalą format wycieczek po fabrykach i zwracają uwagę, że soczewki są odlewane z żywicy, co może tłumaczyć, czemu projektory tanieją."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=i06U2avzGl0",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=i06U2avzGl0",
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "Miniatura filmu z wizyty w fabryce projektorów XGIMI. Informacje o zawartości i sponsorze pochodzą z opisu filmu."
+        },
+        "insta": {
+          "tytul": "Linus Tech Tips wszedł do fabryki projektorów w Chinach",
+          "opis": "Od soczewek po kontrolę jakości. Komentujący dziwią się, że soczewki robi się tam z żywicy."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/i06U2avzGl0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/i06U2avzGl0/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=i06U2avzGl0",
+          "alt": "Miniatura filmu Linus Tech Tips z fabryki projektorów",
+          "caption": "Kadr z filmu o fabryce projektorów XGIMI."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-07",
+        "who": "Internet",
+        "initials": "WI",
+        "category": "Internet",
+        "hype": 3,
+        "title": "Zmyślony bóg Aborygenów przetrwał na Wikipedii prawie 10 lat, zanim ktoś odkrył mistyfikację",
+        "summary": "Artykuł o bóstwie Jar'Edo Wens był od początku zmyślony. Wykryto go dopiero w listopadzie 2014 r., a usunięto w marcu 2015.",
+        "body": [
+          "Hasło o rzekomym bóstwie australijskich Aborygenów istniało na angielskiej Wikipedii prawie dekadę. W chwili wykrycia była to najdłużej działająca mistyfikacja w historii Wikipedii, choć później ten rekord pobito.",
+          "Historię opisał m.in. „Washington Post” w 2015 roku."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Jar%27Edo_Wens_hoax"
+          },
+          {
+            "name": "The Washington Post (archiwum)",
+            "url": "https://web.archive.org/web/20150419001603/http://www.washingtonpost.com/news/the-intersect/wp/2015/04/15/the-great-wikipedia-hoax/"
+          }
+        ],
+        "insta": {
+          "tytul": "Ktoś wymyślił boga i wrzucił go na Wikipedię. Wisiał tam prawie 10 lat",
+          "opis": "Hasło o „bóstwie Aborygenów” Jar'Edo Wens wykryto dopiero w 2014 r. Wtedy był to rekord wśród fejków na Wikipedii."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/Jar%27Edo_Wens_contributor.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Jar%27Edo_Wens_contributor.png",
+          "credit": "PseudoSkull / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Zrzut z Wikipedii związany z autorem hasła Jar'Edo Wens",
+          "caption": "Grafika z Wikimedia Commons ilustrująca mistyfikację Jar'Edo Wens."
+        },
+        "caption": {
+          "credit": "PseudoSkull / Wikimedia Commons",
+          "text": "Grafika z Wikimedia Commons związana z hasłem Jar'Edo Wens. Pokazuje temat mistyfikacji, o której jest ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-07",
+        "who": "USA",
+        "initials": "US",
+        "category": "Ludzie",
+        "hype": 3,
+        "title": "Amerykański pisarz urodzony w 1870 r. nazywał się Curtis Hidden Page, czyli „ukryta strona”",
+        "summary": "Curtis Hidden Page był pedagogiem i pisarzem. Żył w latach 1870–1946, na długo przed internetem, a jego nazwisko brzmi jak termin z sieci.",
+        "body": [
+          "Curtis Hidden Page (1870–1946) był amerykańskim nauczycielem akademickim i pisarzem. Jego dokumenty przechowuje biblioteka rzadkich książek Uniwersytetu Columbia.",
+          "Internauci wpisali go na listę nietypowych artykułów Wikipedii, bo jego drugie imię i nazwisko razem dają „hidden page”, czyli ukrytą stronę."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Curtis_Hidden_Page"
+          },
+          {
+            "name": "Columbia University Rare Book & Manuscript Library",
+            "url": "https://findingaids.library.columbia.edu/ead/nnc-rb/ldpd_4079193"
+          }
+        ],
+        "insta": {
+          "tytul": "Ten pan nazywał się Curtis Hidden Page. Czyli „ukryta strona”",
+          "opis": "Żył w latach 1870–1946, był pisarzem i wykładowcą. Internetu nie doczekał, ale nazwisko ma jak z niego."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Picture_of_Curtis_Hidden_Page.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Picture_of_Curtis_Hidden_Page.jpg",
+          "credit": "Pach / Wikimedia Commons, Public domain",
+          "alt": "Portret Curtisa Hiddena Page'a",
+          "caption": "Curtis Hidden Page na zdjęciu portretowym."
+        },
+        "caption": {
+          "credit": "Pach / Wikimedia Commons",
+          "text": "Portret Curtisa Hiddena Page’a z Wikimedia Commons. To osoba, której dotyczy ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-07",
+        "who": "Twitch",
+        "initials": "TW",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Na Twitchu przez prawie dwa miesiące bez przerwy leciał „Seinfeld” wymyślany na żywo przez AI",
+        "summary": "„Nothing, Forever” to animowany sitcom-parodia „Seinfelda”, w którym scenariusz pisze AI, a głosy daje syntezator mowy. Pierwszy sezon nadawano od 14 grudnia 2022 do 6 lutego 2023.",
+        "body": [
+          "Projekt stworzył kolektyw Mismatch Media. Postacie w retro, niskorozdzielczej grafice 3D odgrywają scenki generowane przez sztuczną inteligencję, a całość leci jako niekończący się stream.",
+          "Pierwszy sezon nadawany był na Twitchu bez przerwy do 6 lutego 2023 r., kiedy kanał został czasowo zawieszony."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Nothing,_Forever"
+          },
+          {
+            "name": "PC Gamer",
+            "url": "https://www.pcgamer.com/watch-ai-generate-weird-seinfeld-episodes-about-nothing-forever/"
+          }
+        ],
+        "insta": {
+          "tytul": "Na Twitchu leciał „Seinfeld”, którego na żywo pisało AI. Non stop",
+          "opis": "Sitcom „Nothing, Forever” szedł bez przerwy od grudnia 2022 do lutego 2023, aż kanał zawieszono."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nothing_Forever_logo.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Nothing_Forever_logo.png",
+          "credit": "Mismatch Media / Wikimedia Commons, Public domain",
+          "alt": "Logo serialu Nothing, Forever",
+          "caption": "Logo generowanego przez AI sitcomu „Nothing, Forever”."
+        },
+        "caption": {
+          "credit": "Mismatch Media / Wikimedia Commons",
+          "text": "Logo sitcomu „Nothing, Forever” z Wikimedia Commons. To ten projekt był nadawany na Twitchu."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-07",
+        "who": "Wieloryby",
+        "initials": "WL",
+        "category": "Przyroda",
+        "hype": 2,
+        "title": "Jednym z największych zagrożeń dla wielorybów są dziś zaplątane w nie sieci i liny rybackie",
+        "summary": "Wieloryby zaplątują się w porzucony lub zerwany sprzęt rybacki i ciągną go za sobą. Utrudnia im to pływanie i zdobywanie pokarmu.",
+        "body": [
+          "Zjawisko nazywa się po angielsku whale entanglement. Sprzęt bywa zgubiony, porzucony albo zrywa się w trakcie połowów i zostaje na ciele zwierzęcia.",
+          "Smithsonian również wymienia zaplątanie w sprzęt rybacki wśród największych dzisiejszych zagrożeń dla wielorybów."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Whale_entanglement"
+          },
+          {
+            "name": "Smithsonian Ocean (archiwum)",
+            "url": "https://web.archive.org/web/20260208114350/https://www.ocean.si.edu/ocean-life/marine-mammals/slow-down-right-whales"
+          }
+        ],
+        "insta": {
+          "tytul": "Wielorybom dziś bardzo groźne są… sieci rybackie",
+          "opis": "Zwierzęta zaplątują się w zgubione liny i boje i ciągną je za sobą. To utrudnia im pływanie i jedzenie."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Humpback%E2%80%93floats%E2%80%93Australia%E2%80%93Sharyn%C2%B7Coffee_%28cropped%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Humpback%E2%80%93floats%E2%80%93Australia%E2%80%93Sharyn%C2%B7Coffee_(cropped).jpg",
+          "credit": "Sharyn Coffee / Wikimedia Commons, CC BY 4.0",
+          "alt": "Humbak z zaplątanymi bojami rybackimi u wybrzeży Australii",
+          "caption": "Humbak ciągnący za sobą boje rybackie, Australia."
+        },
+        "caption": {
+          "credit": "Sharyn Coffee / Wikimedia Commons",
+          "text": "Zdjęcie humbaka z zaplątanymi bojami z Wikimedia Commons. Pokazuje dokładnie zjawisko opisane w ciekawostce."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-06": {
     "date": "2026-12-06",
     "ryby": [],
