@@ -2,6 +2,7 @@
 window.HYPERS_URLS = {
  "2026-12-07": {
   "luz": [
+   "artykuly/2026-12-07/ishowspeed-streamuje-z-chin-ponad-5-5-godzinny-stream-ma-9-5-mln.html",
    "artykuly/2026-12-07/ksiazulo-obszedl-swiateczne-jarmarki-i-nie-zostawil-suchej-nitki.html",
    "artykuly/2026-12-07/sidemen-zagrali-w-chowanego-z-30-youtuberami-na-torze-formuly-1.html",
    "artykuly/2026-12-07/wiedzmin-moze-dostac-ulice-w-warszawie-radni-pragi-polnoc-sa-za.html",
@@ -10,6 +11,14 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-07/linus-tech-tips-pokazal-od-srodka-chinska-fabryke-projektorow.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-07/jeden-z-ksiezycow-saturna-wyglada-jak-gwiazda-smierci-z-gwiezdnych.html",
+   "artykuly/2026-12-07/w-australii-stoi-ponad-tysiac-gigantycznych-rzezb-np-wielki-banan-czy.html",
+   "artykuly/2026-12-07/w-2018-r-mieszkancy-hawajow-dostali-na-telefony-alarm-o-nadlatujacej.html",
+   "artykuly/2026-12-07/w-1917-r-w-fatimie-dziesiatki-tysiecy-ludzi-zebraly-sie-by-zobaczyc.html",
+   "artykuly/2026-12-07/istnieja-atomowe-szachy-w-ktorych-kazde-bicie-wysadza-figury-dookola.html",
+   "artykuly/2026-12-07/w-1959-r-amerykanska-poczta-wyslala-3000-listow-pociskiem-rakietowym.html",
+   "artykuly/2026-12-07/w-serbskim-zrenjaninie-stoi-most-pod-ktorym-nie-ma-rzeki.html",
+   "artykuly/2026-12-07/w-japonii-ok-80-domow-ma-elektroniczne-toalety-z-funkcja-bidetu.html",
    "artykuly/2026-12-07/zmyslony-bog-aborygenow-przetrwal-na-wikipedii-prawie-10-lat-zanim.html",
    "artykuly/2026-12-07/amerykanski-pisarz-urodzony-w-1870-r-nazywal-sie-curtis-hidden-page.html",
    "artykuly/2026-12-07/na-twitchu-przez-prawie-dwa-miesiace-bez-przerwy-lecial-seinfeld.html",

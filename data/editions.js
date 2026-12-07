@@ -5,6 +5,55 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "world",
+        "published": "2026-12-07",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Stream IRL",
+        "hype": 4,
+        "title": "IShowSpeed streamuje z Chin. Ponad 5,5-godzinny stream ma 9,5 mln wyświetleń",
+        "summary": "IShowSpeed wrzucił na YouTube zapis streamu IRL z Chin. W kilka godzin od publikacji nagranie zebrało ponad 9,5 mln wyświetleń, a widzowie w komentarzach najczęściej chwalą jego chiński.",
+        "body": [
+          "IShowSpeed opublikował na YouTube nagranie „irl stream in China”. Zapis trwa ok. 5 godzin i 40 minut, a 7 grudnia ok. 14:15 miał już ponad 9,5 mln wyświetleń i blisko 150 tys. polubień.",
+          "To ciąg dalszy azjatyckiej trasy, której trailer Speed pokazał kilka dni temu. Tego samego dnia na kanale pojawiły się też krótkie filmy z Szanghaju, m.in. „I REUNITED WITH UNC IN CHINA” i „I REUNITED WITH RONALDO IN SHANGHAI”, każdy z kilkuset tysiącami wyświetleń.",
+          "W najwyżej ocenianych komentarzach widzowie, także z Chin, piszą głównie o tym, jak dobrze Speed radzi sobie po chińsku po krótkiej nauce. Część żartuje, że stream jest „w 70% po chińsku i w 40% po angielsku”."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube",
+            "url": "https://www.youtube.com/watch?v=FWJVFJXMqPU",
+            "origin": true
+          },
+          {
+            "name": "IShowSpeed / YouTube (short z Szanghaju)",
+            "url": "https://www.youtube.com/shorts/5g2jr3-O-vY",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=FWJVFJXMqPU",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/FWJVFJXMqPU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/FWJVFJXMqPU/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/watch?v=FWJVFJXMqPU",
+          "alt": "Miniatura streamu IRL IShowSpeeda z Chin",
+          "caption": "Miniatura zapisu streamu IShowSpeeda z Chin."
+        },
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "To zapis całego streamu z Chin, o którym piszemy. Pokazuje skalę: ponad 9,5 mln wyświetleń w kilka godzin od wrzucenia na YouTube."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "IShowSpeed streamuje z Chin i mówi po chińsku. Ludzie są w szoku",
+          "opis": "Zapis streamu z Chin trwa ponad 5,5 godziny i ma już 9,5 mln wyświetleń. W komentarzach wszyscy chwalą jego chiński."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "pl",
         "published": "2026-12-06",
         "who": "Książulo",
@@ -273,6 +322,334 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-07",
+        "who": "Kosmos",
+        "initials": "MI",
+        "category": "Kosmos",
+        "hype": 4,
+        "title": "Jeden z księżyców Saturna wygląda jak Gwiazda Śmierci z „Gwiezdnych wojen”",
+        "summary": "Mimas ma na powierzchni ogromny krater, przez który przypomina stację bojową z „Gwiezdnych wojen”. Do tego może mieć pod lodem ocean.",
+        "body": [
+          "Mimas to siódmy co do wielkości księżyc Saturna, o średnicy ok. 395 km. To najmniejsze znane ciało, które przez własną grawitację przybrało mniej więcej kulisty kształt. Jeden wielki krater sprawia, że wygląda jak Gwiazda Śmierci.",
+          "Ma małą gęstość, więc składa się głównie z lodu wodnego. Badania jego ruchu sugerują, że pod lodową skorupą może kryć się ciekły ocean."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Mimas"
+          },
+          {
+            "name": "solarsystem.nasa.gov",
+            "url": "http://solarsystem.nasa.gov/planets/profile.cfm?Object=Mimas&Display=Facts"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Mimas_Masked.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Mimas_Masked.jpg",
+          "credit": "NASA / JPL / Space Science Institute / Wikimedia Commons, Public domain",
+          "alt": "Księżyc Mimas z wielkim kraterem na powierzchni",
+          "caption": "Mimas na zdjęciu sondy Cassini, z charakterystycznym wielkim kraterem."
+        },
+        "caption": {
+          "credit": "NASA / JPL / Space Science Institute / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje Mimasa z wielkim kraterem, przez który porównuje się go do Gwiazdy Śmierci."
+        },
+        "insta": {
+          "tytul": "Saturn ma księżyc, który wygląda jak Gwiazda Śmierci",
+          "opis": "To Mimas. Ma jeden ogromny krater i podobieństwo jest serio uderzające. Pod lodem może mieć ocean."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-07",
+        "who": "Australia",
+        "initials": "AU",
+        "category": "Podróże",
+        "hype": 3,
+        "title": "W Australii stoi ponad tysiąc gigantycznych rzeźb, np. wielki banan czy wielka ostryga",
+        "summary": "Australijczycy mają swoje „Big Things”: ogromne rzeźby i budynki w kształcie zwykłych rzeczy. W 2022 roku było ich 1075.",
+        "body": [
+          "„Big Things” to wielkie rzeźby i budowle przy drogach, np. Big Banana czy Big Oyster. W Australii uchodzą za lokalny fenomen, choć podobne olbrzymy z włókna szklanego powstawały w tym samym czasie w USA.",
+          "Według danych z 2022 roku w Australii było 1075 takich obiektów, we wszystkich stanach i terytoriach na kontynencie. Wiele z nich ma ściągać turystów do małych miejscowości."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Big_things_(Australia)"
+          },
+          {
+            "name": "ABC News",
+            "url": "https://www.abc.net.au/news/2021-12-26/big-banana-big-oyster-australias-big-things-striving-small-towns/100554032"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Big_Things_Postcard.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Big_Things_Postcard.jpg",
+          "credit": "BrisbanePom / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Kolaż zdjęć australijskich wielkich rzeźb",
+          "caption": "Kolaż w stylu pocztówki z kilkoma australijskimi „Big Things”."
+        },
+        "caption": {
+          "credit": "BrisbanePom / Wikimedia Commons",
+          "text": "Kolaż pokazuje kilka australijskich „Big Things”, o których jest ciekawostka."
+        },
+        "insta": {
+          "tytul": "Australia ma ponad tysiąc gigantycznych rzeźb przy drogach",
+          "opis": "Wielki banan, wielka ostryga i ponad tysiąc innych. Małe miasteczka stawiają je, żeby ściągnąć turystów."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-07",
+        "who": "Hawaje",
+        "initials": "HI",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W 2018 r. mieszkańcy Hawajów dostali na telefony alarm o nadlatującej rakiecie. To była pomyłka",
+        "summary": "13 stycznia 2018 r. system ostrzegania na Hawajach przez przypadek nadał komunikat o rakiecie balistycznej i kazał szukać schronienia.",
+        "body": [
+          "13 stycznia 2018 roku o 8:08 czasu hawajskiego telewizja, radio i telefony na Hawajach wyświetliły komunikat o nadlatującej rakiecie balistycznej z poleceniem szukania schronienia. Alert wysłano przypadkiem.",
+          "Działo się to w czasie napięć z Koreą Północną, więc wiele osób uznało, że to atak nuklearny. Sprawa pokazała, jak cienka bywa granica między błędem a prawdziwym alarmem."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/2018_Hawaii_false_missile_alert"
+          },
+          {
+            "name": "The New York Times (archiwum)",
+            "url": "https://web.archive.org/web/20210103182904/https://www.nytimes.com/2018/01/14/world/asia/hawaii-false-alarm-north-korea-nuclear.html"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/2018_Hawaii_missile_alert_%28cropped%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:2018_Hawaii_missile_alert_(cropped).jpg",
+          "credit": "Apple Inc. / Wikimedia Commons, Public domain",
+          "alt": "Zrzut ekranu alertu o rakiecie balistycznej na telefonie",
+          "caption": "Tak wyglądał fałszywy alert na ekranie telefonu."
+        },
+        "caption": {
+          "credit": "Apple Inc. / Wikimedia Commons",
+          "text": "Zrzut ekranu pokazuje treść fałszywego alarmu, który dostali mieszkańcy Hawajów."
+        },
+        "insta": {
+          "tytul": "Hawaje dostały na telefony alarm o rakiecie. Ktoś się pomylił",
+          "opis": "W styczniu 2018 r. system przez przypadek kazał wszystkim szukać schronienia. Wielu myślało, że to atak nuklearny."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-07",
+        "who": "Portugalia",
+        "initials": "PT",
+        "category": "Historia",
+        "hype": 3,
+        "title": "W 1917 r. w Fatimie dziesiątki tysięcy ludzi zebrały się, by zobaczyć cud. Mówili, że słońce „tańczyło”",
+        "summary": "13 października 1917 r. tłum w portugalskiej Fatimie czekał na zapowiedziany cud. Gazety opublikowały relacje świadków o dziwnym zachowaniu słońca.",
+        "body": [
+          "Troje dzieci pasterzy zapowiedziało, że 13 października 1917 roku w Fatimie dojdzie do cudu. W wyznaczonym dniu zebrał się tłum liczony w dziesiątkach tysięcy osób.",
+          "Gazety opisały relacje świadków: słońce miało „tańczyć”, poruszać się zygzakiem, zbliżać do Ziemi i mienić się kolorami. Według tych relacji trwało to ok. 10 minut. Wydarzenie znane jest jako cud słońca."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Miracle_of_the_Sun"
+          },
+          {
+            "name": "Live Science",
+            "url": "https://www.livescience.com/29290-fatima-miracle.html"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Newspaper_fatima_353.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Newspaper_fatima_353.jpg",
+          "credit": "Avelino de Almeia, journalist at the O Seculo dialy / Wikimedia Commons, Public domain",
+          "alt": "Strona portugalskiej gazety z 1917 r. o wydarzeniach w Fatimie",
+          "caption": "Strona gazety „O Século” z relacją z Fatimy."
+        },
+        "caption": {
+          "credit": "Avelino de Almeida / Wikimedia Commons",
+          "text": "Strona gazety z 1917 roku z relacją z Fatimy, czyli jednym z opisów, o których mowa w ciekawostce."
+        },
+        "insta": {
+          "tytul": "W 1917 r. tłum w Fatimie twierdził, że widział „tańczące” słońce",
+          "opis": "Dziesiątki tysięcy ludzi czekały na zapowiedziany cud. Gazety opisały relacje o słońcu poruszającym się zygzakiem."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-07",
+        "who": "Szachy",
+        "initials": "SZ",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Istnieją „atomowe szachy”, w których każde bicie wysadza figury dookoła",
+        "summary": "W szachach atomowych zasady są zwykłe, z jednym wyjątkiem: każde bicie to eksplozja, która zabiera z planszy także sąsiednie figury.",
+        "body": [
+          "Szachy atomowe to wariant szachów. Gdy jedna figura bije drugą, następuje „wybuch”: z planszy znikają obie oraz wszystkie figury stojące wokół, obu kolorów. Ocaleją tylko pionki.",
+          "W niektórych odmianach zmieniają się też zasady szachowania, więc król może nawet wejść pod szach albo w nim zostać."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Atomic_chess"
+          },
+          {
+            "name": "Vlasov's Atomic Homepage (archiwum)",
+            "url": "https://web.archive.org/web/20140325141150/http://www.unix-ag.uni-kl.de/~chess/atomic/"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Atomic_capture.gif",
+          "href": "https://commons.wikimedia.org/wiki/File:Atomic_capture.gif",
+          "credit": "Rhododendrites / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Animacja bicia w szachach atomowych",
+          "caption": "Animacja pokazuje, jak jedno bicie usuwa sąsiednie figury."
+        },
+        "caption": {
+          "credit": "Rhododendrites / Wikimedia Commons",
+          "text": "Animacja pokazuje dokładnie zasadę z ciekawostki: bicie i „wybuch” sąsiednich figur."
+        },
+        "insta": {
+          "tytul": "Są szachy, w których każde bicie to wybuch",
+          "opis": "W szachach atomowych bicie zdejmuje z planszy też wszystkie figury dookoła. Zostają tylko pionki 💥"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-07",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W 1959 r. amerykańska poczta wysłała 3000 listów pociskiem rakietowym z okrętu podwodnego",
+        "summary": "8 czerwca 1959 r. okręt podwodny USS Barbero wystrzelił pocisk Regulus I wypełniony listami. Lot na Florydę trwał 22 minuty.",
+        "body": [
+          "Pocisk Regulus I zamiast głowicy niósł dwa pojemniki z pocztą, razem 3000 listów. Wystartował z okrętu podwodnego USS Barbero i po 22 minutach dotarł do bazy lotnictwa marynarki w Mayport na Florydzie.",
+          "Ówczesny szef poczty USA zapowiadał, że zanim człowiek dotrze na Księżyc, pociski będą dostarczać listy w kilka godzin na drugi koniec świata. Skończyło się na tym jednym locie. Poczta rakietowa nigdy się nie przyjęła, bo była droga i zawodna."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Rocket_mail"
+          },
+          {
+            "name": "Smithsonian National Postal Museum",
+            "url": "https://postalmuseum.si.edu/exhibition/oddly-interesting-things-that-carried-the-mail/cruise-missile-mail"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Regulus_missile.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Regulus_missile.png",
+          "credit": "US Navy / Wikimedia Commons, Public domain",
+          "alt": "Pocisk Regulus marynarki wojennej USA",
+          "caption": "Pocisk Regulus, tego typu użyto do wysłania poczty w 1959 r."
+        },
+        "caption": {
+          "credit": "US Navy / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje pocisk Regulus, czyli typ rakiety, którą w 1959 r. wysłano listy."
+        },
+        "insta": {
+          "tytul": "W 1959 r. poczta w USA wysłała listy… rakietą",
+          "opis": "Okręt podwodny wystrzelił pocisk z 3000 listów. Doleciał na Florydę w 22 minuty i na tym się skończyło 🚀"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-07",
+        "who": "Serbia",
+        "initials": "RS",
+        "category": "Architektura",
+        "hype": 3,
+        "title": "W serbskim Zrenjaninie stoi most, pod którym nie ma rzeki",
+        "summary": "„Suchy Most” w Zrenjaninie zbudowano nad odnogą rzeki Begej. Potem rzekę zasypano, a most został.",
+        "body": [
+          "Kładkę dla pieszych zbudowano w 1962 roku nad pętlą rzeki Begej w Zrenjaninie. W 1985 roku miasto zasypało kilka odcinków tej odnogi, także ten pod mostem.",
+          "Most stoi do dziś i łączy dwa kawałki tego samego terenu, między którymi nie ma żadnej przeszkody. Mieszkańcy nazywają go „Mostem na suchym”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Dry_Bridge"
+          },
+          {
+            "name": "Amusing Planet",
+            "url": "https://www.amusingplanet.com/2014/09/serbias-dry-bridge-bridge-without-river.html"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Most_na_Suvom.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Most_na_Suvom.jpg",
+          "credit": "Alexzr88 / Wikimedia Commons, CC BY 3.0 rs",
+          "alt": "Most w Zrenjaninie nad trawnikiem zamiast rzeki",
+          "caption": "Suchy Most w Zrenjaninie, pod którym zamiast wody jest trawa."
+        },
+        "caption": {
+          "credit": "Alexzr88 / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka: most, pod którym nie ma już rzeki."
+        },
+        "insta": {
+          "tytul": "W Serbii stoi most, pod którym nie ma rzeki",
+          "opis": "Zbudowali go w 1962 r. nad odnogą rzeki. W 1985 r. rzekę zasypano, a most po prostu został."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-07",
+        "who": "Japonia",
+        "initials": "JP",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "W Japonii ok. 80% domów ma elektroniczne toalety z funkcją bidetu",
+        "summary": "Japońskie toalety z wbudowanym bidetem i panelem przycisków to standard, a nie gadżet. Według rządowego badania z 2018 r. ma je ok. 80% gospodarstw domowych.",
+        "body": [
+          "W Japonii elektroniczny bidet jest wbudowany w zwykłą toaletę i sterowany przyciskami. Takie urządzenia potocznie nazywa się „washlet”, od nazwy produktu firmy Toto.",
+          "Według badania japońskiego Urzędu Gabinetu z marca 2018 r. ma je 80,2% gospodarstw domowych z co najmniej dwiema osobami, a średnio przypada 113 takich toalet na 100 domów."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Toilets_in_Japan"
+          },
+          {
+            "name": "Nippon.com",
+            "url": "https://www.nippon.com/en/features/h00185/high-tech-toilets-become-standard-household-equipment-in-japan.html"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/JapaneseToiletBidet.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:JapaneseToiletBidet.jpg",
+          "credit": "Chris 73 / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Japońska toaleta z elektronicznym bidetem i panelem",
+          "caption": "Japońska toaleta z wbudowanym elektronicznym bidetem."
+        },
+        "caption": {
+          "credit": "Chris 73 / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje japońską toaletę z elektronicznym bidetem, o której jest ciekawostka."
+        },
+        "insta": {
+          "tytul": "W Japonii 8 na 10 domów ma toaletę z bidetem i przyciskami",
+          "opis": "Elektroniczny bidet w sedesie to tam standard. Średnio wychodzi ponad jedna taka toaleta na dom."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-07",
