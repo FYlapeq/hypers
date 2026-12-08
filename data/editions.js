@@ -1,5 +1,367 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-08": {
+    "date": "2026-12-08",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-07",
+        "who": "DRWAL Rębajło",
+        "initials": "DR",
+        "category": "Gry",
+        "hype": 4,
+        "title": "GTA 6 nie jest już najwyżej ocenianą grą na Metacriticu. Drwal omówił, co się stało",
+        "summary": "Po niecałych trzech tygodniach od premiery GTA 6 spadło z pierwszego miejsca listy najlepszych gier wszech czasów na Metacriticu. Wróciła na nie Zelda: Ocarina of Time, a Drwal poświęcił temu nowy film.",
+        "body": [
+          "Drwal Rębajło opublikował 7 grudnia film „Branżuni nie pykło. GTA 6 straciło najwyższą ocenę w historii”. Materiał dotyczy zmiany na liście najlepiej ocenianych gier wszech czasów w serwisie Metacritic.",
+          "Według GameDrive, Unboxholics i Interii GTA 6 od premiery 19 listopada prowadziło na tej liście z oceną krytyków 99/100 ze 158 recenzji. Na początku grudnia na pierwsze miejsce wróciła The Legend of Zelda: Ocarina of Time z 1998 roku, która też ma 99/100, ale z 22 recenzji.",
+          "Obie gry pokazują tę samą zaokrągloną ocenę, więc o kolejności decyduje średnia przed zaokrągleniem. GameDrive wskazuje, że wystarczyła jedna świeża recenzja: brytyjski serwis Cubed3 dał GTA 6 80/100. Unboxholics łączy zmianę raczej z ocenami graczy, które według tego serwisu wynoszą 6,1 przy ponad 124 tys. głosów (Ocarina ma 9,0).",
+          "Wszystkie recenzje krytyków GTA 6 na Metacriticu nadal są pozytywne, a gra pozostaje na drugim miejscu listy."
+        ],
+        "sources": [
+          {
+            "name": "DRWAL Rębajło / YouTube",
+            "url": "https://www.youtube.com/watch?v=Q3IZw2JQsYc",
+            "origin": true
+          },
+          {
+            "name": "GameDrive",
+            "url": "https://gamedrive.pl/gta-6-stracilo-pierwsze-miejsce-na-liscie-najlepszych-gier-wszech-czasow-wystarczyla-jedna-recenzja-na-80-100/"
+          },
+          {
+            "name": "Unboxholics",
+            "url": "https://unboxholics.com/en/news/gaming/140188-gta-6-loses-top-spot-on-metacritic"
+          },
+          {
+            "name": "Interia Gry",
+            "url": "https://gry.interia.pl/viral/news-gta-6-zdetronizowane-hit-rockstara-nie-jest-juz-najlepsza-gr,nId,23583930"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Q3IZw2JQsYc",
+        "caption": {
+          "credit": "DRWAL Rębajło / YouTube",
+          "text": "Miniatura filmu, w którym Drwal omawia spadek GTA 6 na liście Metacritic. To jego materiał jest punktem wyjścia tego newsa, a liczby potwierdzają serwisy o grach."
+        },
+        "insta": {
+          "tytul": "GTA 6 spadło z pierwszego miejsca na Metacriticu",
+          "opis": "Wróciła tam Zelda: Ocarina of Time z 1998 roku. Obie mają 99/100, a o kolejności zdecydowały ułamki średniej."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Q3IZw2JQsYc/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Q3IZw2JQsYc/hqdefault.jpg",
+          "credit": "DRWAL Rębajło / YouTube",
+          "href": "https://www.youtube.com/watch?v=Q3IZw2JQsYc",
+          "alt": "Miniatura filmu Drwala Rębajło o ocenach GTA 6",
+          "caption": "Kadr z filmu Drwala o tym, jak GTA 6 straciło pierwsze miejsce na Metacriticu."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-07",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Skiny w Fortnite zrobione z AI? Arkadikuss o pytaniu, na które Epic nie dał jasnej odpowiedzi",
+        "summary": "Gracze pytają, czy realistyczne postacie z nowej przepustki Fortnite Infinite powstały z pomocą AI. Arkadikuss omówił w filmie politykę Epica, a Tim Sweeney odpisał na X, że firma idzie „all in” w AI.",
+        "body": [
+          "Arkadikuss opublikował 7 grudnia film o kontrowersji wokół nowego sezonu Fortnite Infinite, który wystartował 5 grudnia. Gracze zaczęli pytać, czy realistyczne skiny z przepustki, m.in. Asher i Aria, narysował człowiek. W opisie twórca zaznacza, że nikt nie udowodnił, że te konkretne skiny powstały z AI, a jego materiał dotyczy polityki Epica.",
+          "Według Dexerto i Vice na transmisji dla społeczności Chris Yu z zespołu Fortnite powiedział, że temat jest omawiany wewnętrznie. Gracze podejrzewali AI także w części grafik na mapie i w nowych ikonach.",
+          "Szef Epic Games Tim Sweeney odpisał na X, że firma tego nie omawia, a w kolejnym wpisie stwierdził, że Epic jest „all in on AI” i zrobi z jej pomocą wszystko, co da się zrobić lepiej i szybciej. Jak zauważają Dexerto i Vice, nie odniósł się wprost do samych skinów.",
+          "Epic nie potwierdził ani nie zaprzeczył, że przy tych konkretnych skinach użyto generatywnej AI."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=Vc3Oefpn2Sw",
+            "origin": true
+          },
+          {
+            "name": "Dexerto",
+            "url": "https://www.dexerto.com/fortnite/epic-games-ceo-doubles-down-on-ai-use-after-fortnite-skin-backlash-3434430/"
+          },
+          {
+            "name": "Kotaku",
+            "url": "https://kotaku.com/fortnite-skins-ai-shakira-drake-tim-sweeney-epic-games-thor-event-2001005514"
+          },
+          {
+            "name": "Vice",
+            "url": "https://www.vice.com/en/article/epic-games-responds-fortnite-infinite-ai-backlash/"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Vc3Oefpn2Sw",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu Arkadikussa o skinach z nowego sezonu Fortnite. Twórca sam podkreśla, że nie przesądza, czy powstały z AI, tylko pyta o zasady Epica."
+        },
+        "insta": {
+          "tytul": "Gracze pytają, czy nowe skiny w Fortnite zrobiło AI",
+          "opis": "Epic nie odpowiedział wprost. Tim Sweeney napisał za to, że firma idzie w AI na całego."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Vc3Oefpn2Sw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Vc3Oefpn2Sw/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=Vc3Oefpn2Sw",
+          "alt": "Miniatura filmu Arkadikussa o skinach AI w Fortnite",
+          "caption": "Kadr z filmu Arkadikussa o kontrowersji wokół skinów w Fortnite Infinite."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-07",
+        "who": "Linus Tech Tips",
+        "initials": "LT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips odpalił monitor 4K z 2001 roku. Potrzebował do niego czterech kabli DVI",
+        "summary": "Linus Tech Tips wziął na warsztat IBM T221, 22-calowy monitor 4K z 2001 roku. Film ma ponad 1,1 mln wyświetleń (odczyt 8.12, 6:16).",
+        "body": [
+          "Linus Tech Tips opublikował 7 grudnia film „The World's First 4K Monitor Was INSANE”. Według opisu ekipa rozpakowuje w nim IBM T221, czyli 22-calowy monitor o rozdzielczości 4K z 2001 roku.",
+          "W opisie twórcy zwracają uwagę na bardzo dużą gęstość pikseli jak na tamte czasy i podział ekranu na dwie domeny. Sygnał 4K trzeba było do niego doprowadzić aż czterema kablami DVI, co ekipa sprawdza w praktyce.",
+          "Film ma ponad 1,1 mln wyświetleń i 17,5 tys. polubień (odczyt 8 grudnia, 6:16). Widzowie w komentarzach żartują głównie z nietypowego wstępu filmu."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=SiIsHbsI_oY",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=SiIsHbsI_oY",
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "Miniatura filmu, w którym Linus Tech Tips testuje monitor IBM T221. Wszystkie informacje o sprzęcie pochodzą z opisu tego materiału."
+        },
+        "insta": {
+          "tytul": "Linus odpalił monitor 4K z… 2001 roku",
+          "opis": "IBM T221 miał 22 cale i potrzebował czterech kabli DVI, żeby w ogóle pokazać obraz 4K."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/SiIsHbsI_oY/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/SiIsHbsI_oY/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=SiIsHbsI_oY",
+          "alt": "Miniatura filmu Linus Tech Tips o pierwszym monitorze 4K",
+          "caption": "Kadr z filmu Linus Tech Tips o monitorze IBM T221 z 2001 roku."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-08",
+        "who": "Litwa",
+        "initials": "LT",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Na najstarszym znanym obrazie św. Kazimierz ma trzy ręce",
+        "summary": "XVI-wieczny obraz w katedrze w Wilnie pokazuje królewicza Kazimierza z trzema dłońmi. Obraz nazywany jest „Trójrękim św. Kazimierzem”.",
+        "body": [
+          "Święty Kazimierz był polsko-litewskim królewiczem i jest patronem Litwy. Jego najstarszy znany wizerunek to XVI-wieczny obraz tempera, na którym ma trzy ręce. Wisi w kaplicy św. Kazimierza w katedrze wileńskiej, pod sarkofagiem świętego.",
+          "Obraz od dawna uchodzi za cudowny i jest jednym z najbardziej czczonych w katedrze. Trzecia ręka to zagadka, którą opisywał m.in. The Baltic Times."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Three-Handed_Saint_Casimir"
+          },
+          {
+            "name": "The Baltic Times",
+            "url": "https://www.baltictimes.com/news/articles/19991/"
+          }
+        ],
+        "caption": {
+          "credit": "Autor nieznany / Wikimedia Commons, domena publiczna",
+          "text": "To ten obraz z katedry w Wilnie. Na nim św. Kazimierz został namalowany z trzema dłońmi."
+        },
+        "insta": {
+          "tytul": "Na najstarszym obrazie św. Kazimierz ma trzy ręce",
+          "opis": "Obraz z XVI wieku wisi w katedrze w Wilnie i do dziś jest tam czczony."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/%C5%A0ventasis_Kazimieras%2C_1520.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:%C5%A0ventasis_Kazimieras,_1520.jpg",
+          "credit": "Autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Obraz Trójręki św. Kazimierz z XVI wieku",
+          "caption": "„Trójręki św. Kazimierz”, obraz z katedry w Wilnie."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-08",
+        "who": "USA",
+        "initials": "US",
+        "category": "Rekordy",
+        "hype": 3,
+        "title": "Jeden Amerykanin ma rekord Guinnessa za najwięcej rekordów Guinnessa",
+        "summary": "Ashrita Furman bije rekordy od 1979 roku. Ustanowił ich ponad 700, a ponad 200 nadal należy do niego.",
+        "body": [
+          "Ashrita Furman, urodzony w 1954 roku jako Keith Furman, zaczął bić rekordy Guinnessa w 1979 roku. Według stanu na 2023 rok ustanowił ich ponad 700, a ponad 200 wciąż do niego należy.",
+          "Dzięki temu ma też rekord za posiadanie największej liczby rekordów Guinnessa. Wspominała o tym m.in. księga Guinness World Records 2015."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Ashrita_Furman"
+          },
+          {
+            "name": "Guinness World Records 2015 (archiwum)",
+            "url": "https://web.archive.org/web/20160304061315/http://www.guinnessworldrecords.com/2015/preview/files/assets/basic-html/page6.html"
+          }
+        ],
+        "caption": {
+          "credit": "Tejvan Pettinger / Wikimedia Commons, CC BY 2.0",
+          "text": "Na zdjęciu Ashrita Furman, rekordzista, o którym jest ta ciekawostka."
+        },
+        "insta": {
+          "tytul": "Ten gość ma rekord Guinnessa za… najwięcej rekordów Guinnessa",
+          "opis": "Ashrita Furman pobił ich ponad 700, a ponad 200 dalej należy do niego."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Ashrita-Furman-Italy.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Ashrita-Furman-Italy.jpg",
+          "credit": "Tejvan Pettinger / Wikimedia Commons, CC BY 2.0",
+          "alt": "Ashrita Furman",
+          "caption": "Ashrita Furman, rekordzista Guinnessa."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-08",
+        "who": "Australia",
+        "initials": "AU",
+        "category": "Przyroda",
+        "hype": 4,
+        "title": "Nad australijskimi wyspami prawie codziennie po południu rośnie ta sama burza. Ma imię: Hector",
+        "summary": "Hector to chmura burzowa, która od września do marca tworzy się niemal każdego popołudnia nad Wyspami Tiwi. Sięga ok. 20 km wysokości.",
+        "body": [
+          "Nad Wyspami Tiwi na Terytorium Północnym Australii mniej więcej od września do marca niemal codziennie po południu tworzy się potężna chmura burzowa cumulonimbus. Nazywa się ją Hector, czasem Hector the Convector.",
+          "To jedna z najbardziej regularnych dużych burz na świecie. Osiąga ok. 20 km wysokości, a opisuje ją m.in. brytyjskie Cloud Appreciation Society."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Hector_(cloud)"
+          },
+          {
+            "name": "Cloud Appreciation Society",
+            "url": "https://cloudappreciationsociety.org/the-cloud-called-hector/"
+          }
+        ],
+        "caption": {
+          "credit": "Djambalawa / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Na zdjęciu Hector, czyli burzowa chmura nad Wyspami Tiwi. Widać jej charakterystyczny, wysoki kształt."
+        },
+        "insta": {
+          "tytul": "Ta burza przychodzi prawie codziennie o tej samej porze. I ma imię",
+          "opis": "Hector rośnie nad Wyspami Tiwi w Australii od września do marca i sięga ok. 20 km w górę."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/HectorCloud.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:HectorCloud.jpg",
+          "credit": "Djambalawa / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Chmura burzowa Hector nad Wyspami Tiwi",
+          "caption": "Hector, chmura burzowa nad Wyspami Tiwi."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-08",
+        "who": "Oceany",
+        "initials": "OC",
+        "category": "Przyroda",
+        "hype": 3,
+        "title": "Na plaże wyrzuca czasem tajemnicze bryły, których nikt nie umie rozpoznać. Nazywa się je „globsterami”",
+        "summary": "Globster to niezidentyfikowana masa organiczna wyrzucona przez morze. Od zwykłej padliny różni ją to, że trudno ją rozpoznać i budzi spory.",
+        "body": [
+          "Globster, czyli po prostu „blob”, to organiczna bryła wyrzucona na brzeg oceanu albo innego zbiornika wodnego, której na pierwszy rzut oka nie da się zidentyfikować.",
+          "Od zwykłego martwego zwierzęcia różni się tym, że budzi kontrowersje, czym właściwie jest. Takie znaleziska opisuje m.in. Live Science."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Globster"
+          },
+          {
+            "name": "Live Science",
+            "url": "https://www.livescience.com/45780-globsters.html"
+          }
+        ],
+        "caption": {
+          "credit": "Autor nieznany / Wikimedia Commons, domena publiczna",
+          "text": "Archiwalne zdjęcie bryły wyrzuconej na plażę w St. Augustine na Florydzie, przykład globstera z artykułu Wikipedii."
+        },
+        "insta": {
+          "tytul": "Morze wyrzuca czasem bryły, których nikt nie umie rozpoznać",
+          "opis": "Nazywa się je globsterami. Zanim ktoś ustali, co to jest, zwykle trwają spory."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/St_augustine_carcass.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:St_augustine_carcass.jpg",
+          "credit": "Autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Archiwalne zdjęcie globstera na plaży w St. Augustine",
+          "caption": "Globster z St. Augustine na archiwalnym zdjęciu."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-08",
+        "who": "Watykan",
+        "initials": "WA",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Rzekome proroctwo z 1595 r. wymienia 112 papieży. Ostatni ma się nazywać „Piotr Rzymianin”",
+        "summary": "„Proroctwo papieży” przypisano średniowiecznemu św. Malachiaszowi. Historycy uważają, że sfałszowano je krótko przed wydaniem w 1595 roku.",
+        "body": [
+          "„Proroctwo papieży” to 112 krótkich, zagadkowych łacińskich haseł, które mają opisywać kolejnych papieży, poczynając od Celestyna II. Pierwszy raz wydał je w 1595 roku benedyktyn Arnold Wion, przypisując tekst XII-wiecznemu arcybiskupowi Armagh, św. Malachiaszowi.",
+          "Hasła pasują do papieży mniej więcej do 1590 roku, a później przestają się zgadzać, dlatego historycy uznają tekst za fałszerstwo. Kończy się papieżem nazwanym „Piotrem Rzymianinem”, o czym pisał m.in. International Business Times."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Prophecy_of_the_Popes"
+          },
+          {
+            "name": "International Business Times",
+            "url": "https://www.ibtimes.com/petrus-romanus-prophecy-will-next-pope-lead-apocalypse-1077696"
+          }
+        ],
+        "caption": {
+          "credit": "Arnold Wion / Wikimedia Commons, domena publiczna",
+          "text": "Strona z książki Arnolda Wiona z 1595 roku, w której ukazało się „proroctwo”. To pierwsze znane wydanie tego tekstu."
+        },
+        "insta": {
+          "tytul": "W 1595 r. wydano „proroctwo” z listą 112 papieży",
+          "opis": "Do ok. 1590 roku wszystko się zgadza, potem już nie. Historycy uważają, że to fałszywka."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Arnold_Wion_-_Lignum_Vitae_-_1595_-_p311_Part.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Arnold_Wion_-_Lignum_Vitae_-_1595_-_p311_Part.jpg",
+          "credit": "Arnold Wion / Wikimedia Commons, domena publiczna",
+          "alt": "Strona książki Lignum Vitae z 1595 roku z proroctwem papieży",
+          "caption": "Fragment „Lignum Vitae” Arnolda Wiona z 1595 roku."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-07": {
     "date": "2026-12-07",
     "ryby": [],

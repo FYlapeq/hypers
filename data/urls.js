@@ -1,5 +1,19 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-08": {
+  "luz": [
+   "artykuly/2026-12-08/gta-6-nie-jest-juz-najwyzej-oceniana-gra-na-metacriticu-drwal-omowil.html",
+   "artykuly/2026-12-08/skiny-w-fortnite-zrobione-z-ai-arkadikuss-o-pytaniu-na-ktore-epic-nie.html",
+   "artykuly/2026-12-08/linus-tech-tips-odpalil-monitor-4k-z-2001-roku-potrzebowal-do-niego.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-08/na-najstarszym-znanym-obrazie-sw-kazimierz-ma-trzy-rece.html",
+   "artykuly/2026-12-08/jeden-amerykanin-ma-rekord-guinnessa-za-najwiecej-rekordow-guinnessa.html",
+   "artykuly/2026-12-08/nad-australijskimi-wyspami-prawie-codziennie-po-poludniu-rosnie.html",
+   "artykuly/2026-12-08/na-plaze-wyrzuca-czasem-tajemnicze-bryly-ktorych-nikt-nie-umie.html",
+   "artykuly/2026-12-08/rzekome-proroctwo-z-1595-r-wymienia-112-papiezy-ostatni-ma-sie.html"
+  ]
+ },
  "2026-12-07": {
   "luz": [
    "artykuly/2026-12-07/ishowspeed-streamuje-z-chin-ponad-5-5-godzinny-stream-ma-9-5-mln.html",
