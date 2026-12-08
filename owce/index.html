@@ -12,7 +12,7 @@
 @font-face{font-family:Nunito;font-weight:400 700;font-display:swap;src:url(fonts/nunito-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face{font-family:Nunito;font-weight:400 700;font-display:swap;src:url(fonts/nunito-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 /* VOICE: pogodna, rzemieślnicza łamigłówka pasterska.
-   IDEA: drewniana plansza-makieta pastwiska w ramie z lasu (dziczy).
+   IDEA: drewniana plansza-makieta pastwiska w ramie z lasu.
    PICTURE: sama plansza — łąka, stawy, owce, wilki, płotki łączące się sztachetami.
    COLOUR and TYPE: zieleń łąki dominuje, błękit wody wspiera, ciepłe drewno jako akcent; Fredoka + Nunito.
    LAYOUT: tytuł i liczniki nad planszą, przyciski pod nią, zasady w spokojnej kolumnie niżej. */
@@ -79,8 +79,7 @@ button:disabled{opacity:.45;cursor:default}
         <li><b>Na każdym poziomie trzeba ocalić wszystkie owce.</b></li>
         <li>Masz ograniczoną liczbę płotków. Stawiasz je na pustej trawie (nie na wodzie, owcach ani wilkach).</li>
         <li>Zwierzęta chodzą po trawie w czterech kierunkach. Woda i płotki je zatrzymują.</li>
-        <li>Teren, który dotyka krawędzi planszy, prowadzi do dziczy: owce stamtąd uciekają.</li>
-        <li><span class="leg" style="background:var(--pen)"></span>Zagroda to zamknięty kawałek łąki z owcą, bez wilka i bez wyjścia do dziczy.</li>
+        <li><span class="leg" style="background:var(--pen)"></span>Zagroda to kawałek łąki z owcami, do którego nie dojdzie żaden wilk. Krawędź planszy działa jak ściana.</li>
         <li>Gdy owce są bezpieczne, kliknij <b>Zatwierdź</b>. Dopiero wtedy zobaczysz wynik: ile pól trawy mają Twoje zagrody na tle maksimum możliwego na tym poziomie.</li>
         <li><b>Podpowiedź</b> stawia jeden płotek z najlepszego rozwiązania (albo zdejmuje płotek, który w nim nie stoi).</li>
         <li><span class="leg" style="background:var(--bad)"></span>Na czerwono widać teren, po którym chodzą wilki.</li>
@@ -91,7 +90,7 @@ button:disabled{opacity:.45;cursor:default}
       <ul>
         <li><b>Za mało płotków.</b> Zamknięcie wszystkich wilków wymaga więcej płotków, niż dostajesz.</li>
         <li><b>Wilki w otwartym terenie.</b> Żaden wilk nie da się zamknąć mniej niż 3 płotkami, a co najmniej połowa wymaga 4.</li>
-        <li><b>Boksowanie się nie opłaca.</b> Nawet po zamknięciu wszystkich wilków wynik jest co najmniej o 25% niższy od maksimum.</li>
+        <li><b>Boksowanie się nie opłaca.</b> Zamykanie wilków, na które starcza płotków, daje wynik co najmniej o 25% niższy od maksimum (albo w ogóle nie ratuje wszystkich owiec).</li>
         <li>Każdą planszę te warunki sprawdza generator. Generator sprawdza też, czy z daną liczbą płotków da się ocalić wszystkie owce. Maksimum liczy solver (przekroje min-cut i wyżarzanie).</li>
       </ul>
     </section>
@@ -110,7 +109,7 @@ var Z = (function () {
   // m: {water:Uint8Array, ent:Uint8Array(0 nic,1 owca,2 wilk), K}
   function fenceable(m, i) { return !m.water[i] && !m.ent[i]; }
 
-  // Ocena: komponenty trawy bez płotków. Zagroda = owca, brak wilka, brak styku z krawędzią (dziczą).
+  // Ocena: komponenty trawy bez płotków. Zagroda = owca i brak wilka.
   var Q = new Int32Array(N), C = new Int32Array(N);
   function score(m, f) {
     C.fill(-1); var s = 0, c = 0;
@@ -119,7 +118,7 @@ var Z = (function () {
       var h = 0, t = 0, area = 0, sh = 0, wolf = false, edge = false; Q[t++] = i; C[i] = c;
       while (h < t) { var j = Q[h++]; area++; if (m.ent[j] === 1) sh++; else if (m.ent[j] === 2) wolf = true; if (isEdge(j)) edge = true;
         var nb = NB[j]; for (var k = 0; k < nb.length; k++) { var n = nb[k]; if (C[n] < 0 && !m.water[n] && !f[n]) { C[n] = c; Q[t++] = n; } } }
-      if (sh && !wolf && !edge) s += area + BIG * sh; c++;
+      if (sh && !wolf) s += area + BIG * sh; c++;
     }
     return s;
   }
@@ -131,7 +130,7 @@ var Z = (function () {
       var q = [i], area = 0, sh = 0, wolf = false, edge = false; comp[i] = c;
       for (var h = 0; h < q.length; h++) { var j = q[h]; area++; if (m.ent[j] === 1) sh++; else if (m.ent[j] === 2) wolf = true; if (isEdge(j)) edge = true;
         NB[j].forEach(function (n) { if (comp[n] < 0 && !m.water[n] && !f[n]) { comp[n] = c; q.push(n); } }); }
-      var st = wolf ? 'wolf' : edge ? 'wild' : sh ? 'pen' : 'empty';
+      var st = wolf ? 'wolf' : sh ? 'pen' : 'empty';
       info.push({ area: area, sheep: sh, state: st, pts: st === 'pen' ? area : 0 }); c++;
     }
     var total = 0, safe = 0, sheep = 0; info.forEach(function (o) { total += o.pts; sheep += o.sheep; if (o.state === 'pen') safe += o.sheep; });
@@ -139,14 +138,14 @@ var Z = (function () {
   }
 
   // ---- Min. przekrój wierzchołkowy: źródło = zbiór pól, ujście = wilki + krawędź ----
-  function minCut(m, src, K) {
+  function minCut(m, src, K, snk, far) {
     var INF = 1000, V = 2 * N + 2, S = 2 * N, T = 2 * N + 1, head = new Int32Array(V).fill(-1), to = [], cap = [], nx = [];
     function add(u, v, c) { to.push(v); cap.push(c); nx.push(head[u]); head[u] = to.length - 1; to.push(u); cap.push(0); nx.push(head[v]); head[v] = to.length - 1; }
     for (var i = 0; i < N; i++) { if (m.water[i]) continue;
       add(2 * i, 2 * i + 1, (src[i] || !fenceable(m, i)) ? INF : 1);
       NB[i].forEach(function (n) { if (!m.water[n]) add(2 * i + 1, 2 * n, INF); });
       if (src[i]) add(S, 2 * i, INF);
-      if (m.ent[i] === 2 || isEdge(i)) add(2 * i + 1, T, INF); }
+      if (m.ent[i] === 2 || (snk && snk[i])) add(2 * i + 1, T, INF); }
     var flow = 0, prev = new Int32Array(V);
     while (flow <= K) {
       prev.fill(-1); prev[S] = -2; var q = [S];
@@ -155,6 +154,12 @@ var Z = (function () {
       for (var v = T; v !== S; v = to[prev[v] ^ 1]) { cap[prev[v]]--; cap[prev[v] ^ 1]++; } flow++;
     }
     if (flow > K) return null;
+    if (far) { // pola, z których w sieci rezydualnej nie da się dojść do ujścia = strona owiec
+      var rt = new Uint8Array(V), q3 = [T]; rt[T] = 1;
+      for (var h3 = 0; h3 < q3.length; h3++) { var v3 = q3[h3]; for (var e3 = head[v3]; e3 >= 0; e3 = nx[e3]) { var u3 = to[e3]; if (!rt[u3] && cap[e3 ^ 1] > 0) { rt[u3] = 1; q3.push(u3); } } }
+      var f3 = new Uint8Array(N); for (var j3 = 0; j3 < N; j3++) if (!m.water[j3] && !rt[2 * j3] && rt[2 * j3 + 1]) f3[j3] = 1;
+      return f3;
+    }
     var seen = new Uint8Array(V), q2 = [S]; seen[S] = 1;
     for (var h2 = 0; h2 < q2.length; h2++) { var u2 = q2[h2]; for (var e2 = head[u2]; e2 >= 0; e2 = nx[e2]) if (cap[e2] > 0 && !seen[to[e2]]) { seen[to[e2]] = 1; q2.push(to[e2]); } }
     var f = new Uint8Array(N); for (var j = 0; j < N; j++) if (!m.water[j] && seen[2 * j] && !seen[2 * j + 1]) f[j] = 1;
@@ -173,12 +178,24 @@ var Z = (function () {
       for (var h = 0; h < q.length; h++) NB[q[h]].forEach(function (n) { if (dist[n] < 0 && !m.water[n] && m.ent[n] !== 2) { dist[n] = dist[q[h]] + 1; q.push(n); } });
       for (var r = 0; r <= 9; r++) {
         var src = new Uint8Array(N), bad = false;
-        for (var j = 0; j < N; j++) if (dist[j] >= 0 && dist[j] <= r) { src[j] = 1; if (isEdge(j)) bad = true; NB[j].forEach(function (n) { if (m.ent[n] === 2) bad = true; }); }
+        for (var j = 0; j < N; j++) if (dist[j] >= 0 && dist[j] <= r) { src[j] = 1; NB[j].forEach(function (n) { if (m.ent[n] === 2) bad = true; }); }
         if (bad) break;
         var f = minCut(m, src, m.K); if (!f) continue;
         var s = score(m, f); seeds.push({ f: f, s: s }); if (s > bestS) { bestS = s; best = f; }
       }
     }
+    // zalążki od strony wilków: ujście = otoczenie wilków o promieniu d
+    var all = new Uint8Array(N); sheep.forEach(function (s) { all[s] = 1; });
+    var wd = new Int32Array(N).fill(-1), wq = [];
+    for (var w = 0; w < N; w++) if (m.ent[w] === 2) { wd[w] = 0; wq.push(w); }
+    for (var h4 = 0; h4 < wq.length; h4++) NB[wq[h4]].forEach(function (n) { if (wd[n] < 0 && !m.water[n] && m.ent[n] !== 1) { wd[n] = wd[wq[h4]] + 1; wq.push(n); } });
+    for (var d = 0; d <= 12; d++) {
+      var snk = new Uint8Array(N), hit = false;
+      for (var j4 = 0; j4 < N; j4++) if (wd[j4] >= 0 && wd[j4] <= d) { snk[j4] = 1; NB[j4].forEach(function (n) { if (m.ent[n] === 1) hit = true; }); }
+      if (hit) break;
+      [false, true].forEach(function (far) { var f4 = minCut(m, all, m.K, snk, far); if (!f4) return; var s4 = score(m, f4); seeds.push({ f: f4, s: s4 }); if (s4 > bestS) { bestS = s4; best = f4; } });
+    }
+    var f5 = minCut(m, all, m.K, null, true); if (f5) { var s5 = score(m, f5); seeds.push({ f: f5, s: s5 }); if (s5 > bestS) { bestS = s5; best = f5; } }
     seeds.sort(function (a, b) { return b.s - a.s; });
     var starts = seeds.slice(0, 4).map(function (o) { return o.f; }); starts.push(new Uint8Array(N));
     starts.forEach(function (st) {
@@ -206,9 +223,9 @@ var Z = (function () {
       while (improved && guard++ < 40) { improved = false;
         var an = analyze(m, f), src = new Uint8Array(N), front = [];
         for (var j = 0; j < N; j++) { var c = an.comp[j]; if (c >= 0 && an.info[c].state === 'pen') src[j] = 1; }
-        for (var j2 = 0; j2 < N; j2++) if (!src[j2] && !m.water[j2] && m.ent[j2] !== 2 && NB[j2].some(function (n) { return src[n]; }) && !isEdge(j2) && !NB[j2].some(function (n) { return m.ent[n] === 2; })) front.push(j2);
+        for (var j2 = 0; j2 < N; j2++) if (!src[j2] && !m.water[j2] && m.ent[j2] !== 2 && NB[j2].some(function (n) { return src[n]; }) && !NB[j2].some(function (n) { return m.ent[n] === 2; })) front.push(j2);
         for (var k = 0; k < front.length; k++) { var s2 = Uint8Array.from(src); s2[front[k]] = 1;
-          var g = minCut(m, s2, m.K); if (!g) continue; var v = score(m, g); if (v > cur) { cur = v; f = g; improved = true; } }
+          var g = minCut(m, s2, m.K, null, true); if (!g) continue; var v = score(m, g); if (v > cur) { cur = v; f = g; improved = true; } }
       }
       return { f: f, s: cur };
     }
@@ -261,13 +278,13 @@ var Z = (function () {
     for (var i = 0; i < N; i++) { var x = (i % W) / (W - 1) * (gw - 1), y = ((i / W) | 0) / (H - 1) * (gh - 1), x0 = Math.min(gw - 2, x | 0), y0 = Math.min(gh - 2, y | 0), fx = x - x0, fy = y - y0;
       fx = fx * fx * (3 - 2 * fx); fy = fy * fy * (3 - 2 * fy);
       var v = (g[y0 * gw + x0] * (1 - fx) + g[y0 * gw + x0 + 1] * fx) * (1 - fy) + (g[(y0 + 1) * gw + x0] * (1 - fx) + g[(y0 + 1) * gw + x0 + 1] * fx) * fy;
-      v += (R() - 0.5) * 0.22; if (isEdge(i)) v -= 0.12; water[i] = v < 0.36 ? 1 : 0; }
+      v += (R() - 0.5) * 0.22; water[i] = v < 0.36 ? 1 : 0; }
     var grass = []; for (var j = 0; j < N; j++) if (!water[j]) grass.push(j);
     if (grass.length < N * 0.5) return null;
     function pick(ok) { for (var t = 0; t < 200; t++) { var c = grass[(R() * grass.length) | 0]; if (!ent[c] && ok(c)) return c; } return -1; }
     function md(a, b) { return Math.abs(a % W - b % W) + Math.abs(((a / W) | 0) - ((b / W) | 0)); }
     var ns = 3 + ((R() * 3) | 0), nw = 2 + ((R() * 3) | 0), S = [], Wl = [];
-    for (var a = 0; a < ns; a++) { var c = pick(function (c) { return !isEdge(c) && S.every(function (s) { return md(s, c) >= 3; }); }); if (c < 0) return null; ent[c] = 1; S.push(c); }
+    for (var a = 0; a < ns; a++) { var c = pick(function (c) { return S.every(function (s) { return md(s, c) >= 3; }); }); if (c < 0) return null; ent[c] = 1; S.push(c); }
     for (var b = 0; b < nw; b++) { var d = pick(function (c) { return S.every(function (s) { return md(s, c) >= 3; }) && Wl.every(function (w) { return md(w, c) >= 3; }); }); if (d < 0) return null; ent[d] = 2; Wl.push(d); }
     return { water: water, ent: ent, K: 0, slack: 1 + ((R() * 4) | 0) };
   }
@@ -288,7 +305,7 @@ var Z = (function () {
     if (opt < 16 || base >= full) return { ok: false, why: 'nuda' };
     // W3: boksowanie się nie opłaca (≤75% optimum), także zamknięcie wszystkich „hipotetycznie”
     var boxBest = 0;
-    for (var k in bx.bestBy) { var o = bx.bestBy[k]; if (o.cost > m.K && +k !== (1 << n) - 1) continue;
+    for (var k in bx.bestBy) { var o = bx.bestBy[k]; if (o.cost > m.K) continue;
       var f = new Uint8Array(N); o.fences.forEach(function (x) { f[x] = 1; }); var bs = score(m, f); if (bs >= full) boxBest = Math.max(boxBest, bs - full); }
     if (boxBest > opt * 0.75) return { ok: false, why: 'W3' };
     return { ok: true, opt: opt, full: full, sol: sol.fences, boxBest: boxBest, boxAll: bx.all.cost, open: open, wolves: n, single: bx.single };
@@ -298,7 +315,7 @@ var Z = (function () {
       var r = check(m); if (r.ok) { var fs = solve(m, 777, 20000); if (fs.score - r.full > r.opt) { r.opt = fs.score - r.full; r.sol = fs.fences; } m.seed = seed; m.tries = t + 1; m.opt = r.opt; m.sol = r.sol; m.stats = r; return m; } }
     return null;
   }
-  return { W: W, H: H, N: N, SHEEP_BONUS: SHEEP_BONUS, score: score, analyze: analyze, solve: solve, boxing: boxing, generate: generate, fenceable: fenceable, rng: rng };
+  return { minCut: minCut, W: W, H: H, N: N, SHEEP_BONUS: SHEEP_BONUS, score: score, analyze: analyze, solve: solve, boxing: boxing, generate: generate, fenceable: fenceable, rng: rng };
 })();
 if (typeof module !== 'undefined') module.exports = Z;
 
@@ -357,7 +374,7 @@ function drawStatic(){
   <pattern id="wz" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="10" fill="#c8321f" opacity=".32"/></pattern>
   <pattern id="waves" width="20" height="10" patternUnits="userSpaceOnUse"><path d="M0 6 Q5 2 10 6 T20 6" fill="none" stroke="#ffffff40" stroke-width="1.5"/></pattern>
   </defs>`;
-  // las wokół = dzicz
+  // las wokół planszy (ozdoba)
   h+=`<rect width="${VW}" height="${VH}" fill="#24391f"/>`;
   for(let k=0;k<160;k++){const r=hash(k*7+3),q=hash(k*13+5);let x,y;const side=k%4;
     if(side===0){x=r*VW;y=q*(M-8)-6}else if(side===1){x=r*VW;y=VH-M+q*(M-6)-8}else if(side===2){x=q*(M-10)-4;y=r*VH}else{x=VW-M+q*(M-12)-2;y=r*VH}
@@ -394,14 +411,17 @@ function render(){
   $('safe').textContent=a.safe+' z '+a.sheep;
   const st=$('stScore');st.classList.toggle('win',!!done&&done.ok&&done.score>=map.opt);st.classList.toggle('lose',!!done&&!done.ok);
   $('score').textContent=showSol?map.opt+' / '+map.opt:done&&done.ok?done.score+' / '+map.opt:'? / ?';
+  const passed=!!store.get('zagroda-zal-'+map.seed);
+  $('lvl').textContent='Poziom '+map.seed+' · '+map.K+' płotków'+(passed?' · zaliczony':'');
+  $('bNew').classList.toggle('main',!!done&&done.ok);$('bOk').classList.toggle('main',!(done&&done.ok));
   $('bSol').hidden=!(done&&done.ok)&&!showSol;
   $('bSol').textContent=showSol?'Wróć do swojego':'Pokaż najlepsze';
   $('bUndo').disabled=!hist.length||showSol;$('bHint').disabled=showSol;$('bOk').disabled=showSol;
   const n=$('note');n.classList.toggle('good',!!done&&done.ok);
   n.textContent=showSol?'Tak wygląda najlepsze rozwiązanie: '+map.opt+' pól.'
-    :done?(done.ok?(done.score>=map.opt?'Maksimum! '+done.score+' / '+map.opt+' pól'+(hints?' (podpowiedzi: '+hints+')':'')+'. Możesz iść dalej.'
-        :'Wszystkie owce ocalone. Masz '+done.score+' z '+map.opt+' możliwych pól. Przestaw płotki i zatwierdź jeszcze raz albo idź dalej.')
-      :'Nie wszystkie owce są bezpieczne ('+done.safe+' z '+done.sheep+'). '+(done.wolf?'Wilk dosięgnie owcy. ':'')+(done.wild?'Któraś owca ucieknie do dziczy. ':'')+'Popraw płotki.')
+    :done?(done.ok?(done.score>=map.opt?'Poziom zaliczony na maksa: '+done.score+' / '+map.opt+' pól'+(hints?' (podpowiedzi: '+hints+')':'')+'.'
+        :'Poziom zaliczony: '+done.score+' / '+map.opt+' pól. Możesz iść dalej albo przestawić płotki i powalczyć o więcej.')
+      :'Wilk dosięgnie owiec: bezpieczne są '+done.safe+' z '+done.sheep+'. Popraw płotki.')
     :rec?'Twój najlepszy wynik na tym poziomie: '+rec.score+' / '+map.opt+'.'
     :'Ogrodź wszystkie owce i kliknij Zatwierdź. Dotknij trawy, żeby postawić płotek; dotknij płotka, żeby go zdjąć.';
 }
@@ -420,8 +440,8 @@ svg.addEventListener('pointermove',ev=>{if(!map)return;const i=cellAt(ev),h=$('h
 svg.addEventListener('pointerleave',()=>{const h=$('hov');if(h)h.setAttribute('opacity',0)});
 $('bOk').onclick=()=>{if(!map||showSol)return;
   const a=Z.analyze(map,fences),ok=a.safe===a.sheep;
-  done={ok,score:a.score,safe:a.safe,sheep:a.sheep,wolf:a.info.some(o=>o.state==='wolf'&&o.sheep),wild:a.info.some(o=>o.state==='wild'&&o.sheep)};
-  if(ok){const rec=store.get('zagroda-rek-'+map.seed);if(!rec||a.score>rec.score)store.set('zagroda-rek-'+map.seed,{score:a.score})}
+  done={ok,score:a.score,safe:a.safe,sheep:a.sheep};
+  if(ok){store.set('zagroda-zal-'+map.seed,1);const rec=store.get('zagroda-rek-'+map.seed);if(!rec||a.score>rec.score)store.set('zagroda-rek-'+map.seed,{score:a.score})}
   render()};
 $('bHint').onclick=()=>{if(!map||showSol)return;
   const miss=[],wrong=[];for(let i=0;i<N;i++){if(map.sol[i]&&!fences[i])miss.push(i);if(fences[i]&&!map.sol[i])wrong.push(i)}
