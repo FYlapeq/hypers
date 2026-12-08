@@ -5,112 +5,146 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zagroda</title>
 <link rel="icon" href="/favicon.svg">
-<meta name="description" content="Zagroda: logiczna gra o grodzeniu owiec przed wilkami. Ocal wszystkie owce i zbuduj jak największą zagrodę.">
+<meta name="description" content="Zagroda: pikselowa gra logiczna. Postaw płotki, ocal wszystkie owce przed wilkami i zbuduj jak największą zagrodę.">
 <style>
-@font-face{font-family:Fredoka;font-weight:500 700;font-display:swap;src:url(fonts/fredoka-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:Fredoka;font-weight:500 700;font-display:swap;src:url(fonts/fredoka-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:Nunito;font-weight:400 700;font-display:swap;src:url(fonts/nunito-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:Nunito;font-weight:400 700;font-display:swap;src:url(fonts/nunito-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-/* VOICE: pogodna, rzemieślnicza łamigłówka pasterska.
-   IDEA: drewniana plansza-makieta pastwiska w ramie z lasu.
-   PICTURE: sama plansza — łąka, stawy, owce, wilki, płotki łączące się sztachetami.
-   COLOUR and TYPE: zieleń łąki dominuje, błękit wody wspiera, ciepłe drewno jako akcent; Fredoka + Nunito.
-   LAYOUT: tytuł i liczniki nad planszą, przyciski pod nią, zasady w spokojnej kolumnie niżej. */
-:root{color-scheme:light dark;--bg:light-dark(#eef3df,#151d14);--ink:light-dark(#1f2a17,#e9f0dc);--mut:light-dark(#566147,#a9b597);--card:light-dark(#fffdf4,#1e281c);--line:light-dark(#d5dcc0,#334230);--wood:#8a5a2b;--wood2:#c48a4a;--acc:light-dark(#b4521f,#f0a35e);--pen:#ffe27a;--bad:#d8432f}
+/* VOICE: pogodna, pikselowa łamigłówka pasterska.
+   IDEA: łąka z klocków jak w grze sandboxowej, oglądana z góry, z płotami z desek.
+   PICTURE: plansza na canvasie, sprite'y 16×16 w dwóch klatkach (co 0,5 s).
+   COLOUR and TYPE: zieleń łąki, błękit wody, dąb na przyciskach; Jersey 10 + Nunito.
+   LAYOUT: tytuł i liczniki, plansza, przyciski; zasady w okienku pod „?”. */
+@font-face{font-family:Pixelify;font-weight:400 700;font-display:swap;src:url(fonts/jersey-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Pixelify;font-weight:400 700;font-display:swap;src:url(fonts/jersey-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Nunito;font-weight:400 700;font-display:swap;src:url(fonts/nunito-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Nunito;font-weight:400 700;font-display:swap;src:url(fonts/nunito-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light dark;--bg:light-dark(#e6eed3,#131a11);--ink:light-dark(#1d2716,#e8f0da);--mut:light-dark(#56623f,#a6b393);--card:light-dark(#fbfaf0,#1d271a);--line:light-dark(#c5cfa9,#33422c);--wood:#8a5a2b;--woodd:#5b3a19;--acc:light-dark(#a8481a,#f2a35a);--bad:#d33b2a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
-.wrap{max-width:860px;margin:0 auto;padding:clamp(16px,3vw,36px) max(4vw,12px) 48px}
-h1{font:700 clamp(32px,6vw,48px)/1.05 Fredoka,Nunito,sans-serif;margin:0}
-.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin-bottom:14px}
-.sub{color:var(--mut);margin:4px 0 0}
-.stats{display:flex;gap:10px;flex-wrap:wrap}
-.st{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 14px;text-align:right}
-.st b{display:block;font:700 26px/1.1 Fredoka,sans-serif;white-space:nowrap}.st span{font-size:13px;color:var(--mut)}
-.st.win b{color:var(--acc)}.st.lose b{color:var(--bad)}
 [hidden]{display:none!important}
-.board{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px #0003;background:#24391f;touch-action:manipulation}
-.board svg{display:block;width:100%;height:auto;cursor:pointer;user-select:none}
-.msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#1a2a16cc;color:#fff;font:700 22px Fredoka,sans-serif;text-align:center;padding:20px}
-.msg[hidden]{display:none}
-.bar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px;align-items:center}
-button{font:700 16px Nunito,sans-serif;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-button:hover{border-color:var(--wood2)}button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-button.main{background:var(--wood);border-color:var(--wood);color:#fff8ec}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:clamp(14px,3vw,32px) max(4vw,12px) 40px}
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+h1{font:400 clamp(44px,9vw,60px)/.95 Pixelify,Nunito,sans-serif;margin:0;letter-spacing:.5px}
+.sub{color:var(--mut);margin:6px 0 0;font-size:15px}
+.tools{display:flex;gap:8px;align-items:center;flex:none}
+.sw{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 10px;border-radius:8px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 14px Nunito,sans-serif;cursor:pointer;box-shadow:0 3px 0 var(--line)}
+.sw i{position:relative;width:34px;height:18px;border-radius:4px;background:var(--line);transition:background .2s}
+.sw i::after{content:"";position:absolute;top:3px;left:3px;width:12px;height:12px;border-radius:2px;background:#fff;transition:transform .2s}
+.sw[aria-checked=true] i{background:#5f9d36}.sw[aria-checked=true] i::after{transform:translateX(16px)}
+.q{width:44px;height:44px;border-radius:8px;font:400 28px Pixelify,sans-serif;padding:0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0 12px}
+.st{background:var(--card);border:2px solid var(--line);border-radius:8px;padding:6px 10px;text-align:center;box-shadow:0 3px 0 var(--line)}
+.st b{display:block;font:400 clamp(26px,6vw,34px)/1.05 Pixelify,sans-serif;white-space:nowrap}
+.st span{font-size:13px;color:var(--mut);display:block;line-height:1.2}
+.st.win{border-color:var(--acc)}.st.win b{color:var(--acc)}
+.board{position:relative;margin:0 auto;max-width:600px;border-radius:10px;overflow:hidden;box-shadow:0 10px 28px #0003;background:#1d3a17}
+.board canvas{display:block;width:100%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges;cursor:pointer;touch-action:manipulation}
+.msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#132510d9;color:#fff;font:400 30px Pixelify,sans-serif;text-align:center;padding:20px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px;justify-content:center}
+button{font:700 16px Nunito,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;box-shadow:0 3px 0 var(--line);transition:transform .12s,box-shadow .12s,border-color .2s,background .2s}
+button:hover{border-color:#b98b4f}
+button:active:not(:disabled){transform:translateY(3px);box-shadow:0 0 0 var(--line)}
+button.main{background:var(--wood);border-color:var(--woodd);color:#fff6e6;box-shadow:0 3px 0 var(--woodd)}
+button.main:active:not(:disabled){box-shadow:0 0 0 var(--woodd)}
 button:disabled{opacity:.45;cursor:default}
-.seed{display:flex;align-items:center;gap:6px;margin-left:auto;color:var(--mut);font-size:14px}
-.seed input{width:96px;font:16px Nunito,sans-serif;min-height:44px;padding:0 10px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
-.note{min-height:1.6em;color:var(--mut);margin:4px 0 0}
-.note.good{color:var(--acc);font-weight:700}
-.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 28px;margin-top:22px}
-.rules h2{font:700 22px/1.2 Fredoka,sans-serif;margin:0 0 6px}
-.rules ul{margin:0;padding-left:1.2em}.rules li{margin:4px 0}
-@media(max-width:600px){.top{display:block}.sub{margin-bottom:10px}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.st{padding:6px 8px;text-align:center}.st b{font-size:20px}.st span{font-size:13px;line-height:1.2;display:block}.seed{margin-left:0}}
-.leg{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:4px}
-@media (prefers-reduced-motion:no-preference){.pop{animation:pop .25s ease-out}@keyframes pop{from{transform:scale(.4)}to{transform:scale(1)}}.pop{transform-box:fill-box;transform-origin:center}}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.note{min-height:3.2em;color:var(--mut);margin:8px auto 0;text-align:center;max-width:560px}
+.note.good{color:var(--acc);font-weight:700}.note.bad{color:var(--bad);font-weight:700}
+.modal{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;padding:16px;background:#0b140999}
+.card{background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:12px;box-shadow:0 6px 0 var(--line),0 20px 50px #0006;max-width:520px;width:100%;max-height:calc(100vh - 32px);overflow:auto;padding:22px clamp(18px,4vw,28px)}
+.card h2{font:400 38px/1 Pixelify,sans-serif;margin:0 0 10px}
+.card h3{font:400 25px/1.1 Pixelify,sans-serif;margin:16px 0 4px}
+.card ul{margin:0;padding-left:1.2em}.card li{margin:5px 0}
+.card .go{margin-top:16px;width:100%}
+.leg{display:inline-block;width:14px;height:14px;border-radius:2px;vertical-align:-2px;margin-right:4px}
+@media (prefers-reduced-motion:no-preference){
+  .in{animation:rise .5s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+  @keyframes rise{from{opacity:0;transform:translateY(12px)}}
+  .bump{animation:bump .35s ease-out}
+  @keyframes bump{40%{transform:scale(1.14)}}
+  .fade{animation:fade .3s ease-out}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}}
+  .board{transition:opacity .25s,transform .25s}
+  .board.out{opacity:0;transform:scale(.98)}
+  .board.shake{animation:shake .35s}
+  @keyframes shake{20%{transform:translateX(-6px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(2px)}}
+  .board.glow{animation:glow 1s ease-out}
+  @keyframes glow{30%{box-shadow:0 0 0 5px #ffd95a,0 10px 28px #0003}}
+  .modal{animation:fade .2s ease-out}.modal .card{animation:pop .28s cubic-bezier(.2,.9,.3,1.2)}
+  @keyframes pop{from{opacity:0;transform:scale(.94) translateY(10px)}}
+  .modal.closing{animation:fadeout .16s ease-in forwards}
+  @keyframes fadeout{to{opacity:0}}
+}
+@media(max-width:600px){.sw span{display:none}.sw{padding:0 10px}.bar button{flex:1 1 40%}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="top">
-    <div><h1>Zagroda</h1><p class="sub" id="lvl">Plansza…</p></div>
-    <div class="stats">
-      <div class="st" id="stScore"><b id="score">? / ?</b><span>pola / maksimum</span></div>
-      <div class="st"><b id="fences">–</b><span>płotki</span></div>
-      <div class="st"><b id="safe">–</b><span>owce w zagrodzie</span></div>
+  <div class="top in">
+    <div><h1>Zagroda</h1><p class="sub" id="lvl">Poziom …</p></div>
+    <div class="tools">
+      <button class="sw" id="anim" role="switch" aria-checked="true" aria-label="Animacja planszy"><i></i><span>Animacja</span></button>
+      <button class="q" id="help" aria-label="Zasady gry">?</button>
     </div>
   </div>
-  <div class="board" id="board"><svg id="svg" role="img" aria-label="Plansza pastwiska"></svg><div class="msg" id="msg">Wypasam nową łąkę…</div></div>
-  <div class="bar">
+  <div class="stats in" style="--d:.06s">
+    <div class="st" id="stScore"><b id="score">? / ?</b><span>pola / maksimum</span></div>
+    <div class="st"><b id="fences">–</b><span>płotki</span></div>
+    <div class="st"><b id="safe">–</b><span>owce bezpieczne</span></div>
+  </div>
+  <div class="board in" id="board" style="--d:.12s"><canvas id="cv" width="144" height="144" aria-label="Plansza: łąka z owcami, wilkami i wodą"></canvas><div class="msg" id="msg">Wypasam łąkę…</div></div>
+  <div class="bar in" id="play" style="--d:.18s">
     <button class="main" id="bOk">Zatwierdź</button>
     <button id="bHint">Podpowiedź</button>
     <button id="bUndo">Cofnij</button>
     <button id="bClear">Wyczyść</button>
-    <button id="bSol" hidden>Pokaż najlepsze</button>
-    <button id="bNew">Następny poziom</button>
-    <label class="seed">Poziom <input id="seed" inputmode="numeric" aria-label="Numer poziomu"></label>
   </div>
-  <p class="note" id="note">Dotknij trawy, żeby postawić płotek; dotknij płotka, żeby go zdjąć.</p>
+  <div class="bar" id="after" hidden>
+    <button class="main" id="bNext">Następny poziom</button>
+    <button id="bSol">Pokaż najlepsze</button>
+  </div>
+  <p class="note in" id="note" style="--d:.22s"></p>
+</div>
 
-  <div class="rules">
-    <section>
-      <h2>Zasady</h2>
-      <ul>
-        <li><b>Na każdym poziomie trzeba ocalić wszystkie owce.</b></li>
-        <li>Masz ograniczoną liczbę płotków. Stawiasz je na pustej trawie (nie na wodzie, owcach ani wilkach).</li>
-        <li>Zwierzęta chodzą po trawie w czterech kierunkach. Woda i płotki je zatrzymują.</li>
-        <li><span class="leg" style="background:var(--pen)"></span>Zagroda to kawałek łąki z owcami, do którego nie dojdzie żaden wilk. Krawędź planszy działa jak ściana.</li>
-        <li>Gdy owce są bezpieczne, kliknij <b>Zatwierdź</b>. Dopiero wtedy zobaczysz wynik: ile pól trawy mają Twoje zagrody na tle maksimum możliwego na tym poziomie.</li>
-        <li><b>Podpowiedź</b> stawia jeden płotek z najlepszego rozwiązania (albo zdejmuje płotek, który w nim nie stoi).</li>
-        <li><span class="leg" style="background:var(--bad)"></span>Na czerwono widać teren, po którym chodzą wilki.</li>
-      </ul>
-    </section>
-    <section>
-      <h2>Bez boksowania wilków</h2>
-      <ul>
-        <li><b>Za mało płotków.</b> Zamknięcie wszystkich wilków wymaga więcej płotków, niż dostajesz.</li>
-        <li><b>Wilki w otwartym terenie.</b> Żaden wilk nie da się zamknąć mniej niż 3 płotkami, a co najmniej połowa wymaga 4.</li>
-        <li><b>Boksowanie się nie opłaca.</b> Zamykanie wilków, na które starcza płotków, daje wynik co najmniej o 25% niższy od maksimum (albo w ogóle nie ratuje wszystkich owiec).</li>
-        <li>Każdą planszę te warunki sprawdza generator. Generator sprawdza też, czy z daną liczbą płotków da się ocalić wszystkie owce. Maksimum liczy solver (przekroje min-cut i wyżarzanie).</li>
-      </ul>
-    </section>
+<div class="modal" id="rules" hidden role="dialog" aria-modal="true" aria-labelledby="rt">
+  <div class="card">
+    <h2 id="rt">Jak grać</h2>
+    <ul>
+      <li><b>Ocal wszystkie owce.</b> Stawiaj płotki na trawie tak, żeby żaden wilk nie mógł dojść do owiec.</li>
+      <li>Zwierzęta chodzą po trawie w czterech kierunkach. Woda, płotki i krawędź planszy je zatrzymują.</li>
+      <li>Płotków jest mało. Licznik pokazuje, ile zostało.</li>
+      <li><span class="leg" style="background:#f2d35a"></span>Teren owiec świeci na żółto, <span class="leg" style="background:repeating-linear-gradient(45deg,#d33b2a 0 3px,transparent 3px 7px)"></span>teren wilków ma czerwone paski.</li>
+      <li>Kliknij <b>Zatwierdź</b>, gdy owce są bezpieczne. Wtedy zobaczysz wynik: ile pól trawy mają owce na tle maksimum. Zatwierdzenie jest ostateczne, potem idziesz do następnego poziomu.</li>
+      <li><b>Podpowiedź</b> stawia jeden płotek z najlepszego rozwiązania.</li>
+      <li>Każdy poziom ma losowy rozmiar planszy, najczęściej 9×9 (od 5×5 do 12×12).</li>
+    </ul>
+    <h3>Bez boksowania wilków</h3>
+    <ul>
+      <li>Płotków nigdy nie starcza, żeby zamknąć wszystkie wilki.</li>
+      <li>Wilki stoją w otwartym terenie: każdy wymaga 3–4 płotków, co najmniej połowa 4.</li>
+      <li>Zamykanie wilków, na które starcza płotków, daje co najmniej 25% mniej niż maksimum. Wygrywa grodzenie owiec.</li>
+    </ul>
+    <button class="main go" id="go">Gramy!</button>
   </div>
 </div>
 
 <script id="core">
 // ==== ZAGRODA: rdzeń gry (zasady, solver, generator) ====
 var Z = (function () {
-  var W = 14, H = 10, N = W * H, SHEEP_BONUS = 0, BIG = 1000, BOX_MAX = 4;
+  var W, H, N, NB, Q, C, BIG = 1000, BOX_MAX = 4;
   function rng(seed) { var a = seed >>> 0; return function () { a = (a + 0x6D2B79F5) >>> 0; var t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
-  var NB = [];
-  for (var i = 0; i < N; i++) { var x = i % W, y = (i / W) | 0, l = []; if (x > 0) l.push(i - 1); if (x < W - 1) l.push(i + 1); if (y > 0) l.push(i - W); if (y < H - 1) l.push(i + W); NB.push(l); }
+  function setSize(w, h) {
+    if (w === W && h === H) return; W = w; H = h; N = w * h; NB = []; Q = new Int32Array(N); C = new Int32Array(N);
+    for (var i = 0; i < N; i++) { var x = i % W, y = (i / W) | 0, l = []; if (x > 0) l.push(i - 1); if (x < W - 1) l.push(i + 1); if (y > 0) l.push(i - W); if (y < H - 1) l.push(i + W); NB.push(l); }
+  }
+  // losowy rozmiar planszy (stały dla danego poziomu): najczęściej 9×9, od 5×5 do 12×12
+  var SIZES = [[5, 1], [6, 2], [7, 4], [8, 7], [9, 10], [10, 7], [11, 4], [12, 2]];
+  function sizeFor(level) { var r = rng(level * 9973 + 17)() * 37; for (var k = 0; k < SIZES.length; k++) { r -= SIZES[k][1]; if (r < 0) return SIZES[k][0]; } return 9; }
   function isEdge(i) { var x = i % W, y = (i / W) | 0; return x === 0 || y === 0 || x === W - 1 || y === H - 1; }
 
   // m: {water:Uint8Array, ent:Uint8Array(0 nic,1 owca,2 wilk), K}
   function fenceable(m, i) { return !m.water[i] && !m.ent[i]; }
 
   // Ocena: komponenty trawy bez płotków. Zagroda = owca i brak wilka.
-  var Q = new Int32Array(N), C = new Int32Array(N);
   function score(m, f) {
     C.fill(-1); var s = 0, c = 0;
     for (var i = 0; i < N; i++) {
@@ -272,27 +306,28 @@ var Z = (function () {
   }
 
   // ---- Generator z trzema warunkami ----
+  var m_grass = 0;
   function makeMap(seed) {
     var R = rng(seed), water = new Uint8Array(N), ent = new Uint8Array(N);
-    var gw = 5, gh = 4, g = []; for (var k = 0; k < gw * gh; k++) g.push(R());
+    var gw = W > 9 ? 4 : 3, gh = gw, g = []; for (var k = 0; k < gw * gh; k++) g.push(R());
     for (var i = 0; i < N; i++) { var x = (i % W) / (W - 1) * (gw - 1), y = ((i / W) | 0) / (H - 1) * (gh - 1), x0 = Math.min(gw - 2, x | 0), y0 = Math.min(gh - 2, y | 0), fx = x - x0, fy = y - y0;
       fx = fx * fx * (3 - 2 * fx); fy = fy * fy * (3 - 2 * fy);
       var v = (g[y0 * gw + x0] * (1 - fx) + g[y0 * gw + x0 + 1] * fx) * (1 - fy) + (g[(y0 + 1) * gw + x0] * (1 - fx) + g[(y0 + 1) * gw + x0 + 1] * fx) * fy;
       v += (R() - 0.5) * 0.22; water[i] = v < 0.36 ? 1 : 0; }
-    var grass = []; for (var j = 0; j < N; j++) if (!water[j]) grass.push(j);
+    var grass = []; for (var j = 0; j < N; j++) if (!water[j]) grass.push(j); m_grass = grass.length;
     if (grass.length < N * 0.5) return null;
     function pick(ok) { for (var t = 0; t < 200; t++) { var c = grass[(R() * grass.length) | 0]; if (!ent[c] && ok(c)) return c; } return -1; }
     function md(a, b) { return Math.abs(a % W - b % W) + Math.abs(((a / W) | 0) - ((b / W) | 0)); }
-    var ns = 3 + ((R() * 3) | 0), nw = 2 + ((R() * 3) | 0), S = [], Wl = [];
+    var ns = Math.min(5, 2 + ((R() * 2) | 0) + ((W - 7) >> 1)), nw = Math.min(4, 2 + (W >= 9 ? (R() * 2) | 0 : 0) + (W >= 12 ? 1 : 0)), S = [], Wl = [];
     for (var a = 0; a < ns; a++) { var c = pick(function (c) { return S.every(function (s) { return md(s, c) >= 3; }); }); if (c < 0) return null; ent[c] = 1; S.push(c); }
     for (var b = 0; b < nw; b++) { var d = pick(function (c) { return S.every(function (s) { return md(s, c) >= 3; }) && Wl.every(function (w) { return md(w, c) >= 3; }); }); if (d < 0) return null; ent[d] = 2; Wl.push(d); }
-    return { water: water, ent: ent, K: 0, slack: 1 + ((R() * 4) | 0) };
+    return { water: water, ent: ent, K: 0, slack: 1 + ((R() * 3) | 0), w: W, h: H };
   }
   function check(m, iters) {
     // K = najmniejsza liczba płotków chroniąca wszystkie owce + zapas, więc zawsze da się je ocalić
     var all = new Uint8Array(N), ns = 0; for (var q = 0; q < N; q++) if (m.ent[q] === 1) { all[q] = 1; ns++; }
     var c0 = minCut(m, all, 30); if (!c0) return { ok: false, why: 'owce' };
-    m.K = count(c0) + m.slack; if (m.K < 6 || m.K > 14) return { ok: false, why: 'K' };
+    m.K = count(c0) + m.slack; if (m.K < 3 || m.K > W + 3) return { ok: false, why: 'K' };
     var bx = boxing(m), n = bx.wolves.length;
     // W2: wilki w otwartym terenie (każdy ≥3 płotki, co najmniej połowa = 4)
     var open = bx.single.filter(function (c) { return c >= 4; }).length;
@@ -302,7 +337,7 @@ var Z = (function () {
     var full = BIG * ns, base = score(m, new Uint8Array(N)), sol = solve(m, 12345, iters || 3000);
     if (sol.score < full) return { ok: false, why: 'owce' };
     var opt = sol.score - full;
-    if (opt < 16 || base >= full) return { ok: false, why: 'nuda' };
+    if (opt < Math.max(W <= 6 ? 5 : 8, m_grass * 0.2) || base >= full) return { ok: false, why: 'nuda' };
     // W3: boksowanie się nie opłaca (≤75% optimum), także zamknięcie wszystkich „hipotetycznie”
     var boxBest = 0;
     for (var k in bx.bestBy) { var o = bx.bestBy[k]; if (o.cost > m.K) continue;
@@ -310,157 +345,211 @@ var Z = (function () {
     if (boxBest > opt * 0.75) return { ok: false, why: 'W3' };
     return { ok: true, opt: opt, full: full, sol: sol.fences, boxBest: boxBest, boxAll: bx.all.cost, open: open, wolves: n, single: bx.single };
   }
-  function generate(seed) {
-    for (var t = 0; t < 400; t++) { var s = (seed * 7919 + t * 104729) >>> 0, m = makeMap(s); if (!m) continue;
-      var r = check(m); if (r.ok) { var fs = solve(m, 777, 20000); if (fs.score - r.full > r.opt) { r.opt = fs.score - r.full; r.sol = fs.fences; } m.seed = seed; m.tries = t + 1; m.opt = r.opt; m.sol = r.sol; m.stats = r; return m; } }
+  // „brzydota” płotu: płotek bez sąsiada w pionie/poziomie (płotek, woda, krawędź) wygląda na rzucony losowo
+  function ugly(m, f) {
+    var u = 0;
+    for (var i = 0; i < N; i++) { if (!f[i]) continue; var x = i % W, y = (i / W) | 0, orth = 0, diag = 0;
+      for (var dy = -1; dy <= 1; dy++) for (var dx = -1; dx <= 1; dx++) { if (!dx && !dy) continue; var nx = x + dx, ny = y + dy;
+        var anchor = nx < 0 || ny < 0 || nx >= W || ny >= H || f[ny * W + nx] || m.water[ny * W + nx];
+        if (anchor) { if (dx && dy) diag++; else orth++; } }
+      u += orth >= 2 ? 0 : orth === 1 ? 1 : diag ? 3 : 8; }
+    return u;
+  }
+  // porządkowanie: przestaw płotki tak, by wynik się nie zmienił, a płot był bardziej zwarty
+  function tidy(m, f0, seed) {
+    var R = rng(seed), f = Uint8Array.from(f0), target = score(m, f), cur = ugly(m, f), list = [];
+    for (var i = 0; i < N; i++) if (f[i]) list.push(i);
+    for (var it = 0; it < 6000 && cur > 0; it++) {
+      var a = (R() * list.length) | 0, o = list[a], x = o % W + ((R() * 5) | 0) - 2, y = ((o / W) | 0) + ((R() * 5) | 0) - 2;
+      if (x < 0 || y < 0 || x >= W || y >= H) continue; var b = y * W + x; if (f[b] || !fenceable(m, b)) continue;
+      f[o] = 0; f[b] = 1;
+      if (score(m, f) >= target) { var u = ugly(m, f); if (u < cur || (u === cur && R() < 0.3)) { cur = u; list[a] = b; continue; } }
+      f[b] = 0; f[o] = 1;
+    }
+    return f;
+  }
+  function generate(level) {
+    var n = sizeFor(level); setSize(n, n);
+    for (var t = 0; t < 1500; t++) { var s = (level * 7919 + t * 104729 + n * 31) >>> 0, m = makeMap(s); if (!m) continue;
+      var r = check(m); if (r.ok) { var fs = solve(m, 777, 20000); if (fs.score - r.full > r.opt) { r.opt = fs.score - r.full; r.sol = fs.fences; }
+        m.seed = level; m.tries = t + 1; m.opt = r.opt; m.sol = tidy(m, r.sol, s); m.stats = r; return m; } }
     return null;
   }
-  return { minCut: minCut, W: W, H: H, N: N, SHEEP_BONUS: SHEEP_BONUS, score: score, analyze: analyze, solve: solve, boxing: boxing, generate: generate, fenceable: fenceable, rng: rng };
+  return { minCut: minCut, setSize: setSize, sizeFor: sizeFor, ugly: ugly, size: function () { return { W: W, H: H, N: N }; }, score: score, analyze: analyze, solve: solve, boxing: boxing, generate: generate, fenceable: fenceable, rng: rng };
 })();
 if (typeof module !== 'undefined') module.exports = Z;
 
 </script>
 <script>
 {
-const W=Z.W,H=Z.H,N=Z.N,S=40,M=26;
 const $=id=>document.getElementById(id);
-const svg=$('svg');
-let map=null,fences=new Uint8Array(N),hist=[],gen=0,showSol=false,worker=null,done=null,hints=0,lastPut=-1;
+const cv=$('cv'),ctx=cv.getContext('2d'),T=16;
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const pack=m=>m&&{water:Array.from(m.water),ent:Array.from(m.ent),K:m.K,seed:m.seed,opt:m.opt,sol:Array.from(m.sol)};
+const KEY='owce-v3';
+let st=store.get(KEY);if(!st||!st.level)st={level:1,res:{},cur:null};
+const save=()=>store.set(KEY,st);
+let map=null,W=7,H=7,N=49,fences=new Uint8Array(49),hist=[],hints=0,locked=false,showSol=false,gen=0,frame=0,hover=-1,placed=-1,placedAt=0;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let animOn=store.get('owce-anim');if(animOn===null)animOn=!reduce;
+
+// ---- sprite'y 16×16 ----
+function hash(i){let x=(i+1)*2654435761>>>0;x^=x>>>13;x=Math.imul(x,1274126177)>>>0;return (x>>>8)/16777216}
+function mk(){const c=document.createElement('canvas');c.width=c.height=T;return c}
+function fromMap(rows,pal,shift){const c=mk(),g=c.getContext('2d');
+  rows.forEach((r,y)=>{r=r.padEnd(16,'.');for(let x=0;x<16;x++){const ch=r[x];if(ch==='.')continue;let yy=y;if(shift)yy=shift(x,y,ch);g.fillStyle=pal[ch];g.fillRect(x,yy,1,1)}});return c}
+const SHEEP=["","","","......wWwwwWww..",".....wwwwwwwwwW.",".fff.wwWwwwwwwww","ffff.wwwwwwWwwww","fefffwwwwwwwwwWw","fffffwWwwwwwwwww",".fff.wwwwwWwwww.",".....wwWwwwwwWw.","......ll....ll..","......ll....ll..","......ll....ll..",".....ssssssssss."];
+const WOLF=["","","...........d..d.","...........dg.dg","...........ggggg","G..........gygyg",".G.ggggggggggggL","..GgggggggggggLn","...gGgggggGgggL.","...ggggggggggg..","...GgggggGgggg..","...dd......dd...","...dd......dd...","...dd......dd...","..sssssssssssss."];
+const PS={w:'#f4f2ea',W:'#d6d1c2',f:'#3e3029',e:'#ffffff',l:'#3e3029',s:'rgba(0,0,0,.28)'};
+const PW={g:'#9aa0a6',G:'#6c7278',d:'#4b5055',y:'#ffd23a',L:'#dcdfe2',n:'#1b1b1b',s:'rgba(0,0,0,.28)'};
+const SPR={
+  sheep:[fromMap(SHEEP,PS),fromMap(SHEEP,PS,(x,y,ch)=>x<5&&y>=4&&y<=10?y+2:y)],   // klatka 2: owca skubie trawę
+  wolf:[fromMap(WOLF,PW),fromMap(WOLF,PW,(x,y,ch)=>y<=10?y-1:y)]                    // klatka 2: wilk oddycha, ogon w górę
+};
+function noiseTile(pal,seed,extra){const c=mk(),g=c.getContext('2d');
+  for(let y=0;y<16;y++)for(let x=0;x<16;x++){g.fillStyle=pal[(hash(seed*997+y*16+x)*pal.length)|0];g.fillRect(x,y,1,1)}
+  if(extra)extra(g);return c}
+const GR=['#5d9c37','#68aa3f','#71b446','#579331'];
+const grass=[0,1,2,3].map(v=>{const bl=[];for(let k=0;k<6;k++)bl.push([(hash(v*31+k)*15)|0,(hash(v*57+k*7)*14+1)|0]);
+  return [0,1].map(f=>noiseTile(GR,v+1,g=>{g.fillStyle='#8fd15c';bl.forEach(([x,y])=>{g.fillRect((x+f)%16,y,1,1);g.fillRect((x+f)%16,y-1,1,1)})}))});
+const WA=['#3d6fd6','#4579e0','#3666cb'];
+const water=[0,1].map(f=>noiseTile(WA,77,g=>{g.fillStyle='#8db4ff';[[2,3],[9,6],[4,10],[11,13]].forEach(([x,y])=>{for(let k=0;k<3;k++)g.fillRect((x+k+f*2)%16,y,1,1)})}));
+const LV=['#2c6322','#245419','#33722a','#1d4515','#2a5c20'];
+const leaves=[0,1,2].map(v=>noiseTile(LV,200+v,g=>{g.fillStyle='#4a8a38';for(let k=0;k<5;k++)g.fillRect((hash(v*9+k)*15)|0,(hash(v*13+k*3)*15)|0,2,1)}));
+function stripe(col,mod,w){const c=mk(),g=c.getContext('2d');g.fillStyle=col;for(let y=0;y<16;y++)for(let x=0;x<16;x++)if((x+y)%mod<w)g.fillRect(x,y,1,1);return c}
+const WOLFZONE=stripe('rgba(205,40,28,.38)',8,2);
+
+// ---- worker z generatorem ----
+const pack=m=>m&&{water:Array.from(m.water),ent:Array.from(m.ent),K:m.K,seed:m.seed,opt:m.opt,sol:Array.from(m.sol),w:m.w,h:m.h};
+let worker=null;
 try{
-  const src=$('core').textContent+';const pack='+pack.toString()+';onmessage=e=>{postMessage({id:e.data.id,m:pack(Z.generate(e.data.seed))})}';
+  const src=$('core').textContent+';const pack='+pack.toString()+';onmessage=e=>{postMessage({id:e.data.id,m:pack(Z.generate(e.data.level))})}';
   worker=new Worker(URL.createObjectURL(new Blob([src],{type:'text/javascript'})));
   worker.onmessage=e=>{if(e.data.id===gen)loaded(e.data.m)};
-  worker.onerror=()=>{worker=null;load(+$('seed').value||1)};
+  worker.onerror=()=>{worker=null;load()};
 }catch(e){worker=null}
 
-function load(seed){
-  seed=Math.max(1,Math.min(999999,seed|0||1));
-  store.set('zagroda-ostatnia',seed);
-  $('seed').value=seed;$('msg').hidden=false;$('msg').textContent='Wypasam nową łąkę…';map=null;
-  try{history.replaceState(null,'','#p'+seed)}catch(e){}
+function load(){
+  const lv=st.level;$('board').classList.add('out');
+  $('msg').hidden=false;$('msg').textContent='Wypasam łąkę…';map=null;
   const id=++gen;
-  if(worker)worker.postMessage({seed,id});
-  else setTimeout(()=>{const m=pack(Z.generate(seed));if(id===gen)loaded(m)},30);
+  if(worker)worker.postMessage({level:lv,id});
+  else setTimeout(()=>{const m=pack(Z.generate(lv));if(id===gen)loaded(m)},30);
 }
 function loaded(m){
-  if(!m){$('msg').textContent='Nie udało się wygenerować poziomu. Spróbuj innego numeru.';return}
-  map={water:Uint8Array.from(m.water),ent:Uint8Array.from(m.ent),K:m.K,seed:m.seed,opt:m.opt,sol:Uint8Array.from(m.sol)};
-  fences=new Uint8Array(N);
-  const saved=store.get('zagroda-stan-'+map.seed);
-  if(saved&&saved.length)saved.slice(0,map.K).forEach(i=>{if(Z.fenceable(map,i))fences[i]=1});
-  hist=[];showSol=false;done=null;hints=0;$('msg').hidden=true;
-  $('lvl').textContent='Poziom '+map.seed+' · '+map.K+' płotków';
-  drawStatic();render();
+  if(!m){$('msg').textContent='Nie udało się wygenerować poziomu.';return}
+  map={water:Uint8Array.from(m.water),ent:Uint8Array.from(m.ent),K:m.K,level:m.seed,opt:m.opt,sol:Uint8Array.from(m.sol),w:m.w,h:m.h};
+  W=map.w;H=map.h;N=W*H;Z.setSize(W,H);
+  cv.width=(W+2)*T;cv.height=(H+2)*T;
+  const r=st.res[map.level];
+  fences=new Uint8Array(N);hist=[];showSol=false;
+  if(r){locked=true;hints=r.hints||0;r.f.forEach(i=>fences[i]=1)}
+  else{locked=false;const c=st.cur&&st.cur.level===map.level?st.cur:null;hints=c?c.hints:0;if(c)c.f.slice(0,map.K).forEach(i=>{if(Z.fenceable(map,i))fences[i]=1})}
+  $('msg').hidden=true;$('board').classList.remove('out');
+  ui(true);draw();
 }
 
-const used=f=>f.reduce((s,v)=>s+v,0);
-function hash(i){let x=(i+1)*2654435761>>>0;x^=x>>>13;x=Math.imul(x,1274126177)>>>0;return (x>>>8)/16777216}
-let gDyn,gFence,gEnt;
-function drawStatic(){
-  const VW=W*S+2*M,VH=H*S+2*M;
-  svg.setAttribute('viewBox',`0 0 ${VW} ${VH}`);
-  let h=`<defs>
-  <symbol id="tuft" viewBox="0 0 10 8"><path d="M1 8 Q2 3 3 0 Q3.6 4 4 8M4 8 Q5.5 2 7 1 Q6 5 6.5 8M6 8 Q8 4 10 3 Q8.5 6 8.5 8" fill="#4c8a2a"/></symbol>
-  <symbol id="tree" viewBox="0 0 20 26"><rect x="8.5" y="19" width="3" height="7" fill="#3b2a18"/><path d="M10 0 L19 13 H14 L20 21 H0 L6 13 H1Z" fill="#2f5a2a"/><path d="M10 0 L19 13 H14 L20 21 H10Z" fill="#244a21"/></symbol>
-  <symbol id="sheep" viewBox="-20 -20 40 40"><ellipse cx="0" cy="13" rx="13" ry="3.5" fill="#0003"/><g fill="#3a3228"><rect x="-9" y="4" width="3" height="9" rx="1.5"/><rect x="5" y="4" width="3" height="9" rx="1.5"/></g>
-    <g fill="#fbf8ef" stroke="#d9d2c0" stroke-width="1"><circle cx="-7" cy="-1" r="7"/><circle cx="3" cy="-4" r="8"/><circle cx="8" cy="3" r="6"/><circle cx="-2" cy="4" r="7"/></g>
-    <ellipse cx="-12" cy="-4" rx="5.5" ry="6.5" fill="#3a3228"/><circle cx="-13.5" cy="-5" r="1.2" fill="#fff"/><ellipse cx="-8" cy="-10" rx="3" ry="1.6" fill="#3a3228" transform="rotate(-30 -8 -10)"/></symbol>
-  <symbol id="wolf" viewBox="-20 -20 40 40"><ellipse cx="0" cy="14" rx="13" ry="3.5" fill="#0003"/>
-    <path d="M-12 12 Q-14 0 -6 -3 L6 -3 Q14 0 12 12Z" fill="#5d6670"/><path d="M8 4 Q19 2 17 -6 Q16 2 9 0Z" fill="#4a525b"/>
-    <path d="M-11 -6 L-13 -18 L-5 -10 L5 -10 L13 -18 L11 -6 Q8 4 0 6 Q-8 4 -11 -6Z" fill="#6f7983"/><path d="M-4 -2 Q0 8 4 -2 Q0 1 -4 -2Z" fill="#d9dde0"/>
-    <path d="M-7 -6 l4 1.5 l-4 1Z M7 -6 l-4 1.5 l4 1Z" fill="#ffcf33"/><circle cx="0" cy="2" r="1.6" fill="#1b1f23"/><path d="M-10.5 -15 L-7 -10.5 M10.5 -15 L7 -10.5" stroke="#3e454c" stroke-width="2"/></symbol>
-  <pattern id="wz" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="10" fill="#c8321f" opacity=".32"/></pattern>
-  <pattern id="waves" width="20" height="10" patternUnits="userSpaceOnUse"><path d="M0 6 Q5 2 10 6 T20 6" fill="none" stroke="#ffffff40" stroke-width="1.5"/></pattern>
-  </defs>`;
-  // las wokół planszy (ozdoba)
-  h+=`<rect width="${VW}" height="${VH}" fill="#24391f"/>`;
-  for(let k=0;k<160;k++){const r=hash(k*7+3),q=hash(k*13+5);let x,y;const side=k%4;
-    if(side===0){x=r*VW;y=q*(M-8)-6}else if(side===1){x=r*VW;y=VH-M+q*(M-6)-8}else if(side===2){x=q*(M-10)-4;y=r*VH}else{x=VW-M+q*(M-12)-2;y=r*VH}
-    h+=`<use href="#tree" x="${x-10}" y="${y-13}" width="20" height="26" opacity="${.7+r*.3}"/>`}
-  h+=`<g transform="translate(${M},${M})">`;
-  for(let i=0;i<N;i++){const x=i%W*S,y=(i/W|0)*S;
-    if(map.water[i]){h+=`<rect x="${x}" y="${y}" width="${S}" height="${S}" fill="#3f8fc4"/><rect x="${x}" y="${y}" width="${S}" height="${S}" fill="url(#waves)"/>`}
-    else{const t=hash(i);h+=`<rect x="${x}" y="${y}" width="${S}" height="${S}" fill="${t<.5?'#7dbb45':'#76b440'}"/>`;
-      if(t<.7)h+=`<use href="#tuft" x="${x+4+t*22}" y="${y+6+hash(i+99)*22}" width="10" height="8"/>`}}
-  // brzegi wody
-  for(let i=0;i<N;i++)if(map.water[i]){const x=i%W*S,y=(i/W|0)*S;
-    [[-W,`M${x} ${y}h${S}`],[W,`M${x} ${y+S}h${S}`],[-1,`M${x} ${y}v${S}`],[1,`M${x+S} ${y}v${S}`]].forEach(([d,p],k)=>{const n=i+d;
-      const out=(k===2&&i%W===0)||(k===3&&i%W===W-1)||n<0||n>=N;if(!out&&!map.water[n])h+=`<path d="${p}" stroke="#d9c98a" stroke-width="3"/>`})}
-  h+=`<g id="dyn"></g><g id="fen"></g><g id="ent"></g><rect id="hov" width="${S}" height="${S}" rx="6" fill="none" stroke="#fff" stroke-width="2.5" opacity="0"/></g>`;
-  svg.innerHTML=h;gDyn=$('dyn');gFence=$('fen');gEnt=$('ent');
-  let e='';for(let i=0;i<N;i++)if(map.ent[i])e+=`<use href="#${map.ent[i]===1?'sheep':'wolf'}" x="${i%W*S+2}" y="${(i/W|0)*S+2}" width="${S-4}" height="${S-4}"/>`;
-  gEnt.innerHTML=e;
+// ---- rysowanie ----
+const fen=()=>showSol?map.sol:fences;
+const isAnchor=(x,y,f)=>x<0||y<0||x>=W||y>=H||f[y*W+x]||map.water[y*W+x];
+function draw(){
+  if(!map)return;
+  const f=fen(),a=Z.analyze(map,f),now=performance.now();
+  ctx.clearRect(0,0,cv.width,cv.height);
+  for(let y=-1;y<=H;y++)for(let x=-1;x<=W;x++){const px=(x+1)*T,py=(y+1)*T;
+    if(x<0||y<0||x>=W||y>=H){ctx.drawImage(leaves[(hash((y+2)*40+x+2)*3)|0],px,py);continue}
+    const i=y*W+x;
+    if(map.water[i]){ctx.drawImage(water[frame],px,py);ctx.fillStyle='#d9c98a';
+      if(y>0&&!map.water[i-W])ctx.fillRect(px,py,T,1);if(y<H-1&&!map.water[i+W])ctx.fillRect(px,py+T-1,T,1);
+      if(x>0&&!map.water[i-1])ctx.fillRect(px,py,1,T);if(x<W-1&&!map.water[i+1])ctx.fillRect(px+T-1,py,1,T)}
+    else{ctx.drawImage(grass[(hash(i*7+map.level)*4)|0][frame],px,py);
+      const c=a.comp[i];if(c>=0){const s=a.info[c].state;
+        if(s==='pen'){ctx.fillStyle='rgba(255,222,80,.34)';ctx.fillRect(px,py,T,T)}else if(s==='wolf')ctx.drawImage(WOLFZONE,px,py)}}}
+  // płoty: najpierw deski (także po skosie i do brzegu), potem słupki
+  for(let i=0;i<N;i++)if(f[i]){const x=i%W,y=(i/W)|0,px=(x+1)*T,py=(y+1)*T;
+    const rail=(rx,ry,rw,rh)=>{ctx.fillStyle='#6e5125';ctx.fillRect(px+rx,py+ry,rw,rh);ctx.fillStyle='#b38943';ctx.fillRect(px+rx,py+ry,rw,Math.max(1,rh-1))};
+    if(isAnchor(x+1,y,f)){rail(10,5,6,2);rail(10,10,6,2)}
+    if(isAnchor(x-1,y,f)){rail(0,5,6,2);rail(0,10,6,2)}
+    if(isAnchor(x,y-1,f))rail(7,0,2,3);
+    if(isAnchor(x,y+1,f))rail(7,14,2,2);
+    [[1,1],[-1,1]].forEach(([dx,dy])=>{if(x+dx>=0&&x+dx<W&&y+dy<H&&f[(y+dy)*W+x+dx]){for(let k=1;k<16;k++){const qx=px+8+dx*k-1,qy=py+8+dy*k-1;ctx.fillStyle='#6e5125';ctx.fillRect(qx,qy+1,2,2);ctx.fillStyle='#b38943';ctx.fillRect(qx,qy,2,2)}}})}
+  for(let i=0;i<N;i++)if(f[i]){const px=(i%W+1)*T,py=((i/W|0)+1)*T,off=i===placed?Math.max(0,4-Math.floor((now-placedAt)/35)):0;
+    ctx.fillStyle='rgba(0,0,0,.25)';ctx.fillRect(px+6,py+14,5,1);
+    ctx.fillStyle='#6e5125';ctx.fillRect(px+6,py+2-off,4,13);ctx.fillStyle='#b38943';ctx.fillRect(px+7,py+3-off,2,11);ctx.fillStyle='#d6ae68';ctx.fillRect(px+7,py+3-off,2,1)}
+  for(let i=0;i<N;i++)if(map.ent[i])ctx.drawImage(SPR[map.ent[i]===1?'sheep':'wolf'][frame],(i%W+1)*T,((i/W|0)+1)*T);
+  if(hover>=0&&!locked&&!showSol&&Z.fenceable(map,hover)){const px=(hover%W+1)*T,py=((hover/W|0)+1)*T;ctx.fillStyle='rgba(255,255,255,.85)';
+    ctx.fillRect(px,py,T,1);ctx.fillRect(px,py+T-1,T,1);ctx.fillRect(px,py,1,T);ctx.fillRect(px+T-1,py,1,T)}
+  if(placed>=0&&now-placedAt<160)requestAnimationFrame(draw);
+  return a;
 }
-function render(){
-  const f=showSol?map.sol:fences,a=Z.analyze(map,f);
-  let d='',fe='';
-  for(let i=0;i<N;i++){const c=a.comp[i];if(c<0)continue;const st=a.info[c].state,x=i%W*S,y=(i/W|0)*S;
-    if(st==='pen')d+=`<rect x="${x}" y="${y}" width="${S}" height="${S}" fill="#ffe27a" opacity=".55"/>`;
-    else if(st==='wolf')d+=`<rect x="${x}" y="${y}" width="${S}" height="${S}" fill="url(#wz)"/>`}
-  for(let i=0;i<N;i++)if(f[i]){const cx=i%W*S+S/2,cy=(i/W|0)*S+S/2;
-    [[1,i%W<W-1],[W,true]].forEach(([dd,ok])=>{const n=i+dd;if(ok&&n<N&&f[n]){const nx=n%W*S+S/2,ny=(n/W|0)*S+S/2;
-      fe+=`<path d="M${cx} ${cy-5}L${nx} ${ny-5}M${cx} ${cy+5}L${nx} ${ny+5}" stroke="#6b4320" stroke-width="5" stroke-linecap="round"/><path d="M${cx} ${cy-6}L${nx} ${ny-6}M${cx} ${cy+4}L${nx} ${ny+4}" stroke="#c48a4a" stroke-width="2.5" stroke-linecap="round"/>`}})}
-  for(let i=0;i<N;i++)if(f[i]){const x=i%W*S,y=(i/W|0)*S;
-    fe+=`<g class="${i===lastPut?'pop':''}"><rect x="${x+S/2-5}" y="${y+7}" width="10" height="${S-12}" rx="3" fill="#6b4320"/><rect x="${x+S/2-4}" y="${y+7}" width="5" height="${S-12}" rx="2" fill="#c48a4a"/><path d="M${x+S/2-5} ${y+10}l5 -5l5 5Z" fill="#6b4320"/></g>`}
-  gDyn.innerHTML=d;gFence.innerHTML=fe;lastPut=-1;
-  if(!showSol)store.set('zagroda-stan-'+map.seed,[...f.keys()].filter(i=>f[i]));
-  const rec=store.get('zagroda-rek-'+map.seed);
-  $('fences').textContent=(map.K-used(f))+' z '+map.K;
-  $('safe').textContent=a.safe+' z '+a.sheep;
-  const st=$('stScore');st.classList.toggle('win',!!done&&done.ok&&done.score>=map.opt);st.classList.toggle('lose',!!done&&!done.ok);
-  $('score').textContent=showSol?map.opt+' / '+map.opt:done&&done.ok?done.score+' / '+map.opt:'? / ?';
-  const passed=!!store.get('zagroda-zal-'+map.seed);
-  $('lvl').textContent='Poziom '+map.seed+' · '+map.K+' płotków'+(passed?' · zaliczony':'');
-  $('bNew').classList.toggle('main',!!done&&done.ok);$('bOk').classList.toggle('main',!(done&&done.ok));
-  $('bSol').hidden=!(done&&done.ok)&&!showSol;
-  $('bSol').textContent=showSol?'Wróć do swojego':'Pokaż najlepsze';
-  $('bUndo').disabled=!hist.length||showSol;$('bHint').disabled=showSol;$('bOk').disabled=showSol;
-  const n=$('note');n.classList.toggle('good',!!done&&done.ok);
-  n.textContent=showSol?'Tak wygląda najlepsze rozwiązanie: '+map.opt+' pól.'
-    :done?(done.ok?(done.score>=map.opt?'Poziom zaliczony na maksa: '+done.score+' / '+map.opt+' pól'+(hints?' (podpowiedzi: '+hints+')':'')+'.'
-        :'Poziom zaliczony: '+done.score+' / '+map.opt+' pól. Możesz iść dalej albo przestawić płotki i powalczyć o więcej.')
-      :'Wilk dosięgnie owiec: bezpieczne są '+done.safe+' z '+done.sheep+'. Popraw płotki.')
-    :rec?'Twój najlepszy wynik na tym poziomie: '+rec.score+' / '+map.opt+'.'
-    :'Ogrodź wszystkie owce i kliknij Zatwierdź. Dotknij trawy, żeby postawić płotek; dotknij płotka, żeby go zdjąć.';
+setInterval(()=>{if(animOn&&map&&!document.hidden){frame^=1;draw()}},500);
+
+// ---- stan i interfejs ----
+let lastTxt={};
+function setTxt(id,t){const el=$(id);if(el.textContent!==t){el.textContent=t;if(lastTxt[id]!==undefined){el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump')}lastTxt[id]=t}}
+function totals(){let s=0,o=0,n=0;for(const k in st.res){s+=st.res[k].score;o+=st.res[k].opt;n++}return {s,o,n}}
+function ui(fresh,msg,cls){
+  if(!map)return;
+  const a=Z.analyze(map,fen()),used=fen().reduce((s,v)=>s+v,0),r=st.res[map.level],t=totals();
+  $('lvl').textContent='Poziom '+map.level+' · '+W+'×'+H+(t.n?' · razem '+t.s+' / '+t.o+' pól':'');
+  setTxt('score',showSol?map.opt+' / '+map.opt:r?r.score+' / '+r.opt:'? / ?');
+  setTxt('fences',(map.K-used)+' z '+map.K);
+  setTxt('safe',a.safe+' z '+a.sheep);
+  $('stScore').classList.toggle('win',!!r);
+  $('play').hidden=locked;$('after').hidden=!locked;
+  $('bUndo').disabled=!hist.length;$('bClear').disabled=!fences.some(v=>v);
+  $('bSol').textContent=showSol?'Wróć do mojego':'Pokaż najlepsze';
+  const n=$('note');let txt=msg,c=cls||'';
+  if(!txt){
+    if(r){c='good';txt=showSol?'Najlepsze rozwiązanie: '+map.opt+' pól.':r.score>=r.opt?'Poziom zaliczony na maksa: '+r.score+' / '+r.opt+' pól'+(r.hints?' (podpowiedzi: '+r.hints+')':'')+'.':'Poziom zaliczony: '+r.score+' / '+r.opt+' pól. Do maksimum zabrakło '+(r.opt-r.score)+'.'}
+    else txt=used>=map.K?'Wszystkie płotki stoją. Zdejmij któryś, żeby go przestawić.':'Ogrodź wszystkie owce i kliknij Zatwierdź. Kliknij trawę, żeby postawić płotek, a płotek, żeby go zdjąć.'}
+  if(n.textContent!==txt||fresh){n.textContent=txt;n.className='note '+c;void n.offsetWidth;n.classList.add('fade')}
 }
-function change(fn){if(!map||showSol)return;hist.push(Uint8Array.from(fences));fn();done=null;render()}
-function cellAt(ev){const r=svg.getBoundingClientRect(),vb=svg.viewBox.baseVal,sx=(ev.clientX-r.left)/r.width*vb.width-M,sy=(ev.clientY-r.top)/r.height*vb.height-M;
-  const x=Math.floor(sx/S),y=Math.floor(sy/S);return x<0||y<0||x>=W||y>=H?-1:y*W+x}
-svg.addEventListener('click',ev=>{
-  if(!map)return;if(showSol){showSol=false;render();return}
+function keep(){if(!locked){st.cur={level:map.level,f:[...fences.keys()].filter(i=>fences[i]),hints};save()}}
+function change(fn){if(!map||locked||showSol)return;hist.push(Uint8Array.from(fences));fn();keep();draw();ui()}
+function flash(cls){const b=$('board');b.classList.remove(cls);void b.offsetWidth;b.classList.add(cls)}
+function cellAt(ev){const r=cv.getBoundingClientRect(),x=Math.floor((ev.clientX-r.left)/r.width*cv.width/T)-1,y=Math.floor((ev.clientY-r.top)/r.height*cv.height/T)-1;
+  return x<0||y<0||x>=W||y>=H?-1:y*W+x}
+cv.addEventListener('click',ev=>{
+  if(!map)return;if(showSol){showSol=false;draw();ui();return}
+  if(locked){ui(false,'Ten poziom jest już zatwierdzony. Przejdź do następnego.','');return}
   const i=cellAt(ev);if(i<0||!Z.fenceable(map,i))return;
-  if(!fences[i]&&used(fences)>=map.K){$('note').textContent='Brak płotków. Zdejmij któryś, żeby postawić nowy.';return}
-  change(()=>{fences[i]^=1;if(fences[i])lastPut=i});
+  if(!fences[i]&&fences.reduce((s,v)=>s+v,0)>=map.K){ui(false,'Brak płotków. Zdejmij któryś, żeby postawić nowy.','bad');return}
+  change(()=>{fences[i]^=1;if(fences[i]){placed=i;placedAt=performance.now()}});
 });
-svg.addEventListener('pointermove',ev=>{if(!map)return;const i=cellAt(ev),h=$('hov');if(!h)return;
-  if(i<0||!Z.fenceable(map,i)||showSol){h.setAttribute('opacity',0);return}
-  h.setAttribute('x',i%W*S);h.setAttribute('y',(i/W|0)*S);h.setAttribute('opacity',.8)});
-svg.addEventListener('pointerleave',()=>{const h=$('hov');if(h)h.setAttribute('opacity',0)});
-$('bOk').onclick=()=>{if(!map||showSol)return;
-  const a=Z.analyze(map,fences),ok=a.safe===a.sheep;
-  done={ok,score:a.score,safe:a.safe,sheep:a.sheep};
-  if(ok){store.set('zagroda-zal-'+map.seed,1);const rec=store.get('zagroda-rek-'+map.seed);if(!rec||a.score>rec.score)store.set('zagroda-rek-'+map.seed,{score:a.score})}
-  render()};
-$('bHint').onclick=()=>{if(!map||showSol)return;
+cv.addEventListener('pointermove',ev=>{const i=cellAt(ev);if(i!==hover){hover=i;draw()}});
+cv.addEventListener('pointerleave',()=>{hover=-1;draw()});
+$('bOk').onclick=()=>{if(!map||locked)return;
+  const a=Z.analyze(map,fences);
+  if(a.safe<a.sheep){flash('shake');ui(false,'Wilk dosięgnie owiec: bezpieczne są '+a.safe+' z '+a.sheep+'. Popraw płotki.','bad');return}
+  st.res[map.level]={score:a.score,opt:map.opt,hints,f:[...fences.keys()].filter(i=>fences[i])};st.cur=null;save();
+  locked=true;hist=[];flash('glow');draw();ui(true)};
+$('bHint').onclick=()=>{if(!map||locked)return;
   const miss=[],wrong=[];for(let i=0;i<N;i++){if(map.sol[i]&&!fences[i])miss.push(i);if(fences[i]&&!map.sol[i])wrong.push(i)}
-  if(!miss.length&&!wrong.length){$('note').textContent='Twoje płotki to już najlepsze rozwiązanie. Kliknij Zatwierdź.';return}
-  hints++;
-  let msg;
-  if(miss.length&&used(fences)<map.K){const near=miss.find(i=>[i-1,i+1,i-W,i+W].some(n=>fences[n]))??miss[0];change(()=>{fences[near]=1;lastPut=near});msg='postawiłem płotek z najlepszego rozwiązania.'}
-  else{change(()=>{fences[wrong[0]]=0});msg='zdjąłem płotek, którego nie ma w najlepszym rozwiązaniu.'}
-  $('note').textContent='Podpowiedź '+hints+': '+msg;
-};
-$('bUndo').onclick=()=>{if(hist.length&&!showSol){fences=hist.pop();done=null;render()}};
-$('bClear').onclick=()=>{if(map&&!showSol&&fences.some(v=>v))change(()=>{fences=new Uint8Array(N)})};
-$('bSol').onclick=()=>{if(!map)return;showSol=!showSol;render()};
-$('bNew').onclick=()=>load((+$('seed').value||0)+1);
-$('seed').addEventListener('change',e=>load(+e.target.value));
-document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if((e.ctrlKey||e.metaKey)&&e.key==='z'||e.key==='u'){e.preventDefault();$('bUndo').click()}});
-window.addEventListener('hashchange',()=>{const m=/^#p(\d+)$/.exec(location.hash);if(m&&(!map||+m[1]!==map.seed))load(+m[1])});
-const hs=/^#p(\d+)$/.exec(location.hash);
-load(hs?+hs[1]:(store.get('zagroda-ostatnia')||1));
+  if(!miss.length&&!wrong.length){ui(false,'Twoje płotki to już najlepsze rozwiązanie. Kliknij Zatwierdź.','good');return}
+  hints++;let m;
+  if(miss.length&&fences.reduce((s,v)=>s+v,0)<map.K){const p=miss.find(i=>[i-1,i+1,i-W,i+W].some(n=>n>=0&&n<N&&fences[n]))??miss[0];change(()=>{fences[p]=1;placed=p;placedAt=performance.now()});m='postawiłem płotek z najlepszego rozwiązania.'}
+  else{change(()=>{fences[wrong[0]]=0});m='zdjąłem płotek, którego nie ma w najlepszym rozwiązaniu.'}
+  ui(false,'Podpowiedź '+hints+': '+m)};
+$('bUndo').onclick=()=>{if(hist.length&&!locked){fences=hist.pop();keep();draw();ui()}};
+$('bClear').onclick=()=>{if(fences.some(v=>v))change(()=>{fences=new Uint8Array(N)})};
+$('bSol').onclick=()=>{showSol=!showSol;draw();ui()};
+$('bNext').onclick=()=>{st.level=map.level+1;save();setTimeout(load,reduce?0:200);$('board').classList.add('out')};
+document.addEventListener('keydown',e=>{if(!$('rules').hidden){if(e.key==='Escape')closeRules();return}
+  if((e.ctrlKey||e.metaKey)&&e.key==='z'){e.preventDefault();$('bUndo').click()}});
+
+// ---- animacja on/off ----
+function setAnim(v){animOn=v;store.set('owce-anim',v);$('anim').setAttribute('aria-checked',v);if(!v){frame=0;draw()}}
+$('anim').onclick=()=>setAnim(!animOn);
+$('anim').setAttribute('aria-checked',animOn);
+
+// ---- zasady w okienku ----
+function openRules(){$('rules').hidden=false;$('rules').classList.remove('closing');$('go').focus()}
+function closeRules(){store.set('owce-zasady',1);const m=$('rules');if(reduce){m.hidden=true;return}m.classList.add('closing');setTimeout(()=>{m.hidden=true;m.classList.remove('closing');$('help').focus()},160)}
+$('help').onclick=openRules;$('go').onclick=closeRules;
+$('rules').addEventListener('click',e=>{if(e.target===e.currentTarget)closeRules()});
+if(!store.get('owce-zasady'))openRules();
+
+load();
 }
 </script>
 </body>
