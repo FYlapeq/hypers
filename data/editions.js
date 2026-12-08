@@ -6,6 +6,174 @@ window.HYPERS_EDITIONS = {
     "luz": [
       {
         "region": "pl",
+        "published": "2026-12-08",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry i branża",
+        "hype": 3,
+        "title": "GameStop wystawił na eBayu cały skarbiec Game Informera. Arkadikuss omówił aukcję, którą eBay zdjął przy 100 mln dolarów",
+        "summary": "GameStop wystawił na aukcję 14 888 przedmiotów, które redakcja Game Informera zbierała przez ponad 30 lat. Według Arkadikussa licytacja doszła do 100 mln dolarów, po czym eBay zablokował podbijanie i zdjął ofertę.",
+        "body": [
+          "Arkadikuss opublikował film o aukcji, którą GameStop wystawił na eBayu 2 grudnia. Cena wywoławcza wynosiła 1 dolar, a przedmiotem był cały skarbiec Game Informera, magazynu o grach, który należał do GameStopu.",
+          "Jak opisuje twórca, w kolekcji jest 14 888 rzeczy zbieranych przez redakcję przez ponad 30 lat: gry w pudełkach od Atari 2600 po PlayStation 5, automaty, figury, statuetki i materiały promocyjne. Licytacja szybko doszła do 100 mln dolarów. eBay zablokował dalsze podbijanie, a później zdjął aukcję, powołując się na naruszenie zasad.",
+          "W filmie Arkadikuss przypomina też, że GameStop w 2024 roku z dnia na dzień zamknął Game Informera, zwolnił redakcję i usunął archiwum strony. Była redakcja chciała, żeby skarbiec trafił do muzeum, a reaktywowany Game Informer zgłosił chęć jego odkupienia. Według opisu filmu GameStop odpowiedział porównaniem do aukcji obrazów Picassa.",
+          "Twórca zaznacza, że GameStop ma prawo sprzedać swoją własność, i stawia pytanie, czy kolekcja ważna dla historii gier powinna trafić do tego, kto zapłaci najwięcej, czy do instytucji, gdzie zobaczą ją wszyscy."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=grl3-hKHKSw",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=grl3-hKHKSw",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/grl3-hKHKSw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/grl3-hKHKSw/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=grl3-hKHKSw",
+          "alt": "Miniatura filmu Arkadikussa o aukcji skarbca Game Informera",
+          "caption": "Kadr z filmu Arkadikussa o sprzedaży kolekcji Game Informera."
+        },
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "W filmie Arkadikuss po kolei opowiada historię aukcji: od ceny wywoławczej 1 dolara do zdjęcia oferty przez eBay. Omawia też zamknięcie Game Informera w 2024 roku i prośby, by kolekcja trafiła do muzeum."
+        },
+        "insta": {
+          "tytul": "GameStop wystawił na eBayu 30 lat kolekcji Game Informera. Licytacja doszła do 100 mln $",
+          "opis": "Prawie 15 tys. gier, automatów i figurek. eBay w końcu zdjął aukcję, a była redakcja chciała, żeby to trafiło do muzeum."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-08",
+        "who": "Helldivers 2",
+        "initials": "HD",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Helldivers 2 dostało dużą aktualizację „Wings of Annihilation”. Automatony atakują z powietrza i z psami-cyborgami",
+        "summary": "PlayStation pokazało trailer dużej aktualizacji Helldivers 2. „Wings of Annihilation” jest już dostępne na PS5 i PC, a tego samego dnia pojawił się też trailer warbondu z motywami „Diuny”.",
+        "body": [
+          "PlayStation opublikowało trailer aktualizacji „Wings of Annihilation” do Helldivers 2. Według opisu aktualizacja jest już dostępna na PS5 i PC.",
+          "W fabule gry Automatony i Cyborgi rozpoczynają inwazję. Nowością są powietrzne ataki eskadry Botnet Squadron oraz cybernetyczne psy, które polują w stadach.",
+          "Tego samego dnia na kanale PlayStation pojawił się też krótki trailer „Helldivers 2 x Dune Legendary Warbond”, czyli zestawu inspirowanego „Diuną”.",
+          "Trailer aktualizacji w kilka godzin po publikacji miał ok. 109 tys. wyświetleń i ponad 740 komentarzy (odczyt ok. 14:15). Widzowie najczęściej komentowali nowych przeciwników, zwłaszcza robotyczne psy."
+        ],
+        "sources": [
+          {
+            "name": "PlayStation / YouTube",
+            "url": "https://www.youtube.com/watch?v=ySYOynqgczk",
+            "origin": true
+          },
+          {
+            "name": "PlayStation / YouTube (Dune Warbond)",
+            "url": "https://www.youtube.com/watch?v=CBOPO-C3wbE"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=ySYOynqgczk",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/ySYOynqgczk/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/ySYOynqgczk/hqdefault.jpg",
+          "credit": "PlayStation / YouTube",
+          "href": "https://www.youtube.com/watch?v=ySYOynqgczk",
+          "alt": "Kadr z trailera aktualizacji Helldivers 2 Wings of Annihilation",
+          "caption": "Kadr z trailera aktualizacji „Wings of Annihilation”."
+        },
+        "caption": {
+          "credit": "PlayStation / YouTube",
+          "text": "Oficjalny trailer pokazuje nowych przeciwników z aktualizacji, w tym ataki z powietrza. To materiał, w którym PlayStation ogłosiło, że aktualizacja jest już dostępna."
+        },
+        "insta": {
+          "tytul": "Helldivers 2 dostało dużą aktualizację. Roboty atakują z powietrza, są też psy-cyborgi",
+          "opis": "„Wings of Annihilation” już działa na PS5 i PC. Tego samego dnia wjechał jeszcze trailer warbondu z „Diuną”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-08",
+        "who": "Bonus RPK",
+        "initials": "BR",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Bonus RPK wypuścił singiel „Wiking” z Jurasem. Album „Ambitny twórca” wychodzi 18 grudnia",
+        "summary": "Bonus RPK opublikował klip do utworu „Wiking”, nagranego gościnnie z Jurasem. To kolejny singiel z płyty „Ambitny twórca”, której premiera zaplanowana jest na 18 grudnia 2026.",
+        "body": [
+          "Na kanale Bonusa RPK pojawił się oficjalny klip do utworu „Wiking”. Gościnnie wystąpił w nim Juras, a bit i miks przygotował Wowo.",
+          "Według opisu to najnowszy singiel z nadchodzącej płyty „Ambitny twórca”, wydawanej przez Ciemną Strefę. Premiera albumu jest zaplanowana na 18 grudnia 2026, a przedsprzedaż już ruszyła w sklepie wytwórni.",
+          "W podziękowaniach pod klipem raper wymienia kilka klubów sportów walki, w tym Fight Club Fanga i Emes Boxing."
+        ],
+        "sources": [
+          {
+            "name": "Bonus RPK / YouTube",
+            "url": "https://www.youtube.com/watch?v=4k07fqciNEA",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=4k07fqciNEA",
+        "ig": [
+          "bonusrpk_official"
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/4k07fqciNEA/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/4k07fqciNEA/hqdefault.jpg",
+          "credit": "Bonus RPK / YouTube",
+          "href": "https://www.youtube.com/watch?v=4k07fqciNEA",
+          "alt": "Kadr z klipu Bonus RPK ft. Juras – Wiking",
+          "caption": "Kadr z klipu „Wiking”."
+        },
+        "caption": {
+          "credit": "Bonus RPK / YouTube",
+          "text": "To oficjalny klip do singla, którym Bonus RPK zapowiada płytę „Ambitny twórca”. W opisie podał datę premiery albumu i informację o przedsprzedaży."
+        },
+        "insta": {
+          "tytul": "Bonus RPK i Juras nagrali razem „Wikinga”",
+          "opis": "To kolejny singiel z płyty „Ambitny twórca”. Album wychodzi 18 grudnia, przedsprzedaż już ruszyła."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-08",
+        "who": "Wersow",
+        "initials": "WE",
+        "category": "Vlog",
+        "hype": 2,
+        "title": "Wersow pokazała pierwsze mikołajki „we czwórkę” w trzecim odcinku vlogmasu",
+        "summary": "Wersow opublikowała trzeci odcinek tegorocznego vlogmasu. Tytuł zapowiada pierwsze mikołajki spędzone „we czwórkę”.",
+        "body": [
+          "Na kanale Wersow pojawił się trzeci odcinek świątecznej serii vlogmas, zatytułowany „Pierwsze mikołajki we czwórkę!”. Film trwa niecałe 18 minut.",
+          "Pod filmem widzowie najczęściej pisali, że cieszą się, widząc rodzinę razem, i chwalili świąteczny klimat serii.",
+          "Godzinę po publikacji film miał ok. 2,6 tys. wyświetleń (odczyt ok. 14:15)."
+        ],
+        "sources": [
+          {
+            "name": "Wersow / YouTube",
+            "url": "https://www.youtube.com/watch?v=CcrY-rBFprI",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=CcrY-rBFprI",
+        "noImage": "rodzinny vlog, w kadrze mogą być dzieci",
+        "ig": [
+          "wersow"
+        ],
+        "caption": {
+          "credit": "Wersow / YouTube",
+          "text": "Osadzony film to trzeci odcinek vlogmasu Wersow, o którym jest ten news. Opis filmu nie zdradza szczegółów, więc podajemy tylko tytuł i reakcje widzów."
+        },
+        "insta": {
+          "tytul": "Wersow pokazała pierwsze mikołajki we czwórkę",
+          "opis": "To już trzeci odcinek jej tegorocznego vlogmasu 🎄"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
         "published": "2026-12-07",
         "who": "DRWAL Rębajło",
         "initials": "DR",
@@ -155,6 +323,211 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-08",
+        "who": "Vanuatu",
+        "initials": "VU",
+        "category": "Tradycje",
+        "hype": 4,
+        "title": "Pierwowzorem bungee jest rytuał z Vanuatu: mężczyźni skaczą z 30-metrowych wież z lianami u kostek",
+        "summary": "Na wyspie Pentecost w Vanuatu mężczyźni skaczą z drewnianych wież wysokich na 20–30 metrów, mając u kostek tylko dwie liany. Ten rytuał uchodzi za pierwowzór skoków bungee.",
+        "body": [
+          "Rytuał nazywa się land diving (w miejscowym języku gol lub nanggol) i jest wykonywany przez mężczyzn z południowej części wyspy Pentecost. Skaczą z ręcznie budowanych wież o wysokości ok. 20–30 metrów, a jedynym zabezpieczeniem są dwie liany owinięte wokół kostek.",
+          "Według Księgi rekordów Guinnessa przeciążenie w najniższym punkcie skoku jest największym, jakiego doświadczają ludzie poza światem przemysłowym. Dziś rytuał jest też atrakcją turystyczną."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Land_diving"
+          },
+          {
+            "name": "HowStuffWorks (archiwum)",
+            "url": "https://web.archive.org/web/20110708162842/http://adventure.howstuffworks.com/land-diving.htm"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Landdiving1.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Landdiving1.jpg",
+          "credit": "Paul Stein from New Jersey, USA / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Mężczyzna skaczący z drewnianej wieży na wyspie Pentecost z lianami przy kostkach",
+          "caption": "Skok z drewnianej wieży podczas rytuału na wyspie Pentecost w Vanuatu."
+        },
+        "caption": {
+          "credit": "Paul Stein / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje skok z wieży podczas rytuału land diving. Widać konstrukcję z drewna i liany, które są jedynym zabezpieczeniem skoczka."
+        },
+        "insta": {
+          "tytul": "Bungee wymyślili na Vanuatu. Tylko zamiast liny mają liany",
+          "opis": "Mężczyźni skaczą tam z drewnianych wież wysokich na 20–30 metrów, z dwiema lianami przy kostkach. Serio."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-08",
+        "who": "Nauka",
+        "initials": "NA",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "Fizycy mają żart o „krowie w kształcie kuli w próżni”. Opisuje modele uproszczone do granic absurdu",
+        "summary": "„Krowa sferyczna” to humorystyczna metafora mocno uproszczonych modeli naukowych. Wywodzi się z fizyki teoretycznej.",
+        "body": [
+          "Żart zaczyna się zwykle od zdania „Rozważmy kulistą krowę w próżni…”. Wyśmiewa skłonność naukowców do budowania modeli, które sprowadzają problem do najprostszej możliwej postaci.",
+          "Takie uproszczenia ułatwiają obliczenia, ale często sprawiają, że model słabo pasuje do rzeczywistości. Metafora wyszła z fizyki teoretycznej i używa się jej także w innych dziedzinach nauki."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Spherical_cow"
+          },
+          {
+            "name": "Nautilus",
+            "url": "https://nautil.us/the-sacred-spherical-cows-of-physics-234898/"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/SphericalCow2.gif",
+          "href": "https://commons.wikimedia.org/wiki/File:SphericalCow2.gif",
+          "credit": "Ingrid Kallick / Wikimedia Commons, domena publiczna",
+          "alt": "Rysunek krowy w kształcie kuli",
+          "caption": "Rysunek „krowy sferycznej”, symbolu przesadnie uproszczonych modeli."
+        },
+        "caption": {
+          "credit": "Ingrid Kallick / Wikimedia Commons",
+          "text": "Ilustracja przedstawia dosłownie kulistą krowę z żartu fizyków. To najczęściej używany obrazek tej metafory."
+        },
+        "insta": {
+          "tytul": "Fizycy mają żart o kulistej krowie w próżni",
+          "opis": "Chodzi o modele tak uproszczone, że łatwo je policzyć, ale do prawdziwego świata pasują średnio 🐄"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-08",
+        "who": "The KLF",
+        "initials": "KL",
+        "category": "Muzyka",
+        "hype": 4,
+        "title": "Zespół The KLF na gali Brit Awards 1992 strzelał ślepakami w publiczność, a potem odszedł z branży",
+        "summary": "Brytyjski duet elektroniczny The KLF był na szczytach list przebojów, a jednocześnie słynął z prowokacyjnych akcji. Na Brit Awards 1992 wystąpił z grindcore'owym zespołem, strzelał ślepakami nad publicznością i wkrótce zakończył działalność.",
+        "body": [
+          "The KLF to duet Billa Drummonda i Jimmy'ego Cauty'ego, który pod nazwą The Timelords miał w Wielkiej Brytanii singiel numer jeden, a potem opisał w książce „The Manual”, jak „łatwo” nagrać przebój.",
+          "Na transmitowanej w telewizji gali Brit Awards w 1992 roku zagrali razem z grindcore'owym zespołem Extreme Noise Terror, oddali serię ślepaków z karabinu maszynowego nad publicznością, a na afterparty podrzucili martwą owcę. Niedługo potem ogłosili koniec działalności."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/The_KLF"
+          },
+          {
+            "name": "Library of Mu (archiwum)",
+            "url": "https://web.archive.org/web/20160916111310/http://www.libraryofmu.net/display-resource.php?id=297"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/2K_Barbican_performance_%28Fuck_the_Millennium%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:2K_Barbican_performance_(Fuck_the_Millennium).jpg",
+          "credit": "Vinoir (English Wikipedia) / Wikimedia Commons, CC BY 1.0",
+          "alt": "Drummond i Cauty na scenie w Barbican w Londynie",
+          "caption": "Bill Drummond i Jimmy Cauty podczas występu w londyńskim Barbican."
+        },
+        "caption": {
+          "credit": "Vinoir / Wikimedia Commons",
+          "text": "Na zdjęciu duet Drummond i Cauty na scenie podczas jednego z późniejszych, równie prowokacyjnych występów. To ci sami muzycy, którzy stali za akcją na Brit Awards."
+        },
+        "insta": {
+          "tytul": "Ten zespół na rozdaniu nagród strzelał ślepakami w publikę, a potem się rozpadł",
+          "opis": "The KLF na Brit Awards 1992 zagrali z grindcore'owcami, a na afterparty podrzucili martwą owcę. Chwilę później ogłosili koniec."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-08",
+        "who": "Archeologia",
+        "initials": "AR",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Archeolodzy badają starożytne ludzkie kupy. Dzięki nim wiedzą, co jedli nasi przodkowie",
+        "summary": "Paleofekalia, czyli dawne ludzkie odchody, zachowują się w suchych jaskiniach. Naukowcy analizują w nich nasiona, drobne kości i jaja pasożytów.",
+        "body": [
+          "Paleofekalia to starożytne ludzkie odchody znajdowane podczas wykopalisk archeologicznych. Nienaruszone zachowują się głównie w jaskiniach w suchym klimacie i innych miejscach o dobrych warunkach konserwacji.",
+          "Badacze sprawdzają, jakie nasiona, kosteczki i jaja pasożytów są w środku, żeby ustalić, co jedli i jak żyli ludzie sprzed tysięcy lat. Analizy DNA z takich próbek pozwoliły m.in. odtworzyć dietę dawnych mieszkańców Ameryki Północnej."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Paleofeces"
+          },
+          {
+            "name": "PNAS / PubMed Central",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC31832"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/CHcoprolite.png",
+          "href": "https://commons.wikimedia.org/wiki/File:CHcoprolite.png",
+          "credit": "Drlmshillito / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Skamieniały fragment starożytnych odchodów",
+          "caption": "Koprolit, czyli zachowany fragment dawnych odchodów."
+        },
+        "caption": {
+          "credit": "Drlmshillito / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje próbkę dawnych odchodów, takich, jakie badają archeolodzy. Właśnie z takich znalezisk odczytuje się dietę ludzi sprzed tysięcy lat."
+        },
+        "insta": {
+          "tytul": "Archeolodzy badają kupy sprzed tysięcy lat. I sporo się z nich dowiadują",
+          "opis": "W suchych jaskiniach odchody przetrwały do dziś. W środku są nasiona, kosteczki i jaja pasożytów, czyli całe menu przodków."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-08",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Po chorobie w 1776 r. Jemima Wilkinson ogłosiła, że umarła i wróciła jako ktoś bez imienia i płci",
+        "summary": "Po ciężkiej chorobie w 1776 roku Jemima Wilkinson ogłosiła śmierć i powrót do życia jako „Public Universal Friend”. Od tego momentu odrzucała dawne imię i wszystkie zaimki.",
+        "body": [
+          "Jemima Wilkinson urodziła się w 1752 roku na Rhode Island w rodzinie kwakrów. Po ciężkiej chorobie w 1776 roku ogłosiła, że umarła i została ożywiona jako kaznodzieja bez płci o imieniu Public Universal Friend („Publiczny Uniwersalny Przyjaciel”).",
+          "Friend nosił androgyniczne stroje, odrzucał dawne imię i wszelkie zaimki, a nauczając w północno-wschodnich stanach USA, zebrał wspólnotę wiernych nazwaną Society of Universal Friends."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Public_Universal_Friend"
+          },
+          {
+            "name": "Elfreth's Alley Museum",
+            "url": "https://www.elfrethsalley.org/podcast/2020/7/7/episode-3-the-public-universal-friend-in-philadelphia"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Portrait_of_the_Public_Universal_Friend.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Public_Universal_Friend.jpg",
+          "credit": "John Lee Douglas „J.L.D.” Mathies / Wikimedia Commons, domena publiczna",
+          "alt": "Portret Public Universal Friend w ciemnym stroju",
+          "caption": "Portret Public Universal Friend autorstwa J.L.D. Mathiesa."
+        },
+        "caption": {
+          "credit": "J.L.D. Mathies / Wikimedia Commons",
+          "text": "Na portrecie widać kaznodzieję w androgynicznym stroju, o którym piszą źródła. To jeden z niewielu wizerunków Frienda."
+        },
+        "insta": {
+          "tytul": "W 1776 r. ktoś ogłosił, że umarł i wrócił jako „Publiczny Uniwersalny Przyjaciel”",
+          "opis": "Jemima Wilkinson po chorobie porzuciła dawne imię i wszystkie zaimki, a potem zebrała w USA własną wspólnotę wiernych."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-08",

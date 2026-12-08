@@ -2,11 +2,20 @@
 window.HYPERS_URLS = {
  "2026-12-08": {
   "luz": [
+   "artykuly/2026-12-08/gamestop-wystawil-na-ebayu-caly-skarbiec-game-informera-arkadikuss.html",
+   "artykuly/2026-12-08/helldivers-2-dostalo-duza-aktualizacje-wings-of-annihilation.html",
+   "artykuly/2026-12-08/bonus-rpk-wypuscil-singiel-wiking-z-jurasem-album-ambitny-tworca.html",
+   "artykuly/2026-12-08/wersow-pokazala-pierwsze-mikolajki-we-czworke-w-trzecim-odcinku.html",
    "artykuly/2026-12-08/gta-6-nie-jest-juz-najwyzej-oceniana-gra-na-metacriticu-drwal-omowil.html",
    "artykuly/2026-12-08/skiny-w-fortnite-zrobione-z-ai-arkadikuss-o-pytaniu-na-ktore-epic-nie.html",
    "artykuly/2026-12-08/linus-tech-tips-odpalil-monitor-4k-z-2001-roku-potrzebowal-do-niego.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-08/pierwowzorem-bungee-jest-rytual-z-vanuatu-mezczyzni-skacza-z-30.html",
+   "artykuly/2026-12-08/fizycy-maja-zart-o-krowie-w-ksztalcie-kuli-w-prozni-opisuje-modele.html",
+   "artykuly/2026-12-08/zespol-the-klf-na-gali-brit-awards-1992-strzelal-slepakami.html",
+   "artykuly/2026-12-08/archeolodzy-badaja-starozytne-ludzkie-kupy-dzieki-nim-wiedza-co-jedli.html",
+   "artykuly/2026-12-08/po-chorobie-w-1776-r-jemima-wilkinson-oglosila-ze-umarla-i-wrocila.html",
    "artykuly/2026-12-08/na-najstarszym-znanym-obrazie-sw-kazimierz-ma-trzy-rece.html",
    "artykuly/2026-12-08/jeden-amerykanin-ma-rekord-guinnessa-za-najwiecej-rekordow-guinnessa.html",
    "artykuly/2026-12-08/nad-australijskimi-wyspami-prawie-codziennie-po-poludniu-rosnie.html",
