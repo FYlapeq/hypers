@@ -1,8 +1,8 @@
-﻿{
+{
   "name": "woolly",
   "version": "1.0.0",
   "private": true,
-  "description": "Woolly: spokojna gra logiczna (owce, wilki, pĹ‚otki) jako aplikacja iOS i Android (Capacitor).",
+  "description": "Woolly: spokojna gra logiczna (owce, wilki, płotki) jako aplikacja iOS i Android (Capacitor).",
   "scripts": {
     "copy-web": "node scripts/copy-web.mjs",
     "sync": "node scripts/copy-web.mjs && npx cap sync",
