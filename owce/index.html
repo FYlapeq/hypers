@@ -2,10 +2,20 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Zagroda</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#e6eed3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131a11" media="(prefers-color-scheme: dark)">
+<title>Woolly</title>
 <link rel="icon" href="/favicon.svg">
-<meta name="description" content="Zagroda: pikselowa gra logiczna. Postaw płotki, ocal wszystkie owce przed wilkami i zbuduj jak największą zagrodę.">
+<meta name="description" content="Woolly: spokojna, pikselowa gra logiczna. Postaw płotki, ocal wszystkie owce przed wilkami i zbuduj jak największą zagrodę.">
+<!-- Woolly: moduły aplikacji (działają też w przeglądarce; w niej reklamy się nie ładują) -->
+<script src="storage.js"></script>
+<script src="audio.js"></script>
+<script src="ads-config.js"></script>
+<script src="ads.js"></script>
+<script src="woolly.js"></script>
+<script src="skins.js"></script>
 <style>
 /* VOICE: pogodna, pikselowa łamigłówka pasterska.
    IDEA: łąka z klocków jak w grze sandboxowej, oglądana z góry, z płotami z desek.
@@ -37,11 +47,11 @@ h1{font:400 clamp(44px,9vw,60px)/.95 Pixelify,Nunito,sans-serif;margin:0;letter-
 .st span{font-size:13px;color:var(--mut);display:block;line-height:1.2}
 .st.win{border-color:var(--acc)}.st.win b{color:var(--acc)}
 .board{position:relative;margin:0 auto;max-width:600px;border-radius:10px;overflow:hidden;box-shadow:0 10px 28px #0003;background:#1d3a17}
-.board canvas{display:block;width:100%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges;cursor:pointer;touch-action:manipulation}
+.board canvas{display:block;width:100%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges;cursor:pointer;touch-action:none}
 .msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#132510d9;color:#fff;font:400 30px Pixelify,sans-serif;text-align:center;padding:20px}
 .bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px;justify-content:center}
 button{font:700 16px Nunito,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;box-shadow:0 3px 0 var(--line);transition:transform .12s,box-shadow .12s,border-color .2s,background .2s}
-button:hover{border-color:#b98b4f}
+@media(hover:hover){button:hover{border-color:#b98b4f}}
 button:active:not(:disabled){transform:translateY(3px);box-shadow:0 0 0 var(--line)}
 button.main{background:var(--wood);border-color:var(--woodd);color:#fff6e6;box-shadow:0 3px 0 var(--woodd)}
 button.main:active:not(:disabled){box-shadow:0 0 0 var(--woodd)}
@@ -75,14 +85,72 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
   @keyframes fadeout{to{opacity:0}}
 }
 @media(max-width:600px){.sw span{display:none}.sw{padding:0 10px}.bar button{flex:1 1 40%}}
+/* ---- Woolly: telefon (safe area, bez zaznaczania, bez odbijania strony) ---- */
+html,body{overscroll-behavior:none}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.wrap{padding-top:calc(clamp(14px,3vw,32px) + env(safe-area-inset-top,0px));padding-bottom:calc(40px + env(safe-area-inset-bottom,0px));padding-left:max(4vw,12px,env(safe-area-inset-left,0px));padding-right:max(4vw,12px,env(safe-area-inset-right,0px))}
+.modal{padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.card{max-height:calc(100dvh - 32px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))}
+/* ---- Woolly: ustawienia (Muzyka, Dźwięki, Wibracje) ---- */
+.ico{width:44px;height:44px;padding:0;display:inline-flex;align-items:center;justify-content:center}
+.ico svg{width:22px;height:22px;fill:currentColor;shape-rendering:crispEdges}
+.opts{display:grid;gap:10px;margin-top:6px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;box-shadow:0 3px 0 var(--line)}
+.opt .lab{display:flex;align-items:center;gap:10px}
+.opt svg{width:22px;height:22px;fill:var(--mut);shape-rendering:crispEdges}
+.fine{color:var(--mut);font-size:14px;margin:12px 0 0}
+/* ---- Woolly: większa plansza na telefonie (od krawędzi do krawędzi) ---- */
+@media(max-width:600px){
+  .board{width:100vw;max-width:none;margin-left:calc(50% - 50vw);border-radius:0;box-shadow:0 6px 18px #0003}
+  .stats{margin:12px 0 10px}
+  h1{font-size:44px}
+}
+/* ---- Woolly: monety i sklep ---- */
+.coin{display:inline-flex;align-items:center;gap:6px;padding:0 10px 0 8px;font:400 24px Pixelify,sans-serif}
+.coin svg{width:20px;height:20px;shape-rendering:crispEdges;flex:none}
+.coin.bump{animation:bump .35s ease-out}
+#shop .card{max-width:560px;position:relative}
+.shHead{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.shHead h2{margin:0}
+.shHead .coin{min-height:40px;border:2px solid var(--line);border-radius:8px;box-shadow:0 3px 0 var(--line);background:var(--card)}
+.tabs{display:flex;gap:8px;margin:14px 0 12px}
+.tabs button{flex:1}
+.tabs button[aria-selected=true],.chip[aria-pressed=true]{background:var(--wood);border-color:var(--woodd);color:#fff6e6;box-shadow:0 3px 0 var(--woodd)}
+.pv{width:64px;height:64px;image-rendering:pixelated;image-rendering:crisp-edges;border-radius:6px;display:block}
+.box{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;padding:12px;border:2px solid var(--line);border-radius:10px;background:light-dark(#f3efd9,#232f1f)}
+.box .boxpv{grid-row:span 2}
+.box button{grid-column:1/-1}
+.boxInfo b{font:400 24px/1.1 Pixelify,sans-serif;display:block}
+.boxInfo small{display:block;color:var(--mut);font-size:13px;line-height:1.3;margin-top:4px}
+.chances{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.rar{display:inline-block;font:700 12px/1 Nunito,sans-serif;color:#fff;background:var(--rc);border-radius:4px;padding:3px 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px}
+.item{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 6px;border:2px solid var(--line);border-radius:10px;background:var(--card);text-align:center;min-height:0;font:inherit;color:inherit;box-shadow:0 3px 0 var(--line)}
+.item b{font-size:14px;line-height:1.2}
+.item .cat{font-size:12px;color:var(--mut);line-height:1}
+.item .buy{min-height:36px;padding:0 10px;font-size:14px;margin-top:2px;width:100%}
+.item.done{justify-content:center;opacity:.6}
+.mine .item{cursor:pointer}
+.item.locked{opacity:.45;cursor:default}
+.item.locked .pv{filter:grayscale(1) brightness(.5)}
+.item.on{border-color:var(--acc);box-shadow:0 3px 0 var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:38px;padding:0 12px;font-size:14px}
+#reveal{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;background:var(--card);border-radius:10px;text-align:center}
+#reveal .pv{width:128px;height:128px;box-shadow:0 0 0 4px var(--rc,var(--line)),0 0 40px var(--rc,transparent)}
+#rvText{font:400 30px Pixelify,sans-serif;margin:0}
+#rvName{font-weight:700;font-size:18px}
+#rvBtns{display:flex;gap:8px;margin-top:8px}
+#shop .card.rv{overflow:hidden}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="top in">
-    <div><h1>Zagroda</h1><p class="sub" id="lvl">Poziom …</p></div>
+    <div><h1>Woolly</h1><p class="sub" id="lvl">Poziom …</p></div>
     <div class="tools">
-      <button class="sw" id="anim" role="switch" aria-checked="true" aria-label="Animacja planszy"><i></i><span>Animacja</span></button>
+      <button class="coin" id="shopBtn" aria-label="Sklep ze skinami, twoje monety"><svg viewBox="0 0 10 10" aria-hidden="true"><path fill="#b8860b" d="M3 0h4v1h2v2h1v4H9v2H7v1H3V9H1V7H0V3h1V1h2z"/><path fill="#ffd23a" d="M3 1h4v1h1v1h1v4H8v1H7v1H3V8H2V7H1V3h1V2h1z"/><path fill="#fff3a0" d="M3 2h2v1H3v2H2V3h1z"/><path fill="#b8860b" d="M4 3h2v4H4z"/></svg><span id="coins">0</span></button>
+      <button class="ico" id="opts" aria-label="Ustawienia dźwięku"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 3h14v2H1zM1 8h14v2H1zM1 13h14v2H1zM10 1h3v6h-3zM3 6h3v6H3zM8 11h3v5H8z"/></svg></button>
       <button class="q" id="help" aria-label="Zasady gry">?</button>
     </div>
   </div>
@@ -101,6 +169,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
   <div class="bar" id="after" hidden>
     <button class="main" id="bNext">Następny poziom</button>
     <button id="bSol">Pokaż najlepsze</button>
+    <button id="bRetry" hidden>Powtórz poziom</button>
   </div>
   <p class="note in" id="note" style="--d:.22s"></p>
 </div>
@@ -124,6 +193,42 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
       <li>Zamykanie wilków, na które starcza płotków, daje co najmniej 25% mniej niż maksimum. Wygrywa grodzenie owiec.</li>
     </ul>
     <button class="main go" id="go">Gramy!</button>
+  </div>
+</div>
+
+<!-- Woolly: ustawienia dźwięku (obsługa w woolly.js) -->
+<div class="modal" id="settings" hidden role="dialog" aria-modal="true" aria-labelledby="stt">
+  <div class="card">
+    <h2 id="stt">Ustawienia</h2>
+    <div class="opts">
+      <button class="sw opt" id="sMusic" role="switch" aria-checked="true"><b class="lab"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2h8v2H8v8H6zM12 4h2v6h-2zM2 10h5v4H2zM9 8h5v4H9z"/></svg>Muzyka</b><i></i></button>
+      <button class="sw opt" id="sSfx" role="switch" aria-checked="true"><b class="lab"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 6h3v4H1zM4 5h2v6H4zM6 3h2v10H6zM10 6h1v4h-1zM12 4h1v8h-1zM14 2h1v12h-1z"/></svg>Dźwięki</b><i></i></button>
+      <button class="sw opt" id="anim" role="switch" aria-checked="true"><b class="lab"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h5v5H2zM9 9h5v5H9zM10 3h3v1h1v3h-2V5h-2zM3 9h2v2h2v2H4v-1H3z"/></svg>Animacja planszy</b><i></i></button>
+      <button class="sw opt" id="sHaptic" role="switch" aria-checked="true" hidden><b class="lab"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="M5 1h6v14H5zM6 3v9h4V3zM2 5h1v6H2zM13 5h1v6h-1z"/></svg>Wibracje</b><i></i></button>
+    </div>
+    <p class="fine">Muzyka i dźwięki powstają na żywo w grze. Są ciche z założenia.</p>
+    <button class="go" id="sPrivacy" hidden>Prywatność reklam</button>
+    <button class="main go" id="sClose">Gotowe</button>
+  </div>
+</div>
+
+<!-- Woolly: pytanie przed reklamą z nagrodą (tylko w aplikacji, obsługa w ads.js) -->
+<div class="modal" id="adAsk" hidden role="dialog" aria-modal="true" aria-labelledby="aat">
+  <div class="card">
+    <h2 id="aat">Podpowiedź</h2>
+    <p id="aap">Po krótkiej reklamie postawię jeden płotek z najlepszego rozwiązania.</p>
+    <div class="bar"><button class="main" id="adYes">Obejrzyj reklamę</button><button id="adNo">Nie teraz</button></div>
+  </div>
+</div>
+
+<!-- Woolly: sklep ze skinami (obsługa w skins.js) -->
+<div class="modal" id="shop" hidden role="dialog" aria-modal="true" aria-labelledby="sht">
+  <div class="card">
+    <div class="shHead"><h2 id="sht">Sklep</h2><span class="coin" aria-label="Twoje monety"><svg viewBox="0 0 10 10" aria-hidden="true"><path fill="#b8860b" d="M3 0h4v1h2v2h1v4H9v2H7v1H3V9H1V7H0V3h1V1h2z"/><path fill="#ffd23a" d="M3 1h4v1h1v1h1v4H8v1H7v1H3V8H2V7H1V3h1V2h1z"/><path fill="#fff3a0" d="M3 2h2v1H3v2H2V3h1z"/><path fill="#b8860b" d="M4 3h2v4H4z"/></svg><span id="shopCoins">0</span></span></div>
+    <div class="tabs" role="tablist"><button id="shTabShop" role="tab" aria-selected="true">Sklep</button><button id="shTabMine" role="tab" aria-selected="false">Moje skiny</button></div>
+    <div id="shopBody"></div>
+    <button class="main go" id="shClose">Gotowe</button>
+    <div id="reveal" hidden aria-live="polite"><p id="rvText"></p><div id="rvStage"></div><span id="rvName"></span><span class="rar" id="rvRar"></span><div id="rvBtns" hidden><button class="main" id="rvWear">Załóż</button><button id="rvOk">Dalej</button></div></div>
   </div>
 </div>
 
@@ -381,12 +486,18 @@ if (typeof module !== 'undefined') module.exports = Z;
 
 </script>
 <script>
-{
+// Woolly: gra startuje po wczytaniu zapisu (Preferences w aplikacji, localStorage w przeglądarce)
+(window.WoollyStore?WoollyStore.ready:Promise.resolve()).then(()=>{
 const $=id=>document.getElementById(id);
-const cv=$('cv'),ctx=cv.getContext('2d'),T=16;
-const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const cv=$('cv'),ctx=cv.getContext('2d'),T=16,B=4; // B = grubość ramki lasu (px planszy); cienka, żeby pola były większe
+const LS=window.WoollyStore||localStorage;
+const store={get(k){try{return JSON.parse(LS.getItem(k))}catch(e){return null}},set(k,v){try{LS.setItem(k,JSON.stringify(v))}catch(e){}}};
+// Woolly: dźwięk + haptyka (woolly.js); w razie błędu gra działa dalej bez nich
+const fx=n=>{try{window.Woolly&&Woolly.fx(n)}catch(e){}};
 const KEY='owce-v3';
-let st=store.get(KEY);if(!st||!st.level)st={level:1,res:{},cur:null};
+let st=store.get(KEY);if(!st||!st.level)st={level:1,res:{},cur:null};if(!st.paid)st.paid={}; // paid: najwięcej monet już wypłaconych za poziom (powtórki płacą tylko różnicę)
+if(!st.seen)st.seen={}; // seen: poziomy, na których gracz podejrzał najlepsze rozwiązanie (powtórka nie daje już monet)
+let gain=null; // ostatnio zdobyte monety {level,n}
 const save=()=>store.set(KEY,st);
 let map=null,W=7,H=7,N=49,fences=new Uint8Array(49),hist=[],hints=0,locked=false,showSol=false,gen=0,frame=0,hover=-1,placed=-1,placedAt=0;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -395,26 +506,10 @@ let animOn=store.get('owce-anim');if(animOn===null)animOn=!reduce;
 // ---- sprite'y 16×16 ----
 function hash(i){let x=(i+1)*2654435761>>>0;x^=x>>>13;x=Math.imul(x,1274126177)>>>0;return (x>>>8)/16777216}
 function mk(){const c=document.createElement('canvas');c.width=c.height=T;return c}
-function fromMap(rows,pal,shift){const c=mk(),g=c.getContext('2d');
-  rows.forEach((r,y)=>{r=r.padEnd(16,'.');for(let x=0;x<16;x++){const ch=r[x];if(ch==='.')continue;let yy=y;if(shift)yy=shift(x,y,ch);g.fillStyle=pal[ch];g.fillRect(x,yy,1,1)}});return c}
-const SHEEP=["","","","......wWwwwWww..",".....wwwwwwwwwW.",".fff.wwWwwwwwwww","ffff.wwwwwwWwwww","fefffwwwwwwwwwWw","fffffwWwwwwwwwww",".fff.wwwwwWwwww.",".....wwWwwwwwWw.","......ll....ll..","......ll....ll..","......ll....ll..",".....ssssssssss."];
-const WOLF=["","","...........d..d.","...........dg.dg","...........ggggg","G..........gygyg",".G.ggggggggggggL","..GgggggggggggLn","...gGgggggGgggL.","...ggggggggggg..","...GgggggGgggg..","...dd......dd...","...dd......dd...","...dd......dd...","..sssssssssssss."];
-const PS={w:'#f4f2ea',W:'#d6d1c2',f:'#3e3029',e:'#ffffff',l:'#3e3029',s:'rgba(0,0,0,.28)'};
-const PW={g:'#9aa0a6',G:'#6c7278',d:'#4b5055',y:'#ffd23a',L:'#dcdfe2',n:'#1b1b1b',s:'rgba(0,0,0,.28)'};
-const SPR={
-  sheep:[fromMap(SHEEP,PS),fromMap(SHEEP,PS,(x,y,ch)=>x<5&&y>=4&&y<=10?y+2:y)],   // klatka 2: owca skubie trawę
-  wolf:[fromMap(WOLF,PW),fromMap(WOLF,PW,(x,y,ch)=>y<=10?y-1:y)]                    // klatka 2: wilk oddycha, ogon w górę
-};
-function noiseTile(pal,seed,extra){const c=mk(),g=c.getContext('2d');
-  for(let y=0;y<16;y++)for(let x=0;x<16;x++){g.fillStyle=pal[(hash(seed*997+y*16+x)*pal.length)|0];g.fillRect(x,y,1,1)}
-  if(extra)extra(g);return c}
-const GR=['#5d9c37','#68aa3f','#71b446','#579331'];
-const grass=[0,1,2,3].map(v=>{const bl=[];for(let k=0;k<6;k++)bl.push([(hash(v*31+k)*15)|0,(hash(v*57+k*7)*14+1)|0]);
-  return [0,1].map(f=>noiseTile(GR,v+1,g=>{g.fillStyle='#8fd15c';bl.forEach(([x,y])=>{g.fillRect((x+f)%16,y,1,1);g.fillRect((x+f)%16,y-1,1,1)})}))});
-const WA=['#3d6fd6','#4579e0','#3666cb'];
-const water=[0,1].map(f=>noiseTile(WA,77,g=>{g.fillStyle='#8db4ff';[[2,3],[9,6],[4,10],[11,13]].forEach(([x,y])=>{for(let k=0;k<3;k++)g.fillRect((x+k+f*2)%16,y,1,1)})}));
-const LV=['#2c6322','#245419','#33722a','#1d4515','#2a5c20'];
-const leaves=[0,1,2].map(v=>noiseTile(LV,200+v,g=>{g.fillStyle='#4a8a38';for(let k=0;k<5;k++)g.fillRect((hash(v*9+k)*15)|0,(hash(v*13+k*3)*15)|0,2,1)}));
+// Woolly: tekstury owcy, wilka, trawy, wody, płotka i lasu pochodzą z założonych skinów (skins.js)
+const SK=window.WoollySkins;SK.init();
+let TX=SK.textures();
+SK.onChange(()=>{TX=SK.textures();draw()});
 function stripe(col,mod,w){const c=mk(),g=c.getContext('2d');g.fillStyle=col;for(let y=0;y<16;y++)for(let x=0;x<16;x++)if((x+y)%mod<w)g.fillRect(x,y,1,1);return c}
 const WOLFZONE=stripe('rgba(205,40,28,.38)',8,2);
 
@@ -439,7 +534,7 @@ function loaded(m){
   if(!m){$('msg').textContent='Nie udało się wygenerować poziomu.';return}
   map={water:Uint8Array.from(m.water),ent:Uint8Array.from(m.ent),K:m.K,level:m.seed,opt:m.opt,sol:Uint8Array.from(m.sol),w:m.w,h:m.h};
   W=map.w;H=map.h;N=W*H;Z.setSize(W,H);
-  cv.width=(W+2)*T;cv.height=(H+2)*T;
+  cv.width=W*T+2*B;cv.height=H*T+2*B;
   const r=st.res[map.level];
   fences=new Uint8Array(N);hist=[];showSol=false;
   if(r){locked=true;hints=r.hints||0;r.f.forEach(i=>fences[i]=1)}
@@ -453,30 +548,31 @@ const fen=()=>showSol?map.sol:fences;
 const isAnchor=(x,y,f)=>x<0||y<0||x>=W||y>=H||f[y*W+x]||map.water[y*W+x];
 function draw(){
   if(!map)return;
-  const f=fen(),a=Z.analyze(map,f),now=performance.now();
+  const f=fen(),a=Z.analyze(map,f),now=performance.now(),X=x=>x*T+B;
   ctx.clearRect(0,0,cv.width,cv.height);
-  for(let y=-1;y<=H;y++)for(let x=-1;x<=W;x++){const px=(x+1)*T,py=(y+1)*T;
-    if(x<0||y<0||x>=W||y>=H){ctx.drawImage(leaves[(hash((y+2)*40+x+2)*3)|0],px,py);continue}
-    const i=y*W+x;
-    if(map.water[i]){ctx.drawImage(water[frame],px,py);ctx.fillStyle='#d9c98a';
+  // las wokół planszy (cienka ramka)
+  for(let y=0;y*T<cv.height+T;y++)for(let x=0;x*T<cv.width+T;x++)ctx.drawImage(TX.leaves[(hash(y*40+x)*3)|0],x*T-(T-B),y*T-(T-B));
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const px=X(x),py=X(y),i=y*W+x;
+    if(map.water[i]){ctx.drawImage(TX.water[frame],px,py);ctx.fillStyle=TX.shore;
       if(y>0&&!map.water[i-W])ctx.fillRect(px,py,T,1);if(y<H-1&&!map.water[i+W])ctx.fillRect(px,py+T-1,T,1);
       if(x>0&&!map.water[i-1])ctx.fillRect(px,py,1,T);if(x<W-1&&!map.water[i+1])ctx.fillRect(px+T-1,py,1,T)}
-    else{ctx.drawImage(grass[(hash(i*7+map.level)*4)|0][frame],px,py);
+    else{ctx.drawImage(TX.grass[(hash(i*7+map.level)*4)|0][frame],px,py);
       const c=a.comp[i];if(c>=0){const s=a.info[c].state;
         if(s==='pen'){ctx.fillStyle='rgba(255,222,80,.34)';ctx.fillRect(px,py,T,T)}else if(s==='wolf')ctx.drawImage(WOLFZONE,px,py)}}}
   // płoty: najpierw deski (także po skosie i do brzegu), potem słupki
-  for(let i=0;i<N;i++)if(f[i]){const x=i%W,y=(i/W)|0,px=(x+1)*T,py=(y+1)*T;
-    const rail=(rx,ry,rw,rh)=>{ctx.fillStyle='#6e5125';ctx.fillRect(px+rx,py+ry,rw,rh);ctx.fillStyle='#b38943';ctx.fillRect(px+rx,py+ry,rw,Math.max(1,rh-1))};
+  const FC=TX.fence;
+  for(let i=0;i<N;i++)if(f[i]){const x=i%W,y=(i/W)|0,px=X(x),py=X(y);
+    const rail=(rx,ry,rw,rh)=>{ctx.fillStyle=FC.d;ctx.fillRect(px+rx,py+ry,rw,rh);ctx.fillStyle=FC.l;ctx.fillRect(px+rx,py+ry,rw,Math.max(1,rh-1))};
     if(isAnchor(x+1,y,f)){rail(10,5,6,2);rail(10,10,6,2)}
     if(isAnchor(x-1,y,f)){rail(0,5,6,2);rail(0,10,6,2)}
     if(isAnchor(x,y-1,f))rail(7,0,2,3);
     if(isAnchor(x,y+1,f))rail(7,14,2,2);
-    [[1,1],[-1,1]].forEach(([dx,dy])=>{if(x+dx>=0&&x+dx<W&&y+dy<H&&f[(y+dy)*W+x+dx]){for(let k=1;k<16;k++){const qx=px+8+dx*k-1,qy=py+8+dy*k-1;ctx.fillStyle='#6e5125';ctx.fillRect(qx,qy+1,2,2);ctx.fillStyle='#b38943';ctx.fillRect(qx,qy,2,2)}}})}
-  for(let i=0;i<N;i++)if(f[i]){const px=(i%W+1)*T,py=((i/W|0)+1)*T,off=i===placed?Math.max(0,4-Math.floor((now-placedAt)/35)):0;
+    [[1,1],[-1,1]].forEach(([dx,dy])=>{if(x+dx>=0&&x+dx<W&&y+dy<H&&f[(y+dy)*W+x+dx]){for(let k=1;k<16;k++){const qx=px+8+dx*k-1,qy=py+8+dy*k-1;ctx.fillStyle=FC.d;ctx.fillRect(qx,qy+1,2,2);ctx.fillStyle=FC.l;ctx.fillRect(qx,qy,2,2)}}})}
+  for(let i=0;i<N;i++)if(f[i]){const px=X(i%W),py=X(i/W|0),off=i===placed?Math.max(0,4-Math.floor((now-placedAt)/35)):0;
     ctx.fillStyle='rgba(0,0,0,.25)';ctx.fillRect(px+6,py+14,5,1);
-    ctx.fillStyle='#6e5125';ctx.fillRect(px+6,py+2-off,4,13);ctx.fillStyle='#b38943';ctx.fillRect(px+7,py+3-off,2,11);ctx.fillStyle='#d6ae68';ctx.fillRect(px+7,py+3-off,2,1)}
-  for(let i=0;i<N;i++)if(map.ent[i])ctx.drawImage(SPR[map.ent[i]===1?'sheep':'wolf'][frame],(i%W+1)*T,((i/W|0)+1)*T);
-  if(hover>=0&&!locked&&!showSol&&Z.fenceable(map,hover)){const px=(hover%W+1)*T,py=((hover/W|0)+1)*T;ctx.fillStyle='rgba(255,255,255,.85)';
+    ctx.fillStyle=FC.d;ctx.fillRect(px+6,py+2-off,4,13);ctx.fillStyle=FC.l;ctx.fillRect(px+7,py+3-off,2,11);ctx.fillStyle=FC.t;ctx.fillRect(px+7,py+3-off,2,1)}
+  for(let i=0;i<N;i++)if(map.ent[i])ctx.drawImage(TX[map.ent[i]===1?'sheep':'wolf'][frame],X(i%W),X(i/W|0));
+  if(hover>=0&&!locked&&!showSol&&Z.fenceable(map,hover)){const px=X(hover%W),py=X(hover/W|0);ctx.fillStyle='rgba(255,255,255,.85)';
     ctx.fillRect(px,py,T,1);ctx.fillRect(px,py+T-1,T,1);ctx.fillRect(px,py,1,T);ctx.fillRect(px+T-1,py,1,T)}
   if(placed>=0&&now-placedAt<160)requestAnimationFrame(draw);
   return a;
@@ -498,42 +594,70 @@ function ui(fresh,msg,cls){
   $('play').hidden=locked;$('after').hidden=!locked;
   $('bUndo').disabled=!hist.length;$('bClear').disabled=!fences.some(v=>v);
   $('bSol').textContent=showSol?'Wróć do mojego':'Pokaż najlepsze';
+  $('bRetry').hidden=!(r&&r.score<r.opt);
+  $('bRetry').textContent=window.WoollyAds&&WoollyAds.active()?'Powtórz (reklama)':'Powtórz poziom';
   const n=$('note');let txt=msg,c=cls||'';
   if(!txt){
     if(r){c='good';txt=showSol?'Najlepsze rozwiązanie: '+map.opt+' pól.':r.score>=r.opt?'Poziom zaliczony na maksa: '+r.score+' / '+r.opt+' pól'+(r.hints?' (podpowiedzi: '+r.hints+')':'')+'.':'Poziom zaliczony: '+r.score+' / '+r.opt+' pól. Do maksimum zabrakło '+(r.opt-r.score)+'.'}
-    else txt=used>=map.K?'Wszystkie płotki stoją. Zdejmij któryś, żeby go przestawić.':'Ogrodź wszystkie owce i kliknij Zatwierdź. Kliknij trawę, żeby postawić płotek, a płotek, żeby go zdjąć.'}
+    if(r&&!showSol&&gain&&gain.level===map.level)txt+=gain.blocked?' Bez monet, bo przy tym poziomie był podgląd najlepszego rozwiązania.':gain.n?' +'+gain.n+' '+(gain.n>=5?'monet':'monety')+'.':' Bez nowych monet.';
+    if(!r)txt=used>=map.K?'Wszystkie płotki stoją. Zdejmij któryś, żeby go przestawić.':'Ogrodź wszystkie owce i kliknij Zatwierdź. Kliknij trawę, żeby postawić płotek, a płotek, żeby go zdjąć.'}
   if(n.textContent!==txt||fresh){n.textContent=txt;n.className='note '+c;void n.offsetWidth;n.classList.add('fade')}
 }
 function keep(){if(!locked){st.cur={level:map.level,f:[...fences.keys()].filter(i=>fences[i]),hints};save()}}
 function change(fn){if(!map||locked||showSol)return;hist.push(Uint8Array.from(fences));fn();keep();draw();ui()}
 function flash(cls){const b=$('board');b.classList.remove(cls);void b.offsetWidth;b.classList.add(cls)}
-function cellAt(ev){const r=cv.getBoundingClientRect(),x=Math.floor((ev.clientX-r.left)/r.width*cv.width/T)-1,y=Math.floor((ev.clientY-r.top)/r.height*cv.height/T)-1;
+function cellAt(ev){const r=cv.getBoundingClientRect(),x=Math.floor(((ev.clientX-r.left)/r.width*cv.width-B)/T),y=Math.floor(((ev.clientY-r.top)/r.height*cv.height-B)/T);
   return x<0||y<0||x>=W||y>=H?-1:y*W+x}
-cv.addEventListener('click',ev=>{
+// Woolly: pointerdown zamiast click = reakcja od razu przy dotyku, jedno zdarzenie dla myszy i palca
+cv.addEventListener('pointerdown',ev=>{
+  if(!ev.isPrimary||ev.button>0)return;ev.preventDefault();
   if(!map)return;if(showSol){showSol=false;draw();ui();return}
   if(locked){ui(false,'Ten poziom jest już zatwierdzony. Przejdź do następnego.','');return}
   const i=cellAt(ev);if(i<0||!Z.fenceable(map,i))return;
   if(!fences[i]&&fences.reduce((s,v)=>s+v,0)>=map.K){ui(false,'Brak płotków. Zdejmij któryś, żeby postawić nowy.','bad');return}
   change(()=>{fences[i]^=1;if(fences[i]){placed=i;placedAt=performance.now()}});
+  fx(fences[i]?'fence':'remove');
 });
-cv.addEventListener('pointermove',ev=>{const i=cellAt(ev);if(i!==hover){hover=i;draw()}});
+cv.addEventListener('pointermove',ev=>{if(ev.pointerType!=='mouse')return;const i=cellAt(ev);if(i!==hover){hover=i;draw()}});
 cv.addEventListener('pointerleave',()=>{hover=-1;draw()});
 $('bOk').onclick=()=>{if(!map||locked)return;
   const a=Z.analyze(map,fences);
-  if(a.safe<a.sheep){flash('shake');ui(false,'Wilk dosięgnie owiec: bezpieczne są '+a.safe+' z '+a.sheep+'. Popraw płotki.','bad');return}
-  st.res[map.level]={score:a.score,opt:map.opt,hints,f:[...fences.keys()].filter(i=>fences[i])};st.cur=null;save();
-  locked=true;hist=[];flash('glow');draw();ui(true)};
+  if(a.safe<a.sheep){flash('shake');fx('lose');ui(false,'Wilk dosięgnie owiec: bezpieczne są '+a.safe+' z '+a.sheep+'. Popraw płotki.','bad');return}
+  const lv=map.level,blocked=!!st.seen[lv],earned=coinsFor(a.score,map.opt),before=st.paid[lv]||0,got=blocked?0:Math.max(0,earned-before);
+  if(!blocked)st.paid[lv]=Math.max(before,earned);
+  st.res[lv]={score:a.score,opt:map.opt,hints,f:[...fences.keys()].filter(i=>fences[i])};st.cur=null;save();
+  gain={level:lv,n:got,blocked};if(got)SK.addCoins(got);
+  locked=true;hist=[];flash('glow');draw();ui(true);fx('win');if(window.WoollyAds)WoollyAds.levelDone()};
+// Woolly: w aplikacji podpowiedź jest nagrodą za reklamę (ads.js); w przeglądarce działa jak dawniej
+const hintUseful=()=>{for(let i=0;i<N;i++)if(!!map.sol[i]!==!!fences[i])return true;return false};
 $('bHint').onclick=()=>{if(!map||locked)return;
+  if(!hintUseful()||!window.WoollyAds||!WoollyAds.active())return giveHint();
+  const lv=map.level;
+  WoollyAds.rewarded().then(r=>{if(!map||locked||map.level!==lv)return;if(r.ok)giveHint();else if(r.msg)ui(false,r.msg,'')})};
+function giveHint(){if(!map||locked)return;
   const miss=[],wrong=[];for(let i=0;i<N;i++){if(map.sol[i]&&!fences[i])miss.push(i);if(fences[i]&&!map.sol[i])wrong.push(i)}
   if(!miss.length&&!wrong.length){ui(false,'Twoje płotki to już najlepsze rozwiązanie. Kliknij Zatwierdź.','good');return}
   hints++;let m;
   if(miss.length&&fences.reduce((s,v)=>s+v,0)<map.K){const p=miss.find(i=>[i-1,i+1,i-W,i+W].some(n=>n>=0&&n<N&&fences[n]))??miss[0];change(()=>{fences[p]=1;placed=p;placedAt=performance.now()});m='postawiłem płotek z najlepszego rozwiązania.'}
   else{change(()=>{fences[wrong[0]]=0});m='zdjąłem płotek, którego nie ma w najlepszym rozwiązaniu.'}
-  ui(false,'Podpowiedź '+hints+': '+m)};
-$('bUndo').onclick=()=>{if(hist.length&&!locked){fences=hist.pop();keep();draw();ui()}};
-$('bClear').onclick=()=>{if(fences.some(v=>v))change(()=>{fences=new Uint8Array(N)})};
-$('bSol').onclick=()=>{showSol=!showSol;draw();ui()};
-$('bNext').onclick=()=>{st.level=map.level+1;save();setTimeout(load,reduce?0:200);$('board').classList.add('out')};
+  ui(false,'Podpowiedź '+hints+': '+m);fx('hint')}
+$('bUndo').onclick=()=>{if(hist.length&&!locked){fences=hist.pop();keep();draw();ui();fx('undo')}};
+$('bClear').onclick=()=>{if(fences.some(v=>v)){change(()=>{fences=new Uint8Array(N)});fx('undo')}};
+$('bSol').onclick=()=>{if(!showSol&&map&&locked&&!st.seen[map.level]){st.seen[map.level]=1;save()}showSol=!showSol;draw();ui()};
+// Woolly: monety za poziom: 10 za maksimum, 8 za co najmniej 95%, 5 za co najmniej 75%, poniżej nic
+function coinsFor(score,opt){if(score>=opt)return 10;const p=score/opt;return p>=.95?8:p>=.75?5:0}
+// Woolly: powtórka poziomu bez maksimum; w aplikacji tylko po obejrzeniu reklamy (w przeglądarce reklam nie ma)
+$('bRetry').onclick=()=>{if(!map||!locked)return;const lv=map.level,r=st.res[lv];if(!r||r.score>=r.opt)return;
+  const go=()=>{if(!map||map.level!==lv)return;delete st.res[lv];st.cur=null;save();
+    locked=false;showSol=false;fences=new Uint8Array(N);hist=[];hints=0;gain=null;draw();
+    ui(true,'Nowe podejście. Poprzednio '+r.score+' / '+r.opt+' pól. '+(st.seen[lv]?'Po podglądzie najlepszego rozwiązania ten poziom nie daje już monet.':'Monety dostaniesz tylko za lepszy wynik.'),'');fx('hint')};
+  if(!window.WoollyAds||!WoollyAds.active())return go();
+  WoollyAds.rewarded({title:'Powtórka',text:'Po krótkiej reklamie zagrasz ten poziom jeszcze raz.',lost:'Reklama zamknięta przed końcem, więc tym razem bez powtórki.'})
+    .then(x=>{if(x.ok)go();else if(x.msg)ui(false,x.msg,'')})};
+// Woolly: ewentualna reklama pełnoekranowa tylko tutaj, między poziomami (ads.js)
+$('bNext').onclick=()=>{if(!map)return;const lv=map.level;$('bNext').disabled=true;
+  (window.WoollyAds?WoollyAds.between():Promise.resolve()).then(()=>{$('bNext').disabled=false;if(!map||map.level!==lv)return;
+  st.level=map.level+1;save();setTimeout(load,reduce?0:200);$('board').classList.add('out')})};
 document.addEventListener('keydown',e=>{if(!$('rules').hidden){if(e.key==='Escape')closeRules();return}
   if((e.ctrlKey||e.metaKey)&&e.key==='z'){e.preventDefault();$('bUndo').click()}});
 
@@ -550,7 +674,8 @@ $('rules').addEventListener('click',e=>{if(e.target===e.currentTarget)closeRules
 if(!store.get('owce-zasady'))openRules();
 
 load();
-}
+window.dispatchEvent(new Event('woolly:ready'));
+});
 </script>
 </body>
 </html>
