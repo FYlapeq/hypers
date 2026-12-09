@@ -1,0 +1,28 @@
+﻿{
+  "name": "woolly",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Woolly: spokojna gra logiczna (owce, wilki, pĹ‚otki) jako aplikacja iOS i Android (Capacitor).",
+  "scripts": {
+    "copy-web": "node scripts/copy-web.mjs",
+    "sync": "node scripts/copy-web.mjs && npx cap sync",
+    "ios": "node scripts/copy-web.mjs && npx cap sync ios && npx cap open ios",
+    "android": "node scripts/copy-web.mjs && npx cap sync android && npx cap open android",
+    "assets": "npx capacitor-assets generate --ios --android --iconBackgroundColor \"#5d9c37\" --iconBackgroundColorDark \"#2c4a1f\" --splashBackgroundColor \"#e6eed3\" --splashBackgroundColorDark \"#131a11\""
+  },
+  "dependencies": {
+    "@capacitor-community/admob": "^9.0.0",
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/core": "^9.1.1",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.1.1",
+    "@capacitor/preferences": "^9.0.2",
+    "@capacitor/splash-screen": "^9.0.2",
+    "@capacitor/status-bar": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.1.1"
+  }
+}

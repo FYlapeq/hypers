@@ -1,0 +1,32 @@
+{
+  "appId": "tech.hypers.woolly",
+  "appName": "Woolly",
+  "webDir": "www",
+  "backgroundColor": "#e6eed3",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#e6eed3"
+  },
+  "android": {
+    "backgroundColor": "#e6eed3"
+  },
+  "plugins": {
+    "SystemBars": {
+      "initialViewportFitValueHint": "cover"
+    },
+    "SplashScreen": {
+      "launchShowDuration": 2500,
+      "launchAutoHide": true,
+      "launchFadeOutDuration": 400,
+      "backgroundColor": "#e6eed3",
+      "showSpinner": false,
+      "splashFullScreen": false,
+      "splashImmersive": false
+    },
+    "StatusBar": {
+      "overlaysWebView": true,
+      "style": "LIGHT",
+      "backgroundColor": "#e6eed3"
+    }
+  }
+}

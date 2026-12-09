@@ -2,10 +2,19 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Zagroda</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#e6eed3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131a11" media="(prefers-color-scheme: dark)">
+<title>Woolly</title>
 <link rel="icon" href="/favicon.svg">
-<meta name="description" content="Zagroda: pikselowa gra logiczna. Postaw płotki, ocal wszystkie owce przed wilkami i zbuduj jak największą zagrodę.">
+<meta name="description" content="Woolly: spokojna, pikselowa gra logiczna. Postaw płotki, ocal wszystkie owce przed wilkami i zbuduj jak największą zagrodę.">
+<!-- Woolly: moduły aplikacji (działają też w przeglądarce; w niej reklamy się nie ładują) -->
+<script src="storage.js"></script>
+<script src="audio.js"></script>
+<script src="ads-config.js"></script>
+<script src="ads.js"></script>
+<script src="woolly.js"></script>
 <style>
 /* VOICE: pogodna, pikselowa łamigłówka pasterska.
    IDEA: łąka z klocków jak w grze sandboxowej, oglądana z góry, z płotami z desek.
@@ -37,11 +46,11 @@ h1{font:400 clamp(44px,9vw,60px)/.95 Pixelify,Nunito,sans-serif;margin:0;letter-
 .st span{font-size:13px;color:var(--mut);display:block;line-height:1.2}
 .st.win{border-color:var(--acc)}.st.win b{color:var(--acc)}
 .board{position:relative;margin:0 auto;max-width:600px;border-radius:10px;overflow:hidden;box-shadow:0 10px 28px #0003;background:#1d3a17}
-.board canvas{display:block;width:100%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges;cursor:pointer;touch-action:manipulation}
+.board canvas{display:block;width:100%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges;cursor:pointer;touch-action:none}
 .msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#132510d9;color:#fff;font:400 30px Pixelify,sans-serif;text-align:center;padding:20px}
 .bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px;justify-content:center}
 button{font:700 16px Nunito,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;box-shadow:0 3px 0 var(--line);transition:transform .12s,box-shadow .12s,border-color .2s,background .2s}
-button:hover{border-color:#b98b4f}
+@media(hover:hover){button:hover{border-color:#b98b4f}}
 button:active:not(:disabled){transform:translateY(3px);box-shadow:0 0 0 var(--line)}
 button.main{background:var(--wood);border-color:var(--woodd);color:#fff6e6;box-shadow:0 3px 0 var(--woodd)}
 button.main:active:not(:disabled){box-shadow:0 0 0 var(--woodd)}
@@ -75,14 +84,29 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
   @keyframes fadeout{to{opacity:0}}
 }
 @media(max-width:600px){.sw span{display:none}.sw{padding:0 10px}.bar button{flex:1 1 40%}}
+/* ---- Woolly: telefon (safe area, bez zaznaczania, bez odbijania strony) ---- */
+html,body{overscroll-behavior:none}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.wrap{padding-top:calc(clamp(14px,3vw,32px) + env(safe-area-inset-top,0px));padding-bottom:calc(40px + env(safe-area-inset-bottom,0px));padding-left:max(4vw,12px,env(safe-area-inset-left,0px));padding-right:max(4vw,12px,env(safe-area-inset-right,0px))}
+.modal{padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.card{max-height:calc(100dvh - 32px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))}
+/* ---- Woolly: ustawienia (Muzyka, Dźwięki, Wibracje) ---- */
+.ico{width:44px;height:44px;padding:0;display:inline-flex;align-items:center;justify-content:center}
+.ico svg{width:22px;height:22px;fill:currentColor;shape-rendering:crispEdges}
+.opts{display:grid;gap:10px;margin-top:6px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;box-shadow:0 3px 0 var(--line)}
+.opt .lab{display:flex;align-items:center;gap:10px}
+.opt svg{width:22px;height:22px;fill:var(--mut);shape-rendering:crispEdges}
+.fine{color:var(--mut);font-size:14px;margin:12px 0 0}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="top in">
-    <div><h1>Zagroda</h1><p class="sub" id="lvl">Poziom …</p></div>
+    <div><h1>Woolly</h1><p class="sub" id="lvl">Poziom …</p></div>
     <div class="tools">
       <button class="sw" id="anim" role="switch" aria-checked="true" aria-label="Animacja planszy"><i></i><span>Animacja</span></button>
+      <button class="ico" id="opts" aria-label="Ustawienia dźwięku"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 3h14v2H1zM1 8h14v2H1zM1 13h14v2H1zM10 1h3v6h-3zM3 6h3v6H3zM8 11h3v5H8z"/></svg></button>
       <button class="q" id="help" aria-label="Zasady gry">?</button>
     </div>
   </div>
@@ -124,6 +148,30 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
       <li>Zamykanie wilków, na które starcza płotków, daje co najmniej 25% mniej niż maksimum. Wygrywa grodzenie owiec.</li>
     </ul>
     <button class="main go" id="go">Gramy!</button>
+  </div>
+</div>
+
+<!-- Woolly: ustawienia dźwięku (obsługa w woolly.js) -->
+<div class="modal" id="settings" hidden role="dialog" aria-modal="true" aria-labelledby="stt">
+  <div class="card">
+    <h2 id="stt">Ustawienia</h2>
+    <div class="opts">
+      <button class="sw opt" id="sMusic" role="switch" aria-checked="true"><b class="lab"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2h8v2H8v8H6zM12 4h2v6h-2zM2 10h5v4H2zM9 8h5v4H9z"/></svg>Muzyka</b><i></i></button>
+      <button class="sw opt" id="sSfx" role="switch" aria-checked="true"><b class="lab"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 6h3v4H1zM4 5h2v6H4zM6 3h2v10H6zM10 6h1v4h-1zM12 4h1v8h-1zM14 2h1v12h-1z"/></svg>Dźwięki</b><i></i></button>
+      <button class="sw opt" id="sHaptic" role="switch" aria-checked="true" hidden><b class="lab"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="M5 1h6v14H5zM6 3v9h4V3zM2 5h1v6H2zM13 5h1v6h-1z"/></svg>Wibracje</b><i></i></button>
+    </div>
+    <p class="fine">Muzyka i dźwięki powstają na żywo w grze. Są ciche z założenia.</p>
+    <button class="go" id="sPrivacy" hidden>Prywatność reklam</button>
+    <button class="main go" id="sClose">Gotowe</button>
+  </div>
+</div>
+
+<!-- Woolly: pytanie przed reklamą z nagrodą (tylko w aplikacji, obsługa w ads.js) -->
+<div class="modal" id="adAsk" hidden role="dialog" aria-modal="true" aria-labelledby="aat">
+  <div class="card">
+    <h2 id="aat">Podpowiedź</h2>
+    <p>Po krótkiej reklamie postawię jeden płotek z najlepszego rozwiązania.</p>
+    <div class="bar"><button class="main" id="adYes">Obejrzyj reklamę</button><button id="adNo">Nie teraz</button></div>
   </div>
 </div>
 
@@ -381,10 +429,14 @@ if (typeof module !== 'undefined') module.exports = Z;
 
 </script>
 <script>
-{
+// Woolly: gra startuje po wczytaniu zapisu (Preferences w aplikacji, localStorage w przeglądarce)
+(window.WoollyStore?WoollyStore.ready:Promise.resolve()).then(()=>{
 const $=id=>document.getElementById(id);
 const cv=$('cv'),ctx=cv.getContext('2d'),T=16;
-const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const LS=window.WoollyStore||localStorage;
+const store={get(k){try{return JSON.parse(LS.getItem(k))}catch(e){return null}},set(k,v){try{LS.setItem(k,JSON.stringify(v))}catch(e){}}};
+// Woolly: dźwięk + haptyka (woolly.js); w razie błędu gra działa dalej bez nich
+const fx=n=>{try{window.Woolly&&Woolly.fx(n)}catch(e){}};
 const KEY='owce-v3';
 let st=store.get(KEY);if(!st||!st.level)st={level:1,res:{},cur:null};
 const save=()=>store.set(KEY,st);
@@ -509,31 +561,43 @@ function change(fn){if(!map||locked||showSol)return;hist.push(Uint8Array.from(fe
 function flash(cls){const b=$('board');b.classList.remove(cls);void b.offsetWidth;b.classList.add(cls)}
 function cellAt(ev){const r=cv.getBoundingClientRect(),x=Math.floor((ev.clientX-r.left)/r.width*cv.width/T)-1,y=Math.floor((ev.clientY-r.top)/r.height*cv.height/T)-1;
   return x<0||y<0||x>=W||y>=H?-1:y*W+x}
-cv.addEventListener('click',ev=>{
+// Woolly: pointerdown zamiast click = reakcja od razu przy dotyku, jedno zdarzenie dla myszy i palca
+cv.addEventListener('pointerdown',ev=>{
+  if(!ev.isPrimary||ev.button>0)return;ev.preventDefault();
   if(!map)return;if(showSol){showSol=false;draw();ui();return}
   if(locked){ui(false,'Ten poziom jest już zatwierdzony. Przejdź do następnego.','');return}
   const i=cellAt(ev);if(i<0||!Z.fenceable(map,i))return;
   if(!fences[i]&&fences.reduce((s,v)=>s+v,0)>=map.K){ui(false,'Brak płotków. Zdejmij któryś, żeby postawić nowy.','bad');return}
   change(()=>{fences[i]^=1;if(fences[i]){placed=i;placedAt=performance.now()}});
+  fx(fences[i]?'fence':'remove');
 });
-cv.addEventListener('pointermove',ev=>{const i=cellAt(ev);if(i!==hover){hover=i;draw()}});
+cv.addEventListener('pointermove',ev=>{if(ev.pointerType!=='mouse')return;const i=cellAt(ev);if(i!==hover){hover=i;draw()}});
 cv.addEventListener('pointerleave',()=>{hover=-1;draw()});
 $('bOk').onclick=()=>{if(!map||locked)return;
   const a=Z.analyze(map,fences);
-  if(a.safe<a.sheep){flash('shake');ui(false,'Wilk dosięgnie owiec: bezpieczne są '+a.safe+' z '+a.sheep+'. Popraw płotki.','bad');return}
+  if(a.safe<a.sheep){flash('shake');fx('lose');ui(false,'Wilk dosięgnie owiec: bezpieczne są '+a.safe+' z '+a.sheep+'. Popraw płotki.','bad');return}
   st.res[map.level]={score:a.score,opt:map.opt,hints,f:[...fences.keys()].filter(i=>fences[i])};st.cur=null;save();
-  locked=true;hist=[];flash('glow');draw();ui(true)};
+  locked=true;hist=[];flash('glow');draw();ui(true);fx('win');if(window.WoollyAds)WoollyAds.levelDone()};
+// Woolly: w aplikacji podpowiedź jest nagrodą za reklamę (ads.js); w przeglądarce działa jak dawniej
+const hintUseful=()=>{for(let i=0;i<N;i++)if(!!map.sol[i]!==!!fences[i])return true;return false};
 $('bHint').onclick=()=>{if(!map||locked)return;
+  if(!hintUseful()||!window.WoollyAds||!WoollyAds.active())return giveHint();
+  const lv=map.level;
+  WoollyAds.rewarded().then(r=>{if(!map||locked||map.level!==lv)return;if(r.ok)giveHint();else if(r.msg)ui(false,r.msg,'')})};
+function giveHint(){if(!map||locked)return;
   const miss=[],wrong=[];for(let i=0;i<N;i++){if(map.sol[i]&&!fences[i])miss.push(i);if(fences[i]&&!map.sol[i])wrong.push(i)}
   if(!miss.length&&!wrong.length){ui(false,'Twoje płotki to już najlepsze rozwiązanie. Kliknij Zatwierdź.','good');return}
   hints++;let m;
   if(miss.length&&fences.reduce((s,v)=>s+v,0)<map.K){const p=miss.find(i=>[i-1,i+1,i-W,i+W].some(n=>n>=0&&n<N&&fences[n]))??miss[0];change(()=>{fences[p]=1;placed=p;placedAt=performance.now()});m='postawiłem płotek z najlepszego rozwiązania.'}
   else{change(()=>{fences[wrong[0]]=0});m='zdjąłem płotek, którego nie ma w najlepszym rozwiązaniu.'}
-  ui(false,'Podpowiedź '+hints+': '+m)};
-$('bUndo').onclick=()=>{if(hist.length&&!locked){fences=hist.pop();keep();draw();ui()}};
-$('bClear').onclick=()=>{if(fences.some(v=>v))change(()=>{fences=new Uint8Array(N)})};
+  ui(false,'Podpowiedź '+hints+': '+m);fx('hint')}
+$('bUndo').onclick=()=>{if(hist.length&&!locked){fences=hist.pop();keep();draw();ui();fx('undo')}};
+$('bClear').onclick=()=>{if(fences.some(v=>v)){change(()=>{fences=new Uint8Array(N)});fx('undo')}};
 $('bSol').onclick=()=>{showSol=!showSol;draw();ui()};
-$('bNext').onclick=()=>{st.level=map.level+1;save();setTimeout(load,reduce?0:200);$('board').classList.add('out')};
+// Woolly: ewentualna reklama pełnoekranowa tylko tutaj, między poziomami (ads.js)
+$('bNext').onclick=()=>{if(!map)return;const lv=map.level;$('bNext').disabled=true;
+  (window.WoollyAds?WoollyAds.between():Promise.resolve()).then(()=>{$('bNext').disabled=false;if(!map||map.level!==lv)return;
+  st.level=map.level+1;save();setTimeout(load,reduce?0:200);$('board').classList.add('out')})};
 document.addEventListener('keydown',e=>{if(!$('rules').hidden){if(e.key==='Escape')closeRules();return}
   if((e.ctrlKey||e.metaKey)&&e.key==='z'){e.preventDefault();$('bUndo').click()}});
 
@@ -550,7 +614,8 @@ $('rules').addEventListener('click',e=>{if(e.target===e.currentTarget)closeRules
 if(!store.get('owce-zasady'))openRules();
 
 load();
-}
+window.dispatchEvent(new Event('woolly:ready'));
+});
 </script>
 </body>
 </html>
