@@ -111,15 +111,15 @@ Na górze pliku jest obiekt `TUNE`. Zmieniasz liczby, potem `npm run sync` (albo
 
 | ustawienie | domyślnie | co robi |
 |---|---|---|
-| `musicVolume` | `0.16` | głośność muzyki (0–1). 0.1 = ledwo słychać, 0.25 = wyraźnie |
+| `musicVolume` | `0.08` | głośność muzyki (0–1). 0.05 = ledwo słychać, 0.2 = wyraźnie |
 | `sfxVolume` | `0.30` | głośność efektów |
 | `bpm` | `64` | tempo (60–70 = spokojnie) |
 | `barsPerChord` | `2` | jak długo trwa akord (więcej = wolniejsze zmiany harmonii) |
-| `padBrightness` | `950` | Hz, jasność plamy akordów (600 = ciepło i ciemno, 1500 = jaśniej) |
+| `padBrightness` | `650` | Hz, jasność plamy akordów (600 = ciepło i ciemno, 1500 = jaśniej) |
 | `padWobble` | `6` | „taśmowe” falowanie stroju w stylu lo-fi (0 = czysto) |
-| `melodyDensity` | `0.30` | ile nut melodii (0.1 = rzadkie dźwięki, 0.5 = dużo) |
-| `melodyBrightness` | `2200` | Hz, filtr melodii |
-| `reverb` / `delay` | `0.45` / `0.28` | ilość pogłosu i echa |
+| `melodyDensity` | `0.24` | ile nut melodii (0.1 = rzadkie dźwięki, 0.5 = dużo) |
+| `melodyBrightness` | `1100` | Hz, filtr melodii |
+| `reverb` / `delay` | `0.40` / `0.20` | ilość pogłosu i echa |
 | `fadeIn` / `fadeOut` | `2.5` / `1.2` | s, płynne wejście i wyciszenie |
 | `keys` | `[53, 48]` | tonacje (MIDI): 53 = F-dur, 48 = C-dur, 55 = G-dur, 50 = D-dur |
 
@@ -131,7 +131,15 @@ Inne miejsca w `audio.js`:
 
 Dźwięk na iOS działa w kategorii **ambient**: milknie przy przełączniku wyciszenia i nie przerywa muzyki ze Spotify/Apple Music. Ustawia to `ios/App/App/AppDelegate.swift`.
 
-## 6. Reklamy
+## 6. Monety, skiny i sklep (`owce/skins.js`)
+
+- **Monety za poziom**: 10 za maksimum, 8 za co najmniej 95%, 5 za co najmniej 75%, mniej = 0. Powtórka poziomu płaci tylko różnicę do najlepszego wyniku (`st.paid` w zapisie gry). Po kliknięciu „Pokaż najlepsze” poziom nie daje już monet (`st.seen`).
+- **Powtórka**: po wyniku poniżej maksimum pojawia się przycisk „Powtórz”. W aplikacji tylko po obejrzeniu reklamy z nagrodą, w przeglądarce (bez reklam) od razu.
+- **Skiny**: 6 kategorii (owca, wilk, trawa, woda, płotek, las), w każdej domyślny + 15 skinów w 4 rzadkościach. Skin to paleta i ewentualna nakładka na sprite 16×16, definicje w obiekcie `SKINS`.
+- **Sklep**: oferta dnia, po jednym nieposiadanym skinie z każdej kategorii (`PRICE` = 450), i skrzynka z losowym nieposiadanym skinem (`BOX` = 200). Szanse w skrzynce ustawiasz wagami `RAR[...].w` (waga jednego skina).
+- Portfel (monety, posiadane i założone skiny) jest w kluczu `woolly-wallet`.
+
+## 7. Reklamy
 
 Wszystkie ID jednostek reklamowych są w **`owce/ads-config.js`**. Teraz to testowe ID Google. ID aplikacji AdMob muszą być w plikach natywnych:
 - iOS: `woolly/ios/App/App/Info.plist` → `GADApplicationIdentifier`
@@ -147,7 +155,7 @@ Jak to działa:
 
 ---
 
-## 7. Checklista przed wysłaniem do sklepów
+## 8. Checklista przed wysłaniem do sklepów
 
 **Wspólne**
 - [ ] AdMob: utwórz aplikacje iOS i Android, jednostki *Rewarded* i *Interstitial*. Wpisz ID w `ads-config.js`, ustaw `testing: false`, `consentDebugEEA` nie ma wtedy znaczenia.

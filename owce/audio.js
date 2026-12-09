@@ -11,16 +11,16 @@ window.WoollyAudio = (function () {
   //  STROJENIE: tu zmieniasz głośność i brzmienie (opis w README.md)
   // =====================================================================
   var TUNE = {
-    musicVolume: 0.16,     // głośność muzyki, 0–1 (0.16 = cicho, w tle)
+    musicVolume: 0.08,     // głośność muzyki, 0–1 (0.08 = cicho, w tle)
     sfxVolume: 0.30,       // głośność efektów, 0–1
     bpm: 64,               // tempo muzyki (60–70 = spokojnie)
     barsPerChord: 2,       // ile taktów trwa jeden akord
-    padBrightness: 950,    // Hz, filtr dolnoprzepustowy plamy akordów (mniej = cieplej, ciemniej)
+    padBrightness: 650,    // Hz, filtr dolnoprzepustowy plamy akordów (mniej = cieplej, ciemniej)
     padWobble: 6,          // centy, „taśmowe” falowanie stroju (lo-fi); 0 = wyłączone
-    melodyDensity: 0.30,   // szansa na nutę melodii na ósemkę (0–1)
-    melodyBrightness: 2200,// Hz, filtr melodii
-    reverb: 0.45,          // ilość pogłosu muzyki (0–1)
-    delay: 0.28,           // ilość echa melodii (0–1)
+    melodyDensity: 0.24,   // szansa na nutę melodii na ósemkę (0–1)
+    melodyBrightness: 1100,// Hz, filtr melodii (mniej = łagodniej, bez pisku)
+    reverb: 0.40,          // ilość pogłosu muzyki (0–1)
+    delay: 0.20,           // ilość echa melodii (0–1)
     fadeIn: 2.5,           // s, płynne wejście muzyki
     fadeOut: 1.2,          // s, płynne wyciszenie (tło, reklama)
     keys: [53, 48]         // tonacje (MIDI): 53 = F-dur, 48 = C-dur; muzyka co jakiś czas spokojnie zmienia tonację
@@ -58,7 +58,7 @@ window.WoollyAudio = (function () {
 
     // pogłos wspólny dla muzyki i efektów
     verb = ctx.createConvolver(); verb.buffer = impulse(3.2, 2.6);
-    var verbTone = ctx.createBiquadFilter(); verbTone.type = 'lowpass'; verbTone.frequency.value = 3200;
+    var verbTone = ctx.createBiquadFilter(); verbTone.type = 'lowpass'; verbTone.frequency.value = 2000;
     verb.connect(verbTone); verbTone.connect(master);
 
     musicBus = ctx.createGain(); musicBus.gain.value = 0;
@@ -81,7 +81,7 @@ window.WoollyAudio = (function () {
     // echo melodii z ciemniejącymi powtórzeniami
     delayIn = ctx.createGain(); delayIn.gain.value = TUNE.delay;
     var dl = ctx.createDelay(2), fb = ctx.createGain(), dtone = ctx.createBiquadFilter();
-    dl.delayTime.value = 60 / TUNE.bpm * 0.75; fb.gain.value = 0.38; dtone.type = 'lowpass'; dtone.frequency.value = 1600;
+    dl.delayTime.value = 60 / TUNE.bpm * 0.75; fb.gain.value = 0.38; dtone.type = 'lowpass'; dtone.frequency.value = 1000;
     delayIn.connect(dl); dl.connect(dtone); dtone.connect(fb); fb.connect(dl); dtone.connect(musicBus);
     return true;
   }
@@ -96,7 +96,7 @@ window.WoollyAudio = (function () {
   };
   var PENTA = [0, 2, 4, 7, 9];
   var chord = 'I', key = TUNE.keys[0], chordCount = 0, nextChordT = 0, nextStepT = 0, step = 0;
-  var phrase = 0, melIdx = 7, density = TUNE.melodyDensity;
+  var phrase = 0, melIdx = 5, density = TUNE.melodyDensity;
 
   function padVoice(m, t, dur, vol) {
     var g = ctx.createGain(), o1 = ctx.createOscillator(), o2 = ctx.createOscillator(), att = 2.6, rel = 3.2;
@@ -122,7 +122,7 @@ window.WoollyAudio = (function () {
   function keyNote(m, t, vol, len, out, toDelay) {
     var g = ctx.createGain(), f = ctx.createBiquadFilter(), o1 = ctx.createOscillator(), o2 = ctx.createOscillator(), g2 = ctx.createGain();
     f.type = 'lowpass'; f.frequency.value = TUNE.melodyBrightness;
-    o1.type = 'sine'; o2.type = 'sine'; o1.frequency.value = hz(m); o2.frequency.value = hz(m) * 2; g2.gain.value = 0.12;
+    o1.type = 'sine'; o2.type = 'sine'; o1.frequency.value = hz(m); o2.frequency.value = hz(m) * 2; g2.gain.value = 0.04;
     g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0008, t + len);
     o1.connect(g); o2.connect(g2); g2.connect(g); g.connect(f); f.connect(out);
     if (toDelay) f.connect(delayIn);
@@ -130,7 +130,7 @@ window.WoollyAudio = (function () {
   }
 
   function voicing(c) {
-    return CH[c].map(function (o) { var m = key + 12 + o; while (m >= 74) m -= 12; while (m < 60) m += 12; return m; })
+    return CH[c].map(function (o) { var m = key + 12 + o; while (m >= 67) m -= 12; while (m < 53) m += 12; return m; })
       .sort(function (a, b) { return a - b; });
   }
   function scheduleChord(t) {
@@ -150,14 +150,14 @@ window.WoollyAudio = (function () {
     var eighth = 60 / TUNE.bpm / 2, onBeat = step % 2 === 0, downbeat = step % 8 === 0, p = density * (onBeat ? 1 : 0.45);
     if (Math.random() < p) {
       // spacer po pentatonice, raczej małymi krokami
-      melIdx = Math.max(0, Math.min(11, melIdx + pick([-2, -1, -1, 0, 1, 1, 2])));
-      var oct = Math.floor(melIdx / 5), m = key + 24 + 12 * oct + PENTA[melIdx % 5];
-      if (downbeat) { var ct = voicing(chord).map(function (x) { return x + 12; }); m = ct.reduce(function (a, b) { return Math.abs(b - m) < Math.abs(a - m) ? b : a; }); }
+      melIdx = Math.max(0, Math.min(9, melIdx + pick([-2, -1, -1, 0, 1, 1, 2])));
+      var oct = Math.floor(melIdx / 5), m = key + 12 + 12 * oct + PENTA[melIdx % 5]; // od F4/C4 w górę: ciepło, bez pisku
+      if (downbeat) { var ct = voicing(chord).map(function (x) { return x + 12; }).concat(voicing(chord)); m = ct.reduce(function (a, b) { return Math.abs(b - m) < Math.abs(a - m) ? b : a; }); }
       var sw = onBeat ? 0 : eighth * 0.12; // lekki „swing”, jak w lo-fi
-      keyNote(m, t + sw + rnd(0, 0.015), rnd(0.07, 0.11), rnd(2.2, 3.4), musicBus, true);
+      keyNote(m, t + sw + rnd(0, 0.015), rnd(0.06, 0.09), rnd(2.2, 3.4), musicBus, true);
     }
     // bardzo rzadkie, ciche arpeggio jak pozytywka
-    if (downbeat && Math.random() < 0.08) voicing(chord).forEach(function (m, i) { keyNote(m + 12, t + i * eighth, 0.045, 2.5, musicBus, true); });
+    if (downbeat && Math.random() < 0.08) voicing(chord).forEach(function (m, i) { keyNote(m + 12, t + i * eighth, 0.03, 2.5, musicBus, true); });
     step++;
     nextStepT = t + eighth;
   }
@@ -276,7 +276,7 @@ window.WoollyAudio = (function () {
     fence: function () { tok(rnd(470, 520), 0.5); },
     remove: function () { tok(rnd(360, 390), 0.3); },
     undo: function () { glide(520, 340, 0.2, 0.22); },
-    hint: function () { bell(1046.5, 0.2); },                       // C6
+    hint: function () { bell(523.25, 0.2); },                        // C5 (oktawę niżej, bez pisku)
     win: function () { var t = ctx.currentTime + 0.02;                // A4, C5, F5: ciepło i krótko
       soft(69, t, 0.22, 1.6); soft(72, t + 0.22, 0.22, 1.6); soft(77, t + 0.44, 0.24, 2.4); },
     lose: function () { glide(196, 165, 0.7, 0.26); glide(98, 82.5, 0.7, 0.14, 'sine'); }, // niskie, łagodne „hmm”

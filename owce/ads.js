@@ -87,9 +87,13 @@ window.WoollyAds = (function () {
 
   // ---- reklama z nagrodą (przycisk Podpowiedź) ----
   // Zwraca Promise<{ok, msg}>; ok = true tylko po zdarzeniu nagrody.
-  function rewarded() {
+  // opts (opcjonalnie): {title, text, lost} = treść okienka i komunikat po przerwanej reklamie; bez opts = podpowiedź
+  function rewarded(opts) {
     if (busy) return Promise.resolve({ ok: false });
-    busy = true;
+    busy = true; opts = opts || {};
+    var t = document.getElementById('aat'), p = document.getElementById('aap');
+    if (t) t.textContent = opts.title || 'Podpowiedź';
+    if (p) p.textContent = opts.text || 'Po krótkiej reklamie postawię jeden płotek z najlepszego rozwiązania.';
     var W = window.Woolly;
     var ask = W && W.ask ? W.ask('adAsk', 'adYes') : Promise.resolve(true);
     return ask.then(function (yes) {
@@ -106,7 +110,7 @@ window.WoollyAds = (function () {
           onRewardClosed = null; rewardedLoaded = false;
           audio(false);
           setTimeout(loadRewarded, 1000); // następna reklama w zapasie
-          return earned ? { ok: true } : { ok: false, msg: 'Reklama zamknięta przed końcem, więc tym razem bez podpowiedzi.' };
+          return earned ? { ok: true } : { ok: false, msg: opts.lost || 'Reklama zamknięta przed końcem, więc tym razem bez podpowiedzi.' };
         });
       });
     }).then(function (r) { busy = false; return r; }, function () { busy = false; audio(false); return { ok: false, msg: 'Reklama nie zadziałała. Spróbuj później.' }; });

@@ -119,5 +119,5 @@ window.Woolly = (function () {
     if (P.SplashScreen) setTimeout(function () { safe(function () { return P.SplashScreen.hide({ fadeOutDuration: 400 }); }); }, 150);
   });
 
-  return { fx: fx, ask: ask, native: native };
+  return { fx: fx, ask: ask, native: native, open: open, close: close };
 })();
