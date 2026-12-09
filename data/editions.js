@@ -6,6 +6,103 @@ window.HYPERS_EDITIONS = {
     "luz": [
       {
         "region": "pl",
+        "published": "2026-12-09",
+        "who": "Ewa Makówka",
+        "initials": "EM",
+        "category": "Internet i polityka",
+        "hype": 4,
+        "title": "Świąteczna piosenka Ewy Makówki stała się politycznym memem. Influencerka napisała do Tuska",
+        "summary": "Przeróbkę piosenki „Dom” wykorzystała Koalicja Obywatelska, a potem także Mateusz Morawiecki. Makówka opublikowała wiadomość do premiera Donalda Tuska, a sprawę omówił dziś Gimper.",
+        "body": [
+          "Ewa Makówka, znana w sieci jako Makowkamusic z vlogów i nagrań muzycznych z ojcem, 1 grudnia wydała pierwszą własną piosenkę „Dom”, świąteczny utwór o dzieciństwie.",
+          "Według Jastrząb Post, Świata Gwiazd i Wiocha.pl przerobiony tekst piosenki wykorzystała w swoim nagraniu Koalicja Obywatelska, żartując z prezydenta Karola Nawrockiego i woreczka nikotynowego z debaty z 2025 r. Przeróbkę podchwycili też twórcy, m.in. Łatwogang i Julia Żugaj.",
+          "Makówka pokazała na Instagramie zrzut wiadomości do Donalda Tuska, w której prosi o wyjaśnienie sprawy i pisze, że „każdy człowiek ma prawo do godności i szacunku”. Dodała, że nie chodzi jej o poglądy polityczne i że nie popiera żadnej partii. Do 9 grudnia media nie informowały o odpowiedzi premiera ani KO.",
+          "9 grudnia Jastrząb Post opisał, że przeróbkę wykorzystał też były premier Mateusz Morawiecki w nagraniu na TikToku wymierzonym w Tuska.",
+          "Tego samego dnia Gimper opublikował film „Jajówka się zagotowała XD”, w którym ma rozdziały o tym, kim jest Makówka, o jej piosence, odpowiedziach do influencerów i reakcjach kanałów komentatorskich."
+        ],
+        "sources": [
+          {
+            "name": "Gimper / YouTube",
+            "url": "https://www.youtube.com/watch?v=nCyroPrxS08",
+            "origin": true
+          },
+          {
+            "name": "Jastrząb Post (list do Tuska)",
+            "url": "https://jastrzabpost.pl/ewa-makowka-napisala-do-donalda-tuska-ciag-dalszy-afery-o-przerobke-jej-piosenki-kazdy-ma-prawo-do-godnosci,7359337520658880a"
+          },
+          {
+            "name": "Jastrząb Post (Morawiecki)",
+            "url": "https://jastrzabpost.pl/afera-wokol-piosenki-ewy-makowki-trwa-w-najlepsze-teraz-wykorzystal-ja-mateusz-morawiecki,7359714433972608a"
+          },
+          {
+            "name": "Świat Gwiazd",
+            "url": "https://swiatgwiazd.pl/ewa-makowka-napisala-do-tuska-tak-partia-przerobila-jej-piosenke-skandal-na-caly-kraj-ms-wmk-081226"
+          },
+          {
+            "name": "Wiocha.pl",
+            "url": "https://wiocha.pl/1878569-swiateczna-piosenka-ewy-makowki-stala-sie-politycznym-memem-oburzona-influencerka-napisala-do-tuska"
+          },
+          {
+            "name": "CIAO! MAG",
+            "url": "https://ciaomag.pl/ewa-makowka-wydala-swiateczna-piosenke-dom/"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=nCyroPrxS08",
+        "caption": {
+          "credit": "Gimper / YouTube",
+          "text": "Film Gimpera o sprawie Makówki: od piosenki „Dom”, przez jej odpowiedzi influencerom, po reakcje kanałów komentatorskich."
+        },
+        "noImage": "miniatura filmu Gimpera powstała z pomocą AI i pokazuje prawdziwą osobę, a kanału z teledyskiem nie udało się potwierdzić",
+        "insta": {
+          "tytul": "Piosenka Makówki zrobiła się polityczna. Napisała nawet do Tuska",
+          "opis": "Przeróbkę jej „Domu” wrzuciła KO, potem użył jej też Morawiecki. Makówka pisze, że nie chodzi o politykę, tylko o szacunek."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Ramayana",
+        "initials": "RA",
+        "category": "Muzyka i film",
+        "hype": 3,
+        "title": "T-Series wypuściło pełny klip „Ram Aarti” z filmu „Ramayana”. Muzykę do filmu robią Hans Zimmer i A.R. Rahman",
+        "summary": "Na kanale T-Series pojawiła się pełna wersja piosenki „Ram Aarti - Siyavar Ram Ji” z indyjskiej superprodukcji „Ramayana”. W kilka godzin klip zebrał ponad 300 tys. wyświetleń.",
+        "body": [
+          "T-Series, jeden z największych kanałów na YouTube, opublikował 9 grudnia rano pełny klip do piosenki „Ram Aarti - Siyavar Ram Ji” z filmu „Ramayana”.",
+          "Według opisu film wyreżyserował Nitesh Tiwari, a produkuje go Namit Malhotra. Ramę gra Ranbir Kapoor, Rawanę Yash, Sitę Sai Pallavi, a Hanumana Sunny Deol. Muzykę do filmu przypisano Hansowi Zimmerowi i A.R. Rahmanowi.",
+          "Samą piosenkę skomponował Pranav Parab, śpiewa Abhay Jodhpurkar, a tekst napisał Kumar Vishwas.",
+          "Według odczytu z godz. 14:16 klip miał ok. 304 tys. wyświetleń i ponad 10 tys. polubień. Widzowie w komentarzach dopytują, ile jeszcze piosenek z filmu zostało w zanadrzu."
+        ],
+        "sources": [
+          {
+            "name": "T-Series / YouTube",
+            "url": "https://www.youtube.com/watch?v=Cf0EYuSHFNY",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Cf0EYuSHFNY",
+        "caption": {
+          "credit": "T-Series / YouTube",
+          "text": "Kadr z klipu „Ram Aarti - Siyavar Ram Ji”, piosenki z filmu „Ramayana”, o której jest ten news."
+        },
+        "insta": {
+          "tytul": "Indyjska „Ramayana” dostała nowy klip. Muzykę robi m.in. Hans Zimmer",
+          "opis": "T-Series wrzuciło pełną piosenkę „Ram Aarti”. Ranbir Kapoor gra Ramę, a klip w kilka godzin przebił 300 tys. wyświetleń."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Cf0EYuSHFNY/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Cf0EYuSHFNY/hqdefault.jpg",
+          "credit": "T-Series / YouTube",
+          "href": "https://www.youtube.com/watch?v=Cf0EYuSHFNY",
+          "alt": "Kadr z klipu Ram Aarti z filmu Ramayana",
+          "caption": "Klip „Ram Aarti - Siyavar Ram Ji”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
         "published": "2026-12-08",
         "who": "Książulo",
         "initials": "KS",
@@ -230,6 +327,293 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Nowa Zelandia",
+        "initials": "NZ",
+        "category": "Geografia",
+        "hype": 4,
+        "title": "Wzgórze w Nowej Zelandii ma nazwę długą na 85 znaków",
+        "summary": "Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu to wzgórze w regionie Hawke's Bay. Jego maoryska nazwa należy do najdłuższych nazw miejsc na świecie.",
+        "body": [
+          "Wzgórze leży niedaleko miejscowości Pōrangahau na Wyspie Północnej. Nazwa pochodzi z języka maoryskiego i opowiada historię: to miejsce, gdzie Tamatea, „mężczyzna z wielkimi kolanami”, grał na flecie dla ukochanej.",
+          "Na co dzień mówi się po prostu Taumata albo Taumata Hill. Przy drodze stoi tablica z pełną nazwą, przy której turyści robią sobie zdjęcia."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Taumatawhakatangi%C2%ADhangakoauauotamatea%C2%ADturipukakapikimaunga%C2%ADhoronukupokaiwhen%C2%ADuakitanatahu"
+          },
+          {
+            "name": "newzealand.com",
+            "url": "https://www.newzealand.com/us/feature/the-longest-place-name-in-new-zealand/"
+          }
+        ],
+        "insta": {
+          "tytul": "To wzgórze w Nowej Zelandii ma nazwę na 85 liter",
+          "opis": "Po maorysku opowiada całą historię o facecie, który grał tam na flecie dla ukochanej. Miejscowi mówią po prostu Taumata."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Taumatawhakatangi%C2%ADhangakoauauotamatea%C2%ADturipukakapikimaunga%C2%ADhoronukupokaiwhen%C2%ADuakitanatahu_sign.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Taumatawhakatangi%C2%ADhangakoauauotamatea%C2%ADturipukakapikimaunga%C2%ADhoronukupokaiwhen%C2%ADuakitanatahu_sign.jpg",
+          "credit": "Mattgrosso at English Wikipedia / Wikimedia Commons, Public domain",
+          "alt": "Tablica z pełną, bardzo długą nazwą wzgórza w Nowej Zelandii",
+          "caption": "Tablica z 85-znakową nazwą wzgórza w Hawke's Bay."
+        },
+        "caption": {
+          "credit": "Mattgrosso at English Wikipedia / Wikimedia Commons, Public domain",
+          "text": "Tablica z 85-znakową nazwą wzgórza w Hawke's Bay. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Szkocja",
+        "initials": "SZ",
+        "category": "Ciekawe miejsca",
+        "hype": 4,
+        "title": "Na szkockiej wyspie Unst jest przystanek autobusowy z kanapą, który co roku dostaje nowy wystrój",
+        "summary": "Bobby's Bus Shelter na Szetlandach mieszkańcy urządzają jak pokój: z kanapą, stołem i dywanem. Co roku przystanek ma inny motyw.",
+        "body": [
+          "Przystanek stoi przy głównej drodze A968 niedaleko wioski Baltasound na Unst, najbardziej wysuniętej na północ zamieszkanej wyspie Szetlandów. Dbają o niego lokalne władze.",
+          "Nazwa upamiętnia miejscowego chłopca Bobby'ego, który przyjeżdżał tu rowerem na autobus do szkoły i napisał list do lokalnej gazety z prośbą o nową wiatę. Z czasem pojawiły się w niej kanapa, stół, mikrofalówka i dywan, a dziś przystanek ma co roku nowy motyw."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Unst_Bus_Shelter"
+          },
+          {
+            "name": "shetland.org",
+            "url": "https://www.shetland.org/blog/bobbys-bus-shelter"
+          }
+        ],
+        "insta": {
+          "tytul": "Na Szetlandach jest przystanek z kanapą i dywanem",
+          "opis": "Co roku dostaje nowy motyw. Zaczęło się od chłopca, który napisał do gazety, że chce porządnej wiaty 🚌"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Unst_Bus_Shelter.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Unst_Bus_Shelter.jpg",
+          "credit": "Anne Burgess / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Urządzone wnętrze przystanku autobusowego na wyspie Unst",
+          "caption": "Bobby's Bus Shelter na wyspie Unst."
+        },
+        "caption": {
+          "credit": "Anne Burgess / Wikimedia Commons, CC BY-SA 2.0",
+          "text": "Bobby's Bus Shelter na wyspie Unst. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Słoń Jumbo",
+        "initials": "JU",
+        "category": "Język",
+        "hype": 3,
+        "title": "Angielskie słowo „jumbo” wzięło się od imienia słynnego słonia z londyńskiego zoo",
+        "summary": "Jumbo był gwiazdą zoo w Londynie, a w 1882 r. kupił go amerykański showman P.T. Barnum. Od imienia słonia pochodzi słowo „jumbo”, czyli „ogromny”.",
+        "body": [
+          "Jumbo był afrykańskim słoniem urodzonym w Sudanie. Imię miało pochodzić od suahilijskiego słowa „jumbe”, czyli „wódz”. W londyńskim zoo mierzył ok. 3,2 m w kłębie.",
+          "W 1882 r. zoo sprzedało go P.T. Barnumowi, mimo publicznych protestów i petycji. Barnum za 2000 funtów zrobił z niego atrakcję cyrku w USA, a słowo „jumbo” zaczęło oznaczać wszystko, co wielkie, aż po samoloty jumbo jet."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Jumbo"
+          },
+          {
+            "name": "London Museum",
+            "url": "https://www.londonmuseum.org.uk/collections/london-stories/jumbo-the-elephant/"
+          }
+        ],
+        "insta": {
+          "tytul": "Słowo „jumbo” wzięło się od imienia jednego słonia",
+          "opis": "Jumbo był gwiazdą londyńskiego zoo, aż w 1882 r. kupił go cyrkowiec Barnum. Ludzie protestowali, a słowo zostało na zawsze."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Jumbo_poster_1.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Jumbo_poster_1.jpg",
+          "credit": "autor nieznany / Wikimedia Commons, Public domain",
+          "alt": "Dawny plakat cyrkowy przedstawiający słonia Jumbo",
+          "caption": "XIX-wieczny plakat z cyrkowym słoniem Jumbo."
+        },
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons, Public domain",
+          "text": "XIX-wieczny plakat z cyrkowym słoniem Jumbo. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Japonia",
+        "initials": "JP",
+        "category": "Sport",
+        "hype": 3,
+        "title": "W Japonii bitwa na śnieżki to sport z zasadami: każda drużyna ma 90 śnieżek na rundę",
+        "summary": "Yukigassen to zawody w rzucaniu śnieżkami, coś jak zbijak połączony z przejmowaniem flagi. Wymyślono je na Hokkaido.",
+        "body": [
+          "Dwie drużyny grają na śnieżnym boisku z osłonami i flagą. Wygrywa ta, która przejmie flagę rywali albo trafi śnieżkami wszystkich ich zawodników. Śnieżki lepi się przed grą, a na rundę jest ich 90.",
+          "Najsłynniejszy turniej odbywa się u stóp wulkanu Shōwa-shinzan w miasteczku Sōbetsu na Hokkaido, gdzie ten sport się narodził."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Yukigassen"
+          },
+          {
+            "name": "Tofugu",
+            "url": "https://www.tofugu.com/2015/02/02/yukigassen-japanese-snowball-fighting"
+          }
+        ],
+        "insta": {
+          "tytul": "W Japonii bitwa na śnieżki to prawdziwy sport. Z sędziami i flagami",
+          "opis": "Nazywa się yukigassen. Drużyna ma 90 śnieżek na rundę i musi przejąć flagę rywali albo trafić wszystkich ❄️"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/F9EHlNL5roI.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:F9EHlNL5roI.jpg",
+          "credit": "Inverty / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Zawodnicy yukigassen na śnieżnym boisku za osłonami",
+          "caption": "Mecz yukigassen, czyli sportowej bitwy na śnieżki."
+        },
+        "caption": {
+          "credit": "Inverty / Wikimedia Commons, CC BY-SA 4.0",
+          "text": "Mecz yukigassen, czyli sportowej bitwy na śnieżki. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Internet",
+        "initials": "IN",
+        "category": "Internet",
+        "hype": 3,
+        "title": "Istnieje strona z biblioteką, w której jest każda możliwa kombinacja liter",
+        "summary": "The Library of Babel to strona Jonathana Basile'a z 2015 r. Generuje każdą możliwą stronę tekstu, więc da się w niej znaleźć dowolne zdanie.",
+        "body": [
+          "Strona powstała na podstawie opowiadania Jorge Luisa Borgesa „Biblioteka Babel” z 1941 r., w którym biblioteka mieści wszystkie możliwe książki. Jonathan Basile, autor i programista z Brooklynu, uruchomił ją w 2015 r.",
+          "Większość „książek” to bezsensowne ciągi liter, ale skoro są tam wszystkie kombinacje, gdzieś jest też każdy tekst, który ktokolwiek napisał albo dopiero napisze."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel_(website)"
+          },
+          {
+            "name": "futurism.com",
+            "url": "https://futurism.com/meet-the-digital-library-of-babel-a-complete-combination-of-every-possible-combination-of-letters-ever"
+          }
+        ],
+        "insta": {
+          "tytul": "Jest strona, na której jest każdy tekst, jaki da się napisać",
+          "opis": "Library of Babel generuje wszystkie kombinacje liter. Większość to bełkot, ale gdzieś tam jest też ten post."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/38/Screenshot_of_the_Library_of_Babel_Website.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Screenshot_of_the_Library_of_Babel_Website.png",
+          "credit": "Daniel.Alejandro.Hinojosa / Wikimedia Commons, CC0",
+          "alt": "Zrzut ekranu strony The Library of Babel",
+          "caption": "Strona The Library of Babel."
+        },
+        "caption": {
+          "credit": "Daniel.Alejandro.Hinojosa / Wikimedia Commons, CC0",
+          "text": "Strona The Library of Babel. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Igrzyska olimpijskie",
+        "initials": "IO",
+        "category": "Sport",
+        "hype": 3,
+        "title": "Irański karateka zdobył olimpijskie złoto, bo dostał kopnięcie w głowę",
+        "summary": "W finale karate w Tokio 2020 Sajjad Ganjzadeh został znokautowany kopnięciem, a rywala zdyskwalifikowano. Złoto przypadło Irańczykowi.",
+        "body": [
+          "Sajjad Ganjzadeh walczył w kumite powyżej 84 kg. W finale igrzysk w Tokio rywal trafił go kopnięciem w głowę tak mocno, że Irańczyk nie mógł kontynuować walki. Sędziowie uznali cios za niedozwolony i zdyskwalifikowali przeciwnika.",
+          "Tak Ganjzadeh został pierwszym irańskim karateką ze złotem olimpijskim. Ma też m.in. dwa tytuły mistrza świata (2014 i 2016)."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Sajjad_Ganjzadeh"
+          },
+          {
+            "name": "BBC Sport",
+            "url": "https://www.bbc.com/sport/olympics/58134761"
+          }
+        ],
+        "insta": {
+          "tytul": "Wygrał olimpijskie złoto, bo dostał kopa w głowę",
+          "opis": "Finał karate w Tokio: rywal znokautował Irańczyka niedozwolonym kopnięciem i został zdyskwalifikowany. Złoto dla znokautowanego."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Sajad_Ganjzadeh_2018b.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Sajad_Ganjzadeh_2018b.jpg",
+          "credit": "Amir Hosseini / Wikimedia Commons, CC BY 4.0",
+          "alt": "Sajjad Ganjzadeh",
+          "caption": "Sajjad Ganjzadeh w 2018 r."
+        },
+        "caption": {
+          "credit": "Amir Hosseini / Wikimedia Commons, CC BY 4.0",
+          "text": "Sajjad Ganjzadeh w 2018 r. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Filozofia",
+        "initials": "FI",
+        "category": "Nauka",
+        "hype": 2,
+        "title": "Jeden z najważniejszych tekstów filozofii umysłu nosi tytuł „Jak to jest być nietoperzem?”",
+        "summary": "Amerykański filozof Thomas Nagel opublikował go w 1974 r. Pytanie brzmi zabawnie, ale dotyczy tego, czy da się naukowo opisać czyjeś subiektywne przeżycia.",
+        "body": [
+          "Artykuł ukazał się w październiku 1974 r. w „The Philosophical Review”. Nagel wybrał nietoperza, bo ten „widzi” echolokacją, czyli w sposób, którego człowiek nie potrafi sobie wyobrazić od środka.",
+          "Wniosek: możemy poznać wszystkie fakty o mózgu nietoperza, a i tak nie będziemy wiedzieć, jak to jest nim być. Tekst do dziś jest punktem wyjścia w sporach o świadomość."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F"
+          },
+          {
+            "name": "Internet Encyclopedia of Philosophy",
+            "url": "http://www.iep.utm.edu/qualia/"
+          }
+        ],
+        "insta": {
+          "tytul": "Jeden z najważniejszych tekstów filozofii pyta: jak to jest być nietoperzem?",
+          "opis": "Thomas Nagel w 1974 r. przekonywał, że nawet znając cały mózg nietoperza, nie poczujemy, jak to jest „widzieć” echolokacją 🦇"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/Big-eared-townsend-fledermaus.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Big-eared-townsend-fledermaus.jpg",
+          "credit": "PD-USGov, autor nieznany / Wikimedia Commons, Public domain",
+          "alt": "Nietoperz z dużymi uszami",
+          "caption": "Nietoperz, bohater słynnego pytania Nagela."
+        },
+        "caption": {
+          "credit": "PD-USGov, autor nieznany / Wikimedia Commons, Public domain",
+          "text": "Nietoperz, bohater słynnego pytania Nagela. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-09",

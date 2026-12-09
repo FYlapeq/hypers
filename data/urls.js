@@ -2,6 +2,8 @@
 window.HYPERS_URLS = {
  "2026-12-09": {
   "luz": [
+   "artykuly/2026-12-09/swiateczna-piosenka-ewy-makowki-stala-sie-politycznym-memem.html",
+   "artykuly/2026-12-09/t-series-wypuscilo-pelny-klip-ram-aarti-z-filmu-ramayana-muzyke.html",
    "artykuly/2026-12-09/ksiazulo-pokazal-najgorsza-restauracje-z-ktorej-musial-wyjsc-film.html",
    "artykuly/2026-12-09/hubson-pyta-czy-gta-6-zrujnowalo-niko-bellica-widzowie-kloca-sie.html",
    "artykuly/2026-12-09/lootbox-czy-larian-zrobi-nowe-divinity-bardziej-liniowe-niz-baldur.html",
@@ -9,6 +11,13 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-09/smileslow-wzial-psa-na-test-pieciogwiazdkowych-hoteli.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-09/wzgorze-w-nowej-zelandii-ma-nazwe-dluga-na-85-znakow.html",
+   "artykuly/2026-12-09/na-szkockiej-wyspie-unst-jest-przystanek-autobusowy-z-kanapa-ktory.html",
+   "artykuly/2026-12-09/angielskie-slowo-jumbo-wzielo-sie-od-imienia-slynnego-slonia.html",
+   "artykuly/2026-12-09/w-japonii-bitwa-na-sniezki-to-sport-z-zasadami-kazda-druzyna-ma-90.html",
+   "artykuly/2026-12-09/istnieje-strona-z-biblioteka-w-ktorej-jest-kazda-mozliwa-kombinacja.html",
+   "artykuly/2026-12-09/iranski-karateka-zdobyl-olimpijskie-zloto-bo-dostal-kopniecie-w-glowe.html",
+   "artykuly/2026-12-09/jeden-z-najwazniejszych-tekstow-filozofii-umyslu-nosi-tytul-jak.html",
    "artykuly/2026-12-09/po-czesku-i-slowacku-da-sie-powiedziec-cale-zdanie-bez-ani-jednej.html",
    "artykuly/2026-12-09/apple-sprzedaje-zwykla-sciereczke-z-mikrofibry-do-ekranow-startowala.html",
    "artykuly/2026-12-09/kanadyjczyk-john-turmel-startowal-w-112-wyborach-i-przegral-111.html",
