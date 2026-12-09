@@ -1,5 +1,21 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-09": {
+  "luz": [
+   "artykuly/2026-12-09/ksiazulo-pokazal-najgorsza-restauracje-z-ktorej-musial-wyjsc-film.html",
+   "artykuly/2026-12-09/hubson-pyta-czy-gta-6-zrujnowalo-niko-bellica-widzowie-kloca-sie.html",
+   "artykuly/2026-12-09/lootbox-czy-larian-zrobi-nowe-divinity-bardziej-liniowe-niz-baldur.html",
+   "artykuly/2026-12-09/kinodetektyw-wypatrzyl-25-ukrytych-szczegolow-w-zwiastunach-avengers.html",
+   "artykuly/2026-12-09/smileslow-wzial-psa-na-test-pieciogwiazdkowych-hoteli.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-09/po-czesku-i-slowacku-da-sie-powiedziec-cale-zdanie-bez-ani-jednej.html",
+   "artykuly/2026-12-09/apple-sprzedaje-zwykla-sciereczke-z-mikrofibry-do-ekranow-startowala.html",
+   "artykuly/2026-12-09/kanadyjczyk-john-turmel-startowal-w-112-wyborach-i-przegral-111.html",
+   "artykuly/2026-12-09/w-1962-r-jeden-radziecki-oficer-nie-zgodzil-sie-na-odpalenie-torpedy.html",
+   "artykuly/2026-12-09/w-brytyjskich-wyborach-startuje-miedzygalaktyczny-wojownik-w-helmie.html"
+  ]
+ },
  "2026-12-08": {
   "luz": [
    "artykuly/2026-12-08/gamestop-wystawil-na-ebayu-caly-skarbiec-game-informera-arkadikuss.html",

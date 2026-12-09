@@ -1,5 +1,438 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-09": {
+    "date": "2026-12-09",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-08",
+        "who": "Książulo",
+        "initials": "KS",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "Książulo pokazał „najgorszą restaurację, z której musiał wyjść”. Film ma ponad milion wyświetleń w kilkanaście godzin",
+        "summary": "Nowa recenzja Książula nosi tytuł „Najgorsza restauracja, z której musiałem wyjść…”. Do rana film przekroczył milion wyświetleń, a twórca dorzucił krótki film „Książulo vs. ochrona (zakaz nagrywania)”.",
+        "body": [
+          "Książulo opublikował 8 grudnia wieczorem ponad 30-minutowy film „NAJGORSZA RESTAURACJA Z KTÓREJ MUSIAŁEM WYJŚĆ...”. To jedna z jego klasycznych recenzji lokali, tym razem z tytułem sugerującym, że wizyta skończyła się wcześniej niż zwykle.",
+          "Kilka godzin później na kanale pojawił się też krótki film „Książulo VS. Ochrona (zakaz nagrywania)”.",
+          "W środę o 6:16 główny film miał ok. 1,06 mln wyświetleń, ponad 18 tys. polubień i ok. 1,3 tys. komentarzy. Short miał wtedy ok. 56 tys. wyświetleń.",
+          "W komentarzach widzowie najwięcej piszą o samym zakazie nagrywania i o tym, czy można zabronić krytycznych recenzji. Sporo osób żartuje też z jakości podanego jedzenia."
+        ],
+        "sources": [
+          {
+            "name": "Książulo / YouTube",
+            "url": "https://www.youtube.com/watch?v=Z-6BoTRAVgQ",
+            "origin": true
+          },
+          {
+            "name": "Książulo / YouTube (short)",
+            "url": "https://www.youtube.com/shorts/jred0-7JI5A",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Z-6BoTRAVgQ",
+        "caption": {
+          "credit": "Książulo / YouTube",
+          "text": "Miniatura nowej recenzji Książula. Tytuł zapowiada wizytę, która skończyła się wyjściem z lokalu."
+        },
+        "insta": {
+          "tytul": "Książulo trafił do restauracji, z której musiał wyjść",
+          "opis": "Nowa recenzja ma już ponad milion wyświetleń, a do tego doszedł short o zakazie nagrywania. Komentarze płoną."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Z-6BoTRAVgQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Z-6BoTRAVgQ/hqdefault.jpg",
+          "credit": "Książulo / YouTube",
+          "href": "https://www.youtube.com/watch?v=Z-6BoTRAVgQ",
+          "alt": "Miniatura filmu Książula o najgorszej restauracji",
+          "caption": "Miniatura filmu „Najgorsza restauracja, z której musiałem wyjść…”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-08",
+        "who": "HUBSON GAMES",
+        "initials": "HG",
+        "category": "Gry",
+        "hype": 3,
+        "ig": [
+          "hubson_games"
+        ],
+        "title": "Hubson pyta, czy GTA 6 „zrujnowało” Niko Bellica. Widzowie kłócą się o powrót bohatera GTA IV",
+        "summary": "Hubson wypuścił film „Jak GTA 6 zrujnowało postać Niko Bellica?”. Pod spodem jest już ok. 300 komentarzy fanów, którzy spierają się, czy nowa gra dobrze potraktowała bohatera GTA IV.",
+        "body": [
+          "HUBSON GAMES opublikował 8 grudnia wieczorem ok. 17-minutowy film „JAK GTA 6 ZRUJNOWAŁO POSTAĆ NIKO BELLICA?”. Niko Bellic to główny bohater GTA IV z 2008 roku.",
+          "W środę o 6:16 film miał ok. 51 tys. wyświetleń i ok. 300 komentarzy, dużo jak na jego zasięgi.",
+          "Widzowie są podzieleni. Część uważa, że Niko przyćmił głównych bohaterów nowej gry, inni piszą, że jego dalsze losy pasują do historii o tym, jak trudno wyrwać się z przestępczego życia. Kilka osób przyznaje, że prędzej spodziewało się powrotu innej postaci z ery GTA IV."
+        ],
+        "sources": [
+          {
+            "name": "HUBSON GAMES / YouTube",
+            "url": "https://www.youtube.com/watch?v=3xuhg62gblM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=3xuhg62gblM",
+        "caption": {
+          "credit": "HUBSON GAMES / YouTube",
+          "text": "Miniatura filmu Hubsona o Niko Bellicu w GTA 6. Właśnie o ten materiał toczy się dyskusja w komentarzach."
+        },
+        "insta": {
+          "tytul": "Hubson twierdzi, że GTA 6 zepsuło Niko Bellica",
+          "opis": "Fani GTA IV są podzieleni: jedni mówią, że Niko przyćmił nowych bohaterów, inni że jego historia ma sens."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/3xuhg62gblM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/3xuhg62gblM/hqdefault.jpg",
+          "credit": "HUBSON GAMES / YouTube",
+          "href": "https://www.youtube.com/watch?v=3xuhg62gblM",
+          "alt": "Miniatura filmu Hubsona o Niko Bellicu w GTA 6",
+          "caption": "Miniatura filmu „Jak GTA 6 zrujnowało postać Niko Bellica?”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-08",
+        "who": "LootBox",
+        "initials": "LB",
+        "category": "Gry",
+        "hype": 2,
+        "ig": [
+          "lootbox_news"
+        ],
+        "title": "LootBox: czy Larian zrobi nowe Divinity bardziej liniowe niż Baldur's Gate 3 i czy wraca KOTOR Remake",
+        "summary": "W nowym przeglądzie LootBox omawia m.in. pytanie o liniowość nowego Divinity, możliwy powrót KOTOR Remake po latach i długość Fable.",
+        "body": [
+          "LootBox opublikował 8 grudnia ok. 16-minutowy przegląd newsów z gier i filmów. Tytuł stawia trzy pytania: czy Divinity będzie grą bardziej liniową niż Baldur's Gate 3, czy wraca KOTOR Remake i co zmienia aktualizacja GTA 6.",
+          "Według rozdziałów w opisie w odcinku są też tematy: przyszłość Mass Effect 5, „ofensywa Blizzarda”, długość nowego Fable, ślady nowej gry z serii Batman Arkham oraz pytanie, czy EA korzystało z AI przy grze o Iron Manie.",
+          "W środę o 6:16 film miał ok. 45 tys. wyświetleń. W komentarzach widzowie dyskutują głównie o długości Fable w odniesieniu do jej ceny i dopingują studio Larian."
+        ],
+        "sources": [
+          {
+            "name": "LootBox / YouTube",
+            "url": "https://www.youtube.com/watch?v=4zs-4y0expg",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=4zs-4y0expg",
+        "caption": {
+          "credit": "LootBox / YouTube",
+          "text": "Miniatura przeglądu LootBoxa. W tym odcinku padają pytania o Divinity, KOTOR Remake i nowe Fable."
+        },
+        "insta": {
+          "tytul": "Nowe Divinity ma być bardziej liniowe niż Baldur's Gate 3? LootBox to rozkminia",
+          "opis": "W tym samym odcinku: KOTOR Remake po latach, długość Fable i ślady nowego Batmana Arkham."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/4zs-4y0expg/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/4zs-4y0expg/hqdefault.jpg",
+          "credit": "LootBox / YouTube",
+          "href": "https://www.youtube.com/watch?v=4zs-4y0expg",
+          "alt": "Miniatura przeglądu newsów LootBox",
+          "caption": "Miniatura odcinka LootBoxa z 8 grudnia."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-08",
+        "who": "KinoDetektyw",
+        "initials": "KD",
+        "category": "Filmy",
+        "hype": 2,
+        "title": "KinoDetektyw wypatrzył 25 ukrytych szczegółów w zwiastunach „Avengers: Doomsday”. Premiera 18 grudnia",
+        "summary": "Na niecałe dwa tygodnie przed premierą „Avengers: Doomsday” KinoDetektyw rozłożył zwiastuny i spoty TV na 25 detali, które łatwo przegapić. Dorzucił też swoje teorie.",
+        "body": [
+          "KinoDetektyw opublikował 8 grudnia wieczorem film „25 nowych, ukrytych szczegółów przed Avengers: Doomsday (+ teorie)”. Jak pisze w opisie, zebrał detale ze zwiastunów i spotów telewizyjnych, które widzowie mogli przeoczyć.",
+          "Jako źródło podaje finałowy zwiastun Marvela, według którego film wchodzi do kin 18 grudnia.",
+          "W komentarzach widzowie dokładają własne teorie, m.in. o roli Lokiego i o tym, czy liczba 3000 w jednym z kadrów to nawiązanie do słynnego „I love you 3000”."
+        ],
+        "sources": [
+          {
+            "name": "KinoDetektyw / YouTube",
+            "url": "https://www.youtube.com/watch?v=5bwg1k6BiCo",
+            "origin": true
+          },
+          {
+            "name": "Marvel Entertainment / YouTube (zwiastun)",
+            "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=5bwg1k6BiCo",
+        "caption": {
+          "credit": "KinoDetektyw / YouTube",
+          "text": "Miniatura filmu KinoDetektywa o detalach ze zwiastunów „Avengers: Doomsday”. Tekst omawia właśnie ten materiał."
+        },
+        "insta": {
+          "tytul": "25 detali ze zwiastunów Avengers: Doomsday, które łatwo przegapić",
+          "opis": "KinoDetektyw rozłożył trailery i spoty TV na czynniki pierwsze. Do kin film wchodzi 18 grudnia 🍿"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/5bwg1k6BiCo/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/5bwg1k6BiCo/hqdefault.jpg",
+          "credit": "KinoDetektyw / YouTube",
+          "href": "https://www.youtube.com/watch?v=5bwg1k6BiCo",
+          "alt": "Miniatura filmu o ukrytych szczegółach Avengers: Doomsday",
+          "caption": "Miniatura filmu KinoDetektywa o „Avengers: Doomsday”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-08",
+        "who": "SmileSlow",
+        "initials": "SS",
+        "category": "Vlog",
+        "hype": 2,
+        "ig": [
+          "smilesloww"
+        ],
+        "title": "SmileSlow wziął psa na test pięciogwiazdkowych hoteli",
+        "summary": "W nowym filmie SmileSlow sprawdza hotele z pięcioma gwiazdkami razem ze swoim psem. Widzowie w komentarzach dopytują o kolejne spotkania z fanami.",
+        "body": [
+          "SmileSlow opublikował 8 grudnia prawie półgodzinny film „MÓJ PIES TESTUJE HOTELE 5-GWIAZDKOWE!”. Głównym bohaterem odcinka jest jego pies.",
+          "W środę o 6:16 film miał ok. 27 tys. wyświetleń i ponad tysiąc polubień.",
+          "W komentarzach fani proszą o kolejne spotkania, m.in. w Poznaniu i Krakowie."
+        ],
+        "sources": [
+          {
+            "name": "SmileSlow / YouTube",
+            "url": "https://www.youtube.com/watch?v=RbLGMf8YqUU",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=RbLGMf8YqUU",
+        "caption": {
+          "credit": "SmileSlow / YouTube",
+          "text": "Miniatura filmu SmileSlowa, w którym jego pies testuje pięciogwiazdkowe hotele."
+        },
+        "insta": {
+          "tytul": "SmileSlow zabrał psa do pięciogwiazdkowych hoteli",
+          "opis": "Pies robi za recenzenta, a fani w komentarzach już proszą o spotkania w Poznaniu i Krakowie 🐶"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/RbLGMf8YqUU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/RbLGMf8YqUU/hqdefault.jpg",
+          "credit": "SmileSlow / YouTube",
+          "href": "https://www.youtube.com/watch?v=RbLGMf8YqUU",
+          "alt": "Miniatura filmu SmileSlowa o psie w hotelach",
+          "caption": "Miniatura filmu „Mój pies testuje hotele 5-gwiazdkowe!”."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Czechy i Słowacja",
+        "initials": "CZ",
+        "category": "Język",
+        "hype": 4,
+        "title": "Po czesku i słowacku da się powiedzieć całe zdanie bez ani jednej samogłoski: „Strč prst skrz krk”",
+        "summary": "„Strč prst skrz krk” znaczy „wsadź palec przez gardło”. To poprawne zdanie bez samogłosek, bo rolę samogłoski pełni w nim głoska „r”.",
+        "body": [
+          "To znany łamaniec językowy w czeskim i słowackim. W każdej sylabie zamiast samogłoski jest sylabiczne „r”, co jest typowe dla kilku języków słowiańskich. Zdanie często pokazuje się obcokrajowcom uczącym się czeskiego."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Str%C4%8D_prst_skrz_krk"
+          },
+          {
+            "name": "The Christian Science Monitor",
+            "url": "https://www.csmonitor.com/The-Culture/In-a-Word/2021/1011/How-tongue-twisters-delight-word-lovers-across-the-globe"
+          }
+        ],
+        "insta": {
+          "tytul": "Czesi mają całe zdanie bez samogłosek: „Strč prst skrz krk”",
+          "opis": "Znaczy „wsadź palec przez gardło”, a całą robotę robi tu „r”. Spróbuj to powiedzieć szybko."
+        },
+        "caption": {
+          "credit": "Davius / Wikimedia Commons",
+          "text": "Grafika z tym właśnie zdaniem. Widać, że nie ma w nim ani jednej samogłoski."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/StrcPrstSkrzKrk.png",
+          "href": "https://commons.wikimedia.org/wiki/File:StrcPrstSkrzKrk.png",
+          "credit": "Davius / Wikimedia Commons, Public domain",
+          "alt": "Napis Strč prst skrz krk",
+          "caption": "Czeskie zdanie „Strč prst skrz krk”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Apple",
+        "initials": "AP",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Apple sprzedaje zwykłą ściereczkę z mikrofibry do ekranów. Startowała z ceną 19 dolarów",
+        "summary": "Apple Polishing Cloth to mała ściereczka do czyszczenia ekranów, w sprzedaży od października 2021 r. Zrobiło się o niej głośno głównie przez cenę 19 dolarów.",
+        "body": [
+          "Ściereczka miała zastąpić tę dołączaną do monitora Pro Display XDR i nadaje się do ekranów z matowym szkłem „nano-texture”. Media szybko podchwyciły temat, bo 19 dolarów za kawałek mikrofibry wydało się wielu osobom przesadą."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Apple_Polishing_Cloth"
+          },
+          {
+            "name": "Gizmodo",
+            "url": "https://gizmodo.com/apple-wants-you-to-pay-how-much-for-a-polishing-cloth-1847890684"
+          }
+        ],
+        "insta": {
+          "tytul": "Apple sprzedaje ściereczkę do ekranu. Za 19 dolarów",
+          "opis": "Zwykła mikrofibra z logo, w sklepie od 2021 roku. Internet do dziś się z niej śmieje."
+        },
+        "caption": {
+          "credit": "Jös / Wikimedia Commons",
+          "text": "Tak wygląda ściereczka Apple, o której mowa. Zwykły kawałek białej mikrofibry z logo."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Apple_Polishing_Cloth.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Apple_Polishing_Cloth.png",
+          "credit": "Jös / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Biała ściereczka Apple Polishing Cloth z logo Apple",
+          "caption": "Ściereczka Apple Polishing Cloth."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Kanada",
+        "initials": "JT",
+        "category": "Rekordy",
+        "hype": 3,
+        "title": "Kanadyjczyk John Turmel startował w 112 wyborach i przegrał 111. To rekord Guinnessa",
+        "summary": "John Turmel kandyduje od 1979 roku i według Księgi Rekordów Guinnessa ma rekord startów i porażek w wyborach. Jedne wybory nie doszły do skutku, bo przerwały je wybory powszechne.",
+        "body": [
+          "Turmel to tzw. wieczny kandydat. Wygranej nie ma na koncie ani jednej, a mimo to startuje dalej. W 2018 r. The Guardian pisał o nim, gdy szedł do wyborów po raz 96."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/John_Turmel"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2018/sep/23/no-regrets-worlds-biggest-election-loser-runs-for-96th-time-in-canada"
+          }
+        ],
+        "insta": {
+          "tytul": "Ten gość przegrał 111 wyborów i dalej startuje",
+          "opis": "John Turmel z Kanady ma rekord Guinnessa w startach i porażkach. Zero wygranych od 1979 roku."
+        },
+        "caption": {
+          "credit": "David Langer / Wikimedia Commons",
+          "text": "John Turmel na spotkaniu przedwyborczym w Toronto w 2012 r., podczas jednego z jego wielu startów."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/John_Turmel_at_Toronto-Danforth_2012_By-Election_Meeting.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:John_Turmel_at_Toronto-Danforth_2012_By-Election_Meeting.jpg",
+          "credit": "David Langer / Wikimedia Commons, CC BY 3.0",
+          "alt": "John Turmel na spotkaniu wyborczym",
+          "caption": "John Turmel w 2012 roku."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Historia",
+        "initials": "VA",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W 1962 r. jeden radziecki oficer nie zgodził się na odpalenie torpedy atomowej",
+        "summary": "Podczas kryzysu kubańskiego dowódca okrętu podwodnego B-59 chciał odpalić torpedę z głowicą jądrową. Potrzebna była zgoda trzech oficerów, a Wasilij Archipow jej nie dał.",
+        "body": [
+          "Amerykańskie niszczyciele zrzucały przy okręcie ćwiczebne bomby głębinowe. Kapitan i oficer polityczny uznali, że wojna już trwa. Archipow, szef sztabu flotylli, był trzecim oficerem, którego zgoda była wymagana, i się sprzeciwił.",
+          "W 2017 r. dostał pośmiertnie nagrodę Future of Life za to, że zapobiegł wojnie atomowej."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Vasily_Arkhipov"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/science/2017/oct/27/vasili-arkhipov-soviet-submarine-captain-who-averted-nuclear-war-awarded-future-of-life-prize"
+          }
+        ],
+        "insta": {
+          "tytul": "Jeden oficer powiedział „nie” i najpewniej uratował świat przed wojną atomową",
+          "opis": "Kryzys kubański, 1962. Do odpalenia torpedy atomowej trzeba było zgody trzech oficerów. Wasilij Archipow się nie zgodził."
+        },
+        "caption": {
+          "credit": "Olga Arkhipova / Wikimedia Commons",
+          "text": "Wasilij Archipow, oficer, który w 1962 r. nie zgodził się na odpalenie torpedy z głowicą jądrową."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Vasili_Arkhipov_%28cropped%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Vasili_Arkhipov_(cropped).jpg",
+          "credit": "Image courtesy by Olga Arkhipova / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Portret Wasilija Archipowa w mundurze",
+          "caption": "Wasilij Archipow."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Wielka Brytania",
+        "initials": "CB",
+        "category": "Ludzie",
+        "hype": 3,
+        "title": "W brytyjskich wyborach startuje „międzygalaktyczny wojownik” w hełmie w kształcie kosza na śmieci",
+        "summary": "Count Binface to postać komika Jona Harveya. W kostiumie startował przeciwko dwóm premierom: Borisowi Johnsonowi i Rishiemu Sunakowi.",
+        "body": [
+          "Jon Harvey wcześniej występował jako Lord Buckethead. Jako Count Binface stanął do wyborów w okręgu Borisa Johnsona w 2019 i 2023 r., dwa razy w wyborach na burmistrza Londynu (2021 i 2024) oraz w 2024 r. w okręgu Rishiego Sunaka."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Count_Binface"
+          },
+          {
+            "name": "The Independent",
+            "url": "https://www.independent.co.uk/news/uk/politics/lord-buckethead-count-binface-uxbridge-south-ruislip-general-election-boris-johnson-a9204681.html"
+          }
+        ],
+        "insta": {
+          "tytul": "W Wielkiej Brytanii do wyborów startuje gość z koszem na śmieci na głowie",
+          "opis": "Count Binface, „międzygalaktyczny wojownik”, stawał przeciwko Johnsonowi i Sunakowi. To postać komika Jona Harveya."
+        },
+        "caption": {
+          "credit": "Jpdfive / Wikimedia Commons",
+          "text": "Count Binface w swoim hełmie w kształcie kosza na śmieci. W takim stroju staje do wyborów."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Count_Binface_%28portrait_crop%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Count_Binface_(portrait_crop).jpg",
+          "credit": "Jpdfive / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Count Binface w hełmie przypominającym kosz na śmieci",
+          "caption": "Count Binface."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-08": {
     "date": "2026-12-08",
     "ryby": [],
