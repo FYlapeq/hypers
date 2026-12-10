@@ -1,0 +1,1864 @@
+{
+ "run": {
+  "date": "2026-12-10",
+  "slot": "rano",
+  "generated_at": "2026-12-10T05:16:31.959Z",
+  "candidates": 94,
+  "with_free_image": 31,
+  "ready": 14
+ },
+ "status": {
+  "wiki-en:Template:Did you know": "ok 9",
+  "wiki-pl:Szablon:Czy wiesz": "ok 5",
+  "rss:Atlas Obscura": "ok 12",
+  "wiki-en:Wikipedia:Recent additions": "ok 125",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 8",
+  "rss:Mental Floss": "ok 12",
+  "rss:Smithsonian Smart News": "ok 12",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4267",
+  "drugie-zrodlo": "ok 14/29"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…dlaczego Clarence Ray Carpenter (z prawej na zdjęciu) musiał opłynąć Afrykę z setkami małp?",
+   "article": {
+    "title": "Clarence Ray Carpenter",
+    "url": "https://pl.wikipedia.org/wiki/Clarence_Ray_Carpenter",
+    "extract": "Clarence Ray Carpenter, publikujący jako C.R. Carpenter lub C. Ray Carpenter (ur. 28 listopada 1905 w hrabstwie Lincoln, zm. 1 marca 1975 w Athens) – amerykański psycholog i prymatolog, jeden z pierwszych badaczy, którzy prowadzili systematyczne obserwacje naczelnych w ich środowisku naturalnym.\nW latach 1931–1934, ze wsparciem Roberta Yerkesa z Uniwersytetu Yale, badał wyjce płaszczowe i czepiaki w Panamie, a w 1937, jako uczestnik wyprawy Asiatic Primate Expedition, gibbony białorękie w Syjamie (obecnie Tajlandia)."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Ray Carpenter and Marlin Perkins - DPLA - 4f6de2187c70332f00923c5803c5b8a1.jpg)"
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…ile szympansów przebywa w azylu Tchimpounga?",
+   "article": {
+    "title": "Ośrodek rehabilitacji szympansów Tchimpounga",
+    "url": "https://pl.wikipedia.org/wiki/O%C5%9Brodek_rehabilitacji_szympans%C3%B3w_Tchimpounga",
+    "extract": "Ośrodek rehabilitacji szympansów Tchimpounga (ang. Tchimpounga Chimpanzee Rehabilitation Center), nazywany też azylem Tchimpounga (ang. Tchimpounga Sanctuary) – azyl dla zwierząt w Republice Konga, prowadzony przez Instytut Jane Goodall. Leży w departamencie Kouilou, około 50 km na północ od Pointe-Noire, na terenie rezerwatu przyrody Tchimpounga."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:2006-12-09 Chipanzees D Bruyere.JPG)"
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…co jest gwiazdkowate u wszystkich borzewkowatych?",
+   "article": {
+    "title": "Borzewkowate",
+    "url": "https://pl.wikipedia.org/wiki/Borzewkowate",
+    "extract": "Borzewkowate (Diaperinae) – podrodzina chrząszczy z podrzędu wielożernych i rodziny czarnuchowatych."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 2.0 (File:Diaperis boleti (Linné, 1758) (10015651004).png)"
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto opracował pierwszą histochemiczną metodę wykrywania witaminy C w tkankach zwierzęcych?",
+   "article": {
+    "title": "Geoffrey Bourne",
+    "url": "https://pl.wikipedia.org/wiki/Geoffrey_Bourne",
+    "extract": "Geoffrey Howard Bourne (ur. 17 listopada 1909 w Perth, zm. 19 lipca 1988 w Nowym Jorku) – australijsko-amerykański anatom, histochemik, badacz żywienia i prymatolog. Opracował pierwszą histochemiczną metodę wykrywania witaminy C w tkankach zwierzęcych."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że w grzybie znaleźć możesz relikt o czerwonych rogach?",
+   "article": {
+    "title": "Głoworożek hubiak",
+    "url": "https://pl.wikipedia.org/wiki/G%C5%82oworo%C5%BCek_hubiak",
+    "extract": "Głoworożek hubiak (Neomida haemorrhoidalis) – gatunek chrząszcza z rodziny czarnuchowatych i podrodziny borzewkowatych. Zamieszkuje strefę lasów palearktycznej Eurazji od Półwyspu Iberyjskiego i Wielkiej Brytanii po Sachalin i Wyspy Japońskie. Owad saproksyliczny, będący reliktem lasów pierwotnych. Zarówno larwy, jak i postacie dorosłe są grzybożerne."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Neomida_haemorrhoidalis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Neomida_haemorrhoidalis.jpg",
+    "file": "File:Neomida haemorrhoidalis.jpg",
+    "artist": "Stanislav Snäll",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 1222,
+    "height": 1800,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://insektarium.net/coleoptera-2/tenebrionidae-czarnuchowate/neomida-haemorrhoidalis-gloworozek-hubiak/"
+   }
+  },
+  {
+   "id": "c6",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto odpowiadał za zaopatrzenie dworu średniowiecznej polskiej królowej w piwo?",
+   "article": {
+    "title": "Piotr Szyp",
+    "url": "https://pl.wikipedia.org/wiki/Piotr_Szyp",
+    "extract": "Piotr Szyp (spotykane także zapisy nazwiska: Schyp, Schip, Schipp, Shyp i Szypp; zm. przed 28 sierpnia 1478 w Krakowie) – dworzanin Elżbiety Rakuszanki, żony Kazimierza IV Jagiellończyka, jej sługa i pokojowiec, wymieniany również jako podskarbi królowej."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c7",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak wysoki jest najwyższy komin elektrociepłowni EC-4 w Łodzi?",
+   "article": {
+    "title": "Elektrociepłownia EC-4 w Łodzi",
+    "url": "https://pl.wikipedia.org/wiki/Elektrociep%C5%82ownia_EC-4_w_%C5%81odzi",
+    "extract": "Elektrociepłownia EC-4 w Łodzi (Elektrociepłownia nr 4, potocznie „Czwórka”) – największa elektrociepłownia w Łodzi, należąca do spółki Veolia Energia Łódź, która ma tu swoją siedzibę. Położona jest przy ul. Jadzi Andrzejewskiej 5 na Widzewie. Dysponuje mocą cieplną 820 MW i mocą elektryczną 198 MW. Jej wyższy, 260-metrowy komin jest najważniejszym obiektem nadawczym radia w Łodzi."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:EC 4 Lodz.jpg)"
+  },
+  {
+   "id": "c8",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że burmistrz Olecka był piłkarzem?",
+   "article": {
+    "title": "Karol Sobczak (piłkarz)",
+    "url": "https://pl.wikipedia.org/wiki/Karol_Sobczak_(pi%C5%82karz)",
+    "extract": "Karol Sobczak (ur. 27 lutego 1972 w Olecku) – polski piłkarz grający na pozycji pomocnika, trener piłkarski, nauczyciel i samorządowiec, od 2018 burmistrz Olecka."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c9",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that the Ryukyuan government directed its citizens on how to remove preacher Bernard Jean Bettelheim from their homes?",
+   "article": {
+    "title": "Bernard Jean Bettelheim",
+    "url": "https://en.wikipedia.org/wiki/Bernard_Jean_Bettelheim",
+    "extract": "Bernard Jean Bettelheim (June 1811 – 9 February 1870) was a Hungarian physician who served as the first Anglican missionary to Japan. Born to a Hungarian Jewish family in Pressburg (now known as Bratislava), Bettelheim was educated at a yeshiva in Trebitsch before studying medicine at various universities. He graduated from the University of Padua in 1836 and began to travel across the Mediterranean practicing medicine. While serving as a surgeon to an Ottoman military regiment in Manisa in 1840, he converted to Anglican Christianity."
+   },
+   "related": [
+    "Ryukyu Kingdom"
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Bernard_Jean_Bettelheim_portrait_illustration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bernard_Jean_Bettelheim_portrait_illustration.png",
+    "file": "File:Bernard Jean Bettelheim portrait illustration.png",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 352,
+    "height": 443,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://d-nb.info/gnd/103140689"
+   }
+  },
+  {
+   "id": "c10",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Republic of Indian Stream: An area of land in northern New Hampshire that was an independent country from 1832 to 1835.",
+   "article": {
+    "title": "Republic of Indian Stream",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Indian_Stream",
+    "extract": "The Republic of Indian Stream or the Indian Stream Republic was an unrecognized republic in North America, along the section of the border that divides the current Canadian province of Quebec from the U.S. state of New Hampshire. It existed from July 9, 1832, to August 5, 1835. Described as \"Indian Stream Territory, so-called\" by the United States census-taker in 1830, the area was named after Indian Stream, a small watercourse. It had an organized elected government and constitution and served about three hundred citizens."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 2.5 (File:Indian stream map.png)"
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ossian: \"The greatest poet that has ever existed\", according to Jefferson. But he didn't.",
+   "article": {
+    "title": "Ossian",
+    "url": "https://en.wikipedia.org/wiki/Ossian",
+    "extract": "Ossian (; Irish Gaelic/Scottish Gaelic: Oisean) is the narrator and purported author of a cycle of epic poems published by the Scottish poet James Macpherson, originally as Fingal (1761) and Temora (1763), and later combined under the title The Poems of Ossian. Macpherson claimed to have collected word-of-mouth material in Scottish Gaelic, said to be from ancient sources, and that the work was his translation of that material. Ossian is based on Oisín, son of Fionn mac Cumhaill (anglicised to Finn McCool), a legendary bard in Irish mythology. Contemporary critics were divided in their view of the work's authenticity, but the current consensus is that Macpherson largely composed the poems himself, drawing in part on traditional Gaelic poetry he had collected."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Ossian. Den gamle blinde skotske barde synger til harpen sin svanesang.jpg)"
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "The Many Faces of Jesus: A very controversial abandoned film which would have depicted a bisexual Jesus engaged in robbery and drunkenness, personally condemned by Pope Paul VI. Its screenwriter was personally banned from entering the United Kingdom following its announcement. Since the 1980s, a widespread hoax has came up claiming that a similar film will feature Jesus as a swinger.",
+   "article": {
+    "title": "The Many Faces of Jesus",
+    "url": "https://en.wikipedia.org/wiki/The_Many_Faces_of_Jesus",
+    "extract": "The Many Faces of Jesus, alternately The Sex Life of Jesus or The Love Affairs of Jesus, is a screenplay and abandoned film by Danish writer and director Jens Jørgen Thorsen, which pornographically depicts Jesus engaged in homosexual and heterosexual sex acts, as well as drunkenness and robbery. After Thorsen announced his plans for a film in 1973, having secured funding from the government-run Danish Film Institute, the depiction of Jesus' sexuality immediately created controversy in Denmark and abroad: Thousands of Christians protested in the street, two parties ran on a platform against the film in the 1973 Danish general election, and opponents of the film firebombed the Danish ambassador's residence in Rome shortly after Pope Paul VI condemned it. Thorsen failed to secure funding in at least three countries, was blocked from producing the film in at least two, and was personally ban"
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Old Sarum (constituency): A notorious UK rotten borough which elected 2 MPs, despite having an electorate of 11, none of whom actually lived there.",
+   "article": {
+    "title": "Old Sarum (constituency)",
+    "url": "https://en.wikipedia.org/wiki/Old_Sarum_(constituency)",
+    "extract": "Old Sarum was from 1295 until 1832 a parliamentary constituency of England, Great Britain (until 1800), and the United Kingdom of Great Britain and Ireland.  It was a so-called rotten borough, with an extremely small electorate that was consequently vastly over-represented and could be used by a patron in gaining such undue influence. The constituency was on the site of what had been the original settlement of Salisbury, known as Old Sarum. The population and cathedral city had moved in the 14th century to New Sarum, at the foot of the Old Sarum hill."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Old Sarum Constable (cropped).jpg)"
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Jerry Springer: The Opera: This musical has got it all, from God and Satan to the KKK. A UK TV broadcast was, at one time, the most complained about in national history.",
+   "article": {
+    "title": "Jerry Springer: The Opera",
+    "url": "https://en.wikipedia.org/wiki/Jerry_Springer:_The_Opera",
+    "extract": "Jerry Springer: The Opera is a British musical written by Richard Thomas and Stewart Lee, based on the talk show Jerry Springer. It contains irreverent treatment of Christian themes, extensive profanity, and surreal images, such as a troupe of tap-dancing Ku Klux Klan members.\nThe musical ran for 609 performances in London from April 2003 to February 2005 before touring the UK in 2006. It won four Laurence Olivier Awards, including Best New Musical."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Champawat Tiger: A tiger that killed over 400 men... all in broad daylight.",
+   "article": {
+    "title": "Champawat Tiger",
+    "url": "https://en.wikipedia.org/wiki/Champawat_Tiger",
+    "extract": "The Champawat Tiger was a female Bengal tiger responsible for an estimated 436 deaths in Nepal and the Kumaon division of India, during the last years of the 19th century and the first years of the 20th century. She was shot and killed on 12 May 1907 by the 31-year-old Jim Corbett after a hunt involving a beat with 298 men."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Head_of_the_Champawat_Tiger.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Head_of_the_Champawat_Tiger.png",
+    "file": "File:Head of the Champawat Tiger.png",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 588,
+    "height": 568,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 1,
+    "closest": "https://www.indiatimes.com/news/india/the-story-of-champawat-maneater-an-injured-tigress-that-killed-at-least-436-humans-575671.html"
+   }
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Louisiana ex rel. Francis v. Resweber: Do you still count as \"executed\" even if you didn't die? This was a surprisingly contentious issue.",
+   "article": {
+    "title": "Louisiana ex rel. Francis v. Resweber",
+    "url": "https://en.wikipedia.org/wiki/Louisiana_ex_rel._Francis_v._Resweber",
+    "extract": "Louisiana ex rel. Francis v. Resweber, 329 U.S. 459 (1947), is a case in which the U.S. Supreme Court was asked whether imposing capital punishment (the electric chair) a second time, after it failed in an attempt to execute Willie Francis in 1946, constituted a violation of the United States Constitution. The issues raised surrounded the double jeopardy clause of the Fifth Amendment, and the cruel and unusual punishment clause of the Eighth Amendment, as made applicable to the State of Louisiana via the due process clause of the Fourteenth Amendment."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Hanazono Room: An indoor swimming pool in Japan used as the site for many pornographic films.",
+   "article": {
+    "title": "Hanazono Room",
+    "url": "https://en.wikipedia.org/wiki/Hanazono_Room",
+    "extract": "Hanazono Room (Japanese: はなぞのルーム), officially No. 136 Hanazono Room, is an apartment with an indoor swimming pool located in the top floor of the Sun Mall Crest condominium in Shinjuku, Tokyo, Japan.\nOperated by P-Studio, it is infamous for being the filming location of hundreds of Japanese adult videos. Due to its association with Japanese pornography, Hanazono Room and its pool became popularly known as \"The Pool\" (例のプール, Rei no Pūru) or \"That Pool\" (あのプール, Ano Pūru) in the Japanese internet subculture."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Hanazono_Room_appearance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hanazono_Room_appearance.jpg",
+    "file": "File:Hanazono Room appearance.jpg",
+    "artist": "湖の国の王子",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 501,
+    "height": 769,
+    "ok": true
+   },
+   "second_source": {
+    "name": "zenra.net",
+    "url": "https://www.zenra.net/blog/the-legendary-swimming-pool-is-now-closed-for-jav-shoots?fbclid=IwAR2Mt51SkaSXTj_4PMPRHgm8EA71z35DjdyL4piNnB00Kcaq7rUcD0KgBoo",
+    "title": "ZENRA | THE Legendary Swimming l Is Now Closed for JAV Shoots",
+    "matched": [
+     "swimming",
+     "japan",
+     "pornographic"
+    ]
+   }
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Recreational drug use in animals: Alcohol in particular, but also substances extracted from other animals.",
+   "article": {
+    "title": "Recreational drug use in animals",
+    "url": "https://en.wikipedia.org/wiki/Recreational_drug_use_in_animals",
+    "extract": "Several non-human animal species are said to engage in apparent recreational drug use, that is, the intentional ingestion of psychoactive substances in their environment for pleasure, though claims of such behavior in the wild are often controversial. This is distinct from zoopharmacognosy, in which animals ingest or topically apply non-food substances for their health benefits, as a form of self-medication."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ham sandwich theorem: A proof that you can perfectly cut a simple ham sandwich with a knife.",
+   "article": {
+    "title": "Ham sandwich theorem",
+    "url": "https://en.wikipedia.org/wiki/Ham_sandwich_theorem",
+    "extract": "In mathematical measure theory, for every positive integer n the ham sandwich theorem states that given n measurable \"objects\" in n-dimensional Euclidean space, it is possible to divide each one of them in half (with respect to their measure, e.g. volume) with a single (n − 1)-dimensional affine hyperplane. This is possible even if the objects overlap.\nIt was proposed by Hugo Steinhaus and proved by Stefan Banach (explicitly in dimension 3, without stating the theorem in the n-dimensional case), and also years later called the Stone–Tukey theorem after Arthur H. Stone and John Tukey."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tuanaki: The Cook Islands that never were.",
+   "article": {
+    "title": "Tuanaki",
+    "url": "https://en.wikipedia.org/wiki/Tuanaki",
+    "extract": "Tuanaki or Tuanahe is the name of an anecdotal vanished group of islets, once part of the Cook Islands. It was located south of Rarotonga and within two days sail of Mangaia.\nIn 1916, the Polynesian Society of Honolulu reprinted an account by a sailor who had visited there in 1842, spending six days among the natives.  However this account added that two years later in 1844, a schooner of English missionaries had found nothing."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Stielers_Handatlas_1891_76_Cook_detail.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stielers_Handatlas_1891_76_Cook_detail.png",
+    "file": "File:Stielers Handatlas 1891 76 Cook detail.png",
+    "artist": "Von A. Petermann, Revidirt von Dr. R. Lüddecke Petermann, August Heinrich, 1822-1878, GND 119408953 Lüddecke, Richard Ca",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 309,
+    "height": 359,
+    "ok": true
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "States Rights Gist: A Confederate general during the American Civil War. (Hey, maybe it was about…)",
+   "article": {
+    "title": "States Rights Gist",
+    "url": "https://en.wikipedia.org/wiki/States_Rights_Gist",
+    "extract": "States Rights Gist (September 3, 1831 – November 30, 1864) was a lawyer and militia general in South Carolina, and later a Confederate Army brigadier general during the American Civil War. He gained prominence during the war but was killed at the Battle of Franklin on November 30, 1864. Gist was named after the Southern states' rights doctrine of nullification, reflecting the political beliefs of his father, Nathaniel Gist, a follower of John C. Calhoun."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/StatesRightsGist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:StatesRightsGist.jpg",
+    "file": "File:StatesRightsGist.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 610,
+    "height": 782,
+    "ok": true
+   },
+   "second_source": {
+    "name": "news.harvard.edu",
+    "url": "https://news.harvard.edu/gazette/story/2012/03/blue-gray-and-crimson/",
+    "title": "Blue, gray, and Crimson — Harvard Gazette",
+    "matched": [
+     "states",
+     "rights",
+     "confederate",
+     "general",
+     "american",
+     "civil"
+    ]
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Frank Hayes (jockey): A jockey who won by a head despite being dead.",
+   "article": {
+    "title": "Frank Hayes (jockey)",
+    "url": "https://en.wikipedia.org/wiki/Frank_Hayes_(jockey)",
+    "extract": "Frank Hayes (1901 – 4 June 1923) was an Irish horse trainer, stableman and jockey who, on 4 June 1923, at Belmont Park racetrack in Elmont, New York, United States, won a steeplechase despite suffering a fatal heart attack in the latter part of the race."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Frank_Hayes_%28jockey%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Frank_Hayes_(jockey).jpg",
+    "file": "File:Frank Hayes (jockey).jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 424,
+    "height": 821,
+    "ok": true
+   },
+   "second_source": {
+    "name": "cnn.com",
+    "url": "https://www.cnn.com/2018/12/10/sport/frank-hayes-sweet-kiss-belmont-park-intl-spt",
+    "title": "Frank Hayes: The jockey who won a horse race despite being dead | CNN",
+    "matched": [
+     "frank",
+     "hayes",
+     "jockey",
+     "despite"
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Llanfairpwllgwyngyll: Or Llanfair­pwllgwyngyll­gogery­chwyrn­drobwll­llan­tysilio­gogo­goch, if you want to get technical.",
+   "article": {
+    "title": "Llanfairpwllgwyngyll",
+    "url": "https://en.wikipedia.org/wiki/Llanfairpwllgwyngyll",
+    "extract": "Llanfairpwllgwyngyll or Llanfair Pwllgwyngyll (Welsh: [ɬan.ˌvair.puɬˈɡwɨ̞n.ɡɨ̞ɬ]), often shortened to Llanfairpwll and sometimes to Llanfair PG, is a village and community on the Isle of Anglesey, Wales. It is located on the Menai Strait, next to the Britannia Bridge. At the 2011 Census the population was 3,107, of whom 71% could speak Welsh. As of the 2021 census, the population had decreased to 2,900 (rounded to the nearest 100)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Llanfair_Pwllgwyngyll_roofscape_%281%29_-_geograph.org.uk_-_1058331.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Llanfair_Pwllgwyngyll_roofscape_(1)_-_geograph.org.uk_-_1058331.jpg",
+    "file": "File:Llanfair Pwllgwyngyll roofscape (1) - geograph.org.uk - 1058331.jpg",
+    "artist": "Robin Drayton",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 640,
+    "height": 480,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.citypopulation.de/php/uk-wales.php?cityid=W37000291"
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Adam Rainer: The only person known to be both a dwarf and a giant.",
+   "article": {
+    "title": "Adam Rainer",
+    "url": "https://en.wikipedia.org/wiki/Adam_Rainer",
+    "extract": "Adam Rainer (22 February 1899 – 4 March 1950) was an Austrian man who is the only person in recorded history to have been both a dwarf and a giant. He is believed to have had acromegaly."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Adam_Rainer_%281899-1950%29_circa_1930.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Adam_Rainer_(1899-1950)_circa_1930.webp",
+    "file": "File:Adam Rainer (1899-1950) circa 1930.webp",
+    "artist": "AnonymousUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 300,
+    "height": 194,
+    "ok": true
+   },
+   "second_source": {
+    "name": "damninteresting.com",
+    "url": "http://www.damninteresting.com/?p=239",
+    "title": "The Man Who Was a Dwarf and a Giant • Damn Interesting &bull; Damn Interesting",
+    "matched": [
+     "rainer",
+     "person",
+     "known",
+     "dwarf",
+     "giant"
+    ]
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Competitive eating: In which the main goal is the quick and vast consumption of food.",
+   "article": {
+    "title": "Competitive eating",
+    "url": "https://en.wikipedia.org/wiki/Competitive_eating",
+    "extract": "Competitive eating, or speed eating, is a sport in which participants compete against each other to eat large quantities of food, usually in a short time period. Contests are typically eight to ten minutes long, although some competitions can last up to thirty minutes, with the person consuming the most food being declared the winner. Competitive eating is most popular in the United States, Canada, and Japan, where organized professional eating contests often offer prizes, including cash."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Eating_Comp_21aug2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Eating_Comp_21aug2005.jpg",
+    "file": "File:Eating Comp 21aug2005.jpg",
+    "artist": "Brian Chu",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "width": 900,
+    "height": 600,
+    "ok": true
+   },
+   "second_source": {
+    "name": "laphamsquarterly.org",
+    "url": "https://www.laphamsquarterly.org/roundtable/pie-fight",
+    "title": "Pie Fight | Lapham’s Quarterly",
+    "matched": [
+     "competitive",
+     "eating",
+     "consumption"
+    ]
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Takotsubo cardiomyopathy: Yes, you can die from a broken heart.",
+   "article": {
+    "title": "Takotsubo cardiomyopathy",
+    "url": "https://en.wikipedia.org/wiki/Takotsubo_cardiomyopathy",
+    "extract": "Takotsubo cardiomyopathy or takotsubo syndrome (TTS), also known as stress cardiomyopathy, is a type of non-ischemic cardiomyopathy in which there is a sudden temporary weakening of the muscular portion of the heart. It usually appears after a significant stressor, either physical or emotional; when caused by the latter, the condition is sometimes called broken heart syndrome.\nExamples of physical stressors that can cause TTS are sepsis, shock, subarachnoid hemorrhage, and pheochromocytoma. Emotional stressors include bereavement, divorce, or the loss of a job."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/TakoTsubo_scheme.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:TakoTsubo_scheme.png",
+    "file": "File:TakoTsubo scheme.png",
+    "artist": "J. Heuser JHeuser",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 539,
+    "height": 224,
+    "ok": true
+   },
+   "second_source": {
+    "name": "openstax.org",
+    "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-4-cardiac-physiology",
+    "title": "19.4 Cardiac Physiology - Anatomy and Physiology | OpenStax",
+    "matched": [
+     "takotsubo",
+     "cardiomyopathy",
+     "broken",
+     "heart"
+    ]
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Stoolball: An ancestor of cricket (a game it resembles), baseball, and rounders.",
+   "article": {
+    "title": "Stoolball",
+    "url": "https://en.wikipedia.org/wiki/Stoolball",
+    "extract": "Stoolball is a sport that dates back to at least the 15th century, originating in Sussex, southern England. It is considered a \"traditional striking and fielding sport\" and may be an ancestor of cricket (a game it resembles in some respects), baseball, softball, and rounders. The sport has been called \"cricket in the air\". There is evidence to suggest that it was played as a tradition by milkmaids who used their milking stools as a \"wicket\" and the bittle, or milk bowl as a bat, hence its archaic name of bittle-battle."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/King_Georges_Field%2C_South_Park%2C_Reigate_-_geograph.org.uk_-_1424804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:King_Georges_Field,_South_Park,_Reigate_-_geograph.org.uk_-_1424804.jpg",
+    "file": "File:King Georges Field, South Park, Reigate - geograph.org.uk - 1424804.jpg",
+    "artist": "Richard Rogerson",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 640,
+    "height": 480,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.stoolball.org.uk/"
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Testicle festival: \"Would you like to supersize those?\"",
+   "article": {
+    "title": "Testicle festival",
+    "url": "https://en.wikipedia.org/wiki/Testicle_festival",
+    "extract": "A testicle festival is an event where the featured activity is the consumption of animal testicles, usually battered and fried.\nThe oldest of such festivals takes place in Byron, Illinois, and features turkey testicles. Similar festivals in the US are held in Deerfield, Michigan; Olean, Missouri; Tiro, Ohio; Oakdale, California; Ashland, Nebraska; Huntley, Illinois; Stillwater, Oklahoma; Salmon, Idaho; Clinton, Montana; Suring, Wisconsin, Dundas, Wisconsin, LaValle, Wisconsin, Severance, Colorado, and Bentonville, Arkansas, some of which feature Rocky mountain oysters (cattle testicles). \nThe Montana State Society has held an annual Rocky Mountain Oyster Festival in Clinton, Montana, since 2005."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Tiro_Testicle_Festival_-veal_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tiro_Testicle_Festival_-veal_2.jpg",
+    "file": "File:Tiro Testicle Festival -veal 2.jpg",
+    "artist": "(WT-en) 2old at English Wikivoyage",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 478,
+    "height": 443,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.nbcnews.com/id/wbna29923711"
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "\"Paul is dead\": Was Paul McCartney replaced by a lookalike in the 1960s?",
+   "article": {
+    "title": "Paul is dead",
+    "url": "https://en.wikipedia.org/wiki/Paul_is_dead",
+    "extract": "\"Paul is dead\" is an urban legend and conspiracy theory alleging that English musician Paul McCartney of the Beatles died in 1966 and was secretly replaced by a look-alike. The rumour began circulating in 1966, gaining broad popularity in September 1969 following reports on American college campuses. Rumours declined after Life published an interview with McCartney in November 1969.\nAccording to the story, McCartney died in a car crash, and, to spare the public from grief, the surviving Beatles, aided by Britain's MI5, replaced him with a McCartney look-alike, subsequently communicating this secret through subtle details of their albums."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Paul_McCartney_in_1966_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Paul_McCartney_in_1966_(cropped).jpg",
+    "file": "File:Paul McCartney in 1966 (cropped).jpg",
+    "artist": "WCFL/Chicago Federation of Labor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 327,
+    "height": 451,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.the-paulmccartney-project.com/1966/10/brian-epstein-denies-paul-mccartney-is-leaving-the-beatles/"
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "YOGTZE case: Unemployed German man scrawls \"YOGTZE\" on a piece of paper, disappears into the night, is found dead the next morning.",
+   "article": {
+    "title": "YOGTZE case",
+    "url": "https://en.wikipedia.org/wiki/YOGTZE_case",
+    "extract": "The YOGTZE case (German: YOGTZE-Fall, also BAB-Rätsel, \"Autobahn Riddle\") refers to the death of unemployed German food engineer Günther Stoll, which occurred on 26 October 1984. Stoll died under unusual and mysterious circumstances, which gave the case international attention. \nIn April 2025, the case was closed as accidental, after new investigation had revealed that it was most likely a single-car wreck."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/YOGTZE_case_location_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:YOGTZE_case_location_map.png",
+    "file": "File:YOGTZE case location map.png",
+    "artist": "Jazzman",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 857,
+    "height": 1013,
+    "ok": true
+   },
+   "second_source": {
+    "name": "historicmysteries.com",
+    "url": "https://www.historicmysteries.com/gunther-stoll/",
+    "title": "Günther Stoll's Mysterious Final Moments: The YOGTZE Case",
+    "matched": [
+     "yogtze",
+     "unemployed",
+     "german",
+     "piece",
+     "paper",
+     "disappears",
+     "night",
+     "found"
+    ]
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Alfred Packer: Before Dahmer there was Packer…",
+   "article": {
+    "title": "Alfred Packer",
+    "url": "https://en.wikipedia.org/wiki/Alfred_Packer",
+    "extract": "Alfred Griner Packer (January 21, 1842 – April 23, 1907), also known as the \"Colorado Cannibal\", was an American prospector and self-proclaimed wilderness guide who confessed to cannibalism during the winter of 1874. Though no clear or definitive evidence has yet been found, and despite in-depth research about proof of his deeds, he is one of the four persons historically convicted for cannibalism in the United States. After emerging as the sole survivor of a six-man party who had attempted to travel through the San Juan Mountains of the Colorado Territory, he eventually confessed to having lived off the flesh of his companions, giving more than one version of his account as to the circumstances.\nAfter his story was called into question, Packer escaped jail and hid from justice for nine years."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Alferd_Packer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alferd_Packer.JPG",
+    "file": "File:Alferd Packer.JPG",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 216,
+    "height": 226,
+    "ok": true
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Hairy ball theorem: Mathematicians are terrible at naming things.",
+   "article": {
+    "title": "Hairy ball theorem",
+    "url": "https://en.wikipedia.org/wiki/Hairy_ball_theorem",
+    "extract": "The hairy ball theorem of algebraic topology (formally, the Sphere Vector Field Theory, sometimes called the hedgehog theorem) states that there is no non-vanishing continuous tangent vector field on even-dimensional n-spheres. For the ordinary sphere, or 2‑sphere, if f is a continuous function that assigns a vector in ℝ3 to every point p on a sphere such that f(p) is always tangent to the sphere at p, then there is at least one pole, a point where the field vanishes (a p such that f(p) = 0).\nThe theorem was first proven by Henri Poincaré for the 2-sphere in 1885, and extended to higher even dimensions in 1912 by L. E. J. Brouwer.\nThe theorem has been expressed colloquially as \"you can't comb a hairy ball flat without creating a cowlick\" or \"you can't comb the hair on a coconut\"."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Hairy_ball.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hairy_ball.png",
+    "file": "File:Hairy ball.png",
+    "artist": "The Evil Midnight Uploader what Uploads at Midnight at English Wikipedia",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 291,
+    "height": 243,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://eudml.org/doc/158520"
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "United States ex rel. Gerald Mayo v. Satan and His Staff: Who has jurisdiction over Satan?",
+   "article": {
+    "title": "United States ex rel. Gerald Mayo v. Satan and His Staff",
+    "url": "https://en.wikipedia.org/wiki/United_States_ex_rel._Gerald_Mayo_v._Satan_and_His_Staff",
+    "extract": "United States ex rel. Gerald Mayo v. Satan and His Staff, 54 F.R.D. 282 (W.D. Pa. 1971), was a federal court case in which a prisoner filed a lawsuit  in United States District Court against Satan and his servants."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Pennsylvania-western.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pennsylvania-western.gif",
+    "file": "File:Pennsylvania-western.gif",
+    "artist": "Federal government of the United States",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 229,
+    "height": 225,
+    "ok": true
+   },
+   "second_source": {
+    "name": "loweringthebar.net",
+    "url": "http://loweringthebar.net/case-law-hall-of-fame/mayo",
+    "title": "United States ex rel. Mayo v. Satan and His Staff – Lowering the Bar",
+    "matched": [
+     "united",
+     "states",
+     "satan",
+     "staff"
+    ]
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Norway Debate: A series of adjournment debates over three days, one of which ended with the House of Commons nearly voting against the question 'that this House do now adjourn'. Highlights include former Prime Minister David Lloyd George comparing future Prime Minister Winston Churchill to an air raid shelter.",
+   "article": {
+    "title": "Norway Debate",
+    "url": "https://en.wikipedia.org/wiki/Norway_Debate",
+    "extract": "The Norway Debate, sometimes called the Narvik Debate, was a momentous debate in the British House of Commons from 7 to 9 May 1940, during the Second World War. The official title of the debate, as held in the Hansard parliamentary archive, is Conduct of the War. Scheduled in advance, it was initiated by an adjournment motion enabling the Commons to freely discuss the progress of the Norwegian campaign. The debate quickly brought to a head widespread dissatisfaction with the overall conduct of the war by Neville Chamberlain's government."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Neville_Chamberlain_by_William_Orpen_-_1929.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Neville_Chamberlain_by_William_Orpen_-_1929.jpg",
+    "file": "File:Neville Chamberlain by William Orpen - 1929.jpg",
+    "artist": "William Orpen",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 460,
+    "height": 592,
+    "ok": true
+   },
+   "second_source": {
+    "name": "api.parliament.uk",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1940/may/02/norway-situation#column_906",
+    "title": "NORWAY (SITUATION). (Hansard, 2 May 1940)",
+    "matched": [
+     "norway",
+     "debate",
+     "debates",
+     "three",
+     "ended",
+     "house",
+     "commons",
+     "against"
+    ]
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Blue Desert: Following the Egypt–Israel peace treaty, the United Nations gave several tons of blue paint to a Belgian artist, so he could commemorate it by painting a line of boulders in the Sinai Desert blue.",
+   "article": {
+    "title": "Blue Desert",
+    "url": "https://en.wikipedia.org/wiki/Blue_Desert",
+    "extract": "The Blue Desert (Arabic: الصحراء الزرقاء, romanized: aṣ-Ṣaḥrāʾ az-Zarqāʾ; also known as the Sinai Peace Junction) is an area of the Sinai Desert near Saint Catherine, where a number of rocks are painted blue.\nThis piece of art was created in 1980 when, following the signing of the 1979 Egypt–Israel peace treaty, Belgian artist Jean Verame visited Sinai to paint a line of peace. Verame gained the permission of Egyptian President Anwar Sadat and received a grant of ten tons of paint from the United Nations."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Blue_Desert%2C_Sinai%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Blue_Desert,_Sinai,_Egypt.jpg",
+    "file": "File:Blue Desert, Sinai, Egypt.jpg",
+    "artist": "Ibrahim.ID",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1000,
+    "height": 652,
+    "ok": true
+   },
+   "second_source": {
+    "name": "bbc.com",
+    "url": "https://www.bbc.com/travel/story/20180626-the-egyptian-hike-thats-rewriting-history",
+    "title": "The Egyptian hike that’s rewriting history",
+    "matched": [
+     "desert",
+     "following",
+     "egypt",
+     "israel",
+     "peace",
+     "treaty",
+     "nations",
+     "several",
+     "paint",
+     "belgian",
+     "artist"
+    ]
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Loab: According to AI, the exact opposite of many prompts is the same picture of an old woman.",
+   "article": {
+    "title": "Loab",
+    "url": "https://en.wikipedia.org/wiki/Loab",
+    "extract": "Loab ( LOBE) is a fictional character that artist and writer Steph Maj Swanson claimed to have discovered with a text-to-image AI model in April 2022. In a viral Twitter thread, Swanson described the images of Loab as an unexpectedly emergent property of the software, saying they discovered them when asking the model to produce something \"as different from the prompt as possible\"."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/AI_generated_image_of_Loab_character.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:AI_generated_image_of_Loab_character.jpg",
+    "file": "File:AI generated image of Loab character.jpg",
+    "artist": "Generated by an unspecified computer algorithm based in part on a text prompt by Supercomposite",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1024,
+    "height": 1024,
+    "ok": true
+   },
+   "second_source": {
+    "name": "abc.net.au",
+    "url": "https://www.abc.net.au/news/2022-11-26/loab-age-of-artificial-intelligence-future/101678206",
+    "title": "Loab is showing us the unimaginable future of artificial intelligence - ABC News",
+    "matched": [
+     "according",
+     "exact",
+     "opposite",
+     "prompts",
+     "picture",
+     "woman"
+    ]
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "AVE Mizar: This nightmare lovechild of a Cessna Skymaster and a Ford Pinto eventually killed its inventor.",
+   "article": {
+    "title": "AVE Mizar",
+    "url": "https://en.wikipedia.org/wiki/AVE_Mizar",
+    "extract": "The AVE Mizar (named after the star Mizar) was a roadable aircraft built between 1971 and 1973 by Advanced Vehicle Engineers (AVE) of Van Nuys, Los Angeles, California. The company was started by Henry Smolinski and Harold Blake, both graduates of Northrop Institute of Technology's aeronautical engineering school."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/AVE-Mizar-1973-N68X-XL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:AVE-Mizar-1973-N68X-XL.jpg",
+    "file": "File:AVE-Mizar-1973-N68X-XL.jpg",
+    "artist": "Doug Duncan",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1024,
+    "height": 683,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that after Tom Armstrong Bowes's collection of stone tools and Roman pottery outgrew his home, it became a founding component for Herne Bay Museum's collection?",
+   "article": {
+    "title": "Tom Armstrong Bowes",
+    "url": "https://en.wikipedia.org/wiki/Tom_Armstrong_Bowes",
+    "extract": "Tom Armstrong Bowes (30 November 1869 – 31 August 1954) was a British physician and antiquarian who worked as a general practitioner in Herne Bay, Kent. He was also a collector of historical artefacts whose collection formed the basis of Herne Bay Museum. \nBowes was educated at Gonville and Caius College, Cambridge, and trained at St Bart's Hospital. As a physician, he worked in partnership in a shared surgery with his father Dr John Bowes, a major public figure in the small town, and his brother Dr Charles Kessick Bowes."
+   },
+   "related": [
+    "Herne Bay Museum and Gallery"
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Tom_Armstrong_Bowes_signature_%281a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tom_Armstrong_Bowes_signature_(1a).jpg",
+    "file": "File:Tom Armstrong Bowes signature (1a).jpg",
+    "artist": "Tom Armstrong Bowes (1869–1954)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1160,
+    "height": 376,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.ancestry.co.uk/imageviewer/collections/7619/images/KENRG10_971_973-0590"
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Nongqawuse: During (and likely because of) colonization, a Xhosa teenager became an apocalyptic prophetess, ordering the Xhosa to destroy their own crops and livestock—which they did.",
+   "article": {
+    "title": "Nongqawuse",
+    "url": "https://en.wikipedia.org/wiki/Nongqawuse",
+    "extract": "Nongqawuse (Xhosa pronunciation: [noᵑǃʱawuːse]; c. 1841 – 1898) was a Xhosa prophetess.  Her prophecies resulted in a millenarian belief that culminated in the Xhosa cattle-killing and famine of 1856–1857, in what is now Eastern Cape, South Africa."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Nongqawuse_and_Nonkosi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nongqawuse_and_Nonkosi.jpg",
+    "file": "File:Nongqawuse and Nonkosi.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 434,
+    "height": 721,
+    "ok": true
+   },
+   "second_source": {
+    "name": "sahistory.org.za",
+    "url": "https://www.sahistory.org.za/people/nongqawuse",
+    "title": "Nongqawuse | South African History Online",
+    "matched": [
+     "nongqawuse",
+     "colonization",
+     "xhosa",
+     "became",
+     "prophetess",
+     "destroy",
+     "crops"
+    ]
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that the original refrigerator at Camp Bonaparte first served on a Lake Chelan shipping barge?",
+   "article": {
+    "title": "Camp Bonaparte",
+    "url": "https://en.wikipedia.org/wiki/Camp_Bonaparte",
+    "extract": "Camp Bonaparte is a Scouting America camp of approximately 80 acres (32 ha) located near Wauconda, Washington, United States, on the northern shore of Bonaparte Lake and at the foot of Mount Bonaparte. While it is located in northeastern Washington, it is under the ownership and management of the Chief Seattle Council, based in Seattle, Washington. The camp was first founded and run by the North-Central Washington Boy Scouts Council, later renamed the Grand Columbia Council. In 2023 ownership of the camp was transferred when the Grand Columbia Council officially merged into the larger Chief Seattle Council."
+   },
+   "related": [
+    "Lake Chelan"
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Camp_Bonaparte_USFS_img1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Camp_Bonaparte_USFS_img1.jpg",
+    "file": "File:Camp Bonaparte USFS img1.jpg",
+    "artist": "Kevmin",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 542,
+    "height": 507,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.fs.usda.gov/r06/colville/recreation/bonaparte-lake"
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Execution by elephant: An unusual form of capital punishment used throughout history. (See also History of elephants in Europe.)",
+   "article": {
+    "title": "Execution by elephant",
+    "url": "https://en.wikipedia.org/wiki/Execution_by_elephant",
+    "extract": "Execution by elephant, or Gunga Rao, was a method of capital punishment in South and Southeast Asia, particularly in India, where Asian elephants were used to crush, dismember, or torture captives during public executions. The animals were trained to kill victims immediately or to torture them slowly over a prolonged period. Most commonly employed by royalty, the elephants were used to signify both the ruler's power of life and death over his subjects and his ability to control wild animals.\nThe sight of elephants executing captives was recorded in contemporary journals and accounts of life in Asia by European travellers."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Jamal_al-Din_Husayn_Inju_Shirazi_-_Two_Folios_from_the_Akbarnama_-_Walters_W684_-_Detail_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jamal_al-Din_Husayn_Inju_Shirazi_-_Two_Folios_from_the_Akbarnama_-_Walters_W684_-_Detail_A.jpg",
+    "file": "File:Jamal al-Din Husayn Inju Shirazi - Two Folios from the Akbarnama - Walters W684 - Detail A.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1154,
+    "height": 1800,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 5,
+    "closest": "https://www.gutenberg.org/ebooks/14346"
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "White-nose syndrome: Bats with white noses: sounds cute, is horrifying.",
+   "article": {
+    "title": "White-nose syndrome",
+    "url": "https://en.wikipedia.org/wiki/White-nose_syndrome",
+    "extract": "White-nose syndrome (WNS) is a fungal disease in North American bats which has resulted in the dramatic decrease of the bat population in the United States and Canada, reportedly killing millions as of 2018. The condition is named for a distinctive fungal growth around the muzzles and on the wings of hibernating bats. It was first identified from a February 2006 photo taken in a cave located in Schoharie County, New York. The syndrome has rapidly spread since then."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Little_Brown_Bat_with_White_Nose_Syndrome_%28Greeley_Mine%2C_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Little_Brown_Bat_with_White_Nose_Syndrome_(Greeley_Mine,_cropped).jpg",
+    "file": "File:Little Brown Bat with White Nose Syndrome (Greeley Mine, cropped).jpg",
+    "artist": "Marvin Moriarty/USFWS",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1216,
+    "height": 1432,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://pubmed.ncbi.nlm.nih.gov/18974316"
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Osculum infame: To greet Satan, you had to kiss his ring… and we're not talking about jewellery here.",
+   "article": {
+    "title": "Osculum infame",
+    "url": "https://en.wikipedia.org/wiki/Osculum_infame",
+    "extract": "Osculum infame is a witch's supposed ritual greeting upon meeting with the Devil. The name means the 'shameful kiss' or 'kiss of shame', since it involved kissing the devil's anus, his \"other\" mouth. According to folklore, it was this kiss that allowed the Devil to seduce women."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/CompendiumMaleficarumEngraving15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:CompendiumMaleficarumEngraving15.jpg",
+    "file": "File:CompendiumMaleficarumEngraving15.jpg",
+    "artist": "drawn by Francesco Maria Guazzo, scanned by Derek Smootz",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 605,
+    "height": 488,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "brak przypisów online"
+   }
+  },
+  {
+   "id": "c44",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Hellmouth: The entrance to Hell envisaged as the gaping mouth of a huge monster, an image which first appears in Anglo-Saxon art.",
+   "article": {
+    "title": "Hellmouth",
+    "url": "https://en.wikipedia.org/wiki/Hellmouth",
+    "extract": "A hellmouth is a depiction of the entrance to Hell as the gaping mouth of a huge monster. Hellmouths are first present in Anglo-Saxon art and often appear in scenes of the Last Judgment and Harrowing of Hell in the late medieval period in Europe and at times, during the Renaissance and later. Hellmouths were used in polemical popular prints after the Protestant Reformation, when figures from the opposite side would be shown disappearing into the mouth. A notable late appearance is in the two versions of a painting by El Greco of about 1578."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Hellmouth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hellmouth.jpg",
+    "file": "File:Hellmouth.jpg",
+    "artist": "Master of Catherine of Cleves",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1109,
+    "height": 1120,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://bp2.blogger.com/_xQwP8MNj0EA/R4l1kyLEs5I/AAAAAAAAEQE/k52KOuTH_Dg/s1600-h/Lucas+Cranach+der+J%C3%BCngere+(1515+-+1586)-+Abendmahl+der+Protestanten+und+H%C3%B6llensturz+der+Katholiken.gif"
+   }
+  },
+  {
+   "id": "c45",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Drop bear: A fictitious Australian marsupial supposedly related to the koala.",
+   "article": {
+    "title": "Drop bear",
+    "url": "https://en.wikipedia.org/wiki/Drop_bear",
+    "extract": "The drop bear (sometimes dropbear) is a hoax in contemporary Australian folklore featuring a predatory, carnivorous version of the koala. This imaginary animal is commonly spoken about in tall tales designed to scare tourists. While koalas are typically docile herbivores (and are not bears), drop bears are described as unusually large and vicious marsupials that inhabit treetops and attack unsuspecting people (or other prey) that walk beneath them by dropping onto their heads from above.\nAlthough the drop bear originated as a hoax, observers have noted its similarities to Thylacoleo, a hypercarnivorous marsupial from the Late Pleistocene."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Koala_climbing_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg",
+    "file": "File:Koala climbing tree.jpg",
+    "artist": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1132,
+    "height": 1113,
+    "ok": true
+   },
+   "second_source": {
+    "name": "slate.com",
+    "url": "https://slate.com/technology/2013/11/syfy-monsters-scary-species-that-should-be-movie-stars.html",
+    "title": "SyFy monsters: Scary species that should be movie stars.",
+    "matched": [
+     "australian",
+     "marsupial",
+     "koala"
+    ]
+   }
+  },
+  {
+   "id": "c46",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Kayfabe: In professional wrestling, the portrayal of events within the industry as real.",
+   "article": {
+    "title": "Kayfabe",
+    "url": "https://en.wikipedia.org/wiki/Kayfabe",
+    "extract": "Kayfabe is the portrayal of staged elements within professional wrestling (such as characters, rivalries, and storylines) as legitimate or real. Although initially a wrestling term, kayfabe has also been used to describe any suspension of disbelief or pretense of reality that deliberately blurs the lines between fact and fiction.\nKayfabe is essential to creating and maintaining the non-wrestling aspects of the industry; similar to other fictional entertainment; a wrestler breaking kayfabe is analogous to an actor breaking character. Since wrestling is performed in front of a live audience, kayfabe can be compared to the fourth wall in acting, as little to no conventional fourth wall exists in wrestling to begin with."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Sgt._Slaughter_and_The_Grand_Wizard_%28cropped_again%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sgt._Slaughter_and_The_Grand_Wizard_(cropped_again).png",
+    "file": "File:Sgt. Slaughter and The Grand Wizard (cropped again).png",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 972,
+    "height": 1107,
+    "ok": true
+   },
+   "second_source": {
+    "name": "josie.zone",
+    "url": "https://josie.zone/welcome-to-neokayfabe",
+    "title": "Welcome to Neokayfabe &mdash; Josephine Riesman // Writer",
+    "matched": [
+     "kayfabe",
+     "professional",
+     "wrestling",
+     "events",
+     "industry"
+    ]
+   }
+  },
+  {
+   "id": "c47",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Stone Knoll Henge in Chapel Hill, North Carolina",
+   "article": {
+    "title": "Stone Knoll Henge in Chapel Hill, North Carolina",
+    "url": "https://www.atlasobscura.com/places/stone-knoll-henge",
+    "extract": "Tucked back along Old Hwy 86 lies the Stone Knoll subdivision and the stone henge the architect John Hartley created for the neighborhood. Harley created several subdivisions and independent homes in the Triangle area, and many of them included elements of community engagement and meditation. The henge is one of the better known structures that he built because of the visibility it has from the ma"
+   },
+   "published": "Wed, 09 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c48",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Twin Champa Towers (Tháp Đôi) in Quy Nhon, Vietnam",
+   "article": {
+    "title": "Twin Champa Towers (Tháp Đôi) in Quy Nhon, Vietnam",
+    "url": "https://www.atlasobscura.com/places/twin-champa-towers-thap-doi",
+    "extract": "Standing amidst modern city blocks in central Quy Nhon, the Twin Champa Towers (Tháp Đôi) offer a striking temporal rupture where an ancient civilization endures inside a contemporary metropolis. Constructed around the late twelfth to early thirteenth century during the height of the Vijaya period, the two adjacent brick sanctuaries, rising roughly 20 and 18 meters high, depart dramatically from t"
+   },
+   "published": "Wed, 09 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c49",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Chapel of St. Dismas in Zagreb, Croatia",
+   "article": {
+    "title": "Chapel of St. Dismas in Zagreb, Croatia",
+    "url": "https://www.atlasobscura.com/places/chapel-of-st-dismas",
+    "extract": "Just north of Zagreb Cathedral, a small Baroque chapel marks a stop once made by prisoners on their way to execution. In the days when Kaptol had a northern gate, condemned prisoners were taken through it to be put to death outside the walls. At the chapel, they could stop to make a final confession. Canon Ivan Zebec built the present chapel in 1706 on the site of an earlier wooden one. Its dedica"
+   },
+   "published": "Tue, 08 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c50",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Giant Novelty Adirondack Chairs in Bar Harbor, Maine",
+   "article": {
+    "title": "Giant Novelty Adirondack Chairs in Bar Harbor, Maine",
+    "url": "https://www.atlasobscura.com/places/giant-novelty-adirondack-chairs-of-bar-harbor",
+    "extract": "Just outside of Acadia National Park, on the grounds of a cute family and pet friendly hotel, sit two giant Adirondack chairs that are perfect for a quick stop and photo op. Located approx 5 minutes from Acadia National Park (park shuttle busses are available for a fee), this site is in a perfect location for an Acadia Park vacation as well. Situated on a scenic hilltop on the property's 14 acre g"
+   },
+   "published": "Tue, 08 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c51",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Sean Connery Bust in Tallinn, Estonia",
+   "article": {
+    "title": "Sean Connery Bust in Tallinn, Estonia",
+    "url": "https://www.atlasobscura.com/places/sean-connery-bust",
+    "extract": "From the street in Tallinn, the gate looks like nothing more than the entrance to a restaurant, and the many people strolling past seldom give it a second glance. Inside, a cozy, quiet courtyard lined with trees and shrubs runs back along the foot of the old town wall. Then, among the greenery, actor Sean Connery comes into view, cast in bronze. The bust was unveiled in 2011 by the British ambassa"
+   },
+   "published": "Tue, 08 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c52",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Domus Municipalis in Bragança, Portugal",
+   "article": {
+    "title": "Domus Municipalis in Bragança, Portugal",
+    "url": "https://www.atlasobscura.com/places/domus-municipalis",
+    "extract": "What looks like a medieval meeting hall hiding behind dozens of tiny windows has a secret beneath its feet. Bragança’s Domus Municipalis is actually two buildings in one: a water cistern below and an enigmatic gathering place above. Considered the only surviving example of Romanesque civil architecture on the Iberian Peninsula, this curious granite structure has puzzled visitors and historians ali"
+   },
+   "published": "Tue, 08 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c53",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "7 Real-Life Christmas Movie Locations You Can Visit",
+   "article": {
+    "title": "7 Real-Life Christmas Movie Locations You Can Visit",
+    "url": "https://www.atlasobscura.com/articles/real-life-chrismas-movie-locations-to-visit",
+    "extract": "One of the best parts of the holidays is revisiting classic Christmas movies, ideally with a boozy eggnog in hand and a belly full of peppermint bark. At this time of year, when families come together for festive feasts and cutthroat white elephant exchanges, these films become as ubiquitous as the sound of jingle bells, playing on TV while spicy aromas fill the kitchen and mom and dad place prese"
+   },
+   "published": "Tue, 08 Dec 2026 09:40:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c54",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Byzantine Monastery of Lykodomos / Russian Church of the Holy Trinity in Athens, Greece",
+   "article": {
+    "title": "Byzantine Monastery of Lykodomos / Russian Church of the Holy Trinity in Athens, Greece",
+    "url": "https://www.atlasobscura.com/places/byzantine-monastery-of-lykodomos-russian-church-of-the-holy-trinity",
+    "extract": "In the 11 century, Athens was just a small town within the Byzantine Empire. In 1031, a convent was built east of the Acropolis over the site of a 6th-century church, which was built on the site of Roman baths, where earlier there was a temple dedicated to the god Apollo. There were several buildings built on the convent property, with the main church built with a cross-in-square, an octagonal dom"
+   },
+   "published": "Mon, 07 Dec 2026 16:52:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c55",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "East Buxton Lime Kilns in Buxton, England",
+   "article": {
+    "title": "East Buxton Lime Kilns in Buxton, England",
+    "url": "https://www.atlasobscura.com/places/east-buxton-lime-kilns",
+    "extract": "The disused East Buxton Lime Kilns lie adjacent to the old Midland Railway line between Matlock and Buxton in Derbyshire, England. The nearest settlement is a small village called Millers Dale. The railway line is famous both because it was reputed to be the most scenic line in the UK and because of subsequent uses made of two parts of the line. The section from just outside Buxton to near Bakewel"
+   },
+   "published": "Mon, 07 Dec 2026 16:52:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c56",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Darwen Steam Tram Reversing Triangle in Darwen, England",
+   "article": {
+    "title": "Darwen Steam Tram Reversing Triangle in Darwen, England",
+    "url": "https://www.atlasobscura.com/places/darwen-steam-tram-reversing-triangle",
+    "extract": "When an electric tram needs to reverse direction, the driver changes ends; the rooftop conductor pole is reversed (if the pickup is via a pantograph, even this is not necessary) and, often, the seats in the tram can flip so that passengers can face the direction of travel. If the tram is being towed by a steam-powered tram engine, as in the days before electric trams, this is not possible. One ans"
+   },
+   "published": "Mon, 07 Dec 2026 16:52:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Holy Chapel of Evangelist Luke at Ippokrateio Hospital in Athens, Greece",
+   "article": {
+    "title": "Holy Chapel of Evangelist Luke at Ippokrateio Hospital in Athens, Greece",
+    "url": "https://www.atlasobscura.com/places/holy-chapel-of-evangelist-luke-at-ippokrateio-hospital",
+    "extract": "In the early 1900s, there were few medical facilities in Athens, Greece. One was a building in the Ampelokipoi neighborhood of the city that was a temporary hospital. At the start of the Balkan War in 1912, Crown Princess Sofia was determined to expand the facility into something larger and more permanent. Along with Alexandros Zacharios, a local engineer, she provided funding and the necessary eq"
+   },
+   "published": "Mon, 07 Dec 2026 16:52:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "38 Oxley Road in Singapore, Singapore",
+   "article": {
+    "title": "38 Oxley Road in Singapore, Singapore",
+    "url": "https://www.atlasobscura.com/places/38-oxley-road",
+    "extract": "When people think of Singapore, most will immediately associate the nation with its peaceful community, modern architecture and an ever-changing city. However, unbeknownst to tourists and even the locals, there are disputes over one of Singapore’s national monuments: 38 Oxley Road, the home of the nation’s founding father. The property is considered not only the home of one of Singapore’s politica"
+   },
+   "published": "Mon, 07 Dec 2026 16:52:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most Popular Christmas Song in Each State in 2026, Mapped",
+   "article": {
+    "title": "The Most Popular Christmas Song in Each State in 2026, Mapped",
+    "url": "https://www.mentalfloss.com/holidays/christmas/most-popular-christmas-song-each-state-2026-map?utm_source=RSS",
+    "extract": "See the most popular Christmas song in every U.S. state based on 2026 Google Trends data, led by \"Jingle Bells\" and \"Santa Baby.\""
+   },
+   "published": "Wed, 09 Dec 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Real Meaning Behind Linus's Famous Speech in 'A Charlie Brown Christmas'",
+   "article": {
+    "title": "The Real Meaning Behind Linus's Famous Speech in 'A Charlie Brown Christmas'",
+    "url": "https://www.mentalfloss.com/entertainment/tv/real-meaning-behind-linus-famous-speech-a-charlie-brown-christmas?utm_source=RSS",
+    "extract": "Writer Charles M. Schulz was advised not to include this speech in the beloved holiday special."
+   },
+   "published": "Wed, 09 Dec 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Two Beatles Songs John Lennon Said He Would Consider Recording Again",
+   "article": {
+    "title": "The Two Beatles Songs John Lennon Said He Would Consider Recording Again",
+    "url": "https://www.mentalfloss.com/entertainment/music/two-beatles-songs-john-lennon-considered-recording-again?utm_source=RSS",
+    "extract": "Which two Beatles classics did John Lennon say he would consider re-recording? His 1971 'Rolling Stone' interview reveals a surprising regret."
+   },
+   "published": "Wed, 09 Dec 2026 19:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "10 Most Underrated Sci-Fi Movies of the 2010s",
+   "article": {
+    "title": "10 Most Underrated Sci-Fi Movies of the 2010s",
+    "url": "https://www.mentalfloss.com/entertainment/movies/most-underrated-sci-fi-movies-2010s?utm_source=RSS",
+    "extract": "Looking for something beyond the usual sci-fi blockbusters? These 10 underrated movies from the 2010s offer plenty of fresh ideas."
+   },
+   "published": "Wed, 09 Dec 2026 18:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The States With the Most—And Least—College Graduates, Mapped",
+   "article": {
+    "title": "The States With the Most—And Least—College Graduates, Mapped",
+    "url": "https://www.mentalfloss.com/geography/maps/states-most-least-college-graduates?utm_source=RSS",
+    "extract": "See what percentage your state holds when it comes to bachelor’s degrees or higher."
+   },
+   "published": "Wed, 09 Dec 2026 15:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most Daring Fashion Trend the Year You Were Born",
+   "article": {
+    "title": "The Most Daring Fashion Trend the Year You Were Born",
+    "url": "https://www.mentalfloss.com/culture/fashion-beauty/most-daring-fashion-trend-year-you-were-born?utm_source=RSS",
+    "extract": "Take a look at the boldest fashion trends from 1940 to 2015!"
+   },
+   "published": "Wed, 09 Dec 2026 00:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Origins of 8 Hanukkah Traditions",
+   "article": {
+    "title": "The Origins of 8 Hanukkah Traditions",
+    "url": "https://www.mentalfloss.com/holidays/hanukkah/origins-traditions?utm_source=RSS",
+    "extract": "Some of the holiday’s customs come straight out of the Talmud, but others are barely 50 years old."
+   },
+   "published": "Tue, 08 Dec 2026 22:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Christmas Decorations That Defined the 1950s",
+   "article": {
+    "title": "The Christmas Decorations That Defined the 1950s",
+    "url": "https://www.mentalfloss.com/holidays/christmas/christmas-decorations-defined-1950s?utm_source=RSS",
+    "extract": "Many of the old Christmas decorations from the 1950s were crafted with unsafe materials, but it's still fun to look back at the glimmer that made up past Christmases."
+   },
+   "published": "Tue, 08 Dec 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The One Musical Legend Who's Been Inducted Into the Rock and Roll Hall of Fame Three Times",
+   "article": {
+    "title": "The One Musical Legend Who's Been Inducted Into the Rock and Roll Hall of Fame Three Times",
+    "url": "https://www.mentalfloss.com/entertainment/music/eric-clapton-rock-and-roll-hall-of-fame-three-times?utm_source=RSS",
+    "extract": "Dozens of rock icons have entered the Rock and Roll Hall of Fame twice, but only one musical legend has earned the honor three times. Find out who made history."
+   },
+   "published": "Tue, 08 Dec 2026 19:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The States That Have the Death Penalty, Mapped",
+   "article": {
+    "title": "The States That Have the Death Penalty, Mapped",
+    "url": "https://www.mentalfloss.com/geography/maps/states-with-death-penalty-map?utm_source=RSS",
+    "extract": "See which U.S. states still have the death penalty—and which ones have paused executions—with this map and breakdown of capital punishment laws across America."
+   },
+   "published": "Tue, 08 Dec 2026 17:23:39 +0000",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "All 10 Paul Thomas Anderson Movies, Ranked",
+   "article": {
+    "title": "All 10 Paul Thomas Anderson Movies, Ranked",
+    "url": "https://www.mentalfloss.com/entertainment/movies/paul-thomas-anderson-movies-ranked?utm_source=RSS",
+    "extract": "With One Battle After Another adding another standout to his filmography, it's time to rank all 10 Paul Thomas Anderson movies."
+   },
+   "published": "Tue, 08 Dec 2026 15:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Top 10 Songs of 2026, According to Spotify",
+   "article": {
+    "title": "The Top 10 Songs of 2026, According to Spotify",
+    "url": "https://www.mentalfloss.com/entertainment/music/top-10-songs-of-2026-according-spotify?utm_source=RSS",
+    "extract": "Beliebe(r) it or not, one of the year's most popular songs was released in 1983!"
+   },
+   "published": "Tue, 08 Dec 2026 00:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "What Happens When Internet Art Enters the Physical Realm? A New Exhibition Puts 25 Years of Digital Works Into a Giant Desktop-Style Gallery",
+   "article": {
+    "title": "What Happens When Internet Art Enters the Physical Realm? A New Exhibition Puts 25 Years of Digital Works Into a Giant Desktop-Style Gallery",
+    "url": "https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/",
+    "extract": "At the Whitney Museum of American Art's \"artport: A History of Internet Art\" exhibition, an open layout mimics the feeling of walking through browser windows, bringing more than 100 commissioned digital works to New York City"
+   },
+   "published": "Wed, 09 Dec 2026 20:50:12 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It's Now Poised to Leave His Family's Possession for the First Time Ever",
+   "article": {
+    "title": "Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It's Now Poised to Leave His Family's Possession for the First Time Ever",
+    "url": "https://www.smithsonianmag.com/smart-news/napoleon-carried-this-gilded-saber-into-the-pivotal-battle-of-marengo-in-180ss-it-is-now-poised-to-leave-his-family-possession-for-the-first-time-ever-180990007/",
+    "extract": "The French ruler gifted the Ottoman-inspired sword to his youngest brother in 1805. Passed down through generations, the blade is expected to fetch millions at auction"
+   },
+   "published": "Wed, 09 Dec 2026 20:19:13 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "The Geminid Meteor Shower Peaks This Weekend. Here's How to Watch the Dazzling Display of Shooting Stars",
+   "article": {
+    "title": "The Geminid Meteor Shower Peaks This Weekend. Here's How to Watch the Dazzling Display of Shooting Stars",
+    "url": "https://www.smithsonianmag.com/smart-news/the-geminid-meteor-shower-peaks-this-weekend-heres-how-to-watch-the-dazzling-display-of-shooting-stars-180990008/",
+    "extract": "The famously dependable meteor shower will peak on the night of Sunday, December 13, into the next morning. Under perfect viewing conditions, you could see up to 120 yellowish shooting stars per hour"
+   },
+   "published": "Wed, 09 Dec 2026 19:14:18 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "These Paper Wasps Recognize One Another's Faces in a Way That's Surprisingly Similar to How Humans Do It, Study Suggests",
+   "article": {
+    "title": "These Paper Wasps Recognize One Another's Faces in a Way That's Surprisingly Similar to How Humans Do It, Study Suggests",
+    "url": "https://www.smithsonianmag.com/smart-news/these-paper-wasps-recognize-one-anothers-faces-in-a-way-thats-surprisingly-similar-to-how-humans-do-it-study-suggests-180990001/",
+    "extract": "Females of the species Polistes fuscatus can visually distinguish individuals to help maintain social order in their nests. They seem to have specialized nerve cells in their brains that are fine-tuned to faces—just like in primates"
+   },
+   "published": "Wed, 09 Dec 2026 16:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Former NASA Contractor Pleads Guilty to Stealing a $40,000 Wheel From the Agency's Lunar Rover and Trying to Sell It on Facebook",
+   "article": {
+    "title": "Former NASA Contractor Pleads Guilty to Stealing a $40,000 Wheel From the Agency's Lunar Rover and Trying to Sell It on Facebook",
+    "url": "https://www.smithsonianmag.com/smart-news/former-nasa-contractor-pleads-guilty-to-stealing-a-40000-wheel-from-the-agencys-lunar-rover-and-trying-to-sell-it-on-facebook-180990002/",
+    "extract": "The wheel came from the Volatiles Investigating Polar Exploration Rover, which is supposed to be the remote-controlled robot used in NASA's Artemis program. The rover project has faced several delays and budgetary concerns"
+   },
+   "published": "Wed, 09 Dec 2026 14:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "'Extraordinary Objects,' Including a Rare Bronze of Rodin's 'The Thinker' Emerged From a Swiss Apartment. They Could Bring in Millions at Auction",
+   "article": {
+    "title": "'Extraordinary Objects,' Including a Rare Bronze of Rodin's 'The Thinker' Emerged From a Swiss Apartment. They Could Bring in Millions at Auction",
+    "url": "https://www.smithsonianmag.com/smart-news/extraordinary-objects-including-a-rare-bronze-of-rodin-the-thinker-emerged-from-a-swiss-apartment-they-could-bring-in-millions-at-auction-180990004/",
+    "extract": "\"The Thinker,\" which depicts a pensive nude man sitting on a rock, has been owned by the same family for nearly a century and has never been offered at auction. It was originally conceived by the French sculptor as part of a larger work, \"The Gates of Hell\""
+   },
+   "published": "Wed, 09 Dec 2026 11:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Thomas H. Begay, One of the Last Surviving World War II Navajo Code Talkers, Dies at 101. His Unbreakable Messages Helped Marines Win Iwo Jima",
+   "article": {
+    "title": "Thomas H. Begay, One of the Last Surviving World War II Navajo Code Talkers, Dies at 101. His Unbreakable Messages Helped Marines Win Iwo Jima",
+    "url": "https://www.smithsonianmag.com/smart-news/thomas-h-begay-one-of-the-last-surviving-world-war-ii-navajo-code-talkers-whose-unbreakable-messages-helped-marines-win-iwo-jima-dies-at-101-180990003/",
+    "extract": "Begay kept his top-secret World War II service hidden from his family for more than 20 years, until the program was declassified. His death leaves Peter MacDonald as the last surviving code talker"
+   },
+   "published": "Tue, 08 Dec 2026 21:20:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "After Years of Controversy, Notre-Dame Cathedral Unveils Six New Stained-Glass Windows, Illuminating Biblical Scenes in Contemporary Style",
+   "article": {
+    "title": "After Years of Controversy, Notre-Dame Cathedral Unveils Six New Stained-Glass Windows, Illuminating Biblical Scenes in Contemporary Style",
+    "url": "https://www.smithsonianmag.com/smart-news/after-years-of-controversy-notre-dame-cathedral-unveils-six-brand-new-stained-glass-windows-illuminating-biblical-scenes-in-contemporary-style-180989999/",
+    "extract": "The colorful windows replaced 19th-century glasswork that was largely unharmed by the 2019 fire. The decision has drawn castigation from heritage groups and praise for keeping the cathedral's spirit fresh"
+   },
+   "published": "Tue, 08 Dec 2026 19:08:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Rare Tropical Sea Snake Washed Ashore in California—and El Niño Might Bring Even More of the Vibrantly Colored Creatures",
+   "article": {
+    "title": "A Rare Tropical Sea Snake Washed Ashore in California—and El Niño Might Bring Even More of the Vibrantly Colored Creatures",
+    "url": "https://www.smithsonianmag.com/smart-news/a-rare-tropical-sea-snake-washed-ashore-in-california-and-el-nino-might-bring-even-more-of-the-vibrantly-colored-creatures-180990000/",
+    "extract": "Scientists suspect the animal was drawn north by elevated ocean temperatures linked to the current \"super\" El Niño. They've documented only eight individuals of this species in the state"
+   },
+   "published": "Tue, 08 Dec 2026 18:43:18 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Scientists Flew a Drone Through Whale Blows to Collect the Creatures' Snot. It's a Promising New Way to Sample the Animals' DNA",
+   "article": {
+    "title": "Scientists Flew a Drone Through Whale Blows to Collect the Creatures' Snot. It's a Promising New Way to Sample the Animals' DNA",
+    "url": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/",
+    "extract": "The novel technique allowed researchers to collect genetic information from humpback whales foraging off the coast of British Columbia, Canada, without bothering the creatures. Most of the time, scientists need to pull a tiny chunk of skin and blubber to study the marine mammals' DNA"
+   },
+   "published": "Tue, 08 Dec 2026 16:20:08 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Archaeologists Found 42,000-Year-Old Wallaby Bones on a Remote Island in Indonesia. Could Humans Have Transported the Marsupials There by Boat?",
+   "article": {
+    "title": "Archaeologists Found 42,000-Year-Old Wallaby Bones on a Remote Island in Indonesia. Could Humans Have Transported the Marsupials There by Boat?",
+    "url": "https://www.smithsonianmag.com/smart-news/archaeologists-found-42000-year-old-wallaby-bones-on-a-remote-island-in-indonesia-could-humans-have-transported-the-marsupials-by-boat-180989998/",
+    "extract": "Researchers think it's highly unlikely that the wallabies swam to Indonesia's Fordata Island on their own. That would push back the earliest known evidence of humans deliberately transporting animals over water by 20,000 years"
+   },
+   "published": "Tue, 08 Dec 2026 15:06:36 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "An Astronaut in Space Just Ran an Earth-Based Marathon by Strapping Himself to a Treadmill Aboard the International Space Station",
+   "article": {
+    "title": "An Astronaut in Space Just Ran an Earth-Based Marathon by Strapping Himself to a Treadmill Aboard the International Space Station",
+    "url": "https://www.smithsonianmag.com/smart-news/an-astronaut-in-space-just-ran-an-earth-based-marathon-by-strapping-himself-to-a-treadmill-aboard-the-international-space-station-180989993/",
+    "extract": "NASA astronaut Anil Menon completed the St. Jude Memphis Marathon in 3 hours and 47 minutes during an eight-month mission on the ISS. He's the third person to complete a marathon while orbiting our planet"
+   },
+   "published": "Mon, 07 Dec 2026 22:08:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+   "article": {
+    "title": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/06/krol-leopold-ii-jak-belgijski-monarcha-zdobyl-prywatna-kolonie-w-afryce/",
+    "extract": "Pod płaszczykiem niesienia pomocy humanitarnej i cywilizowania Afryki Leopold II stworzył własne kolonialne imperium. W realizacji jego ambicji ważną rolę odegrali Brytyjczycy. Dlaczego Londyn przez lata przymykał oko na zbrodnie popełniane w Kongu? The post Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce? first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 06 Dec 2026 11:38:16 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+   "article": {
+    "title": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/mroczne-poczatki-ameryki-co-zastali-pasazerowie-mayflower/",
+    "extract": "W listopadzie 1620 roku do wybrzeży Ameryki dotarł słynny statek Mayflower. Zamiast tętniących życiem indiańskich osad angielscy pielgrzymi zastali opuszczone domy, puste pola i ludzkie szczątki. Zaledwie kilka lat wcześniej Europejczycy opisywali tę krainę jako raj na ziemi. Co się wydarzyło? The post Mroczne początki Ameryki. Co zastali pasażerowie Mayflower? first appeared on CiekawostkiHistory"
+   },
+   "published": "Sat, 05 Dec 2026 17:19:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+   "article": {
+    "title": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/seks-zakazany-przez-kosciol-kiedy-malzonkowie-musieli-zachowac-wstrzemiezliwosc/",
+    "extract": "W średniowieczu nawet małżonkowie nie mogli cieszyć się pełną swobodą w sypialni. Kościół określał, kiedy, w jaki sposób i w jakim celu wolno było współżyć. Lista zakazów i zaleceń była tak długa, że według niektórych historyków okresy wstrzemięźliwości mogły obejmować nawet osiem miesięcy w roku. The post Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość? first appe"
+   },
+   "published": "Sat, 05 Dec 2026 10:43:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+   "article": {
+    "title": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/cia-pomogla-zestrzelic-samolot-z-misjonarzami-potem-probowala-ukryc-prawde/",
+    "extract": "W kwietniu 2001 roku nad amazońską dżunglą doszło do tragedii. W ramach walki z przemytem narkotyków zestrzelono samolot, którym podróżowała rodzina amerykańskich misjonarzy. Początkowo CIA przedstawiała zdarzenie jako nieszczęśliwy wyjątek w doskonale prowadzonej operacji. W rzeczywistości za tragedią kryła się znacznie mroczniejsza historia. The post CIA pomogła zestrzelić samolot z misjonarzami"
+   },
+   "published": "Fri, 04 Dec 2026 17:19:37 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+   "article": {
+    "title": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/sowieckie-wyzwolenie-kulisy-agresji-na-polske-w-1939-roku/",
+    "extract": "17 września 1939 roku Armia Czerwona wkroczyła na terytorium Polski bez wypowiedzenia wojny. Sowiecka propaganda przedstawiała agresję jako misję wyzwoleńczą, która miała przynieść ludności pokój i bezpieczeństwo. Jednak już na kilka dni przed przekroczeniem polskiej granicy Stalin dysponował potężnymi siłami przygotowanymi do inwazji. Jak wyglądały kulisy tej rzekomo pokojowej operacji? The post "
+   },
+   "published": "Fri, 04 Dec 2026 16:40:05 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+   "article": {
+    "title": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/29/krwawa-sched%d0%b0-po-karolu-wielkim-bratobojcza-bitwa-pod-fontenoy/",
+    "extract": "„Ludwik Pobożny zmarł 20 czerwca 840 roku. Niemal dokładnie rok później jego synowie próbowali wzajemnie się pozabijać. Wszystko, co próbował zbudować, zostało zniweczone, a kruki i wilki ucztowały na ciałach Franków”. Ten cytat idealnie oddaje kontekst bitwy pod Fontenoy. The post Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 29 Nov 2026 14:54:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c92",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c93",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  },
+  {
+   "id": "c94",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+   "article": {
+    "title": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/pokrzywy-biczowanie-i-upuszczanie-krwi-jak-dawniej-walczono-z-pozadaniem/",
+    "extract": "Przez stulecia pożądanie uważano za niebezpieczną pokusę, którą należało za wszelką cenę poskromić. Święci rzucali się w pokrzywy, duchowni poddawali się bolesnym umartwieniom, a lekarze zalecali upuszczanie krwi, zimne kąpiele i specjalne diety. Niektóre sposoby walki z popędem seksualnym były równie pomysłowe, co przerażające. The post Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczon"
+   },
+   "published": "Mon, 23 Nov 2026 20:29:15 +0000",
+   "image": null
+  }
+ ]
+}
