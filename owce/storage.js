@@ -83,7 +83,7 @@ window.WoollyStore = (function () {
       var owned = [], eq = {};
       for (var c in o.w.o || {}) { var m = parseInt(o.w.o[c], 36) || 0; for (var n = 1; n < 31; n++) if (m & (1 << n)) owned.push(c + '-' + n); }
       for (var c2 in o.w.e || {}) eq[c2] = c2 + '-' + o.w.e[c2];
-      lsSet('woolly-wallet', JSON.stringify({ coins: o.w.c | 0, owned: owned, eq: eq }));
+      lsSet('woolly-wallet', JSON.stringify({ coins: o.w.c | 0, owned: owned, eq: eq, bonus: 1 }));
     }
   }
   function persist() { try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {}); } catch (e) {} }

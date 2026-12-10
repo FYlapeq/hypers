@@ -224,8 +224,11 @@ window.WoollySkins = (function () {
   var BUILD = { sheep: sheepSprites, wolf: wolfSprites, grass: grassTiles, water: waterTiles, leaves: leafTiles, fence: function (sk) { return { d: sk.d, l: sk.l, t: sk.t }; } };
 
   // ---------- portfel ----------
+  // Monety na start: jednorazowo dla każdego portfela (także już istniejącego). 0 = wyłączone.
+  var START_COINS = 10000;
   var KEY = 'woolly-wallet', w = null, listeners = [], cache = {};
-  function load() { if (w) return; try { w = JSON.parse(S.getItem(KEY)); } catch (e) { w = null; } if (!w || typeof w !== 'object') w = {}; w.coins = w.coins | 0; w.owned = w.owned || []; w.eq = w.eq || {}; }
+  function load() { if (w) return; try { w = JSON.parse(S.getItem(KEY)); } catch (e) { w = null; } if (!w || typeof w !== 'object') w = {}; w.coins = w.coins | 0; w.owned = w.owned || []; w.eq = w.eq || {};
+    if (START_COINS && !w.bonus) { w.coins += START_COINS; w.bonus = 1; save(); } }
   function save() { try { S.setItem(KEY, JSON.stringify(w)); } catch (e) {} }
   function owns(id) { return BY[id] && (BY[id].def || w.owned.indexOf(id) >= 0); }
   function equipped(cat) { var id = w.eq[cat]; return owns(id) ? BY[id] : BY[cat + '-0']; }
