@@ -6,6 +6,193 @@ window.HYPERS_EDITIONS = {
     "luz": [
       {
         "region": "pl",
+        "published": "2026-12-10",
+        "who": "Majki",
+        "initials": "MJ",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Cypis, Diho i Majki nagrali wspólny numer „Kotlet z mizerią”",
+        "summary": "Na kanale Majkiego wyszedł klip „Kotlet z mizerią” nagrany razem z Cypisem i Diho. Numer zapowiada wydawnictwo „Moralne salto” wytwórni LUMO Music.",
+        "body": [
+          "Majki wypuścił na swoim kanale klip „Kotlet z mizerią”, w którym występuje razem z Cypisem i Diho. Premiera odbyła się 10 grudnia w południe.",
+          "W opisie filmu jako wydawca podany jest LUMO Music, a link do streamingów i hasztag prowadzą do „Moralnego salta”. Muzykę przygotowali LUMO Music i Funky Beatz, a wokale nagrywali Majki i Timone.",
+          "Kilka godzin po premierze klip miał ok. 3,5 tys. wyświetleń i blisko 400 polubień (odczyt o 14:16). Widzowie w komentarzach żartują, że to numer do obiadu i na wigilijny stół."
+        ],
+        "sources": [
+          {
+            "name": "Majki / YouTube",
+            "url": "https://www.youtube.com/watch?v=cDMOBNs2p0A",
+            "origin": true
+          }
+        ],
+        "caption": {
+          "credit": "Majki / YouTube",
+          "text": "Miniatura oficjalnego klipu „Kotlet z mizerią”. To materiał, o którym jest news: wspólny numer trzech wykonawców z wydawnictwa LUMO Music."
+        },
+        "ig": [
+          "majkimusic",
+          "cypis89",
+          "diho_gm2l"
+        ],
+        "insta": {
+          "tytul": "Cypis, Diho i Majki nagrali numer „Kotlet z mizerią”",
+          "opis": "Klip właśnie wyszedł, a widzowie już piszą, że to idealna nuta do obiadu 😄"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/cDMOBNs2p0A/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/cDMOBNs2p0A/hqdefault.jpg",
+          "credit": "Majki / YouTube",
+          "href": "https://www.youtube.com/watch?v=cDMOBNs2p0A",
+          "alt": "Miniatura klipu „Kotlet z mizerią” Cypisa, Diho i Majkiego",
+          "caption": "Kadr z klipu „Kotlet z mizerią”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-10",
+        "who": "Major SPZ",
+        "initials": "MS",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Major SPZ wydał singiel „Śnieg”. To zapowiedź EP-ki „Nie spać. Zwiedzać. Zapier…”",
+        "summary": "Szczeciński raper pokazał klip do „Śniegu”. Numer zapowiada EP-kę z ośmioma imprezowymi kawałkami.",
+        "body": [
+          "Major SPZ opublikował klip do singla „Śnieg”. Według opisu filmu to numer zapowiadający EP-kę „Nie spać. Zwiedzać. Zapier…”, na której ma być osiem imprezowych kawałków.",
+          "Za produkcję odpowiadają Ślimak i Wojno, a klip zrealizował Filop. Wcześniej z tej serii wyszły „Tajlandia” i „Serce na tacy”.",
+          "Po kilku godzinach klip miał ok. 2 tys. wyświetleń i ponad 340 polubień (odczyt o 14:16). Część widzów w komentarzach nazywa styl numeru disco polo w wersji rapowej."
+        ],
+        "sources": [
+          {
+            "name": "Major SPZ / YouTube",
+            "url": "https://www.youtube.com/watch?v=gDYGo058Ag4",
+            "origin": true
+          }
+        ],
+        "caption": {
+          "credit": "Major SPZ / YouTube",
+          "text": "Miniatura klipu „Śnieg”. Singiel otwiera promocję nowej EP-ki rapera ze Szczecina."
+        },
+        "insta": {
+          "tytul": "Major SPZ wraca z „Śniegiem” i zapowiada nową EP-kę",
+          "opis": "Osiem imprezowych numerów, tytuł „Nie spać. Zwiedzać. Zapier…”. Komentujący już mówią o rapowym disco polo."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/gDYGo058Ag4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/gDYGo058Ag4/hqdefault.jpg",
+          "credit": "Major SPZ / YouTube",
+          "href": "https://www.youtube.com/watch?v=gDYGo058Ag4",
+          "alt": "Miniatura klipu „Śnieg” Majora SPZ",
+          "caption": "Kadr z klipu „Śnieg”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-10",
+        "who": "Arkadikuss",
+        "initials": "AK",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Studio byłego szefa kreatywnego Blizzarda zamyka się kilkanaście dni po premierze gry. Arkadikuss omówił sprawę Arkheronu",
+        "summary": "Bonfire Studios Roba Pardo ogłosiło, że 31 grudnia wyłączy serwery Arkheronu i zamknie firmę. Arkadikuss pokazał tę historię na tle innych upadłych gier-usług.",
+        "body": [
+          "Arkheron, drużynowe battle royale z kamerą z góry od Bonfire Studios, trafił do wczesnego dostępu pod koniec listopada. Kilkanaście dni później studio ogłosiło w pożegnalnym liście, że zamyka się, a serwery gry zostaną wyłączone 31 grudnia.",
+          "Studio napisało, że start we wczesnym dostępie dał znacznie mniej graczy i przychodów, niż było potrzeba, i że skończyło się finansowanie. Na czele Bonfire stoi Rob Pardo, były szef kreatywny Blizzarda. Według serwisów branżowych gracze dostaną zwrot pieniędzy za zakupy w grze.",
+          "Arkadikuss w swoim materiale powołuje się na Kotaku, według którego studio zebrało 80 mln dolarów i pracowało nad grą ok. sześciu lat, a w szczycie grało w nią ok. 600 osób przy dobrych opiniach na Steamie.",
+          "Youtuber zestawił Arkheron z innymi zamkniętymi grami-usługami, m.in. Concordem, XDefiant i Spectre Divide, i zwrócił uwagę, że takie gry walczą przede wszystkim o czas graczy, zajęty od lat przez kilka tych samych tytułów."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=HQyUoxhlH1g",
+            "origin": true
+          },
+          {
+            "name": "Arkheron (list pożegnalny studia)",
+            "url": "https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/"
+          },
+          {
+            "name": "PC Gamer",
+            "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/"
+          },
+          {
+            "name": "GameSpot",
+            "url": "https://www.gamespot.com/articles/former-blizzard-executives-new-game-arkheron-is-shutting-down-after-just-35-days/"
+          }
+        ],
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura odcinka „Kolejna gra-usługa na śmietnik”. Arkadikuss opowiada w nim o zamknięciu Arkheronu i szerzej o kłopotach gier-usług."
+        },
+        "insta": {
+          "tytul": "80 mln dolarów, 6 lat pracy i koniec po kilkunastu dniach. Arkheron się zamyka",
+          "opis": "Studio Roba Pardo z Blizzarda wyłącza serwery 31 grudnia i zamyka firmę. Arkadikuss rozłożył tę historię na części."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/HQyUoxhlH1g/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/HQyUoxhlH1g/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=HQyUoxhlH1g",
+          "alt": "Miniatura filmu Arkadikussa o zamknięciu gry Arkheron",
+          "caption": "Kadr z filmu „Kolejna gra-usługa na śmietnik”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-10",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Streaming",
+        "hype": 4,
+        "title": "IShowSpeed ścigał się w Shenzhen z „najszybszym robotem świata”. Widzowie piszą, że przegrał",
+        "summary": "Speed kontynuuje streamy z Chin. Z Shenzhen wrzucił shorta z wyścigu z robotem, a jego wielogodzinny stream z miasta ma już ponad 6,6 mln wyświetleń.",
+        "body": [
+          "IShowSpeed opublikował krótki film „I raced the fastest robot in the world”, w którym ściga się z robotem. To fragment jego wyjazdu do Chin, z którego nadaje transmisje na żywo.",
+          "Najpopularniejsze komentarze pod shortem są zgodne: według widzów Speed tego wyścigu nie wygrał. Część narzeka też na kąt kamery, przez który trudno ocenić wynik.",
+          "Short miał ok. 634 tys. wyświetleń, a pełny stream z Shenzhen z angielskimi napisami ok. 6,6 mln (odczyt o 14:16). Z tego samego wyjazdu Speed wrzucił też shorta, w którym nawiązuje do filmu „Giganci ze stali”."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube (short)",
+            "url": "https://www.youtube.com/shorts/U11mMlhC1kE",
+            "origin": true
+          },
+          {
+            "name": "IShowSpeed / YouTube (stream z Shenzhen)",
+            "url": "https://www.youtube.com/watch?v=iqaqNA77Vj0",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/U11mMlhC1kE",
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "Miniatura pełnego streamu Speeda z Shenzhen, podczas którego powstał wyścig z robotem."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "Speed ścigał się z „najszybszym robotem świata” i chyba przegrał",
+          "opis": "Wszystko w trakcie streamu z Shenzhen, który ma już ponad 6,6 mln wyświetleń. Komentujący nie mają litości 🤖"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/iqaqNA77Vj0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/iqaqNA77Vj0/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/watch?v=iqaqNA77Vj0",
+          "alt": "Miniatura streamu IShowSpeeda z Shenzhen",
+          "caption": "Kadr ze streamu IShowSpeeda w Shenzhen."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
         "published": "2026-12-09",
         "who": "DRWAL Rębajło",
         "initials": "DR",
@@ -272,6 +459,211 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-10",
+        "who": "USA",
+        "initials": "FH",
+        "category": "Sport",
+        "hype": 4,
+        "title": "W 1923 r. dżokej wygrał wyścig konny, choć w jego trakcie zmarł na zawał",
+        "summary": "Frank Hayes dostał zawału w końcówce gonitwy na torze Belmont Park. Jego koń i tak dobiegł pierwszy z martwym jeźdźcem w siodle.",
+        "body": [
+          "Irlandczyk Frank Hayes był trenerem i stajennym, a 4 czerwca 1923 r. wystartował jako dżokej w biegu z przeszkodami na torze Belmont Park pod Nowym Jorkiem. W końcowej części wyścigu dostał śmiertelnego zawału serca.",
+          "Mimo to koń przybiegł na metę pierwszy, a Hayes pozostał w siodle. Uchodzi za jedynego dżokeja, który wygrał wyścig już po śmierci."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Frank_Hayes_(jockey)"
+          },
+          {
+            "name": "CNN",
+            "url": "https://www.cnn.com/2018/12/10/sport/frank-hayes-sweet-kiss-belmont-park-intl-spt"
+          }
+        ],
+        "caption": {
+          "credit": "Autor nieznany / Wikimedia Commons, domena publiczna",
+          "text": "Archiwalne zdjęcie Franka Hayesa, dżokeja z historii o wygranej po śmierci."
+        },
+        "insta": {
+          "tytul": "Ten dżokej wygrał wyścig, choć zmarł w jego trakcie",
+          "opis": "Frank Hayes dostał zawału w końcówce gonitwy w 1923 r. Koń dobiegł pierwszy, z nim w siodle."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Frank_Hayes_%28jockey%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Frank_Hayes_(jockey).jpg",
+          "credit": "Autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Czarno-białe zdjęcie dżokeja Franka Hayesa",
+          "caption": "Frank Hayes, dżokej, który wygrał wyścig w 1923 r."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-10",
+        "who": "Elektronika",
+        "initials": "MS",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Elektronicy żartują, że układy działają dzięki „magicznemu dymowi”. Gdy ucieknie, sprzęt umiera",
+        "summary": "„Magic smoke” to żartobliwa nazwa dymu, który wydobywa się z przeciążonych podzespołów. Stąd powiedzenie, że zepsuty chip „wypuścił dym”.",
+        "body": [
+          "Gdy element elektroniczny dostanie za duże napięcie lub prąd, przegrzewa się i potrafi wypuścić gryzący dym pachnący spalonym plastikiem. Inżynierowie nazywają go „magicznym dymem” i żartują, że to on sprawia, że układ działa: kiedy wydostanie się na zewnątrz, sprzęt przestaje działać.",
+          "Żart jest opisany m.in. w klasycznym słowniku hakerskiego żargonu „Jargon File”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Magic_smoke"
+          },
+          {
+            "name": "The Jargon File",
+            "url": "http://www.catb.org/jargon/html/M/magic-smoke.html"
+          }
+        ],
+        "caption": {
+          "credit": "Ninjayeti at English Wikipedia / Wikimedia Commons, domena publiczna",
+          "text": "Dym unoszący się z przeciążonego elementu elektronicznego, czyli właśnie „magiczny dym”."
+        },
+        "insta": {
+          "tytul": "Elektronika działa dzięki „magicznemu dymowi”. Tak przynajmniej żartują inżynierowie",
+          "opis": "Jak element się przepali i dym ucieknie, sprzęt przestaje działać. Proste 😅"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Magic_smoke.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Magic_smoke.jpg",
+          "credit": "Ninjayeti at English Wikipedia / Wikimedia Commons, domena publiczna",
+          "alt": "Dym wydobywający się z elementu na płytce elektronicznej",
+          "caption": "Przeciążony element elektroniczny wypuszcza dym."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-10",
+        "who": "Wielka Brytania",
+        "initials": "DS",
+        "category": "Transport",
+        "hype": 4,
+        "title": "W angielskim Dartmouth jest „stacja kolejowa”, przy której nigdy nie było torów",
+        "summary": "Budynek na nabrzeżu w Dartmouth sprzedawał bilety kolejowe od XIX wieku. Do pociągu trzeba było jednak dopłynąć promem na drugi brzeg rzeki.",
+        "body": [
+          "Stacja w Dartmouth w hrabstwie Devon była kasą biletową na nabrzeżu. Linii kolejowej nigdy tam nie zbudowano: pasażerowie kupowali bilet łączony i płynęli promem przez rzekę Dart do stacji Kingswear na przeciwległym brzegu.",
+          "Ponieważ sprzedawano tam bilety kolejowe, w systemie biletowym budynek liczył się jako stacja, choć nie zatrzymał się przy nim żaden pociąg."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Dartmouth_railway_station"
+          },
+          {
+            "name": "Subterranea Britannica",
+            "url": "http://www.subbrit.org.uk/sb-sites/stations/d/dartmouth/index.shtml"
+          }
+        ],
+        "caption": {
+          "credit": "Derek Harper / Wikimedia Commons, CC BY-SA 2.0",
+          "text": "Budynek dawnej stacji w Dartmouth przy nabrzeżu. Zamiast torów obok jest woda."
+        },
+        "insta": {
+          "tytul": "Ta stacja kolejowa nigdy nie miała torów",
+          "opis": "W Dartmouth kupowało się bilet na pociąg, a potem płynęło promem na drugi brzeg, gdzie stały pociągi."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Dartmouth_station_and_Boat_Float_-_geograph.org.uk_-_343763.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Dartmouth_station_and_Boat_Float_-_geograph.org.uk_-_343763.jpg",
+          "credit": "Derek Harper / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Budynek stacji w Dartmouth nad przystanią dla łodzi",
+          "caption": "Dawna stacja w Dartmouth nad wodą."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-10",
+        "who": "USA",
+        "initials": "ES",
+        "category": "Film",
+        "hype": 3,
+        "title": "Schody z „Egzorcysty” w Waszyngtonie są atrakcją turystyczną, a wcześniej nazywano je „schodami Hitchcocka”",
+        "summary": "Strome betonowe schody w dzielnicy Georgetown zagrały w horrorze z 1973 r. Zbudowano je jeszcze w 1895 r.",
+        "body": [
+          "Schody przy 36. Ulicy w waszyngtońskiej dzielnicy Georgetown zasłynęły dzięki filmowi „Egzorcysta” z 1973 r., w którym spada z nich ksiądz Karras. Dziś nazywa się je po prostu schodami z „Egzorcysty”.",
+          "Powstały w 1895 r. przy budowie zajezdni tramwajów linowych. Zanim trafiły do filmu, miejscowi nazywali je nieoficjalnie „schodami Hitchcocka”, od mistrza filmowego suspensu."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Exorcist_steps"
+          },
+          {
+            "name": "The Georgetown Metropolitan",
+            "url": "https://georgetownmetropolitan.com/2015/10/30/in-celebration-of-the-exorcist-steps/"
+          }
+        ],
+        "caption": {
+          "credit": "Dmitry K / Wikimedia Commons, CC BY 2.0",
+          "text": "Strome schody z „Egzorcysty” w Georgetown, widziane z dołu."
+        },
+        "insta": {
+          "tytul": "Te schody zagrały w „Egzorcyście”. Wcześniej mówiono na nie „schody Hitchcocka”",
+          "opis": "Stoją w Waszyngtonie od 1895 r. i są dziś atrakcją dla fanów horrorów."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Exorcist_Stairs.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Exorcist_Stairs.jpg",
+          "credit": "Dmitry K / Wikimedia Commons, CC BY 2.0",
+          "alt": "Strome betonowe schody między kamienną ścianą a budynkiem",
+          "caption": "Schody z „Egzorcysty” w Georgetown."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-10",
+        "who": "Przyroda",
+        "initials": "WP",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "Wąs rośliny i kabel od starego telefonu potrafią w połowie zmienić kierunek skrętu. To ma swoją nazwę",
+        "summary": "Spirala, która w jednym miejscu skręca w lewo, a w innym w prawo, to w geometrii „tendril perversion”. Zauważył to już Karol Darwin.",
+        "body": [
+          "Wąsy czepne roślin, np. dyni, oraz spiralne kable słuchawek telefonicznych często mają odcinek, w którym spirala odwraca kierunek skrętu z lewego na prawy. Zjawisko nazywa się po angielsku „tendril perversion”.",
+          "Opisał je już Karol Darwin w 1865 r., pisząc, że wąs rośliny zawsze skręca się w jednej części w jedną stronę, a w drugiej w przeciwną. Dziś badają to fizycy zajmujący się strukturami spiralnymi."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Tendril_perversion"
+          },
+          {
+            "name": "PLOS ONE / PMC",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997338"
+          }
+        ],
+        "caption": {
+          "credit": "Frank Vincentz / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Spiralne wąsy czepne dyni zwyczajnej, czyli rośliny, na której widać to zjawisko."
+        },
+        "insta": {
+          "tytul": "Wąs rośliny potrafi w połowie zmienić kierunek skrętu. Darwin to zauważył",
+          "opis": "Tak samo robi skręcony kabel od starej słuchawki. Fizycy mają na to nazwę: tendril perversion."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Cucurbita_pepo_02_ies.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Cucurbita_pepo_02_ies.jpg",
+          "credit": "Frank Vincentz / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Spiralne wąsy czepne dyni",
+          "caption": "Wąsy czepne dyni zwyczajnej."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-10",

@@ -2,6 +2,10 @@
 window.HYPERS_URLS = {
  "2026-12-10": {
   "luz": [
+   "artykuly/2026-12-10/cypis-diho-i-majki-nagrali-wspolny-numer-kotlet-z-mizeria.html",
+   "artykuly/2026-12-10/major-spz-wydal-singiel-snieg-to-zapowiedz-ep-ki-nie-spac-zwiedzac.html",
+   "artykuly/2026-12-10/studio-bylego-szefa-kreatywnego-blizzarda-zamyka-sie-kilkanascie-dni.html",
+   "artykuly/2026-12-10/ishowspeed-scigal-sie-w-shenzhen-z-najszybszym-robotem-swiata.html",
    "artykuly/2026-12-10/powrot-rancza-podzielil-widzow-drwal-rebajlo-nazwal-nowy-sezon.html",
    "artykuly/2026-12-10/kordian-cieslik-z-ewa-godlewska-odwiedzili-bezdomnych-mieszkajacych.html",
    "artykuly/2026-12-10/dudek-p56-wydal-album-philip-ragga-2-to-jego-19-solowy-material.html",
@@ -10,6 +14,11 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-10/linus-tech-tips-zrobil-wtyczke-ktora-chowa-nachalne-ai-w-google-docs.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-10/w-1923-r-dzokej-wygral-wyscig-konny-choc-w-jego-trakcie-zmarl-na-zawal.html",
+   "artykuly/2026-12-10/elektronicy-zartuja-ze-uklady-dzialaja-dzieki-magicznemu-dymowi-gdy.html",
+   "artykuly/2026-12-10/w-angielskim-dartmouth-jest-stacja-kolejowa-przy-ktorej-nigdy-nie.html",
+   "artykuly/2026-12-10/schody-z-egzorcysty-w-waszyngtonie-sa-atrakcja-turystyczna.html",
+   "artykuly/2026-12-10/was-rosliny-i-kabel-od-starego-telefonu-potrafia-w-polowie-zmienic.html",
    "artykuly/2026-12-10/na-synaju-jest-niebieska-pustynia-onz-dalo-artyscie-10-ton-farby.html",
    "artykuly/2026-12-10/artystka-poprosila-ai-o-obraz-najbardziej-rozny-od-podpowiedzi.html",
    "artykuly/2026-12-10/australijczycy-strasza-turystow-drop-bearem-drapieznym-koala-ktory.html",
