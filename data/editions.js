@@ -1,5 +1,484 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-10": {
+    "date": "2026-12-10",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-09",
+        "who": "DRWAL Rębajło",
+        "initials": "DR",
+        "category": "Telewizja",
+        "hype": 3,
+        "title": "Powrót „Rancza” podzielił widzów. Drwal Rębajło nazwał nowy sezon „propagandą postępowości”",
+        "summary": "TVP1 wróciło z „Ranczem” po dziesięciu latach, a część widzów skrytykowała polityczne wątki serialu. Drwal Rębajło nagrał o tym 35-minutowy materiał, a producent Maciej Strzembosz odpowiada krytykom.",
+        "body": [
+          "Nowy, 11. sezon „Rancza” wystartował w niedzielę 6 grudnia w TVP1. To sześć odcinków emitowanych w niedziele o 20:20, wszystkie wyreżyserował Wojciech Adamczyk. Akcja dzieje się dziesięć lat po ostatnim sezonie.",
+          "Po premierze w komentarzach pod postami oficjalnego profilu serialu pojawiło się sporo krytyki: widzowie pisali o jednostronnych politycznych wątkach, słabych dialogach i grze aktorskiej. Opisały to m.in. Eska i „Super Express”.",
+          "9 grudnia Drwal Rębajło opublikował 35-minutowy film „Nowe RANCZO to PROPAGANDA »POSTĘPOWOŚCI«”. W opisie ironizuje, że serial „nauczy” widzów tolerancji i postępowości. Do odczytu 10 grudnia o 6:16 film miał ok. 80 tys. wyświetleń, ponad 4 tys. polubień i ok. 780 komentarzy. Najwyżej oceniane komentarze krytykują wątki serialu i to, że powstał za publiczne pieniądze.",
+          "Producent Maciej Strzembosz odpowiedział krytykom w długim wpisie na Facebooku. Przekonywał, że alkohol i polityka zawsze były w „Ranczu”, a wątki w Warszawie wynikają z tego, że tam jest pałac prezydencki. Poprosił widzów, by poczekali z oceną do szóstego odcinka."
+        ],
+        "sources": [
+          {
+            "name": "DRWAL Rębajło / YouTube",
+            "url": "https://www.youtube.com/watch?v=71BCRlUgdY0",
+            "origin": true
+          },
+          {
+            "name": "Eska",
+            "url": "https://www.eska.pl/rozrywka/hotplota/powrot-rancza-do-tvp-1-widzowie-ostro-krytykuja-pierwszy-odcinek-aa-yRa8-oghj-StV7.html"
+          },
+          {
+            "name": "Super Express",
+            "url": "https://www.se.pl/wiadomosci/exclusive/producent-rancza-nie-wytrzymal-stanal-murem-za-serialem-rozni-madrale-wyrokuja-aa-hdb2-1ncc-MJKt.html"
+          },
+          {
+            "name": "GRY-Online",
+            "url": "https://www.gry-online.pl/newsroom/doczekalo-sie-130-odcinkow-i-po-10-latach-wraca-nowa-odslone-kult/zf3163b"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=71BCRlUgdY0",
+        "caption": {
+          "credit": "DRWAL Rębajło / YouTube",
+          "text": "Miniatura filmu, w którym Drwal Rębajło krytykuje nowy sezon „Rancza”. To jeden z najgłośniejszych głosów w dyskusji, która wybuchła po niedzielnej premierze w TVP1."
+        },
+        "insta": {
+          "tytul": "„Ranczo” wróciło po 10 latach i od razu poszła awantura",
+          "opis": "Część widzów zarzuca serialowi politykę, Drwal Rębajło nazwał go „propagandą postępowości”. Producent odpisuje: polityka zawsze tam była."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/71BCRlUgdY0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/71BCRlUgdY0/hqdefault.jpg",
+          "credit": "DRWAL Rębajło / YouTube",
+          "href": "https://www.youtube.com/watch?v=71BCRlUgdY0",
+          "alt": "Miniatura filmu Drwala Rębajło o nowym sezonie „Rancza”",
+          "caption": "Kadr z filmu Drwala Rębajło o nowym „Ranczu”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-09",
+        "who": "Kordian Cieślik",
+        "initials": "KC",
+        "category": "Pomoc",
+        "hype": 2,
+        "title": "Kordian Cieślik z Ewą Godlewską odwiedzili bezdomnych mieszkających w skrajnych warunkach",
+        "summary": "Kordian Cieślik pokazał w krótkim filmie wizytę u osób bezdomnych, którą odbył razem z Ewą Godlewską. Widzowie w komentarzach chwalą akcję.",
+        "body": [
+          "Kordian Cieślik opublikował 9 grudnia na YouTube krótki film zatytułowany „Przedwczoraj wraz z Ewą Godlewską odwiedziliśmy osoby bezdomne mieszkające w skrajnych warunkach”.",
+          "Materiał trwa 47 sekund i nie ma opisu. Do odczytu 10 grudnia o 6:16 obejrzało go niecałe 4 tys. osób.",
+          "Widzowie w komentarzach w większości dziękują za pomoc. Pojawiają się też głosy, że ludziom śpiącym w namiotach przy mrozie potrzebny jest przede wszystkim dach nad głową."
+        ],
+        "sources": [
+          {
+            "name": "Kordian Cieślik / YouTube",
+            "url": "https://www.youtube.com/shorts/M8YsyFJHPGs",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/M8YsyFJHPGs",
+        "caption": {
+          "credit": "Kordian Cieślik / YouTube",
+          "text": "Kadr z krótkiego filmu, w którym Kordian Cieślik pokazuje wizytę u osób bezdomnych. Tytuł filmu mówi, że byli tam razem z Ewą Godlewską dwa dni przed publikacją."
+        },
+        "insta": {
+          "tytul": "Kordian Cieślik pojechał z pomocą do bezdomnych",
+          "opis": "Razem z Ewą Godlewską odwiedzili ludzi, którzy mieszkają w naprawdę skrajnych warunkach. Przy tych mrozach to ma znaczenie."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/M8YsyFJHPGs/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/M8YsyFJHPGs/hqdefault.jpg",
+          "credit": "Kordian Cieślik / YouTube",
+          "href": "https://www.youtube.com/shorts/M8YsyFJHPGs",
+          "alt": "Kadr z filmu Kordiana Cieślika o wizycie u osób bezdomnych",
+          "caption": "Kadr z filmu Kordiana Cieślika."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-09",
+        "who": "Dudek P56",
+        "initials": "DP",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Dudek P56 wydał album „Philip Ragga 2”. To jego 19. solowy materiał",
+        "summary": "Raper ruszył z oficjalnym odsłuchem płyty „Philip Ragga 2” na swoim kanale. Całą muzykę zrobił francuski producent Matt Tosi.",
+        "body": [
+          "Dudek P56 rozpoczął 9 grudnia na swoim kanale YouTube oficjalny odsłuch albumu „Philip Ragga 2”. Płyta jest już w serwisach cyfrowych, a fizyczną wersję można zamówić w sklepie rapera.",
+          "Według opisu to 19. solowy materiał w dorobku Dudka, a łącznie ma on na koncie 27 wydawnictw, w tym 8 wspólnych projektów z innymi artystami.",
+          "Za bity, produkcję i mastering odpowiada francuski producent Matt Tosi, z którym Dudek pracował już przy poprzedniej płycie nagranej z Daną. Album zapowiadały wcześniej single „Nie ma Ciebie beze mnie”, „Best Friends” i „Bletki”, a na płycie są goście z polskiej sceny rapowej."
+        ],
+        "sources": [
+          {
+            "name": "Dudek P56 / YouTube",
+            "url": "https://www.youtube.com/shorts/jqVNQbV648M",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/jqVNQbV648M",
+        "caption": {
+          "credit": "Dudek P56 / YouTube",
+          "text": "Kadr z oficjalnego odsłuchu utworu „456 markerem” z nowej płyty. W opisie tego filmu raper podał szczegóły albumu „Philip Ragga 2”."
+        },
+        "ig": [
+          "dudek_p56_"
+        ],
+        "insta": {
+          "tytul": "Dudek P56 wypuścił „Philip Ragga 2”",
+          "opis": "To już jego 19. solowa płyta. Całą muzykę zrobił Francuz Matt Tosi, a w gościach czołówka polskiego rapu."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/jqVNQbV648M/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/jqVNQbV648M/hqdefault.jpg",
+          "credit": "Dudek P56 / YouTube",
+          "href": "https://www.youtube.com/shorts/jqVNQbV648M",
+          "alt": "Kadr z odsłuchu utworu Dudka P56 „456 markerem”",
+          "caption": "Kadr z odsłuchu albumu „Philip Ragga 2”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-09",
+        "who": "izak",
+        "initials": "IZ",
+        "category": "E-sport",
+        "hype": 3,
+        "title": "Izak nagrał półtoragodzinny wywiad ze Snaxem o drodze „od chłopca do legendy”",
+        "summary": "Na kanale izak LIVE pojawiła się ponad 90-minutowa rozmowa ze Snaxem, jedną z największych postaci polskiego Counter-Strike'a.",
+        "body": [
+          "9 grudnia na kanale izak LIVE ukazał się wywiad „OD CHŁOPCA do LEGENDY! Wywiad ze Snaxem”. Rozmowa trwa ponad półtorej godziny.",
+          "Snax, czyli Janusz Pogorzelski, to jeden z najbardziej utytułowanych polskich graczy Counter-Strike'a. Tytuł wywiadu zapowiada rozmowę o jego drodze od początków do sceny profesjonalnej.",
+          "Do odczytu 10 grudnia o 6:16 film miał ok. 22 tys. wyświetleń. Widzowie w komentarzach chwalą rozmowę."
+        ],
+        "sources": [
+          {
+            "name": "izak LIVE / YouTube",
+            "url": "https://www.youtube.com/watch?v=qHy0aHh0rE4",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=qHy0aHh0rE4",
+        "caption": {
+          "credit": "izak LIVE / YouTube",
+          "text": "Miniatura wywiadu izaka ze Snaxem. Rozmowa trwa ponad 90 minut i według tytułu opowiada drogę Snaxa od początków do statusu legendy CS."
+        },
+        "insta": {
+          "tytul": "Izak posadził Snaxa na półtorej godziny rozmowy",
+          "opis": "Wywiad o tym, jak chłopak z Polski stał się legendą Counter-Strike'a. Długi, ale fani CS i tak obejrzą."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/qHy0aHh0rE4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/qHy0aHh0rE4/hqdefault.jpg",
+          "credit": "izak LIVE / YouTube",
+          "href": "https://www.youtube.com/watch?v=qHy0aHh0rE4",
+          "alt": "Miniatura wywiadu izaka ze Snaxem",
+          "caption": "Kadr z wywiadu izaka ze Snaxem."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Post Malone",
+        "initials": "PM",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Post Malone trafi do Fortnite'a. Epic pokazał animowany zwiastun",
+        "summary": "Fortnite zapowiedział, że raper Post Malone wkrótce pojawi się w grze. Zwiastun miksuje animację i postać muzyka.",
+        "body": [
+          "9 grudnia oficjalny kanał Fortnite'a opublikował zwiastun „Post Malone is transporting into Fortnite”. Według opisu muzyk „wkrótce” wyląduje w grze, dokładnej daty nie podano.",
+          "To kolejny muzyk w Fortnicie, wcześniej w grze pojawili się m.in. The Weeknd i Tyler, the Creator.",
+          "Do odczytu 10 grudnia o 6:16 zwiastun miał ok. 305 tys. wyświetleń. Najczęściej lajkowane komentarze żartują, że Post Malone powinien był zagrać postać Captain X z obecnego sezonu."
+        ],
+        "sources": [
+          {
+            "name": "Fortnite / YouTube",
+            "url": "https://www.youtube.com/shorts/MbdufzrB64A",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/MbdufzrB64A",
+        "caption": {
+          "credit": "Fortnite / YouTube",
+          "text": "Kadr z oficjalnego zwiastuna, w którym Fortnite zapowiada przyjście Post Malone'a do gry. Data premiery skórki nie padła w opisie."
+        },
+        "insta": {
+          "tytul": "Post Malone wbija do Fortnite'a",
+          "opis": "Epic wrzucił zwiastun i napisał tylko, że „wkrótce”. Fani i tak mają jedną uwagę: powinien być Captainem X."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/MbdufzrB64A/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/MbdufzrB64A/hqdefault.jpg",
+          "credit": "Fortnite / YouTube",
+          "href": "https://www.youtube.com/shorts/MbdufzrB64A",
+          "alt": "Kadr ze zwiastuna Post Malone w Fortnite",
+          "caption": "Kadr ze zwiastuna Fortnite z Post Malone'em."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-09",
+        "who": "Linus Tech Tips",
+        "initials": "LT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips zrobił wtyczkę, która chowa nachalne AI w Google Docs i Gmailu",
+        "summary": "Ekipa LTT uznała, że przycisków do Gemini w narzędziach Google jest za dużo, i napisała rozszerzenie do przeglądarki, które je ukrywa. Wtyczkę udostępnili za darmo.",
+        "body": [
+          "W filmie „I can't stand all this AI...” Linus Tech Tips narzeka, że w Google Docs i Gmailu jest kilkanaście sposobów na wywołanie Gemini. Ekipa postanowiła zrobić rozszerzenie do przeglądarki, które usuwa te elementy.",
+          "Jak piszą w opisie, wtyczkę zbudowali z pomocą AI, i to na darmowym planie. Udostępnili ją na forum LTT jako domenę publiczną, bez wsparcia i gwarancji, że zadziała.",
+          "Do odczytu 10 grudnia o 6:16 film miał ok. 565 tys. wyświetleń i ponad 1,2 tys. komentarzy. Najpopularniejszy komentarz żartuje, że Linus zapomniał poprosić AI, by „nie robiło błędów”."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=HM4pCw4nrFY",
+            "origin": true
+          },
+          {
+            "name": "Forum Linus Tech Tips",
+            "url": "https://linustechtips.com/topic/1645121-ai-ruined-google-docs-i-removed-it/"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=HM4pCw4nrFY",
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "Miniatura filmu, w którym LTT buduje wtyczkę ukrywającą Gemini w narzędziach Google. Rozdziały filmu pokazują cały proces, od skryptu po gotowe rozszerzenie."
+        },
+        "insta": {
+          "tytul": "Linus miał dość AI w Google Docs, więc je wyłączył",
+          "opis": "Ekipa LTT napisała wtyczkę, która chowa przyciski Gemini w Docs i Gmailu. Ironia: zrobili ją z pomocą AI 🙃"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/HM4pCw4nrFY/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/HM4pCw4nrFY/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=HM4pCw4nrFY",
+          "alt": "Miniatura filmu Linus Tech Tips o AI w narzędziach Google",
+          "caption": "Kadr z filmu Linus Tech Tips."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-10",
+        "who": "Egipt",
+        "initials": "EG",
+        "category": "Sztuka",
+        "hype": 3,
+        "title": "Na Synaju jest „Niebieska Pustynia”: ONZ dało artyście 10 ton farby, by pomalował skały",
+        "summary": "W 1980 r. belgijski artysta Jean Verame pomalował na niebiesko głazy na pustyni Synaj, by uczcić pokój Egiptu z Izraelem.",
+        "body": [
+          "Po podpisaniu traktatu pokojowego między Egiptem a Izraelem w 1979 r. Jean Verame przyjechał na Synaj, by namalować „linię pokoju”. Zgodę dał mu prezydent Anwar Sadat, a ONZ przekazało mu dziesięć ton farby.",
+          "Pomalowane skały leżą w pobliżu Świętej Katarzyny i do dziś nazywa się to miejsce Niebieską Pustynią."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Blue_Desert"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/travel/story/20180626-the-egyptian-hike-thats-rewriting-history"
+          }
+        ],
+        "caption": {
+          "credit": "Ibrahim.ID / Wikimedia Commons, CC BY-SA 4.0",
+          "text": "Niebieskie głazy na Synaju. Tak wygląda dzieło Jeana Verame'a ponad 40 lat po pomalowaniu."
+        },
+        "insta": {
+          "tytul": "ONZ dało gościowi 10 ton farby, a on pomalował pustynię na niebiesko",
+          "opis": "Tak w 1980 r. belgijski artysta uczcił pokój Egiptu z Izraelem. Niebieskie skały na Synaju stoją do dziś."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Blue_Desert%2C_Sinai%2C_Egypt.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Blue_Desert,_Sinai,_Egypt.jpg",
+          "credit": "Ibrahim.ID / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Skały pomalowane na niebiesko na pustyni Synaj",
+          "caption": "Niebieska Pustynia na Synaju."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-10",
+        "who": "Sztuczna inteligencja",
+        "initials": "AI",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Artystka poprosiła AI o obraz „najbardziej różny od podpowiedzi” i dostała wciąż tę samą starszą kobietę",
+        "summary": "Postać nazwana Loab pojawiała się w generatorze obrazów, gdy Steph Maj Swanson prosiła o przeciwieństwo swojej podpowiedzi. Wątek o tym stał się viralem w 2022 r.",
+        "body": [
+          "W kwietniu 2022 r. artystka Steph Maj Swanson (Supercomposite) testowała generator obrazów, prosząc o coś „jak najbardziej różnego od podpowiedzi”. Według jej relacji model uparcie pokazywał tę samą starszą kobietę, którą nazwała Loab.",
+          "Jej wątek na Twitterze stał się viralem, a o Loab pisały media na całym świecie jako o dziwnym efekcie działania AI."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Loab"
+          },
+          {
+            "name": "ABC News",
+            "url": "https://www.abc.net.au/news/2022-11-26/loab-age-of-artificial-intelligence-future/101678206"
+          }
+        ],
+        "caption": {
+          "credit": "Supercomposite (obraz wygenerowany przez AI) / Wikimedia Commons, domena publiczna",
+          "text": "Jeden z obrazów Loab wygenerowanych przez AI. To fikcyjna postać, nie prawdziwa osoba."
+        },
+        "insta": {
+          "tytul": "AI na „przeciwieństwo” podpowiedzi rysowało ciągle tę samą kobietę",
+          "opis": "Artystka nazwała ją Loab i opisała to w 2022 r. na Twitterze. Internet do dziś ma ciarki."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/AI_generated_image_of_Loab_character.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:AI_generated_image_of_Loab_character.jpg",
+          "credit": "Supercomposite (obraz wygenerowany przez AI) / Wikimedia Commons, domena publiczna",
+          "alt": "Wygenerowany przez AI obraz fikcyjnej postaci Loab",
+          "caption": "Loab, postać z obrazów AI."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-10",
+        "who": "Australia",
+        "initials": "AU",
+        "category": "Przyroda",
+        "hype": 3,
+        "title": "Australijczycy straszą turystów „drop bearem”: drapieżnym koalą, który spada na głowę z drzewa",
+        "summary": "Drop bear to żart z australijskiego folkloru. Prawdziwe koale są spokojnymi roślinożercami i nie są nawet niedźwiedziami.",
+        "body": [
+          "Według legendy drop bear to duży, mięsożerny krewny koali, który czai się w koronach drzew i zeskakuje na przechodzących pod nimi ludzi. Opowieści o nim służą głównie do straszenia turystów.",
+          "Badacze zauważają, że zmyślone zwierzę przypomina trochę Thylacoleo, wymarłego drapieżnego torbacza z plejstocenu."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Drop_bear"
+          },
+          {
+            "name": "Slate",
+            "url": "https://slate.com/technology/2013/11/syfy-monsters-scary-species-that-should-be-movie-stars.html"
+          }
+        ],
+        "caption": {
+          "credit": "Diliff / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Koala wspinający się na drzewo. Właśnie z takiego spokojnego zwierzaka Australijczycy zrobili w żartach drapieżnika."
+        },
+        "insta": {
+          "tytul": "W Australii straszą turystów koalą, który spada z drzewa na głowę",
+          "opis": "To „drop bear”, zmyślony drapieżny kuzyn koali. Prawdziwe koale jedzą liście eukaliptusa i nikogo nie atakują."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Koala_climbing_tree.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg",
+          "credit": "Diliff / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Koala wspinający się po pniu drzewa",
+          "caption": "Koala na drzewie."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-10",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 2,
+        "title": "Amerykański generał z XIX wieku miał na imię „States Rights”, czyli „prawa stanów”",
+        "summary": "States Rights Gist dostał imię od politycznej doktryny, którą popierał jego ojciec. Został generałem w czasie wojny secesyjnej.",
+        "body": [
+          "States Rights Gist (1831–1864) był prawnikiem z Karoliny Południowej, a w czasie wojny secesyjnej generałem brygady armii Konfederacji.",
+          "Imię wybrał mu ojciec, zwolennik polityka Johna C. Calhouna, na cześć doktryny praw stanów."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/States_Rights_Gist"
+          },
+          {
+            "name": "Harvard Gazette",
+            "url": "https://news.harvard.edu/gazette/story/2012/03/blue-gray-and-crimson/"
+          }
+        ],
+        "caption": {
+          "credit": "Autor nieznany / Wikimedia Commons, domena publiczna",
+          "text": "Portret States Rights Gista w mundurze. To właśnie generał, który dostał imię od politycznego hasła."
+        },
+        "insta": {
+          "tytul": "Jego imię brzmiało dosłownie „Prawa Stanów”",
+          "opis": "States Rights Gist był generałem w wojnie secesyjnej. Imię dał mu ojciec, fan politycznej doktryny."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/StatesRightsGist.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:StatesRightsGist.jpg",
+          "credit": "Autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Portret States Rights Gista w mundurze",
+          "caption": "States Rights Gist."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-10",
+        "who": "Wrestling",
+        "initials": "WR",
+        "category": "Sport",
+        "hype": 3,
+        "title": "W wrestlingu udawanie, że wszystko na ringu jest prawdziwe, ma swoją nazwę: kayfabe",
+        "summary": "Kayfabe to przedstawianie wyreżyserowanych postaci, konfliktów i fabuł jako prawdziwych. Słowo weszło też do potocznego języka.",
+        "body": [
+          "Zapaśnicy w wrestlingu grają postacie i odgrywają zaplanowane rywalizacje, ale przedstawia się je widzom jak prawdziwe. To właśnie kayfabe, a wyjście z roli nazywa się „łamaniem kayfabe”, podobnie jak aktor wychodzący z postaci.",
+          "Dziś słowo opisuje też każde celowe zacieranie granicy między fikcją a rzeczywistością, np. w polityce czy mediach społecznościowych."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Kayfabe"
+          },
+          {
+            "name": "Josephine Riesman",
+            "url": "https://josie.zone/welcome-to-neokayfabe"
+          }
+        ],
+        "caption": {
+          "credit": "Autor nieznany / Wikimedia Commons, domena publiczna",
+          "text": "Wrestler Sgt. Slaughter z menedżerem The Grand Wizard. Obaj grali postacie, które publiczność miała brać za prawdziwe."
+        },
+        "insta": {
+          "tytul": "W wrestlingu udawanie, że wszystko jest na serio, ma swoją nazwę",
+          "opis": "To kayfabe. Zapaśnicy grają role i kłótnie, ale nie przyznają, że to scenariusz. Słowo weszło nawet do języka mediów."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Sgt._Slaughter_and_The_Grand_Wizard_%28cropped_again%29.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Sgt._Slaughter_and_The_Grand_Wizard_(cropped_again).png",
+          "credit": "Autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Wrestler Sgt. Slaughter i menedżer The Grand Wizard",
+          "caption": "Sgt. Slaughter i The Grand Wizard."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-09": {
     "date": "2026-12-09",
     "ryby": [],

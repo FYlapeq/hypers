@@ -1,5 +1,22 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-10": {
+  "luz": [
+   "artykuly/2026-12-10/powrot-rancza-podzielil-widzow-drwal-rebajlo-nazwal-nowy-sezon.html",
+   "artykuly/2026-12-10/kordian-cieslik-z-ewa-godlewska-odwiedzili-bezdomnych-mieszkajacych.html",
+   "artykuly/2026-12-10/dudek-p56-wydal-album-philip-ragga-2-to-jego-19-solowy-material.html",
+   "artykuly/2026-12-10/izak-nagral-poltoragodzinny-wywiad-ze-snaxem-o-drodze-od-chlopca.html",
+   "artykuly/2026-12-10/post-malone-trafi-do-fortnite-a-epic-pokazal-animowany-zwiastun.html",
+   "artykuly/2026-12-10/linus-tech-tips-zrobil-wtyczke-ktora-chowa-nachalne-ai-w-google-docs.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-10/na-synaju-jest-niebieska-pustynia-onz-dalo-artyscie-10-ton-farby.html",
+   "artykuly/2026-12-10/artystka-poprosila-ai-o-obraz-najbardziej-rozny-od-podpowiedzi.html",
+   "artykuly/2026-12-10/australijczycy-strasza-turystow-drop-bearem-drapieznym-koala-ktory.html",
+   "artykuly/2026-12-10/amerykanski-general-z-xix-wieku-mial-na-imie-states-rights-czyli.html",
+   "artykuly/2026-12-10/w-wrestlingu-udawanie-ze-wszystko-na-ringu-jest-prawdziwe-ma-swoja.html"
+  ]
+ },
  "2026-12-09": {
   "luz": [
    "artykuly/2026-12-09/swiateczna-piosenka-ewy-makowki-stala-sie-politycznym-memem.html",
