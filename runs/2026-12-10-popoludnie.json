@@ -1,0 +1,1904 @@
+{
+ "run": {
+  "date": "2026-12-10",
+  "slot": "popoludnie",
+  "generated_at": "2026-12-10T13:16:37.384Z",
+  "candidates": 95,
+  "with_free_image": 32,
+  "ready": 15
+ },
+ "status": {
+  "wiki-pl:Szablon:Czy wiesz": "ok 5",
+  "wiki-en:Template:Did you know": "ok 9",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 8",
+  "rss:Atlas Obscura": "ok 12",
+  "wiki-en:Wikipedia:Recent additions": "ok 134",
+  "rss:Mental Floss": "ok 12",
+  "rss:Smithsonian Smart News": "ok 12",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4267",
+  "drugie-zrodlo": "ok 15/30"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że burmistrz Olecka był piłkarzem?",
+   "article": {
+    "title": "Karol Sobczak (piłkarz)",
+    "url": "https://pl.wikipedia.org/wiki/Karol_Sobczak_(pi%C5%82karz)",
+    "extract": "Karol Sobczak (ur. 27 lutego 1972 w Olecku) – polski piłkarz grający na pozycji pomocnika, trener piłkarski, nauczyciel i samorządowiec, od 2018 burmistrz Olecka."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…ile szympansów przebywa w azylu Tchimpounga?",
+   "article": {
+    "title": "Ośrodek rehabilitacji szympansów Tchimpounga",
+    "url": "https://pl.wikipedia.org/wiki/O%C5%9Brodek_rehabilitacji_szympans%C3%B3w_Tchimpounga",
+    "extract": "Ośrodek rehabilitacji szympansów Tchimpounga (ang. Tchimpounga Chimpanzee Rehabilitation Center), nazywany też azylem Tchimpounga (ang. Tchimpounga Sanctuary) – azyl dla zwierząt w Republice Konga, prowadzony przez Instytut Jane Goodall. Leży w departamencie Kouilou, około 50 km na północ od Pointe-Noire, na terenie rezerwatu przyrody Tchimpounga."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:2006-12-09 Chipanzees D Bruyere.JPG)"
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…co jest gwiazdkowate u wszystkich borzewkowatych?",
+   "article": {
+    "title": "Borzewkowate",
+    "url": "https://pl.wikipedia.org/wiki/Borzewkowate",
+    "extract": "Borzewkowate (Diaperinae) – podrodzina chrząszczy z podrzędu wielożernych i rodziny czarnuchowatych."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 2.0 (File:Diaperis boleti (Linné, 1758) (10015651004).png)"
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak wysoki jest najwyższy komin elektrociepłowni EC-4 w Łodzi?",
+   "article": {
+    "title": "Elektrociepłownia EC-4 w Łodzi",
+    "url": "https://pl.wikipedia.org/wiki/Elektrociep%C5%82ownia_EC-4_w_%C5%81odzi",
+    "extract": "Elektrociepłownia EC-4 w Łodzi (Elektrociepłownia nr 4, potocznie „Czwórka”) – największa elektrociepłownia w Łodzi, należąca do spółki Veolia Energia Łódź, która ma tu swoją siedzibę. Położona jest przy ul. Jadzi Andrzejewskiej 5 na Widzewie. Dysponuje mocą cieplną 820 MW i mocą elektryczną 198 MW. Jej wyższy, 260-metrowy komin jest najważniejszym obiektem nadawczym radia w Łodzi."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:EC 4 Lodz.jpg)"
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że w grzybie znaleźć możesz relikt o czerwonych rogach?",
+   "article": {
+    "title": "Głoworożek hubiak",
+    "url": "https://pl.wikipedia.org/wiki/G%C5%82oworo%C5%BCek_hubiak",
+    "extract": "Głoworożek hubiak (Neomida haemorrhoidalis) – gatunek chrząszcza z rodziny czarnuchowatych i podrodziny borzewkowatych. Zamieszkuje strefę lasów palearktycznej Eurazji od Półwyspu Iberyjskiego i Wielkiej Brytanii po Sachalin i Wyspy Japońskie. Owad saproksyliczny, będący reliktem lasów pierwotnych. Zarówno larwy, jak i postacie dorosłe są grzybożerne."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Neomida_haemorrhoidalis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Neomida_haemorrhoidalis.jpg",
+    "file": "File:Neomida haemorrhoidalis.jpg",
+    "artist": "Stanislav Snäll",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 1222,
+    "height": 1800,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://insektarium.net/coleoptera-2/tenebrionidae-czarnuchowate/neomida-haemorrhoidalis-gloworozek-hubiak/"
+   }
+  },
+  {
+   "id": "c6",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto opracował pierwszą histochemiczną metodę wykrywania witaminy C w tkankach zwierzęcych?",
+   "article": {
+    "title": "Geoffrey Bourne",
+    "url": "https://pl.wikipedia.org/wiki/Geoffrey_Bourne",
+    "extract": "Geoffrey Howard Bourne (ur. 17 listopada 1909 w Perth, zm. 19 lipca 1988 w Nowym Jorku) – australijsko-amerykański anatom, histochemik, badacz żywienia i prymatolog. Opracował pierwszą histochemiczną metodę wykrywania witaminy C w tkankach zwierzęcych."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c7",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto odpowiadał za zaopatrzenie dworu średniowiecznej polskiej królowej w piwo?",
+   "article": {
+    "title": "Piotr Szyp",
+    "url": "https://pl.wikipedia.org/wiki/Piotr_Szyp",
+    "extract": "Piotr Szyp (spotykane także zapisy nazwiska: Schyp, Schip, Schipp, Shyp i Szypp; zm. przed 28 sierpnia 1478 w Krakowie) – dworzanin Elżbiety Rakuszanki, żony Kazimierza IV Jagiellończyka, jej sługa i pokojowiec, wymieniany również jako podskarbi królowej."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c8",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…dlaczego Clarence Ray Carpenter (z prawej na zdjęciu) musiał opłynąć Afrykę z setkami małp?",
+   "article": {
+    "title": "Clarence Ray Carpenter",
+    "url": "https://pl.wikipedia.org/wiki/Clarence_Ray_Carpenter",
+    "extract": "Clarence Ray Carpenter, publikujący jako C.R. Carpenter lub C. Ray Carpenter (ur. 28 listopada 1905 w hrabstwie Lincoln, zm. 1 marca 1975 w Athens) – amerykański psycholog i prymatolog, jeden z pierwszych badaczy, którzy prowadzili systematyczne obserwacje naczelnych w ich środowisku naturalnym.\nW latach 1931–1934, ze wsparciem Roberta Yerkesa z Uniwersytetu Yale, badał wyjce płaszczowe i czepiaki w Panamie, a w 1937, jako uczestnik wyprawy Asiatic Primate Expedition, gibbony białorękie w Syjamie (obecnie Tajlandia)."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Ray Carpenter and Marlin Perkins - DPLA - 4f6de2187c70332f00923c5803c5b8a1.jpg)"
+  },
+  {
+   "id": "c9",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Rogério Ceni: It's not often you see a goalscoring goalkeeper in soccer, much less one with over 100 recorded goals.",
+   "article": {
+    "title": "Rogério Ceni",
+    "url": "https://en.wikipedia.org/wiki/Rog%C3%A9rio_Ceni",
+    "extract": "Rogério Mücke Ceni (Brazilian Portuguese: [ʁoˈʒɛɾiu ˈsẽni]; born 22 January 1973) is a Brazilian professional football coach and former player who is in charge of Bahia. He is considered one of the all-time greatest Brazilian goalkeepers and is recognised by the International Federation of Football History & Statistics as the goalkeeper to have scored the most goals in the history of football. During the height of his career (2005–2008), he was also recognized as one of the best goalkeepers in the world.\nMost of Ceni's vast professional career, which had spanned 25 years and 1,209 official club matches by Sinop (12) and São Paulo (1,197), 1237 total appearances by São Paulo being the player with most matches by the club, and also won 20 major titles, including three Brazilian Leagues, two Copa Libertadores, the 1993 Intercontinental Cup and the 2005 FIFA Club World Cup."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Rogerio-Ceni-Sao-Paulo-Juventude-jun-2022 (cropped).jpg)"
+  },
+  {
+   "id": "c10",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Equestria at War: A mod for Hearts of Iron IV which takes place in the My Little Pony universe",
+   "article": {
+    "title": "Equestria at War",
+    "url": "https://en.wikipedia.org/wiki/Equestria_at_War",
+    "extract": "Equestria at War is a total conversion mod for the grand strategy video game Hearts of Iron IV (2016) based on the animated television series My Little Pony: Friendship Is Magic. Set in a darker version of its fantasy world, it replaces the base game's map with three new continents inhabited by various sapient races featured in the show.\nLike the base game, the player takes control of a country and guides it through conflicts which occur in the world. Instead of World War II, the world's primary conflict is a Changeling invasion of Equestria with the goal of continental domination."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Seikan Tunnel Tappi Shakō Line: The closed funicular that connects an underground train station inside the Seikan Tunnel with a museum.",
+   "article": {
+    "title": "Seikan Tunnel Tappi Shakō Line",
+    "url": "https://en.wikipedia.org/wiki/Seikan_Tunnel_Tappi_Shak%C5%8D_Line",
+    "extract": "The Seikan Tunnel Tappi Shakō Line (青函トンネル竜飛斜坑線, Seikan Tonneru Tappi Shakō-sen; \"Seikan Tunnel Tappi Inclined Tunnel Line\") is a Japanese funicular railway (often referred to as a \"cable car\" in Japan) in Sotogahama, Aomori Prefecture, operated by the Seikan Tunnel Museum.\nThe 3 ft (914 mm) narrow-gauge line descends from the Seikan Tunnel Memorial Hall, near Cape Tappi, into the underground Tappi-Kaitei Station on the Seikan Tunnel, which is one of the longest railway tunnels in the world (which opened in March 1988), second to the Gotthard Base Tunnel in Switzerland that opened in June 2016.\nThe funicular was originally installed to transport workers and goods during construction of the Seikan Tunnel but is now an attraction at the Seikan Tunnel Museum."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 2.0 (File:Seikan Tunnel Kinenkan Station with Mogura-ho.jpg)"
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Erdős–Bacon number: A combination of the degrees of separation from actor Kevin Bacon and mathematician Paul Erdős.",
+   "article": {
+    "title": "Erdős–Bacon number",
+    "url": "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Bacon_number",
+    "extract": "A person's Erdős–Bacon number is the sum of their Erdős number—which measures the \"collaborative distance\" in authoring academic papers between that person and Hungarian mathematician Paul Erdős—and their Bacon number—which represents the number of links, through roles in films, by which the person is separated from American actor Kevin Bacon. The lower the number, the closer a person is to Erdős and Bacon, which reflects a small world phenomenon in academia and entertainment. The lowest possible achievable Erdős–Bacon number is 2, but had Paul Erdős and Kevin Bacon both co-authored a paper and appeared in a film together, they each would have had a Erdős–Bacon of 1.\nTo have a defined Erdős–Bacon number, it is necessary to have both appeared in a film and co-authored an academic paper, although this in and of itself is not sufficient as one's co-authors must have a known chain leading to"
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ghost characters: When your writing system includes 6,355 characters, a few may end up coming out of nowhere.",
+   "article": {
+    "title": "Ghost characters",
+    "url": "https://en.wikipedia.org/wiki/Ghost_characters",
+    "extract": "Ghost characters (Japanese: 幽霊文字, Hepburn: yūrei moji) are erroneous kanji included in the Japanese Industrial Standard, JIS X 0208. Of the 6,355 kanji characters, there are 12 ghost characters."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Lion of Gripsholm Castle: What happens when you tell a taxidermist who doesn't know what a lion is to stuff and mount a lion.",
+   "article": {
+    "title": "Lion of Gripsholm Castle",
+    "url": "https://en.wikipedia.org/wiki/Lion_of_Gripsholm_Castle",
+    "extract": "The Lion of Gripsholm Castle (Swedish: Lejonet på Gripsholms slott) is a taxidermied lion that is presented on a mount in Gripsholm Castle, Sweden. It has been retroactively regarded as poorly executed and comically deformed, drawing amusement and speculation since it was created in the 18th century.\nIn 1731, the dey of Algiers, Baba Abdi, presented King Frederick I of Sweden with a lion, one of the first lions in Scandinavia. When alive, the lion was kept in a cage near Junibacken."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Gripsholm Leo 24 BG.jpg)"
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Human rainbow: A huge gathering of colours.",
+   "article": {
+    "title": "Human rainbow",
+    "url": "https://en.wikipedia.org/wiki/Human_rainbow",
+    "extract": "A human rainbow is where a group of people form a pattern on the ground by placing themselves in the typical characteristics of a rainbow. For example, wearing the colours red, orange, yellow, green, blue, indigo, violet and forming a rainbow arch at the same time. Some human rainbows are formed in celebration of anniversaries and for charitable purposes. These human rainbows usually involve a large number of people participating and this has resulted in world records being broken."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Sable Island: An island off the coast of Canada that was overrun by a population of horses, which evolved to live there.",
+   "article": {
+    "title": "Sable Island",
+    "url": "https://en.wikipedia.org/wiki/Sable_Island",
+    "extract": "Sable Island (French: île de Sable, literally \"island of sand\") is an island in the North Atlantic Ocean, about 300 kilometres (160 nmi) southeast of Halifax, Canada, and about 175 kilometres (95 nmi) southeast of the closest point of mainland Nova Scotia. The island is staffed year-round by employees of Canada's National Parks agency, Parks Canada. The number of people on Sable Island fluctuates throughout the year, rising during the summer months when the island is frequented by researchers and an increased staff complement. Notable for its role in early Canadian history and the Sable Island horse, the island is protected and managed by Parks Canada, which must grant permission prior to any visit."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Sable Island Sentinel-2.jpg)"
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Timekeeping on Mars: How Martians know when they are.",
+   "article": {
+    "title": "Timekeeping on Mars",
+    "url": "https://en.wikipedia.org/wiki/Timekeeping_on_Mars",
+    "extract": "Though no standard exists, numerous calendars and other timekeeping approaches have been proposed for the planet Mars. The most commonly seen in the scientific literature denotes the time of year as the number of degrees on its orbit from the northward equinox, and increasingly there is use of numbering the Martian years beginning at the equinox that occurred April 11, 1955."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Mars_dust_opacities_MER-B_Sol_1205_to_1235.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mars_dust_opacities_MER-B_Sol_1205_to_1235.jpg",
+    "file": "File:Mars dust opacities MER-B Sol 1205 to 1235.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 800,
+    "height": 533,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.giss.nasa.gov/tools/mars24/help/notes.html"
+   }
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Mellified man: A legendary medicinal substance from Arabia involving honey.",
+   "article": {
+    "title": "Mellified man",
+    "url": "https://en.wikipedia.org/wiki/Mellified_man",
+    "extract": "A mellified man, also known as a human mummy confection, was a legendary medicinal substance created by steeping a human cadaver in honey. The concoction is detailed in Chinese medical sources, including the Bencao Gangmu of the 16th century. Relying on a second-hand account, the text reports a story that some elderly men in Arabia, nearing the end of their lives, would submit themselves to a process of mummification in honey to create a healing confection.\nThis process differed from a simple body donation because of the aspect of self-sacrifice; the mellification process would ideally start before death."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Mellified_man.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mellified_man.JPG",
+    "file": "File:Mellified man.JPG",
+    "artist": "Sachem31",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 390,
+    "height": 512,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 5,
+    "closest": "https://outofedenwalk.nationalgeographic.org:443/articles/2015-05-honey-im-dead/"
+   }
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "ISIS-chan: Created by Japanese internet users to purposely offset search results for… the actual thing it was referencing.",
+   "article": {
+    "title": "ISIS-chan",
+    "url": "https://en.wikipedia.org/wiki/ISIS-chan",
+    "extract": "ISIS-chan (ISIS（アイシス）ちゃん, Aishisuchan) is a fictional manga character that originated on the Japanese internet textboard 2channel and was created in 2015 after a series of incidents in which Japanese nationals were kidnapped and beheaded by ISIS.  The character is portrayed as a moe-style girl."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/ISIS_Chan_by_Ellie_Smiley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:ISIS_Chan_by_Ellie_Smiley.jpg",
+    "file": "File:ISIS Chan by Ellie Smiley.jpg",
+    "artist": "Ellie Smiley",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 800,
+    "height": 800,
+    "ok": true
+   },
+   "second_source": {
+    "name": "thetimes.com",
+    "url": "https://www.thetimes.com/article/manga-girl-takes-on-isis-with-a-slice-of-melon-7plckhmgpg3",
+    "title": "Manga girl takes on Isis with a slice of melon",
+    "matched": [
+     "created",
+     "japanese",
+     "internet",
+     "search",
+     "results",
+     "thing"
+    ]
+   }
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bull of Heaven (band): A group that is known for their extremely long albums. Most known for 210: Like a Wall in Which An Insect Lives and Gnaws at a runtime of 5.7 years; their longest album is 310: ΩΣPx0(2^18×5^18)p*k*k*k at 3.343 quindecillion years long.",
+   "article": {
+    "title": "Bull of Heaven (band)",
+    "url": "https://en.wikipedia.org/wiki/Bull_of_Heaven_(band)",
+    "extract": "Bull of Heaven is an American experimental music project formed in Denver, Colorado in 2008. The project originally consisted of Neil Keener and Clayton Counts with help from various contributors. Since Counts' death in 2016, Keener has been the only member.\nBull of Heaven is mainly known for their extremely and exaggeratedly long pieces of music, mainly produced by Counts, with several pieces in their discography ranging from milliseconds to many millions of years long."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Photograph_of_Bull_of_Heaven.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Photograph_of_Bull_of_Heaven.jpg",
+    "file": "File:Photograph of Bull of Heaven.jpg",
+    "artist": "Clayton Counts",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 640,
+    "height": 423,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://bubblesofvenus.blogspot.com/2022/07/interview-with-neil-keener-of-bull-of.html"
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tendril perversion: A geometric phenomenon sometimes observed in helical structures like plant tendrils and telephone handset cords.",
+   "article": {
+    "title": "Tendril perversion",
+    "url": "https://en.wikipedia.org/wiki/Tendril_perversion",
+    "extract": "Tendril perversion is a geometric phenomenon sometimes observed in helical structures in which the direction of the helix transitions between left-handed and right-handed. Such a reversal of chirality is commonly seen in helical plant tendrils and telephone handset cords.\nThe phenomenon was known to Charles Darwin, who wrote in 1865,\n\nA tendril ... invariably becomes twisted in one part in one direction, and in another part in the opposite direction ..."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Cucurbita_pepo_02_ies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cucurbita_pepo_02_ies.jpg",
+    "file": "File:Cucurbita pepo 02 ies.jpg",
+    "artist": "Frank Vincentz",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 800,
+    "height": 700,
+    "ok": true
+   },
+   "second_source": {
+    "name": "ncbi.nlm.nih.gov",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997338",
+    "title": "Structural Transition from Helices to Hemihelices - PMC",
+    "matched": [
+     "tendril",
+     "perversion",
+     "geometric",
+     "observed",
+     "helical",
+     "structures",
+     "plant",
+     "tendrils",
+     "telephone"
+    ]
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Exorcist steps: A set of steps in 36th Street most famous for having the character of Father Karras fall to his death after being possessed.",
+   "article": {
+    "title": "Exorcist steps",
+    "url": "https://en.wikipedia.org/wiki/Exorcist_steps",
+    "extract": "The Exorcist steps are concrete stairs, continuing 36th Street, descending from the corner of Prospect St and 36th St NW, down to a small parking lot, set back from the intersection of M Street NW, Canal Rd NW, and Whitehurst Freeway NW in the Georgetown neighborhood of Washington, D.C., famous for being featured in the 1973 film The Exorcist. The steps were built in 1895 by George Killeen, a prominent local Democratic figure, during construction of the adjacent Capital Traction Company Barn for cable cars, serving as a lightwell and public property access right of way. There is a family legend of George Killeen that the wall's construction was a handshake agreement and that Killeen was never paid for its completion. Before the Exorcist association, the stairs were informally called \"Hitchcock steps\" for famed suspense and horror film director Alfred Hitchcock."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Exorcist_Stairs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Exorcist_Stairs.jpg",
+    "file": "File:Exorcist Stairs.jpg",
+    "artist": "Dmitry K",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 681,
+    "height": 1024,
+    "ok": true
+   },
+   "second_source": {
+    "name": "georgetownmetropolitan.com",
+    "url": "https://georgetownmetropolitan.com/2015/10/30/in-celebration-of-the-exorcist-steps/",
+    "title": "Why Do the Exorcist Steps Exist in the First Place? | The Georgetown Metropolitan",
+    "matched": [
+     "36",
+     "exorcist",
+     "steps",
+     "street",
+     "famous",
+     "having"
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Hanazono Room: An indoor swimming pool in Japan used as the site for many pornographic films.",
+   "article": {
+    "title": "Hanazono Room",
+    "url": "https://en.wikipedia.org/wiki/Hanazono_Room",
+    "extract": "Hanazono Room (Japanese: はなぞのルーム), officially No. 136 Hanazono Room, is an apartment with an indoor swimming pool located in the top floor of the Sun Mall Crest condominium in Shinjuku, Tokyo, Japan.\nOperated by P-Studio, it is infamous for being the filming location of hundreds of Japanese adult videos. Due to its association with Japanese pornography, Hanazono Room and its pool became popularly known as \"The Pool\" (例のプール, Rei no Pūru) or \"That Pool\" (あのプール, Ano Pūru) in the Japanese internet subculture."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Hanazono_Room_appearance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hanazono_Room_appearance.jpg",
+    "file": "File:Hanazono Room appearance.jpg",
+    "artist": "湖の国の王子",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 501,
+    "height": 769,
+    "ok": true
+   },
+   "second_source": {
+    "name": "zenra.net",
+    "url": "https://www.zenra.net/blog/the-legendary-swimming-pool-is-now-closed-for-jav-shoots?fbclid=IwAR2Mt51SkaSXTj_4PMPRHgm8EA71z35DjdyL4piNnB00Kcaq7rUcD0KgBoo",
+    "title": "ZENRA | THE Legendary Swimming l Is Now Closed for JAV Shoots",
+    "matched": [
+     "swimming",
+     "japan",
+     "pornographic"
+    ]
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that the second Masisi cabinet was the last government of Botswana's Democratic Party before the party lost power after nearly six decades in government?",
+   "article": {
+    "title": "Second Masisi cabinet",
+    "url": "https://en.wikipedia.org/wiki/Second_Masisi_cabinet",
+    "extract": "The second Masisi cabinet was the sixteenth government of Botswana headed by President Mokgweetsi Masisi after the Botswana Democratic Party (BDP) formed a majority government following its victory at the general election held on 23 October 2019.\nMasisi began his elected presidential term on 1 November and appointed a new ministry on 6 November, comprising 18 ministers and eight assistant ministers. Slumber Tsogwane was retained as vice-president. The administration ended with the accession of Duma Boko to the presidency on 1 November 2024, after the BDP lost power for the first time since independence at the 2024 Botswana general election."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Mokgweetsi_Masisi_May_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mokgweetsi_Masisi_May_2023.jpg",
+    "file": "File:Mokgweetsi Masisi May 2023.jpg",
+    "artist": "World Intellectual Property Organization",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 566,
+    "height": 788,
+    "ok": true
+   },
+   "second_source": {
+    "name": "africa-press.net",
+    "url": "https://www.africa-press.net/botswana/all-news/botswana-gets-new-infrastructure-minister",
+    "title": "Botswana gets new infrastructure Minister - Botswana",
+    "matched": [
+     "masisi",
+     "cabinet",
+     "botswana",
+     "democratic",
+     "party",
+     "power",
+     "decades"
+    ]
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Musical saw: The least favourite instrument of Ronnie Wood, the Hollies and the Screaming Trees.",
+   "article": {
+    "title": "Musical saw",
+    "url": "https://en.wikipedia.org/wiki/Musical_saw",
+    "extract": "A musical saw, also called a singing saw, is a hand saw used as a musical instrument. Capable of continuous glissando (portamento), the sound creates an ethereal tone, very similar to the theremin. The musical saw is classified as a plaque friction idiophone with direct friction (132.1) under the Hornbostel-Sachs system of musical instrument classification and as a metal sheet played by friction (151) under the revision of the Hornbostel-Sachs classification by the MIMO Consortium."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pascal-Ayerbe-scie-musicale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pascal-Ayerbe-scie-musicale.jpg",
+    "file": "File:Pascal-Ayerbe-scie-musicale.jpg",
+    "artist": "Maron Bouillie",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 600,
+    "height": 642,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.sawlady.com/DifferentSaws.htm"
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ilona Staller: A Hungarian porn star elected to the Italian Parliament.",
+   "article": {
+    "title": "Ilona Staller",
+    "url": "https://en.wikipedia.org/wiki/Ilona_Staller",
+    "extract": "Ilona Anna Staller (born 26 November 1951), known by her stage name Cicciolina, is a Hungarian-Italian former porn star, politician, and singer. Staller gained fame in the early 1970s through her radio show Voulez-vous coucher avec moi? and became widely recognized by her stage name Cicciolina. She appeared in numerous films and gained attention for being the first to bare her breasts on live Italian television in 1978."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ilona_Staller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ilona_Staller.jpg",
+    "file": "File:Ilona Staller.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 199,
+    "height": 283,
+    "ok": true
+   },
+   "second_source": {
+    "name": "telegraph.co.uk",
+    "url": "https://www.telegraph.co.uk/news/uknews/1583034/Porn-star-La-Cicciolina-sues-ex-husband-Jeff-Koons-for-child-support.html",
+    "title": "Porn star La Cicciolina sues ex-husband Jeff Koons for child support",
+    "matched": [
+     "ilona",
+     "staller",
+     "italian"
+    ]
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Supernumerary nipple: A condition in which one has an additional nipple. Apparently 1 in 18 people have this condition.",
+   "article": {
+    "title": "Supernumerary nipple",
+    "url": "https://en.wikipedia.org/wiki/Supernumerary_nipple",
+    "extract": "A supernumerary nipple is an additional instance of nipple occurring in mammals, including humans and monkeys. They are often mistaken for moles. Studies variously report the prevalence of supernumerary nipples as approximately 1 in 18 and 1 in 40.\nThe nipples appear along the two vertical \"milk lines\", which start in the armpit on each side, run down through the typical nipples and end at the groin."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Trzeci_sutek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Trzeci_sutek.jpg",
+    "file": "File:Trzeci sutek.jpg",
+    "artist": "Zureks",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 473,
+    "height": 518,
+    "ok": true
+   },
+   "second_source": {
+    "name": "pmc.ncbi.nlm.nih.gov",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5726502/",
+    "title": "Polythelia in a 13-year old girl - PMC",
+    "matched": [
+     "18",
+     "supernumerary",
+     "nipple",
+     "condition",
+     "people"
+    ]
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Gerbilling: An urban legend about a sexual practice purportedly conducted. It was made popular by South Park.",
+   "article": {
+    "title": "Gerbilling",
+    "url": "https://en.wikipedia.org/wiki/Gerbilling",
+    "extract": "Gerbilling, also known as gerbil stuffing or gerbil shooting, is the alleged sexual practice of inserting a gerbil or other small rodent into one's rectum to obtain stimulation. Gerbilling is considered an urban legend and there is no evidence that the practice has ever occurred in real life. Its existence remains highly dubious, as all rodents have long nails and teeth for digging or burrowing and naturally try to burrow out of any small spaces."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/2008-02-16_Mongolian_gerbil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2008-02-16_Mongolian_gerbil.jpg",
+    "file": "File:2008-02-16 Mongolian gerbil.jpg",
+    "artist": "Gophi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1280,
+    "height": 960,
+    "ok": true
+   },
+   "second_source": {
+    "name": "snopes.com",
+    "url": "http://www.snopes.com/risque/homosex/gerbil.asp",
+    "title": "Richard Gere and the Gerbil | Snopes.com",
+    "matched": [
+     "gerbilling",
+     "urban",
+     "legend",
+     "sexual",
+     "practice",
+     "purportedly",
+     "popular"
+    ]
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Frank Hayes (jockey): A jockey who won by a head despite being dead.",
+   "article": {
+    "title": "Frank Hayes (jockey)",
+    "url": "https://en.wikipedia.org/wiki/Frank_Hayes_(jockey)",
+    "extract": "Frank Hayes (1901 – 4 June 1923) was an Irish horse trainer, stableman and jockey who, on 4 June 1923, at Belmont Park racetrack in Elmont, New York, United States, won a steeplechase despite suffering a fatal heart attack in the latter part of the race."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Frank_Hayes_%28jockey%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Frank_Hayes_(jockey).jpg",
+    "file": "File:Frank Hayes (jockey).jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 424,
+    "height": 821,
+    "ok": true
+   },
+   "second_source": {
+    "name": "cnn.com",
+    "url": "https://www.cnn.com/2018/12/10/sport/frank-hayes-sweet-kiss-belmont-park-intl-spt",
+    "title": "Frank Hayes: The jockey who won a horse race despite being dead | CNN",
+    "matched": [
+     "frank",
+     "hayes",
+     "jockey",
+     "despite"
+    ]
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Names of Soviet origin: In the wake of the Russian Revolution, there was a craze for parents giving names of overtly revolutionary or Soviet inspiration. Examples include \"Vladlen\" (short for Vladimir Lenin), \"Revmir\" (\"Revolution of the world\"), \"Elmira\" (electrification of the world), \"Barrikad\" (barricade) and \"Geliy\" (helium).",
+   "article": {
+    "title": "Names of Soviet origin",
+    "url": "https://en.wikipedia.org/wiki/Names_of_Soviet_origin",
+    "extract": "Given names of Soviet origin appeared in the early history of the Soviet Union, coinciding with the period of intensive word formation, both being part of the so-called \"revolutionary transformation of the society\" with the corresponding fashion of neologisms and acronyms, which Richard Stites characterized as a utopian vision of creating a new reality by means of verbal imagery. They constituted a notable part of the new Soviet phraseology.\nSuch names may be primarily found in Russian persons, and sometimes in Belarusians and Ukrainians, as well as in other minorities of the former USSR (e.g. Tatar)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/%D0%A2%D0%BE%D0%BA%D0%B0%D1%80%D0%B5%D0%B2_%D0%92%D0%B8%D0%BB%D0%BB%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%BE%D0%BA%D0%B0%D1%80%D0%B5%D0%B2_%D0%92%D0%B8%D0%BB%D0%BB%D0%B8.jpg",
+    "file": "File:Токарев Вилли.jpg",
+    "artist": "Mikhail Popov",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 300,
+    "height": 300,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 3,
+    "closest": "http://sites.utoronto.ca/tsq/12/dushechkina12.shtml"
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Shakespeare apocrypha: Anti-Stratfordians (see \"Shakespeare authorship question\" below) can take heart that there really are works attributed to Shakespeare that weren't written by him!",
+   "article": {
+    "title": "Shakespeare apocrypha",
+    "url": "https://en.wikipedia.org/wiki/Shakespeare_apocrypha",
+    "extract": "The Shakespeare apocrypha refers to a group of plays and poems that have sometimes been attributed to William Shakespeare, either individually or collaboratively, but whose authorship is disputed for various reasons. The issue is distinct from the Shakespearean authorship question, which concerns the authorship of the works traditionally attributed to Shakespeare."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Third_folio.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Third_folio.JPG",
+    "file": "File:Third folio.JPG",
+    "artist": "Philip Chetwinde",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 491,
+    "height": 767,
+    "ok": true
+   },
+   "second_source": {
+    "name": "rsc.org.uk",
+    "url": "https://www.rsc.org.uk/news/thomas-cromwell-in-shakespeare",
+    "title": "Thomas Cromwell in Shakespeare | Royal Shakespeare Company",
+    "matched": [
+     "shakespeare",
+     "stratfordians",
+     "there",
+     "really",
+     "works",
+     "attributed",
+     "written"
+    ]
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Josip Šimunić: A Croatian footballer booked three times before being sent off in the 2006 World Cup, and also known for giving Ustaše chants to the crowd.",
+   "article": {
+    "title": "Josip Šimunić",
+    "url": "https://en.wikipedia.org/wiki/Josip_%C5%A0imuni%C4%87",
+    "extract": "Josip \"Joe\" Šimunić (Croatian pronunciation: [jǒsip ʃǐmunitɕ]; born 18 February 1978) is a former professional footballer who played as a centre-back.\nBorn in Australia to Bosnian Croat parents, Šimunić started his career at Melbourne Knights, then moved to Germany where he spent 14 seasons in the Bundesliga with Hamburger SV, Hertha BSC and TSG 1899 Hoffenheim before finishing his career in Croatia with Dinamo Zagreb.\nŠimunić played for Croatia from 2001 to 2013, appearing in five major tournaments – the 2002 and 2006 World Cups as well as the 2004, 2008 and 2012 European Championships – and is the sixth-most-capped player in the history of the Croatia national team."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%9A%D0%B8%D0%B5%D0%B2_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%97%D0%B0%D0%B3%D1%80%D0%B5%D0%B1_2-0._3_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_276854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%9A%D0%B8%D0%B5%D0%B2_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%97%D0%B0%D0%B3%D1%80%D0%B5%D0%B1_2-0._3_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_276854.jpg",
+    "file": "File:Матч «Динамо» Киев - «Динамо» Загреб 2-0. 3 октября 2012 года — 276854.jpg",
+    "artist": "Dynamomania.com",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 600,
+    "height": 400,
+    "ok": true
+   },
+   "second_source": {
+    "name": "smh.com.au",
+    "url": "https://www.smh.com.au/sport/soccer/documentary-helps-josip-simunic-continue-his-fight-to-clear-his-name-after-fifa-ban-20160204-gmleu8.html",
+    "title": "Documentary helps Josip Simunic continue his fight to clear his name after FIFA ban",
+    "matched": [
+     "2006",
+     "josip",
+     "simunic",
+     "croatian",
+     "three",
+     "times",
+     "world",
+     "ustase"
+    ]
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Snail racing: Ready, steady, slow!",
+   "article": {
+    "title": "Snail racing",
+    "url": "https://en.wikipedia.org/wiki/Snail_racing",
+    "extract": "Snail racing is a form of humorous entertainment that involves the racing of two or more air-breathing land snails. Usually the garden snail (Cornu aspersum) is used. This species is native to Europe, but has been accidentally introduced to many countries all over the world.\nThere are numerous snail racing events in different places around the world, though the majority take place in the United Kingdom."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Melb_cup_07_041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Melb_cup_07_041.jpg",
+    "file": "File:Melb cup 07 041.jpg",
+    "artist": "Simon Jardine",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 800,
+    "height": 600,
+    "ok": true
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Magic smoke: When a chip fails, it's because the smoke has gotten out.",
+   "article": {
+    "title": "Magic smoke",
+    "url": "https://en.wikipedia.org/wiki/Magic_smoke",
+    "extract": "Magic smoke (also factory smoke, blue smoke, or the genie) is a humorous name for the caustic smoke produced by severe electrical over-stress of electronic circuits or components, causing overheating and an accompanying release of smoke. The smoke typically smells of burning plastic and other chemicals. The color of the smoke depends on which component is overheating, but it is commonly blue, grey, or white. Minor overstress eventually results in component failure, but without pyrotechnic display or release of smoke."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Magic_smoke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Magic_smoke.jpg",
+    "file": "File:Magic smoke.jpg",
+    "artist": "Ninjayeti at English Wikipedia",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1028,
+    "height": 769,
+    "ok": true
+   },
+   "second_source": {
+    "name": "catb.org",
+    "url": "http://www.catb.org/jargon/html/M/magic-smoke.html",
+    "title": "magic smoke",
+    "matched": [
+     "magic",
+     "smoke",
+     "because"
+    ]
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Abel Ramírez Águilar: A Mexican sculptor who made a name for himself in ice and snow sculpture after winning gold at the 1992 Winter Olympics.",
+   "article": {
+    "title": "Abel Ramírez Águilar",
+    "url": "https://en.wikipedia.org/wiki/Abel_Ram%C3%ADrez_%C3%81guilar",
+    "extract": "Abel Ramírez Águilar (22 May 1943 – 19 July 2021)  was a Mexican sculptor who won many prizes not only for traditional pieces in wood, stone and metal, but also for ice and snow sculptures in the United States, Canada, Japan and Europe. He was trained as a sculptor in Mexico and the Netherlands and has exhibited his work individually and collectively since the 1960s. He discovered snow and ice sculpting while visiting Quebec in the 1980s, first experiencing snow in his forties. The challenge intrigued him and he began sculpting this medium as an amateur."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Abel_Ram%C3%ADrez_%C3%81guilar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Abel_Ram%C3%ADrez_%C3%81guilar.jpg",
+    "file": "File:Abel Ramírez Águilar.jpg",
+    "artist": "MarianaPA, Escasalv, erickdavid_perez",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 447,
+    "height": 555,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://mexico.as.com/mexico/2021/07/21/tikitakas/1626902559_415426.html"
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Sam Hyde: A transgressive American comedian blamed for numerous terrorist attacks and killings.",
+   "article": {
+    "title": "Sam Hyde",
+    "url": "https://en.wikipedia.org/wiki/Sam_Hyde",
+    "extract": "Samuel Whitcomb Hyde (born April 16, 1985) is an American comedian and a co-founder of the sketch comedy group Million Dollar Extreme (MDE), alongside Nick Rochefort and Charls Carroll. MDE gained notoriety on YouTube for their provocative, anti-sketch style and public pranks, including trolling staged performances at conventions and comedy clubs that pushed social boundaries and courted controversy. Widespread public attention followed one such satirical TEDx talk.\nHyde and MDE created the television series Million Dollar Extreme Presents: World Peace, which aired on Adult Swim in 2016."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Sam_Hyde_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sam_Hyde_crop.jpg",
+    "file": "File:Sam Hyde crop.jpg",
+    "artist": "Million Dollar Extreme",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 471,
+    "height": 513,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.buzzfeednews.com/article/josephbernstein/the-alt-right-has-its-own-comedy-tv-show-on-a-time-warner-ne"
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Plants used as musical instruments: Ever seen someone playing the cactus?",
+   "article": {
+    "title": "Plants used as musical instruments",
+    "url": "https://en.wikipedia.org/wiki/Plants_used_as_musical_instruments",
+    "extract": "Live plants have been used as musical instruments, especially in electronic music.\nLive plants can be used as electronic musical instrument by running a weak electric current through them and by amplifying the way the current is changed when the plants are touched, or by applying contact microphones and amplifying the projection and tone of the sounds produced when handling them.\nJohn Cage composed Child of Tree (1975) and Branches (1976) for what he described as \"amplified plant materials\". Cage was a proponent of chance music and felt that the organic nature of music without man-made instruments was very strong and influential."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Geohintonia_mexicana0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Geohintonia_mexicana0.jpg",
+    "file": "File:Geohintonia mexicana0.jpg",
+    "artist": "Christer Johansson",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "width": 800,
+    "height": 618,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.abc.net.au/arts/adlib/stories/s857566.htm"
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Stoolball: An ancestor of cricket (a game it resembles), baseball, and rounders.",
+   "article": {
+    "title": "Stoolball",
+    "url": "https://en.wikipedia.org/wiki/Stoolball",
+    "extract": "Stoolball is a sport that dates back to at least the 15th century, originating in Sussex, southern England. It is considered a \"traditional striking and fielding sport\" and may be an ancestor of cricket (a game it resembles in some respects), baseball, softball, and rounders. The sport has been called \"cricket in the air\". There is evidence to suggest that it was played as a tradition by milkmaids who used their milking stools as a \"wicket\" and the bittle, or milk bowl as a bat, hence its archaic name of bittle-battle."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/King_Georges_Field%2C_South_Park%2C_Reigate_-_geograph.org.uk_-_1424804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:King_Georges_Field,_South_Park,_Reigate_-_geograph.org.uk_-_1424804.jpg",
+    "file": "File:King Georges Field, South Park, Reigate - geograph.org.uk - 1424804.jpg",
+    "artist": "Richard Rogerson",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 640,
+    "height": 480,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.stoolball.org.uk/"
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Supernumerary body part: Having an extra body part, be it as simple as an eleventh finger or as extreme as a second head!",
+   "article": {
+    "title": "Supernumerary body part",
+    "url": "https://en.wikipedia.org/wiki/Supernumerary_body_part",
+    "extract": "Supernumerary body parts are most commonly a congenital disorder involving the growth of an additional part of the body and a deviation from the body plan.  Body parts may be easily visible or hidden away, such as internal organs.\nMany additional body parts form by the same process as conjoined twins: the zygote begins to split but fails to completely separate. This condition may also be a symptom of repeated occurrences of continuous inbreeding in a genetic line."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Polydactyly_01_Rhand_AP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Polydactyly_01_Rhand_AP.jpg",
+    "file": "File:Polydactyly 01 Rhand AP.jpg",
+    "artist": "en:User:Drgnu23, subsequently altered by en:user:Grendelkhan, en:user: Raul654, and en:user:Solipsist",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 867,
+    "height": 1005,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.patient.co.uk/showdoc/40001959/"
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Maschalismos: The act of mutilating the dead to prevent them from rising again.",
+   "article": {
+    "title": "Maschalismos",
+    "url": "https://en.wikipedia.org/wiki/Maschalismos",
+    "extract": "Maschalismos (Ancient Greek: μασχαλισμός) is the practice of physically rendering the dead incapable of rising or haunting the living in undead form. It comes from the Ancient Greek word and was also the term for procedural rules on such matters in later Greek customary law.\nSuch acts considered maschalismos were not limited to folkloric physical risings but also meant to escape the ill will of those wrongfully slain by a murderer after death. Sophocles expresses that such treatment is saved for one's 'enemies' due to the act being a way to elicit indignation as well as dishonor the dead."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Collier-Clytemnestra_after_the_murder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Collier-Clytemnestra_after_the_murder.jpg",
+    "file": "File:Collier-Clytemnestra after the murder.jpg",
+    "artist": "John Collier",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 600,
+    "height": 982,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 2
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bouncing ball (music): That thing in music videos that helps you sing along to the lyrics. It dates back to 1924.",
+   "article": {
+    "title": "Bouncing ball (music)",
+    "url": "https://en.wikipedia.org/wiki/Bouncing_ball_(music)",
+    "extract": "The bouncing ball is a virtual device used in motion picture films and video recordings to visually indicate the rhythm of a song, helping audiences to sing along with live or prerecorded music. As the song's lyrics are displayed on the screen in a lower third of projected or character-generated text, an animated ball bounces across the top of the words, landing on each syllable when it is to be sung.\nThe bouncing ball is mainly used for English language songs in video recordings, but in Japan, a similar device is used where the text changes color as it is sung, just like in karaoke."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Screen_Songs_bouncing_ball.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Screen_Songs_bouncing_ball.gif",
+    "file": "File:Screen Songs bouncing ball.gif",
+    "artist": "Republic Pictures Inc.",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 338,
+    "height": 254,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "brak przypisów online"
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Norway Debate: A series of adjournment debates over three days, one of which ended with the House of Commons nearly voting against the question 'that this House do now adjourn'. Highlights include former Prime Minister David Lloyd George comparing future Prime Minister Winston Churchill to an air raid shelter.",
+   "article": {
+    "title": "Norway Debate",
+    "url": "https://en.wikipedia.org/wiki/Norway_Debate",
+    "extract": "The Norway Debate, sometimes called the Narvik Debate, was a momentous debate in the British House of Commons from 7 to 9 May 1940, during the Second World War. The official title of the debate, as held in the Hansard parliamentary archive, is Conduct of the War. Scheduled in advance, it was initiated by an adjournment motion enabling the Commons to freely discuss the progress of the Norwegian campaign. The debate quickly brought to a head widespread dissatisfaction with the overall conduct of the war by Neville Chamberlain's government."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Neville_Chamberlain_by_William_Orpen_-_1929.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Neville_Chamberlain_by_William_Orpen_-_1929.jpg",
+    "file": "File:Neville Chamberlain by William Orpen - 1929.jpg",
+    "artist": "William Orpen",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 460,
+    "height": 592,
+    "ok": true
+   },
+   "second_source": {
+    "name": "api.parliament.uk",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1940/may/02/norway-situation#column_906",
+    "title": "NORWAY (SITUATION). (Hansard, 2 May 1940)",
+    "matched": [
+     "norway",
+     "debate",
+     "debates",
+     "three",
+     "ended",
+     "house",
+     "commons",
+     "against"
+    ]
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Zyzyxia: The last plant name and animal name in the dictionary, respectively.",
+   "article": {
+    "title": "Zyzyxia",
+    "url": "https://en.wikipedia.org/wiki/Zyzyxia",
+    "extract": "Zyzyxia is a genus of tropical shrubs in the family Asteraceae native to Central America. There is only one known species, Zyzyxia lundellii."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Zyzyxia_lundelli.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Zyzyxia_lundelli.png",
+    "file": "File:Zyzyxia lundelli.png",
+    "artist": "Smithsonian Institution, NMNH, Botany",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 864,
+    "height": 1219,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.ipni.org/n/956855-1"
+   }
+  },
+  {
+   "id": "c44",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Architecture terrible: An architectural style advocated by French architect Jacques-François Blondel.",
+   "article": {
+    "title": "Architecture terrible",
+    "url": "https://en.wikipedia.org/wiki/Architecture_terrible",
+    "extract": "Architecture terrible ([aʁ.ʃi.tɛk.tyʁ tɛ.ʁibl], lit. 'architecture which evokes terror') was an architectural style advocated by French architect Jacques-François Blondel in his nine-volume treatise Cours d'architecture (1771–77). Blondel promoted the style for the exterior design of prisons: the form of the building itself would proclaim its function and serve as a deterrent, and so achieve a \"repulsive style\" of heaviness that would \"declare to the spectators outside the confused lives of those detained inside, along with the force required for those in charge to hold them confined\". Blondel further described it as \"...a style where the principles of art seem to be crushed under the weight of the Artist's ignorance\".\nLondon's second Newgate Prison, built between 1768 and 1775, is an example of this style of architecture: reinforced walls almost without windows, a deliberate inelegance,"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/West_View_of_Newgate_by_George_Shepherd_%281784-1862%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:West_View_of_Newgate_by_George_Shepherd_(1784-1862)_(cropped).jpg",
+    "file": "File:West View of Newgate by George Shepherd (1784-1862) (cropped).jpg",
+    "artist": "George Shepherd",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 573,
+    "height": 376,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 2,
+    "closest": "https://www.cambridge.org/core/journals/architectural-history/article/abs/newgate-prison/AD6033D58F752DD8F5472DA86B6A508A"
+   }
+  },
+  {
+   "id": "c45",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Dartmouth railway station: A train station that has been open since 1864 despite no trains ever stopping there.",
+   "article": {
+    "title": "Dartmouth railway station",
+    "url": "https://en.wikipedia.org/wiki/Dartmouth_railway_station",
+    "extract": "Dartmouth railway station was a booking office for train tickets located on the quayside of Dartmouth in the English county of Devon. While there has never been a railway line at the site, it was possible to book through tickets to and from Dartmouth via the office, accessing trains by travelling on Dartmouth Passenger Ferry to or from Kingswear railway station on the opposite bank of the River Dart. Accordingly, the office was classed as a \"railway station\" for ticketing purposes if purchasing an integrated ticket combining rail and ferry travel."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Dartmouth_station_and_Boat_Float_-_geograph.org.uk_-_343763.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dartmouth_station_and_Boat_Float_-_geograph.org.uk_-_343763.jpg",
+    "file": "File:Dartmouth station and Boat Float - geograph.org.uk - 343763.jpg",
+    "artist": "Derek Harper",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 640,
+    "height": 480,
+    "ok": true
+   },
+   "second_source": {
+    "name": "subbrit.org.uk",
+    "url": "http://www.subbrit.org.uk/sb-sites/stations/d/dartmouth/index.shtml",
+    "title": "Disused Stations: Dartmouth Station",
+    "matched": [
+     "1864",
+     "dartmouth",
+     "railway",
+     "station",
+     "train",
+     "trains",
+     "there"
+    ]
+   }
+  },
+  {
+   "id": "c46",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Vorarephilia: Not exactly cannibalism, but…",
+   "article": {
+    "title": "Vorarephilia",
+    "url": "https://en.wikipedia.org/wiki/Vorarephilia",
+    "extract": "Vorarephilia (often shortened to vore) is a paraphilia characterized by the erotic desire to be consumed by, or to personally consume, another person or creature. Vorarephilia can involve \"soft\" vore fantasies in which the victim is swallowed alive and whole, or sexual fantasies of cannibalism, also referred to as \"hard\" vore. The word vorarephilia is derived from the Latin vorare (to \"swallow\" or \"devour\"), and Ancient Greek φιλία (philía, \"love\")."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Cartoon_of_people_falling_into_a_giant%27s_mouth_%28color%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cartoon_of_people_falling_into_a_giant%27s_mouth_(color).jpg",
+    "file": "File:Cartoon of people falling into a giant's mouth (color).jpg",
+    "artist": "Karbo and gamera1985",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 993,
+    "height": 1100,
+    "ok": true
+   }
+  },
+  {
+   "id": "c47",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "1601 (Mark Twain): A quite risqué squib telling a conversation between Queen Elizabeth I and various famous 16th century writers fully on scatological topics, described as \"the most famous piece of pornography in American literature\". Notably written by Mark Twain.",
+   "article": {
+    "title": "1601 (Mark Twain)",
+    "url": "https://en.wikipedia.org/wiki/1601_(Mark_Twain)",
+    "extract": "[Date: 1601.] Conversation, as it was by the Social Fireside, in the Time of the Tudors. or simply 1601 is the title of a short risqué squib by Mark Twain, first published anonymously in 1880, and finally acknowledged by the author in 1906.\nWritten as an extract from the diary of an \"old man\", Queen Elizabeth I's \"cup-bearer\", the pamphlet purports to record a conversation between Elizabeth and several famous writers of the day. The topics discussed are scatological, notably flatulence, flatulence humor, and sex."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/1601_%28Mark_Twain%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:1601_(Mark_Twain).jpg",
+    "file": "File:1601 (Mark Twain).jpg",
+    "artist": "Mark Twain",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 250,
+    "height": 391,
+    "ok": true
+   },
+   "second_source": {
+    "name": "gutenberg.org",
+    "url": "https://gutenberg.org/ebooks/3190",
+    "title": "1601: Conversation as it was by the Social Fireside in the Time of the Tudors | Project Gutenberg",
+    "matched": [
+     "1601",
+     "16",
+     "squib",
+     "conversation",
+     "between",
+     "queen",
+     "elizabeth",
+     "famous",
+     "writers"
+    ]
+   }
+  },
+  {
+   "id": "c48",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Stone Knoll Henge in Chapel Hill, North Carolina",
+   "article": {
+    "title": "Stone Knoll Henge in Chapel Hill, North Carolina",
+    "url": "https://www.atlasobscura.com/places/stone-knoll-henge",
+    "extract": "Tucked back along Old Hwy 86 lies the Stone Knoll subdivision and the stone henge the architect John Hartley created for the neighborhood. Harley created several subdivisions and independent homes in the Triangle area, and many of them included elements of community engagement and meditation. The henge is one of the better known structures that he built because of the visibility it has from the ma"
+   },
+   "published": "Wed, 09 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c49",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Twin Champa Towers (Tháp Đôi) in Quy Nhon, Vietnam",
+   "article": {
+    "title": "Twin Champa Towers (Tháp Đôi) in Quy Nhon, Vietnam",
+    "url": "https://www.atlasobscura.com/places/twin-champa-towers-thap-doi",
+    "extract": "Standing amidst modern city blocks in central Quy Nhon, the Twin Champa Towers (Tháp Đôi) offer a striking temporal rupture where an ancient civilization endures inside a contemporary metropolis. Constructed around the late twelfth to early thirteenth century during the height of the Vijaya period, the two adjacent brick sanctuaries, rising roughly 20 and 18 meters high, depart dramatically from t"
+   },
+   "published": "Wed, 09 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c50",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Chapel of St. Dismas in Zagreb, Croatia",
+   "article": {
+    "title": "Chapel of St. Dismas in Zagreb, Croatia",
+    "url": "https://www.atlasobscura.com/places/chapel-of-st-dismas",
+    "extract": "Just north of Zagreb Cathedral, a small Baroque chapel marks a stop once made by prisoners on their way to execution. In the days when Kaptol had a northern gate, condemned prisoners were taken through it to be put to death outside the walls. At the chapel, they could stop to make a final confession. Canon Ivan Zebec built the present chapel in 1706 on the site of an earlier wooden one. Its dedica"
+   },
+   "published": "Tue, 08 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c51",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Giant Novelty Adirondack Chairs in Bar Harbor, Maine",
+   "article": {
+    "title": "Giant Novelty Adirondack Chairs in Bar Harbor, Maine",
+    "url": "https://www.atlasobscura.com/places/giant-novelty-adirondack-chairs-of-bar-harbor",
+    "extract": "Just outside of Acadia National Park, on the grounds of a cute family and pet friendly hotel, sit two giant Adirondack chairs that are perfect for a quick stop and photo op. Located approx 5 minutes from Acadia National Park (park shuttle busses are available for a fee), this site is in a perfect location for an Acadia Park vacation as well. Situated on a scenic hilltop on the property's 14 acre g"
+   },
+   "published": "Tue, 08 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c52",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Sean Connery Bust in Tallinn, Estonia",
+   "article": {
+    "title": "Sean Connery Bust in Tallinn, Estonia",
+    "url": "https://www.atlasobscura.com/places/sean-connery-bust",
+    "extract": "From the street in Tallinn, the gate looks like nothing more than the entrance to a restaurant, and the many people strolling past seldom give it a second glance. Inside, a cozy, quiet courtyard lined with trees and shrubs runs back along the foot of the old town wall. Then, among the greenery, actor Sean Connery comes into view, cast in bronze. The bust was unveiled in 2011 by the British ambassa"
+   },
+   "published": "Tue, 08 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c53",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Domus Municipalis in Bragança, Portugal",
+   "article": {
+    "title": "Domus Municipalis in Bragança, Portugal",
+    "url": "https://www.atlasobscura.com/places/domus-municipalis",
+    "extract": "What looks like a medieval meeting hall hiding behind dozens of tiny windows has a secret beneath its feet. Bragança’s Domus Municipalis is actually two buildings in one: a water cistern below and an enigmatic gathering place above. Considered the only surviving example of Romanesque civil architecture on the Iberian Peninsula, this curious granite structure has puzzled visitors and historians ali"
+   },
+   "published": "Tue, 08 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c54",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "7 Real-Life Christmas Movie Locations You Can Visit",
+   "article": {
+    "title": "7 Real-Life Christmas Movie Locations You Can Visit",
+    "url": "https://www.atlasobscura.com/articles/real-life-chrismas-movie-locations-to-visit",
+    "extract": "One of the best parts of the holidays is revisiting classic Christmas movies, ideally with a boozy eggnog in hand and a belly full of peppermint bark. At this time of year, when families come together for festive feasts and cutthroat white elephant exchanges, these films become as ubiquitous as the sound of jingle bells, playing on TV while spicy aromas fill the kitchen and mom and dad place prese"
+   },
+   "published": "Tue, 08 Dec 2026 09:40:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c55",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Die Wachauer Nase in Rossatz-Arnsdorf, Austria",
+   "article": {
+    "title": "Die Wachauer Nase in Rossatz-Arnsdorf, Austria",
+    "url": "https://www.atlasobscura.com/places/die-wachauer-nase",
+    "extract": "Sitting on the south bank of the Danube River in the Wachau Valley is Die Wachauer Nase, or The Wachauer Nose, an art piece in the shape of a giant nose placed as though the rest of a huge face might be buried beneath it. The sculpture was created in 2014 by Gelitin, a group of four artists. The story goes that in order to create a sculpture truly representative of the surrounding people, the arti"
+   },
+   "published": "Mon, 07 Dec 2026 16:52:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c56",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Poprad Deportation Memorial in Poprad, Slovakia",
+   "article": {
+    "title": "Poprad Deportation Memorial in Poprad, Slovakia",
+    "url": "https://www.atlasobscura.com/places/poprad-deportation-memorial",
+    "extract": "On March 25th, 1942, just under 1000 mainly young Jewish women who had been collected from surrounding towns and villages and held temporarily in an old army barracks were deported from the old railway station at Poprad in Slovakia by a train of cattle trucks to Auschwitz concentration camp. The infamous Auschwitz-Birkenau sub-camp was at that time still under construction (the women were destined"
+   },
+   "published": "Mon, 07 Dec 2026 16:52:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Marsden Lime Kilns in Sunderland, England",
+   "article": {
+    "title": "Marsden Lime Kilns in Sunderland, England",
+    "url": "https://www.atlasobscura.com/places/marsden-lime-kilns",
+    "extract": "The Marsden Lime Kilns in Sunderland are a structure containing 17 kilns. Also included in the structure are the remains of a rail-loading dock, which once took the magnesian limestone from nearby Marsden Quarry as well as coal mined from the nearby Whitburn Colliery. This transportation process was in place for almost a hundred years. Now, the structure is a magnificent relic of former industry i"
+   },
+   "published": "Mon, 07 Dec 2026 16:52:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Waterfall of Kvarnbyn Mölndal in Mölndal, Sweden",
+   "article": {
+    "title": "The Waterfall of Kvarnbyn Mölndal in Mölndal, Sweden",
+    "url": "https://www.atlasobscura.com/places/the-waterfall-of-kvarnbyn-molndal",
+    "extract": "The name Mölndal literally means \"Valley of Mills.\" This small town on the outskirts of Gothenburg was one of the early centers of industrialization in this part of Sweden. The waterfalls at Kvarnby provided the power for early mills and factories. The area was industrialized in nature until the late 1970s. Many of the factories are now closed, but the waterfall still flows. It's now a local touri"
+   },
+   "published": "Mon, 07 Dec 2026 16:52:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Sri Lankathilake Rajamaha Viharaya in Daulagala, Sri Lanka",
+   "article": {
+    "title": "Sri Lankathilake Rajamaha Viharaya in Daulagala, Sri Lanka",
+    "url": "https://www.atlasobscura.com/places/sri-lankathilake-rajamaha-viharaya",
+    "extract": "Sri Lankathilake Rajamaha Viharaya is a beautiful example of religious syncretism at its best. The temple dates back to the 14 century CE, when both Hinduism and Buddhism were practiced in the Kingdom of Gampola. During that time, it was not uncommon for temples to incorporate iconographies from both religions. In this respect, Sri Lankathilake Rajamaha Viharaya was not unique at the time it was c"
+   },
+   "published": "Mon, 07 Dec 2026 16:52:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Quiz: Can You Name These Classic Christmas Tunes From Just 5 Lyrics?",
+   "article": {
+    "title": "Quiz: Can You Name These Classic Christmas Tunes From Just 5 Lyrics?",
+    "url": "https://www.mentalfloss.com/quizzes/name-these-classic-christmas-tunes-5-lyrics?utm_source=RSS",
+    "extract": "From cherished carols to holiday hits, how many classic Christmas tunes can you name?"
+   },
+   "published": "Thu, 10 Dec 2026 13:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most Popular Christmas Song in Each State in 2026, Mapped",
+   "article": {
+    "title": "The Most Popular Christmas Song in Each State in 2026, Mapped",
+    "url": "https://www.mentalfloss.com/holidays/christmas/most-popular-christmas-song-each-state-2026-map?utm_source=RSS",
+    "extract": "See the most popular Christmas song in every U.S. state based on 2026 Google Trends data, led by \"Jingle Bells\" and \"Santa Baby.\""
+   },
+   "published": "Wed, 09 Dec 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Real Meaning Behind Linus's Famous Speech in 'A Charlie Brown Christmas'",
+   "article": {
+    "title": "The Real Meaning Behind Linus's Famous Speech in 'A Charlie Brown Christmas'",
+    "url": "https://www.mentalfloss.com/entertainment/tv/real-meaning-behind-linus-famous-speech-a-charlie-brown-christmas?utm_source=RSS",
+    "extract": "Writer Charles M. Schulz was advised not to include this speech in the beloved holiday special."
+   },
+   "published": "Wed, 09 Dec 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Two Beatles Songs John Lennon Said He Would Consider Recording Again",
+   "article": {
+    "title": "The Two Beatles Songs John Lennon Said He Would Consider Recording Again",
+    "url": "https://www.mentalfloss.com/entertainment/music/two-beatles-songs-john-lennon-considered-recording-again?utm_source=RSS",
+    "extract": "Which two Beatles classics did John Lennon say he would consider re-recording? His 1971 'Rolling Stone' interview reveals a surprising regret."
+   },
+   "published": "Wed, 09 Dec 2026 19:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "10 Most Underrated Sci-Fi Movies of the 2010s",
+   "article": {
+    "title": "10 Most Underrated Sci-Fi Movies of the 2010s",
+    "url": "https://www.mentalfloss.com/entertainment/movies/most-underrated-sci-fi-movies-2010s?utm_source=RSS",
+    "extract": "Looking for something beyond the usual sci-fi blockbusters? These 10 underrated movies from the 2010s offer plenty of fresh ideas."
+   },
+   "published": "Wed, 09 Dec 2026 18:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The States With the Most—And Least—College Graduates, Mapped",
+   "article": {
+    "title": "The States With the Most—And Least—College Graduates, Mapped",
+    "url": "https://www.mentalfloss.com/geography/maps/states-most-least-college-graduates?utm_source=RSS",
+    "extract": "See what percentage your state holds when it comes to bachelor’s degrees or higher."
+   },
+   "published": "Wed, 09 Dec 2026 15:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most Daring Fashion Trend the Year You Were Born",
+   "article": {
+    "title": "The Most Daring Fashion Trend the Year You Were Born",
+    "url": "https://www.mentalfloss.com/culture/fashion-beauty/most-daring-fashion-trend-year-you-were-born?utm_source=RSS",
+    "extract": "Take a look at the boldest fashion trends from 1940 to 2015!"
+   },
+   "published": "Wed, 09 Dec 2026 00:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Origins of 8 Hanukkah Traditions",
+   "article": {
+    "title": "The Origins of 8 Hanukkah Traditions",
+    "url": "https://www.mentalfloss.com/holidays/hanukkah/origins-traditions?utm_source=RSS",
+    "extract": "Some of the holiday’s customs come straight out of the Talmud, but others are barely 50 years old."
+   },
+   "published": "Tue, 08 Dec 2026 22:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Christmas Decorations That Defined the 1950s",
+   "article": {
+    "title": "The Christmas Decorations That Defined the 1950s",
+    "url": "https://www.mentalfloss.com/holidays/christmas/christmas-decorations-defined-1950s?utm_source=RSS",
+    "extract": "Many of the old Christmas decorations from the 1950s were crafted with unsafe materials, but it's still fun to look back at the glimmer that made up past Christmases."
+   },
+   "published": "Tue, 08 Dec 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The One Musical Legend Who's Been Inducted Into the Rock and Roll Hall of Fame Three Times",
+   "article": {
+    "title": "The One Musical Legend Who's Been Inducted Into the Rock and Roll Hall of Fame Three Times",
+    "url": "https://www.mentalfloss.com/entertainment/music/eric-clapton-rock-and-roll-hall-of-fame-three-times?utm_source=RSS",
+    "extract": "Dozens of rock icons have entered the Rock and Roll Hall of Fame twice, but only one musical legend has earned the honor three times. Find out who made history."
+   },
+   "published": "Tue, 08 Dec 2026 19:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The States That Have the Death Penalty, Mapped",
+   "article": {
+    "title": "The States That Have the Death Penalty, Mapped",
+    "url": "https://www.mentalfloss.com/geography/maps/states-with-death-penalty-map?utm_source=RSS",
+    "extract": "See which U.S. states still have the death penalty—and which ones have paused executions—with this map and breakdown of capital punishment laws across America."
+   },
+   "published": "Tue, 08 Dec 2026 17:23:39 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "All 10 Paul Thomas Anderson Movies, Ranked",
+   "article": {
+    "title": "All 10 Paul Thomas Anderson Movies, Ranked",
+    "url": "https://www.mentalfloss.com/entertainment/movies/paul-thomas-anderson-movies-ranked?utm_source=RSS",
+    "extract": "With One Battle After Another adding another standout to his filmography, it's time to rank all 10 Paul Thomas Anderson movies."
+   },
+   "published": "Tue, 08 Dec 2026 15:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "What Happens When Internet Art Enters the Physical Realm? A New Exhibition Puts 25 Years of Digital Works Into a Giant Desktop-Style Gallery",
+   "article": {
+    "title": "What Happens When Internet Art Enters the Physical Realm? A New Exhibition Puts 25 Years of Digital Works Into a Giant Desktop-Style Gallery",
+    "url": "https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/",
+    "extract": "At the Whitney Museum of American Art's \"artport: A History of Internet Art\" exhibition, an open layout mimics the feeling of walking through browser windows, bringing more than 100 commissioned digital works to New York City"
+   },
+   "published": "Wed, 09 Dec 2026 20:50:12 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It's Now Poised to Leave His Family's Possession for the First Time Ever",
+   "article": {
+    "title": "Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It's Now Poised to Leave His Family's Possession for the First Time Ever",
+    "url": "https://www.smithsonianmag.com/smart-news/napoleon-carried-this-gilded-saber-into-the-pivotal-battle-of-marengo-in-180ss-it-is-now-poised-to-leave-his-family-possession-for-the-first-time-ever-180990007/",
+    "extract": "The French ruler gifted the Ottoman-inspired sword to his youngest brother in 1805. Passed down through generations, the blade is expected to fetch millions at auction"
+   },
+   "published": "Wed, 09 Dec 2026 20:19:13 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "The Geminid Meteor Shower Peaks This Weekend. Here's How to Watch the Dazzling Display of Shooting Stars",
+   "article": {
+    "title": "The Geminid Meteor Shower Peaks This Weekend. Here's How to Watch the Dazzling Display of Shooting Stars",
+    "url": "https://www.smithsonianmag.com/smart-news/the-geminid-meteor-shower-peaks-this-weekend-heres-how-to-watch-the-dazzling-display-of-shooting-stars-180990008/",
+    "extract": "The famously dependable meteor shower will peak on the night of Sunday, December 13, into the next morning. Under perfect viewing conditions, you could see up to 120 yellowish shooting stars per hour"
+   },
+   "published": "Wed, 09 Dec 2026 19:14:18 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "These Paper Wasps Recognize One Another's Faces in a Way That's Surprisingly Similar to How Humans Do It, Study Suggests",
+   "article": {
+    "title": "These Paper Wasps Recognize One Another's Faces in a Way That's Surprisingly Similar to How Humans Do It, Study Suggests",
+    "url": "https://www.smithsonianmag.com/smart-news/these-paper-wasps-recognize-one-anothers-faces-in-a-way-thats-surprisingly-similar-to-how-humans-do-it-study-suggests-180990001/",
+    "extract": "Females of the species Polistes fuscatus can visually distinguish individuals to help maintain social order in their nests. They seem to have specialized nerve cells in their brains that are fine-tuned to faces—just like in primates"
+   },
+   "published": "Wed, 09 Dec 2026 16:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Former NASA Contractor Pleads Guilty to Stealing a $40,000 Wheel From the Agency's Lunar Rover and Trying to Sell It on Facebook",
+   "article": {
+    "title": "Former NASA Contractor Pleads Guilty to Stealing a $40,000 Wheel From the Agency's Lunar Rover and Trying to Sell It on Facebook",
+    "url": "https://www.smithsonianmag.com/smart-news/former-nasa-contractor-pleads-guilty-to-stealing-a-40000-wheel-from-the-agencys-lunar-rover-and-trying-to-sell-it-on-facebook-180990002/",
+    "extract": "The wheel came from the Volatiles Investigating Polar Exploration Rover, which is supposed to be the remote-controlled robot used in NASA's Artemis program. The rover project has faced several delays and budgetary concerns"
+   },
+   "published": "Wed, 09 Dec 2026 14:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "'Extraordinary Objects,' Including a Rare Bronze of Rodin's 'The Thinker' Emerged From a Swiss Apartment. They Could Bring in Millions at Auction",
+   "article": {
+    "title": "'Extraordinary Objects,' Including a Rare Bronze of Rodin's 'The Thinker' Emerged From a Swiss Apartment. They Could Bring in Millions at Auction",
+    "url": "https://www.smithsonianmag.com/smart-news/extraordinary-objects-including-a-rare-bronze-of-rodin-the-thinker-emerged-from-a-swiss-apartment-they-could-bring-in-millions-at-auction-180990004/",
+    "extract": "\"The Thinker,\" which depicts a pensive nude man sitting on a rock, has been owned by the same family for nearly a century and has never been offered at auction. It was originally conceived by the French sculptor as part of a larger work, \"The Gates of Hell\""
+   },
+   "published": "Wed, 09 Dec 2026 11:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Thomas H. Begay, One of the Last Surviving World War II Navajo Code Talkers, Dies at 101. His Unbreakable Messages Helped Marines Win Iwo Jima",
+   "article": {
+    "title": "Thomas H. Begay, One of the Last Surviving World War II Navajo Code Talkers, Dies at 101. His Unbreakable Messages Helped Marines Win Iwo Jima",
+    "url": "https://www.smithsonianmag.com/smart-news/thomas-h-begay-one-of-the-last-surviving-world-war-ii-navajo-code-talkers-whose-unbreakable-messages-helped-marines-win-iwo-jima-dies-at-101-180990003/",
+    "extract": "Begay kept his top-secret World War II service hidden from his family for more than 20 years, until the program was declassified. His death leaves Peter MacDonald as the last surviving code talker"
+   },
+   "published": "Tue, 08 Dec 2026 21:20:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "After Years of Controversy, Notre-Dame Cathedral Unveils Six New Stained-Glass Windows, Illuminating Biblical Scenes in Contemporary Style",
+   "article": {
+    "title": "After Years of Controversy, Notre-Dame Cathedral Unveils Six New Stained-Glass Windows, Illuminating Biblical Scenes in Contemporary Style",
+    "url": "https://www.smithsonianmag.com/smart-news/after-years-of-controversy-notre-dame-cathedral-unveils-six-brand-new-stained-glass-windows-illuminating-biblical-scenes-in-contemporary-style-180989999/",
+    "extract": "The colorful windows replaced 19th-century glasswork that was largely unharmed by the 2019 fire. The decision has drawn castigation from heritage groups and praise for keeping the cathedral's spirit fresh"
+   },
+   "published": "Tue, 08 Dec 2026 19:08:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Rare Tropical Sea Snake Washed Ashore in California—and El Niño Might Bring Even More of the Vibrantly Colored Creatures",
+   "article": {
+    "title": "A Rare Tropical Sea Snake Washed Ashore in California—and El Niño Might Bring Even More of the Vibrantly Colored Creatures",
+    "url": "https://www.smithsonianmag.com/smart-news/a-rare-tropical-sea-snake-washed-ashore-in-california-and-el-nino-might-bring-even-more-of-the-vibrantly-colored-creatures-180990000/",
+    "extract": "Scientists suspect the animal was drawn north by elevated ocean temperatures linked to the current \"super\" El Niño. They've documented only eight individuals of this species in the state"
+   },
+   "published": "Tue, 08 Dec 2026 18:43:18 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Scientists Flew a Drone Through Whale Blows to Collect the Creatures' Snot. It's a Promising New Way to Sample the Animals' DNA",
+   "article": {
+    "title": "Scientists Flew a Drone Through Whale Blows to Collect the Creatures' Snot. It's a Promising New Way to Sample the Animals' DNA",
+    "url": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/",
+    "extract": "The novel technique allowed researchers to collect genetic information from humpback whales foraging off the coast of British Columbia, Canada, without bothering the creatures. Most of the time, scientists need to pull a tiny chunk of skin and blubber to study the marine mammals' DNA"
+   },
+   "published": "Tue, 08 Dec 2026 16:20:08 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Archaeologists Found 42,000-Year-Old Wallaby Bones on a Remote Island in Indonesia. Could Humans Have Transported the Marsupials There by Boat?",
+   "article": {
+    "title": "Archaeologists Found 42,000-Year-Old Wallaby Bones on a Remote Island in Indonesia. Could Humans Have Transported the Marsupials There by Boat?",
+    "url": "https://www.smithsonianmag.com/smart-news/archaeologists-found-42000-year-old-wallaby-bones-on-a-remote-island-in-indonesia-could-humans-have-transported-the-marsupials-by-boat-180989998/",
+    "extract": "Researchers think it's highly unlikely that the wallabies swam to Indonesia's Fordata Island on their own. That would push back the earliest known evidence of humans deliberately transporting animals over water by 20,000 years"
+   },
+   "published": "Tue, 08 Dec 2026 15:06:36 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "An Astronaut in Space Just Ran an Earth-Based Marathon by Strapping Himself to a Treadmill Aboard the International Space Station",
+   "article": {
+    "title": "An Astronaut in Space Just Ran an Earth-Based Marathon by Strapping Himself to a Treadmill Aboard the International Space Station",
+    "url": "https://www.smithsonianmag.com/smart-news/an-astronaut-in-space-just-ran-an-earth-based-marathon-by-strapping-himself-to-a-treadmill-aboard-the-international-space-station-180989993/",
+    "extract": "NASA astronaut Anil Menon completed the St. Jude Memphis Marathon in 3 hours and 47 minutes during an eight-month mission on the ISS. He's the third person to complete a marathon while orbiting our planet"
+   },
+   "published": "Mon, 07 Dec 2026 22:08:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+   "article": {
+    "title": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/06/krol-leopold-ii-jak-belgijski-monarcha-zdobyl-prywatna-kolonie-w-afryce/",
+    "extract": "Pod płaszczykiem niesienia pomocy humanitarnej i cywilizowania Afryki Leopold II stworzył własne kolonialne imperium. W realizacji jego ambicji ważną rolę odegrali Brytyjczycy. Dlaczego Londyn przez lata przymykał oko na zbrodnie popełniane w Kongu? The post Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce? first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 06 Dec 2026 11:38:16 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+   "article": {
+    "title": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/mroczne-poczatki-ameryki-co-zastali-pasazerowie-mayflower/",
+    "extract": "W listopadzie 1620 roku do wybrzeży Ameryki dotarł słynny statek Mayflower. Zamiast tętniących życiem indiańskich osad angielscy pielgrzymi zastali opuszczone domy, puste pola i ludzkie szczątki. Zaledwie kilka lat wcześniej Europejczycy opisywali tę krainę jako raj na ziemi. Co się wydarzyło? The post Mroczne początki Ameryki. Co zastali pasażerowie Mayflower? first appeared on CiekawostkiHistory"
+   },
+   "published": "Sat, 05 Dec 2026 17:19:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+   "article": {
+    "title": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/seks-zakazany-przez-kosciol-kiedy-malzonkowie-musieli-zachowac-wstrzemiezliwosc/",
+    "extract": "W średniowieczu nawet małżonkowie nie mogli cieszyć się pełną swobodą w sypialni. Kościół określał, kiedy, w jaki sposób i w jakim celu wolno było współżyć. Lista zakazów i zaleceń była tak długa, że według niektórych historyków okresy wstrzemięźliwości mogły obejmować nawet osiem miesięcy w roku. The post Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość? first appe"
+   },
+   "published": "Sat, 05 Dec 2026 10:43:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+   "article": {
+    "title": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/cia-pomogla-zestrzelic-samolot-z-misjonarzami-potem-probowala-ukryc-prawde/",
+    "extract": "W kwietniu 2001 roku nad amazońską dżunglą doszło do tragedii. W ramach walki z przemytem narkotyków zestrzelono samolot, którym podróżowała rodzina amerykańskich misjonarzy. Początkowo CIA przedstawiała zdarzenie jako nieszczęśliwy wyjątek w doskonale prowadzonej operacji. W rzeczywistości za tragedią kryła się znacznie mroczniejsza historia. The post CIA pomogła zestrzelić samolot z misjonarzami"
+   },
+   "published": "Fri, 04 Dec 2026 17:19:37 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+   "article": {
+    "title": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/sowieckie-wyzwolenie-kulisy-agresji-na-polske-w-1939-roku/",
+    "extract": "17 września 1939 roku Armia Czerwona wkroczyła na terytorium Polski bez wypowiedzenia wojny. Sowiecka propaganda przedstawiała agresję jako misję wyzwoleńczą, która miała przynieść ludności pokój i bezpieczeństwo. Jednak już na kilka dni przed przekroczeniem polskiej granicy Stalin dysponował potężnymi siłami przygotowanymi do inwazji. Jak wyglądały kulisy tej rzekomo pokojowej operacji? The post "
+   },
+   "published": "Fri, 04 Dec 2026 16:40:05 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+   "article": {
+    "title": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/29/krwawa-sched%d0%b0-po-karolu-wielkim-bratobojcza-bitwa-pod-fontenoy/",
+    "extract": "„Ludwik Pobożny zmarł 20 czerwca 840 roku. Niemal dokładnie rok później jego synowie próbowali wzajemnie się pozabijać. Wszystko, co próbował zbudować, zostało zniweczone, a kruki i wilki ucztowały na ciałach Franków”. Ten cytat idealnie oddaje kontekst bitwy pod Fontenoy. The post Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 29 Nov 2026 14:54:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c92",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c93",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c94",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  },
+  {
+   "id": "c95",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+   "article": {
+    "title": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/pokrzywy-biczowanie-i-upuszczanie-krwi-jak-dawniej-walczono-z-pozadaniem/",
+    "extract": "Przez stulecia pożądanie uważano za niebezpieczną pokusę, którą należało za wszelką cenę poskromić. Święci rzucali się w pokrzywy, duchowni poddawali się bolesnym umartwieniom, a lekarze zalecali upuszczanie krwi, zimne kąpiele i specjalne diety. Niektóre sposoby walki z popędem seksualnym były równie pomysłowe, co przerażające. The post Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczon"
+   },
+   "published": "Mon, 23 Nov 2026 20:29:15 +0000",
+   "image": null
+  }
+ ]
+}
