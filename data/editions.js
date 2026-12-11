@@ -1,5 +1,533 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-11": {
+    "date": "2026-12-11",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "world",
+        "published": "2026-12-11",
+        "who": "The Game Awards",
+        "initials": "TGA",
+        "category": "Gry",
+        "hype": 5,
+        "title": "GTA 6 grą roku na The Game Awards 2026. IShowSpeed twórcą roku, Wiedźmin 3 z nagrodą",
+        "summary": "Nocna gala The Game Awards 2026 należała do Rockstara: GTA 6 zdobyło tytuł gry roku i łącznie 8 statuetek. Twórcą roku został IShowSpeed, a CD Projekt Red wyjechał z dwiema nagrodami.",
+        "body": [
+          "W nocy z czwartku na piątek polskiego czasu odbyła się gala The Game Awards 2026. Grą roku zostało Grand Theft Auto VI od Rockstar Games. Według Video Games Chronicle tytuł zdobył łącznie 8 nagród.",
+          "Wśród wygranych kategorii GTA 6 są m.in. najlepsza reżyseria, najlepsza narracja, najlepsza muzyka, najlepsze udźwiękowienie, najlepsza gra akcji i przygodowa oraz najlepszy występ aktorski (Manni L. Perez).",
+          "Polskie akcenty: Wiedźmin 3: Dziki Gon od CD Projekt Red wygrał kategorię Best Ongoing, a Wiedźmin 4 został najbardziej wyczekiwaną grą. Nagrodę dla twórcy roku (Content Creator of the Year) dostał IShowSpeed.",
+          "Najlepszą grą niezależną został Big Walk od House House i Panic, a w e-sporcie wygrały Team Vitality (najlepsza drużyna, Counter-Strike 2) i Yatoro z Team Spirit (najlepszy zawodnik).",
+          "Polscy widzowie mogli śledzić galę m.in. na transmisji LootBoxa, który przez kilka godzin komentował zapowiedzi i wręczenia nagród."
+        ],
+        "sources": [
+          {
+            "name": "LootBox / YouTube",
+            "url": "https://www.youtube.com/watch?v=nYg2MFfGww0",
+            "origin": true
+          },
+          {
+            "name": "Video Games Chronicle",
+            "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
+          },
+          {
+            "name": "Gematsu",
+            "url": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=nYg2MFfGww0",
+        "caption": {
+          "credit": "LootBox / YouTube",
+          "text": "Kadr z nocnej transmisji LootBoxa, na której kanał na żywo oglądał The Game Awards 2026. To podczas tej gali GTA 6 zgarnęło tytuł gry roku."
+        },
+        "ig": [
+          "lootbox_news",
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "GTA 6 grą roku na The Game Awards. Zgarnęło aż 8 nagród",
+          "opis": "Twórcą roku został IShowSpeed, a Wiedźmin 3 i Wiedźmin 4 też wyjechały z nagrodami 🏆"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/nYg2MFfGww0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/nYg2MFfGww0/hqdefault.jpg",
+          "credit": "LootBox / YouTube",
+          "href": "https://www.youtube.com/watch?v=nYg2MFfGww0",
+          "alt": "Miniatura transmisji LootBoxa z The Game Awards 2026",
+          "caption": "LootBox oglądał galę The Game Awards 2026 na żywo."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-11",
+        "who": "LootBox",
+        "initials": "LB",
+        "category": "Gry",
+        "hype": 5,
+        "title": "Nowy zwiastun Wiedźmina 4: wraca Geralt, a Lady Gaga gra gubernatorkę Cintry",
+        "summary": "CD Projekt Red pokazał na The Game Awards nowy zwiastun Wiedźmina 4. Lady Gaga zagra Aurelię Vanderhoff, nilfgaardzką gubernatorkę Cintry, a premiera jest planowana na 2028 rok. LootBox zareagował na trailer zaraz po pokazie.",
+        "body": [
+          "Na gali The Game Awards 2026 CD Projekt Red pokazał nowy zwiastun fabularny Wiedźmina 4. W trailerze pojawia się Geralt z Rivii.",
+          "Lady Gaga wciela się w Aurelię Vanderhoff, nilfgaardzką gubernatorkę Cintry, czyli ojczyzny Ciri. Według Wccftech postać skrywa „potworny sekret”. Travis Fimmel gra Zayina, weterana ze Szkoły Gryfa, a Matthew Lewis króla Kovir, Tankreda Thyssena.",
+          "Wraca też Iorweth, dowódca Scoia'tael, a tłem fabuły jest zbliżająca się kolejna Koniunkcja Sfer. CD Projekt Red celuje z premierą w 2028 rok. Tej samej nocy Wiedźmin 4 wygrał kategorię najbardziej wyczekiwanej gry.",
+          "LootBox opublikował reakcję na zwiastun kilka minut po pokazie. W komentarzach widzowie najczęściej piszą o obsadzie: jedni obawiają się Lady Gagi w świecie Wiedźmina, inni przypominają jej wcześniejsze aktorskie role, a część prosi studio, żeby nie spieszyło się z premierą."
+        ],
+        "sources": [
+          {
+            "name": "LootBox / YouTube",
+            "url": "https://www.youtube.com/watch?v=cr_0Sq4ih-0",
+            "origin": true
+          },
+          {
+            "name": "Wccftech",
+            "url": "https://wccftech.com/the-witcher-4-tga-2026-trailer-geralt-lady-gaga-aurelia-vanderhoff/"
+          },
+          {
+            "name": "Video Games Chronicle",
+            "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=cr_0Sq4ih-0",
+        "caption": {
+          "credit": "LootBox / YouTube",
+          "text": "Kadr z reakcji LootBoxa na zwiastun Wiedźmina 4 pokazany na The Game Awards. Film powstał zaraz po premierze trailera."
+        },
+        "ig": [
+          "lootbox_news"
+        ],
+        "insta": {
+          "tytul": "Lady Gaga w Wiedźminie 4. Zagra gubernatorkę Cintry",
+          "opis": "Nowy zwiastun pokazał też Geralta. CD Projekt celuje z premierą w 2028 rok."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/cr_0Sq4ih-0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/cr_0Sq4ih-0/hqdefault.jpg",
+          "credit": "LootBox / YouTube",
+          "href": "https://www.youtube.com/watch?v=cr_0Sq4ih-0",
+          "alt": "Miniatura filmu LootBoxa z reakcją na zwiastun Wiedźmina 4",
+          "caption": "LootBox reaguje na nowy zwiastun Wiedźmina 4."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-10",
+        "who": "Książulo",
+        "initials": "KS",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "Książulo sprawdził jarmark w Pradze z pomocą Google. Oscypek kosztował 41 zł",
+        "summary": "Książulo pojechał na świąteczny jarmark w Pradze i wybierał stoiska z pomocą wyszukiwarki Google. W tytule wypomina oscypek za 41 zł. Film ma ponad 760 tys. wyświetleń.",
+        "body": [
+          "Nowy odcinek Książula, „OSCYPEK ZA 41 ZŁ na JARMARKU”, powstał na świątecznym jarmarku w Pradze. Jak pisze w opisie, w teście pomagała mu wyszukiwarka Google.",
+          "Film trwa niecałe 24 minuty. W piątek o 6:15 miał ok. 767 tys. wyświetleń, 13,8 tys. polubień i prawie 900 komentarzy.",
+          "Najwyżej oceniany komentarz żartuje, że Książulo zapytał Google o pułapki na turystów, a potem zamówił po kolei wszystko z tej listy. Widz z Czech zauważył, że na jarmarku prawie nie było typowo czeskiego jedzenia, a ceny są dla turystów. Inni proszą o test jarmarku w Wilnie."
+        ],
+        "sources": [
+          {
+            "name": "Książulo / YouTube",
+            "url": "https://www.youtube.com/watch?v=XK5nAY624pM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=XK5nAY624pM",
+        "caption": {
+          "credit": "Książulo / YouTube",
+          "text": "Kadr z odcinka Książula nagranego na jarmarku w Pradze. To w tym filmie pojawia się oscypek za 41 zł z tytułu."
+        },
+        "insta": {
+          "tytul": "Książulo na jarmarku w Pradze. Oscypek za 41 zł",
+          "opis": "Stoiska wybierał z pomocą Google. Widzowie z Czech piszą, że to jarmark głównie dla turystów."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/XK5nAY624pM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/XK5nAY624pM/hqdefault.jpg",
+          "credit": "Książulo / YouTube",
+          "href": "https://www.youtube.com/watch?v=XK5nAY624pM",
+          "alt": "Miniatura filmu Książula z jarmarku w Pradze",
+          "caption": "Książulo testuje jedzenie na praskim jarmarku."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-10",
+        "who": "Kizo",
+        "initials": "KZ",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Kizo wydał numer „OMG” z Rów Babicze. Trwa przedsprzedaż jego nowego albumu",
+        "summary": "Kizo opublikował klip do „OMG” nagranego z Rów Babicze. W opisie odsyła do przedsprzedaży na stronie mytosukces.pl. Numer ma ponad 140 tys. wyświetleń.",
+        "body": [
+          "Na kanale Kizo pojawił się utwór „OMG” z gościnnym udziałem Rów Babicze. Muzykę zrobił BeMelo, a klip nakręciła ekipa moher.video.",
+          "W opisie raper zachęca do zamówienia przedsprzedaży na stronie mytosukces.pl. W piątek o 6:15 numer miał ok. 141 tys. wyświetleń i 4,4 tys. polubień.",
+          "W komentarzach słuchacze najczęściej chwalą zwrotki Rów Babicze, a część pisze, że liczy na ich większy powrót na YouTube."
+        ],
+        "sources": [
+          {
+            "name": "Kizo / YouTube",
+            "url": "https://www.youtube.com/watch?v=F8AjU4C-_90",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=F8AjU4C-_90",
+        "caption": {
+          "credit": "Kizo / YouTube",
+          "text": "Kadr z klipu „OMG” Kizo i Rów Babicze. Utwór jest częścią promocji przedsprzedaży nowego materiału rapera."
+        },
+        "ig": [
+          "kizo_wnik_058"
+        ],
+        "insta": {
+          "tytul": "Kizo i Rów Babicze nagrali wspólny numer „OMG”",
+          "opis": "Klip już jest, a w opisie Kizo odsyła do przedsprzedaży nowego materiału."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/F8AjU4C-_90/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/F8AjU4C-_90/hqdefault.jpg",
+          "credit": "Kizo / YouTube",
+          "href": "https://www.youtube.com/watch?v=F8AjU4C-_90",
+          "alt": "Miniatura klipu Kizo i Rów Babicze „OMG”",
+          "caption": "Klip „OMG” Kizo z Rów Babicze."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-11",
+        "who": "Ariana Grande",
+        "initials": "AG",
+        "category": "Muzyka",
+        "hype": 4,
+        "title": "Ariana Grande wypuściła dokument o kulisach swojej trasy. W sobotę film z koncertu",
+        "summary": "Na Peacocku jest już „the eternal sunshine diaries: the making of the tour”, dokument o przygotowaniach do trasy Ariany Grande. W sobotę 12 grudnia dochodzi film koncertowy i album live.",
+        "body": [
+          "Ariana Grande ogłosiła na YouTube, że dokument „the eternal sunshine diaries: the making of the tour” jest już dostępny w serwisie Peacock. Według bloga Peacocka premiera była zaplanowana na piątek 11 grudnia.",
+          "Film pokazuje kulisy przygotowań do trasy promującej album „eternal sunshine”. Sama trasa trwała od czerwca do września 2026 roku.",
+          "W sobotę 12 grudnia na Peacocku pojawi się profesjonalnie nagrany film koncertowy „the eternal sunshine tour”, a tego samego dnia wychodzi album koncertowy.",
+          "Część fanów spoza USA pisze w komentarzach, że w ich krajach nie ma dostępu do Peacocka i prosi o premierę na innej platformie."
+        ],
+        "sources": [
+          {
+            "name": "Ariana Grande / YouTube",
+            "url": "https://www.youtube.com/shorts/mr0s7Gc5P9w",
+            "origin": true
+          },
+          {
+            "name": "Peacock",
+            "url": "https://www.peacocktv.com/blog/ariana-grande-eternal-sunshine-tour-special-documentary-details"
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/mr0s7Gc5P9w",
+        "caption": {
+          "credit": "Ariana Grande / YouTube",
+          "text": "Kadr z krótkiej zapowiedzi, w której Ariana Grande ogłosiła premierę dokumentu o kulisach trasy. Film jest już na Peacocku."
+        },
+        "ig": [
+          "arianagrande"
+        ],
+        "insta": {
+          "tytul": "Ariana Grande pokazała kulisy swojej trasy w dokumencie",
+          "opis": "Jest już na Peacocku, a w sobotę dochodzi cały film z koncertu i album live."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/mr0s7Gc5P9w/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/mr0s7Gc5P9w/hqdefault.jpg",
+          "credit": "Ariana Grande / YouTube",
+          "href": "https://www.youtube.com/shorts/mr0s7Gc5P9w",
+          "alt": "Miniatura zapowiedzi dokumentu Ariany Grande",
+          "caption": "Zapowiedź dokumentu „the eternal sunshine diaries”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-10",
+        "who": "Linus Tech Tips",
+        "initials": "LTT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips znów dał się naciągnąć „z białego vana”. Tym razem na telewizor",
+        "summary": "Ekipa Linus Tech Tips kupiła od podejrzanych sprzedawców telewizor, który wyglądał na drogi model, i sprawdziła, na czym polega oszustwo. Film ma prawie 900 tys. wyświetleń.",
+        "body": [
+          "Linus Tech Tips opublikował film „My New TV is a SCAM”. Jak piszą w opisie, wcześniej dali się oszukać na głośnikach sprzedawanych z „podejrzanego białego vana”, a teraz kupili w podobny sposób telewizor wyglądający na drogi sprzęt.",
+          "Według rozdziałów w opisie ekipa wyjaśnia, jak działa ten rodzaj oszustwa, przegląda stronę internetową sprzedawcy, testuje telewizor i zagląda do jego środka.",
+          "W piątek o 6:15 film miał ok. 888 tys. wyświetleń. Widzowie żartują w komentarzach o „telewizorze z parkingu”, a jeden z nich pisze, że w życiu nie widział nikogo, kto sprzedawałby elektronikę z auta."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=dDTqIbV0tX0",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=dDTqIbV0tX0",
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "Kadr z filmu, w którym Linus Tech Tips sprawdza telewizor kupiony od podejrzanych sprzedawców. Ekipa testuje go i rozkręca."
+        },
+        "insta": {
+          "tytul": "Linus Tech Tips znowu kupił sprzęt z białego vana. I znowu wtopa",
+          "opis": "Tym razem telewizor, który miał wyglądać na drogi model. Rozkręcili go i sprawdzili, jak działa ten przekręt."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/dDTqIbV0tX0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/dDTqIbV0tX0/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=dDTqIbV0tX0",
+          "alt": "Miniatura filmu Linus Tech Tips o telewizorze-oszustwie",
+          "caption": "Linus Tech Tips testuje telewizor kupiony od podejrzanych sprzedawców."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-10",
+        "who": "MafiaSolec",
+        "initials": "MS",
+        "category": "Charytatywnie",
+        "hype": 3,
+        "title": "MafiaSolec zrobił charytatywny live. Zbierają na busa dla dzieci ze Sławy",
+        "summary": "Ekipa MafiaSolec poprowadziła charytatywną transmisję „Razem możemy więcej” w ramach akcji „Drogowi Mikołajowie”. Wpłaty idą na zrzutkę na busa dla dzieci ze Sławy.",
+        "body": [
+          "Na kanale MafiaSolec Games odbył się charytatywny live „Razem możemy więcej”, prowadzony w ramach akcji „MST = Drogowi Mikołajowie”. W opisie twórcy podają link do zbiórki na zrzutka.pl pod nazwą „bus dla dzieci ze Sławy”.",
+          "W piątek rano zapis transmisji miał ok. 54 tys. wyświetleń i ponad 2 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "MafiaSolec Games / YouTube",
+            "url": "https://www.youtube.com/watch?v=hBJIImZxL6Y",
+            "origin": true
+          },
+          {
+            "name": "Zrzutka.pl",
+            "url": "https://zrzutka.pl/bus-dla-dzieci-ze-slawy"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=hBJIImZxL6Y",
+        "caption": {
+          "credit": "MafiaSolec Games / YouTube",
+          "text": "Zapis charytatywnej transmisji MafiaSolec. W opisie jest link do zbiórki na busa dla dzieci ze Sławy."
+        },
+        "noImage": "nie dało się sprawdzić miniatury zbiórki dla dzieci, więc bez kadru (może pokazywać dzieci)",
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-11",
+        "who": "USA",
+        "initials": "US",
+        "category": "Geografia",
+        "hype": 4,
+        "title": "Kawałek USA w Minnesocie da się osiągnąć lądem tylko przez Kanadę. Powstał przez błąd mierniczych",
+        "summary": "Northwest Angle to najdalej na północ wysunięte miejsce kontynentalnych USA. Od reszty Minnesoty oddziela je jezioro, a lądem graniczy tylko z Kanadą.",
+        "body": [
+          "Northwest Angle, nazywany przez miejscowych po prostu „the Angle”, to wystający skrawek Minnesoty. Od reszty stanu odcina go Jezioro Lasów (Lake of the Woods), a granicę lądową ma tylko z kanadyjską Manitobą.",
+          "To najbardziej wysunięty na północ punkt 48 przyległych stanów i jedyne, poza błędami pomiarów, miejsce na kontynentalnym terytorium USA na północ od 49. równoleżnika. Jego istnienie to skutek błędu przy wyznaczaniu granicy."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Northwest_Angle"
+          },
+          {
+            "name": "CBS News",
+            "url": "https://www.cbsnews.com/news/almanac-the-49th-parallel/"
+          }
+        ],
+        "caption": {
+          "credit": "The Illusional Ministry / Wikimedia Commons",
+          "text": "Mapa pokazuje Northwest Angle wystający na północ ponad 49. równoleżnik. Widać, że od reszty Minnesoty oddziela go jezioro."
+        },
+        "insta": {
+          "tytul": "Kawałek USA, do którego lądem dojedziesz tylko przez Kanadę",
+          "opis": "Northwest Angle w Minnesocie odcina od reszty stanu jezioro. Wszystko przez błąd przy wyznaczaniu granicy."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/NORTHWEST_Angle.png",
+          "href": "https://commons.wikimedia.org/wiki/File:NORTHWEST_Angle.png",
+          "credit": "The Illusional Ministry / Wikimedia Commons, Public domain",
+          "alt": "Mapa Northwest Angle na granicy USA i Kanady",
+          "caption": "Northwest Angle na mapie granicy USA i Kanady."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-11",
+        "who": "Meksyk",
+        "initials": "MX",
+        "category": "Sport",
+        "hype": 4,
+        "title": "W Meksyku gra się w odmianę hokeja podpaloną piłką, także w nocy",
+        "summary": "Pelota purépecha to rdzenna meksykańska gra podobna do hokeja. Jej popularna odmiana używa piłki, która płonie.",
+        "body": [
+          "Pelota purépecha, w języku Purépecha „uárukua ch'anakua”, czyli „gra kijami”, to tradycyjny meksykański sport z rodziny hokeja. W odmianie zwanej pasárutakua gra się podpaloną piłką, więc można grać po zmroku.",
+          "W 2010 roku grę uprawiało ok. 800 zawodników w Meksyku, ma ona też swoją ligę. Jest jedną ze 150 przedhiszpańskich gier, którym grozi zanik."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Pelota_pur%C3%A9pecha"
+          },
+          {
+            "name": "USA Today",
+            "url": "http://usatoday30.usatoday.com/news/world/2010-03-28-mexico-games_N.htm"
+          }
+        ],
+        "caption": {
+          "credit": "MILENIO / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje grę w pelotę purépecha. To z tej tradycji pochodzi odmiana z płonącą piłką."
+        },
+        "insta": {
+          "tytul": "W Meksyku grają w hokeja płonącą piłką",
+          "opis": "To pelota purépecha, gra rdzennych mieszkańców. Z ogniem da się grać nawet w nocy 🔥"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Tab-zona-09.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Tab-zona-09.jpg",
+          "credit": "MILENIO / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Gracze peloty purépecha z kijami i piłką",
+          "caption": "Gra w pelotę purépecha w Meksyku."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-11",
+        "who": "Matematyka",
+        "initials": "MA",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "Liczba 1729 to „liczba taksówkowa”. Wszystko przez numer taksówki, którą jechał matematyk",
+        "summary": "1729 to najmniejsza liczba, którą da się zapisać jako sumę dwóch sześcianów na dwa różne sposoby. Nazwa wzięła się z rozmowy Hardy'ego z Ramanujanem.",
+        "body": [
+          "Około 1919 roku matematyk G. H. Hardy odwiedził chorego Srinivasę Ramanujana. Przyjechał taksówką o numerze 1729, który uznał za dość nudny. Ramanujan miał odpowiedzieć, że to bardzo ciekawa liczba.",
+          "1729 to najmniejsza liczba, którą można zapisać jako sumę dwóch sześcianów na dwa sposoby: 1³ + 12³ i 9³ + 10³. Od tamtej pory takie liczby nazywa się taksówkowymi, a 1729 liczbą Hardy'ego-Ramanujana."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Taxicab_number"
+          },
+          {
+            "name": "Wolfram MathWorld",
+            "url": "https://mathworld.wolfram.com/TaxicabNumber.html"
+          }
+        ],
+        "caption": {
+          "credit": "Konrad Jacobs / Wikimedia Commons",
+          "text": "Na zdjęciu Srinivasa Ramanujan. To on zauważył, co jest wyjątkowego w numerze taksówki 1729."
+        },
+        "insta": {
+          "tytul": "Matematyk jechał taksówką nr 1729. I tak powstała „liczba taksówkowa”",
+          "opis": "1729 to 1³+12³ i jednocześnie 9³+10³. Ramanujan zauważył to od ręki."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Srinivasa_Ramanujan_-_OPC_-_2.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan_-_OPC_-_2.jpg",
+          "credit": "Konrad Jacobs / Wikimedia Commons, CC BY-SA 2.0 de",
+          "alt": "Portret Srinivasy Ramanujana",
+          "caption": "Srinivasa Ramanujan, od którego pochodzi „liczba taksówkowa” 1729."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-11",
+        "who": "Pensylwania",
+        "initials": "PA",
+        "category": "Folklor",
+        "hype": 3,
+        "title": "W lasach Pensylwanii ma żyć squonk: stwór, który ciągle płacze, bo jest taki brzydki",
+        "summary": "Squonk to stwór z amerykańskiego folkloru, który podobno mieszka w lasach północnej Pensylwanii. Ma płakać bez przerwy, bo wstydzi się swojego wyglądu.",
+        "body": [
+          "Według legend squonk żyje w lasach choinowych (hemlockowych) północnej Pensylwanii. Opowieści mówią, że stworzenie ciągle płacze z powodu swojej brzydoty.",
+          "Squonk ma dziś swoje święto: w sierpniu miasto Johnstown w Pensylwanii organizuje festiwal Squonkapalooza."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Squonk"
+          },
+          {
+            "name": "Squonkapalooza",
+            "url": "https://squonkapalooza.com/"
+          }
+        ],
+        "caption": {
+          "credit": "Coert Du Bois / Wikimedia Commons",
+          "text": "Dawna ilustracja squonka z książki o leśnych stworach z folkloru. Tak wyobrażano sobie płaczącego stwora z Pensylwanii."
+        },
+        "insta": {
+          "tytul": "W lasach Pensylwanii ma żyć stwór, który płacze, bo jest brzydki",
+          "opis": "To squonk z amerykańskiego folkloru. Ma nawet swój festiwal w Johnstown."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Squonk_grayscale.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Squonk_grayscale.png",
+          "credit": "Coert Du Bois, William T. Cox / Wikimedia Commons, Public domain",
+          "alt": "Rysunek squonka, płaczącego stwora z lasu",
+          "caption": "Squonk na dawnej ilustracji."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-11",
+        "who": "Szachy",
+        "initials": "SZ",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Poza zwykłymi szachami istnieją „bajkowe” figury, które ruszają się po swojemu",
+        "summary": "Fairy chess to szachy z nietypowymi figurami. Różnią się głównie sposobem ruchu, a ta sama figura bywa różnie nazywana.",
+        "body": [
+          "„Bajkowe” figury szachowe (fairy chess pieces) nie występują w klasycznych szachach, ale używa się ich w wariantach gry i nietypowych zadaniach szachowych. Różnią się od zwykłych głównie sposobem poruszania się, ale mogą mieć też własne zasady bicia i promocji.",
+          "Ponieważ takie warianty powstawały niezależnie od siebie, ta sama figura bywa różnie nazywana, a różne figury noszą czasem tę samą nazwę. Na diagramach oznacza się je zwykle odwróconymi symbolami zwykłych figur."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Fairy_chess_piece"
+          },
+          {
+            "name": "Mayhematics",
+            "url": "http://www.mayhematics.com/v/gm.htm"
+          }
+        ],
+        "caption": {
+          "credit": "Musketeerchess2016 / Wikimedia Commons",
+          "text": "Na zdjęciu figura kanclerza, jedna z „bajkowych” figur spoza klasycznych szachów."
+        },
+        "insta": {
+          "tytul": "W szachach są figury, o których pewnie nie słyszałeś",
+          "opis": "Używa się ich w wariantach szachów. Ruszają się inaczej niż zwykłe, a nazwy często się dublują."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Chancellor_Chess_Piece.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Chancellor_Chess_Piece.jpg",
+          "credit": "Musketeerchess2016 / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Figura szachowa kanclerza",
+          "caption": "Kanclerz, jedna z bajkowych figur szachowych."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-10": {
     "date": "2026-12-10",
     "ryby": [],

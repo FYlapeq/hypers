@@ -1,5 +1,23 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-11": {
+  "luz": [
+   "artykuly/2026-12-11/gta-6-gra-roku-na-the-game-awards-2026-ishowspeed-tworca-roku.html",
+   "artykuly/2026-12-11/nowy-zwiastun-wiedzmina-4-wraca-geralt-a-lady-gaga-gra-gubernatorke.html",
+   "artykuly/2026-12-11/ksiazulo-sprawdzil-jarmark-w-pradze-z-pomoca-google-oscypek-kosztowal.html",
+   "artykuly/2026-12-11/kizo-wydal-numer-omg-z-row-babicze-trwa-przedsprzedaz-jego-nowego.html",
+   "artykuly/2026-12-11/ariana-grande-wypuscila-dokument-o-kulisach-swojej-trasy-w-sobote.html",
+   "artykuly/2026-12-11/linus-tech-tips-znow-dal-sie-naciagnac-z-bialego-vana-tym-razem.html",
+   "artykuly/2026-12-11/mafiasolec-zrobil-charytatywny-live-zbieraja-na-busa-dla-dzieci.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-11/kawalek-usa-w-minnesocie-da-sie-osiagnac-ladem-tylko-przez-kanade.html",
+   "artykuly/2026-12-11/w-meksyku-gra-sie-w-odmiane-hokeja-podpalona-pilka-takze-w-nocy.html",
+   "artykuly/2026-12-11/liczba-1729-to-liczba-taksowkowa-wszystko-przez-numer-taksowki-ktora.html",
+   "artykuly/2026-12-11/w-lasach-pensylwanii-ma-zyc-squonk-stwor-ktory-ciagle-placze-bo-jest.html",
+   "artykuly/2026-12-11/poza-zwyklymi-szachami-istnieja-bajkowe-figury-ktore-ruszaja-sie.html"
+  ]
+ },
  "2026-12-10": {
   "luz": [
    "artykuly/2026-12-10/cypis-diho-i-majki-nagrali-wspolny-numer-kotlet-z-mizeria.html",
