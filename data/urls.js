@@ -2,6 +2,9 @@
 window.HYPERS_URLS = {
  "2026-12-11": {
   "luz": [
+   "artykuly/2026-12-11/wersow-zrobila-swiateczne-pizama-party-dla-przyjaciolek-w-czwartym.html",
+   "artykuly/2026-12-11/pusher-i-oska030-wypuscili-non-stop-to-zapowiedz-albumu-baba-hassan-2.html",
+   "artykuly/2026-12-11/adam-malysz-wraca-na-youtube-z-seria-zycie-po-zyciu.html",
    "artykuly/2026-12-11/gta-6-gra-roku-na-the-game-awards-2026-ishowspeed-tworca-roku.html",
    "artykuly/2026-12-11/nowy-zwiastun-wiedzmina-4-wraca-geralt-a-lady-gaga-gra-gubernatorke.html",
    "artykuly/2026-12-11/ksiazulo-sprawdzil-jarmark-w-pradze-z-pomoca-google-oscypek-kosztowal.html",
@@ -11,6 +14,12 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-11/mafiasolec-zrobil-charytatywny-live-zbieraja-na-busa-dla-dzieci.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-11/diane-warren-ma-17-nominacji-do-oscara-i-ani-jednej-wygranej-to-rekord.html",
+   "artykuly/2026-12-11/plaskoziemcow-zabrano-na-antarktyde-zeby-sami-zobaczyli-dowod.html",
+   "artykuly/2026-12-11/w-2007-r-boston-wzial-reklamy-kreskowki-za-bomby-i-postawil-na-nogi.html",
+   "artykuly/2026-12-11/byly-senator-usa-chcial-porwac-cesarza-niemiec-wyszedl-tylko.html",
+   "artykuly/2026-12-11/aktorka-ktora-przezyla-katastrofe-titanica-zagrala-w-pierwszym-filmie.html",
+   "artykuly/2026-12-11/student-nakrecil-parodie-fistaszkow-w-ktorej-charlie-brown-jest.html",
    "artykuly/2026-12-11/kawalek-usa-w-minnesocie-da-sie-osiagnac-ladem-tylko-przez-kanade.html",
    "artykuly/2026-12-11/w-meksyku-gra-sie-w-odmiane-hokeja-podpalona-pilka-takze-w-nocy.html",
    "artykuly/2026-12-11/liczba-1729-to-liczba-taksowkowa-wszystko-przez-numer-taksowki-ktora.html",

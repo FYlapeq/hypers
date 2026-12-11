@@ -5,6 +5,136 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "pl",
+        "published": "2026-12-11",
+        "who": "Wersow",
+        "initials": "WE",
+        "category": "Vlog",
+        "hype": 3,
+        "title": "Wersow zrobiła świąteczne piżama party dla przyjaciółek w czwartym odcinku vlogmasu",
+        "summary": "W nowym odcinku vlogmasu Wersow organizuje świąteczną nocowankę z przyjaciółkami: SPA, świąteczny film i robienie wieńców. Do 14:16 film miał ok. 16 tys. wyświetleń.",
+        "body": [
+          "Wersow opublikowała na YouTube czwarty odcinek tegorocznego vlogmasu pod tytułem „Zorganizowałam piżama party dla przyjaciółek!”.",
+          "Jak pisze w opisie, przygotowała dla dziewczyn wizytę w SPA, wspólne oglądanie świątecznego filmu i tworzenie własnych wieńców świątecznych. Odcinek trwa niecałe 15 minut i zawiera współpracę reklamową z marką kosmetyczną.",
+          "Do 14:16 film miał ok. 16 tys. wyświetleń i ponad 900 polubień. Widzowie w komentarzach piszą, że też planują takie spotkania z przyjaciółkami, i chwalą świąteczny klimat serii.",
+          "To kolejny odcinek grudniowej serii, w której youtuberka pokazuje przygotowania do świąt."
+        ],
+        "sources": [
+          {
+            "name": "Wersow / YouTube",
+            "url": "https://www.youtube.com/watch?v=59lkeK03sj8",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=59lkeK03sj8",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/59lkeK03sj8/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/59lkeK03sj8/hqdefault.jpg",
+          "credit": "Wersow / YouTube",
+          "href": "https://www.youtube.com/watch?v=59lkeK03sj8",
+          "alt": "Miniatura odcinka vlogmasu Wersow o piżama party",
+          "caption": "Miniatura czwartego odcinka vlogmasu Wersow"
+        },
+        "caption": {
+          "credit": "Wersow / YouTube",
+          "text": "To omawiany odcinek vlogmasu. Wersow pokazuje w nim nocowankę z przyjaciółkami: SPA, film i robienie wieńców świątecznych."
+        },
+        "ig": [
+          "wersow"
+        ],
+        "insta": {
+          "tytul": "Wersow zrobiła przyjaciółkom świąteczne piżama party",
+          "opis": "SPA, świąteczny film i robienie wieńców. To czwarty odcinek jej vlogmasu 🎄"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-11",
+        "who": "Pusher x Oska030",
+        "initials": "PO",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Pusher i Oska030 wypuścili „Non Stop”. To zapowiedź albumu „Baba Hassan 2”",
+        "summary": "Na kanale BabaHassanTV wyszedł teledysk „Non Stop” duetu Pusher x Oska030. Numer zapowiada ich drugi wspólny album „Baba Hassan 2”, który jest już w przedsprzedaży.",
+        "body": [
+          "Duet Pusher x Oska030 opublikował teledysk do utworu „Non Stop” na kanale BabaHassanTV.",
+          "Według opisu numer zapowiada drugi album braci, „Baba Hassan 2”. Płyta jest już dostępna w przedsprzedaży na stronie babahassan.pl.",
+          "Za produkcję odpowiadają DeeVoe i Kaki, a za mix i mastering DeeVoe. Klip zrealizowała ekipa Hype Vision.",
+          "W opisie autorzy zapowiadają, że „dwóch braci wraca w starej dobrej formie”."
+        ],
+        "sources": [
+          {
+            "name": "BabaHassanTV / YouTube",
+            "url": "https://www.youtube.com/watch?v=ajBHNrCMDcE",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/ajBHNrCMDcE",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/ajBHNrCMDcE/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/ajBHNrCMDcE/hqdefault.jpg",
+          "credit": "BabaHassanTV / YouTube",
+          "href": "https://www.youtube.com/watch?v=ajBHNrCMDcE",
+          "alt": "Kadr z teledysku Pusher x Oska030 „Non Stop”",
+          "caption": "Kadr z teledysku „Non Stop”"
+        },
+        "caption": {
+          "credit": "BabaHassanTV / YouTube",
+          "text": "To omawiany teledysk „Non Stop”. Według opisu otwiera promocję albumu „Baba Hassan 2”."
+        },
+        "ig": [
+          "oska030"
+        ],
+        "insta": {
+          "tytul": "Pusher i Oska030 wracają z „Non Stop”",
+          "opis": "To pierwsza zapowiedź ich drugiej płyty „Baba Hassan 2”. Przedsprzedaż już ruszyła."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-10",
+        "who": "Adam Małysz",
+        "initials": "AM",
+        "category": "Sport",
+        "hype": 3,
+        "title": "Adam Małysz wraca na YouTube z serią „Życie po życiu”",
+        "summary": "Były skoczek i były prezes PZN ruszył z serią „Życie po życiu”, w której pokazuje swoją codzienność. Zapowiedział ją na Instagramie.",
+        "body": [
+          "Adam Małysz ogłosił na Instagramie powrót na YouTube z nową serią „Życie po życiu”. Ma w niej pokazywać swoje codzienne życie.",
+          "Jak podaje Eska, pierwszy odcinek nagrano w Beskidzkim Centrum Narciarstwa w Wiśle. Małysz pokazuje w nim m.in. medale olimpijskie, Kryształowe Kule i pamiątki z Rajdu Dakar.",
+          "W zapowiedzi przypomniał, że nie jest już prezesem Polskiego Związku Narciarskiego i ma teraz inne zajęcia. Zachęcił też do subskrypcji kanału."
+        ],
+        "sources": [
+          {
+            "name": "Adam Małysz / Instagram",
+            "url": "https://www.instagram.com/reel/DgwuSKXE6TG/",
+            "origin": true
+          },
+          {
+            "name": "Eska",
+            "url": "https://www.eska.pl/news/sport/nowy-projekt-adama-malysza-byly-prezes-pzn-wraca-na-youtube-aa-z8nr-BdGj-SnLJ.html"
+          }
+        ],
+        "embed": "https://www.instagram.com/reel/DgwuSKXE6TG/",
+        "noImage": "brak kadru z filmu YouTube w zasięgu, tylko zapowiedź na Instagramie",
+        "caption": {
+          "credit": "Adam Małysz / Instagram",
+          "text": "W tej rolce Małysz zapowiada swoją serię na YouTube i tłumaczy, czym zajmuje się po odejściu z PZN."
+        },
+        "ig": [
+          "adammalyszofficial"
+        ],
+        "insta": {
+          "tytul": "Adam Małysz wraca na YouTube",
+          "opis": "Seria nazywa się „Życie po życiu” i pokazuje jego codzienność po odejściu z PZN."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "world",
         "published": "2026-12-11",
         "who": "The Game Awards",
@@ -321,6 +451,252 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-11",
+        "who": "Oscary",
+        "initials": "OS",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Diane Warren ma 17 nominacji do Oscara i ani jednej wygranej. To rekord",
+        "summary": "Amerykańska autorka piosenek jest rekordzistką najdłuższej serii przegranych na Oscarach. W 2022 r. dostała Oscara honorowego.",
+        "body": [
+          "Diane Warren napisała przeboje dla wielu wykonawców i jako pierwsza autorka w historii Billboardu miała naraz na liście siedem hitów, każdy w wykonaniu innego artysty.",
+          "Do Oscara za piosenkę była nominowana 17 razy i nigdy nie wygrała. Według Guardiana w 2026 r. stała się rekordzistką najdłuższej takiej serii. W 2022 r. Akademia przyznała jej Oscara honorowego."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Diane_Warren"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/film/2026/mar/16/diane-warren-becomes-new-record-holder-for-longest-ever-oscars-losing-streak-with-17-nominations-and-no-wins"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Diane_Warren_%28cropped%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Diane_Warren_(cropped).jpg",
+          "credit": "Coscoscos4 / Wikimedia Commons, CC BY 4.0",
+          "alt": "Portret Diane Warren",
+          "caption": "Diane Warren, autorka piosenek z 17 nominacjami do Oscara"
+        },
+        "caption": {
+          "credit": "Coscoscos4 / Wikimedia Commons",
+          "text": "Na zdjęciu Diane Warren, bohaterka tej ciekawostki."
+        },
+        "insta": {
+          "tytul": "17 nominacji do Oscara i zero wygranych. Tak ma Diane Warren",
+          "opis": "To rekord najdłuższej serii przegranych. Pocieszenie? W 2022 r. dostała Oscara honorowego."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-11",
+        "who": "Antarktyda",
+        "initials": "AN",
+        "category": "Nauka",
+        "hype": 4,
+        "title": "Płaskoziemców zabrano na Antarktydę, żeby sami zobaczyli dowód, że Ziemia jest kulą",
+        "summary": "W 2024 r. wyprawa „The Final Experiment” zawiozła na Antarktydę zwolenników i przeciwników teorii płaskiej Ziemi, by zobaczyli słońce polarne. Część płaskoziemców i tak nie zmieniła zdania.",
+        "body": [
+          "Wyprawę przez trzy lata przygotowywał amerykański pastor Will Duffy. Zaprosił 48 twórców internetowych, zarówno płaskoziemców, jak i osoby uznające kulistość Ziemi.",
+          "Uczestnicy polecieli z Chile do obozu Union Glacier na Antarktydzie Zachodniej i przez kilka dni transmitowali na żywo słońce polarne, czyli zjawisko, które przeczy większości teorii płaskiej Ziemi. Mimo to część płaskoziemców dalej nie uznała tego dowodu."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/The_Final_Experiment_(expedition)"
+          },
+          {
+            "name": "Gizmodo",
+            "url": "https://gizmodo.com/flat-earther-expedition-to-antartica-bolsters-case-that-our-planet-is-round-2000540677"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Antarctica_%2811254517513%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Antarctica_(11254517513).jpg",
+          "credit": "Christopher Michel / Wikimedia Commons, CC BY 2.0",
+          "alt": "Krajobraz Antarktydy",
+          "caption": "Antarktyda, cel wyprawy „The Final Experiment”"
+        },
+        "caption": {
+          "credit": "Christopher Michel / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje Antarktydę, na którą poleciała wyprawa z płaskoziemcami."
+        },
+        "insta": {
+          "tytul": "Płaskoziemców zawieźli na Antarktydę. Część i tak nie uwierzyła",
+          "opis": "Mieli na żywo zobaczyć słońce polarne, które przeczy teorii płaskiej Ziemi. Wyprawa była w 2024 r."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-11",
+        "who": "Boston",
+        "initials": "BO",
+        "category": "Historia",
+        "hype": 3,
+        "title": "W 2007 r. Boston wziął reklamy kreskówki za bomby i postawił na nogi służby",
+        "summary": "Świecące tabliczki z postaciami z „Aqua Teen Hunger Force” były częścią kampanii reklamowej filmu. Policja i straż uznały je za ładunki wybuchowe.",
+        "body": [
+          "31 stycznia 2007 r. policja i straż pożarna w Bostonie wzięły zasilane bateriami tabliczki LED z Mooninitami, postaciami z kreskówki Adult Swim „Aqua Teen Hunger Force”, za improwizowane ładunki wybuchowe.",
+          "Tabliczki rozwiesili w Bostonie, Cambridge i Somerville dwaj mężczyźni w ramach ogólnokrajowej kampanii guerrilla marketingu filmu kinowego z tej serii. Sprawa wywołała panikę i ostrą krytykę ze strony władz."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/2007_Boston_Mooninite_panic"
+          },
+          {
+            "name": "The Phoenix",
+            "url": "http://blog.thephoenix.com/BLOGS/phlog/archive/2012/01/31/five-years-after-the-mooninites-invaded-boston-zebbler-looks-back.aspx"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/ATHF_LED_in_Cambridge.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:ATHF_LED_in_Cambridge.jpg",
+          "credit": "Rekha Murthy / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Świecąca tabliczka LED z postacią Mooninite w Cambridge",
+          "caption": "Jedna z tabliczek LED z kampanii, sfotografowana w Cambridge"
+        },
+        "caption": {
+          "credit": "Rekha Murthy / Wikimedia Commons",
+          "text": "Tak wyglądała jedna z tabliczek, które służby wzięły za bombę."
+        },
+        "insta": {
+          "tytul": "Boston wziął reklamę kreskówki za bombę",
+          "opis": "W 2007 r. świecące tabliczki z postaciami z „Aqua Teen Hunger Force” postawiły na nogi policję i straż. To była kampania filmu."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-11",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Były senator USA chciał porwać cesarza Niemiec. Wyszedł tylko z popielniczką",
+        "summary": "W 1919 r. Luke Lea, były senator z Tennessee, próbował porwać przebywającego na wygnaniu cesarza Wilhelma II. Cesarz nie zgodził się go przyjąć.",
+        "body": [
+          "Luke Lea był prawnikiem, wydawcą gazet i w latach 1911–1917 senatorem z Tennessee.",
+          "W 1919 r. próbował porwać byłego cesarza Niemiec Wilhelma II, który mieszkał wtedy na wygnaniu w Holandii. Plan upadł, bo cesarz nie zgodził się na wizytę. Według Wikipedii Lea zabrał wtedy brązową popielniczkę."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Luke_Lea_(American_politician,_born_1879)"
+          },
+          {
+            "name": "London Review of Books",
+            "url": "https://www.lrb.co.uk/v40/n19/stephen-sedley/what-to-do-with-the-kaiser"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Luke_Lea_TN_Senator.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Luke_Lea_TN_Senator.jpg",
+          "credit": "Harris & Ewing / Wikimedia Commons, domena publiczna",
+          "alt": "Portret senatora Luke'a Lea",
+          "caption": "Luke Lea, senator z Tennessee"
+        },
+        "caption": {
+          "credit": "Harris & Ewing / Wikimedia Commons",
+          "text": "Na zdjęciu Luke Lea, który w 1919 r. próbował porwać cesarza."
+        },
+        "insta": {
+          "tytul": "Senator z USA chciał porwać cesarza Niemiec. Skończyło się na popielniczce",
+          "opis": "W 1919 r. Luke Lea pojechał po Wilhelma II, ale cesarz nie chciał go nawet przyjąć."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-11",
+        "who": "Titanic",
+        "initials": "TI",
+        "category": "Film",
+        "hype": 3,
+        "title": "Aktorka, która przeżyła katastrofę Titanica, zagrała w pierwszym filmie o niej",
+        "summary": "Dorothy Gibson była pasażerką Titanica. Potem wystąpiła w pierwszym filmie fabularnym opartym na tej katastrofie.",
+        "body": [
+          "Dorothy Gibson była amerykańską aktorką i modelką z początku XX wieku. Płynęła Titanikiem i przeżyła jego zatonięcie.",
+          "Później zagrała w pierwszym filmie opartym na tej katastrofie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Dorothy_Gibson"
+          },
+          {
+            "name": "New Jersey Monthly",
+            "url": "https://njmonthly.com/articles/lifestyle/for-one-jersey-passenger.html"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Dorothy_Gibson_publicity_picture.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Dorothy_Gibson_publicity_picture.jpg",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Zdjęcie promocyjne aktorki Dorothy Gibson",
+          "caption": "Dorothy Gibson na zdjęciu promocyjnym"
+        },
+        "caption": {
+          "credit": "Wikimedia Commons",
+          "text": "Na zdjęciu Dorothy Gibson, aktorka i pasażerka Titanica."
+        },
+        "insta": {
+          "tytul": "Przeżyła Titanica, a potem zagrała w filmie o nim",
+          "opis": "Dorothy Gibson była aktorką i pasażerką statku. Wystąpiła w pierwszym filmie o tej katastrofie."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-11",
+        "who": "Animacja",
+        "initials": "AN",
+        "category": "Film",
+        "hype": 3,
+        "title": "Student nakręcił parodię „Fistaszków”, w której Charlie Brown jest mordercą ze slashera",
+        "summary": "„Bring Me the Head of Charlie Brown” to czarno-biała animacja studencka z 1986 r. Zrobił ją Jim Reardon w szkole CalArts.",
+        "body": [
+          "Jim Reardon napisał, wyreżyserował i animował ten krótki film jako student CalArts w 1986 r. To parodia „Fistaszków” w stylu horroru slasher.",
+          "Film jest czarno-biały i wygląda na surowy, ręcznie rysowany szkic."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Bring_Me_the_Head_of_Charlie_Brown"
+          },
+          {
+            "name": "CalArts",
+            "url": "http://blog.calarts.edu/2012/11/29/director-rich-moore-on-wreck-it-ralph-sensibility-its-a-calarts-thing/"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Bring_Me_the_Head_of_Charlie_Brown_Title.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Bring_Me_the_Head_of_Charlie_Brown_Title.png",
+          "credit": "Jim Reardon / Wikimedia Commons, domena publiczna",
+          "alt": "Plansza tytułowa filmu „Bring Me the Head of Charlie Brown”",
+          "caption": "Plansza tytułowa studenckiej animacji z 1986 r."
+        },
+        "caption": {
+          "credit": "Jim Reardon / Wikimedia Commons",
+          "text": "To plansza tytułowa omawianego filmu."
+        },
+        "insta": {
+          "tytul": "Ktoś zrobił z Charliego Browna mordercę ze slashera",
+          "opis": "To czarno-biała studencka animacja z 1986 r., zrobiona w szkole CalArts."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-11",
