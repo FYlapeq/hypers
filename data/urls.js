@@ -2,12 +2,20 @@
 window.HYPERS_URLS = {
  "2026-12-12": {
   "luz": [
+   "artykuly/2026-12-12/ishowspeed-w-chinskiej-wiosce-bujejow-i-na-moscie-nad-przepascia.html",
+   "artykuly/2026-12-12/przedwczesny-final-officialhyper-skomentowal-mecz-furia-spirit.html",
+   "artykuly/2026-12-12/white-2115-wypuscil-singiel-wszystko-gucci-z-teledyskiem.html",
    "artykuly/2026-12-12/tworcy-it-takes-two-zapowiedzieli-kontynuacje-it-takes-another-two.html",
    "artykuly/2026-12-12/arkadikuss-switch-2-wygral-black-friday-w-usa-a-sony-wyznaczylo.html",
    "artykuly/2026-12-12/linus-tech-tips-sprawdzil-tanie-tablety-z-34-gb-ram-wiekszosc-tej.html",
    "artykuly/2026-12-12/wakacje-w-bockowie-dobiegaja-konca-bociekls-wrzucil-przedostatni.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-12/pod-luksusowym-hotelem-w-wirginii-zachodniej-przez-30-lat-ukrywano.html",
+   "artykuly/2026-12-12/jeden-z-zalozycieli-nowojorskiej-gieldy-nazywal-sie-preserved-fish.html",
+   "artykuly/2026-12-12/u-niektorych-gatunkow-mrowek-w-ogole-nie-ma-krolowej-jajka-sklada.html",
+   "artykuly/2026-12-12/w-xvi-wieku-w-augsburgu-namalowano-ksiege-samych-zlych-znakow-komet.html",
+   "artykuly/2026-12-12/gra-w-zycie-conwaya-to-gra-bez-graczy-na-jej-kratkach-da-sie-zbudowac.html",
    "artykuly/2026-12-12/w-1976-r-dmuchana-swinia-pink-floyd-zerwala-sie-nad-londynem.html",
    "artykuly/2026-12-12/w-latach-30-rodzina-z-wyspy-man-twierdzila-ze-mieszka-u-niej-gadajaca.html",
    "artykuly/2026-12-12/celebrity-big-brother-wygrala-dziewczyna-ktora-wcale-nie-byla.html",

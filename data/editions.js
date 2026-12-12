@@ -7,6 +7,165 @@ window.HYPERS_EDITIONS = {
       {
         "region": "world",
         "published": "2026-12-12",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Podróże",
+        "hype": 4,
+        "title": "IShowSpeed w chińskiej wiosce Bujejów i na moście nad przepaścią. Short z „najwyższego mostu świata” ma 1,5 mln wyświetleń",
+        "summary": "IShowSpeed kontynuuje azjatycką trasę po Chinach. W sobotę puścił godzinny stream z tysiącletniej wioski Gaodang ludu Bujej, a wcześniej shorty z mostu, który opisał jako najwyższy na świecie.",
+        "body": [
+          "IShowSpeed, który 7 grudnia ruszył w drugą trasę po Azji, wciąż jest w Chinach. W sobotę rano na jego kanale pojawił się zapis streamu „irl stream in China: Gaodang Thousand Year Buyi Village”, czyli relacji z tysiącletniej wioski ludu Bujej. Nagranie trwa około godziny.",
+          "Godzinę wcześniej Speed wrzucił dwa shorty: „Walking Across The Tallest Bridge In The World!” i „JUMPING OFF THE TALLEST BRIDGE IN THE WORLD!”. Widzowie w komentarzach rozpoznają w nich most Huajiang Grand Canyon w prowincji Kuejczou, otwarty w 2025 roku. Według Smithsonian Magazine to najwyższy most świata: jezdnia wisi ok. 625 metrów nad rzeką.",
+          "Według odczytu z 12 grudnia około 14:15 short ze skokiem miał ok. 1,57 mln wyświetleń, a stream z wioski ok. 1,8 mln. Widzowie chwalą relację z wioski jako jedną z najlepszych na tej trasie, ale sporo osób narzeka, że była krótka. Inni przypominają, że Speed ma zostać w Chinach jeszcze długo.",
+          "Kilka dni temu Speed wygrał nagrodę dla twórcy roku na The Game Awards 2026."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube (stream)",
+            "url": "https://www.youtube.com/watch?v=lKowgSsx8PY",
+            "origin": true
+          },
+          {
+            "name": "IShowSpeed / YouTube (short)",
+            "url": "https://www.youtube.com/shorts/PeCuGv91yaw",
+            "origin": true
+          },
+          {
+            "name": "Smithsonian Magazine",
+            "url": "https://www.smithsonianmag.com/smart-news/the-highest-bridge-in-the-world-just-opened-in-china-at-more-than-2000-feet-above-the-ground-180987429/"
+          },
+          {
+            "name": "IFLScience",
+            "url": "https://www.iflscience.com/hanging-625-meters-over-a-ravine-huajiang-grand-canyon-bridge-is-worlds-highest-for-now-78989"
+          },
+          {
+            "name": "influworld.pl",
+            "url": "https://influworld.pl/influnews-7/"
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/PeCuGv91yaw",
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "Miniatura streamu z wioski Gaodang, który Speed wrzucił w sobotę rano. To kolejny przystanek jego trasy po Chinach, tuż po shortach z mostu Huajiang."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "Speed skoczył z najwyższego mostu świata, a potem pojechał do tysiącletniej wioski",
+          "opis": "Most Huajiang w Chinach wisi ok. 625 m nad rzeką. Short ze skokiem ma już ponad 1,5 mln wyświetleń 😅"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/lKowgSsx8PY/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/lKowgSsx8PY/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/watch?v=lKowgSsx8PY",
+          "alt": "Miniatura streamu IShowSpeeda z chińskiej wioski Gaodang",
+          "caption": "Miniatura streamu IShowSpeeda z wioski Gaodang w Chinach."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-12",
+        "who": "Officialhyper",
+        "initials": "OH",
+        "category": "Esport",
+        "hype": 3,
+        "title": "„Przedwczesny finał”. Officialhyper skomentował mecz FURIA–Spirit na majorze w Singapurze. FURIA gra dziś w półfinale",
+        "summary": "Officialhyper wrzucił na YouTube swój komentarz ćwierćfinału PGL Major Singapore 2026, w którym FURIA wygrała ze Spirit 2:1. Brazylijczycy grają w sobotę półfinał z The One, a finał majora jest w niedzielę.",
+        "body": [
+          "Hyper, który transmituje cały turniej na Twitchu, w sobotę rano opublikował na YouTube ponad półtoragodzinny zapis meczu FURIA–Team Spirit z ćwierćfinału PGL Major Singapore 2026. Film zatytułował „Przedwczesny finał!”, bo obie drużyny uchodziły za kandydatów do tytułu.",
+          "Według esports.gg FURIA wygrała 2:1. Spirit wziął Ancient 13:10, a FURIA odpowiedziała na Dust II (16:14 po dogrywce) i Mirage (13:8). Spirit odpadł z turnieju na miejscach 5–8.",
+          "W półfinałach grają G2 z NAVI oraz The One z FURIA (sobota, 13:00 polskiego czasu). Wielki finał zaplanowano na niedzielę 13 grudnia na 11:00. Pula nagród majora wynosi 1,25 mln dolarów.",
+          "Widzowie pod filmem chwalą przede wszystkim grę KSCERATO z FURII."
+        ],
+        "sources": [
+          {
+            "name": "Officialhyper / YouTube",
+            "url": "https://www.youtube.com/watch?v=gA8PkyicvD8",
+            "origin": true
+          },
+          {
+            "name": "esports.gg",
+            "url": "https://esports.gg/news/counter-strike-2/playoffs-cs2-singapore-major-2026-results/"
+          },
+          {
+            "name": "Insider Gaming",
+            "url": "https://insider-gaming.com/pgl-singapore-major-stage-3-day-2-roundup/"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=gA8PkyicvD8",
+        "caption": {
+          "credit": "Officialhyper / YouTube",
+          "text": "Miniatura filmu Hypera z ćwierćfinału FURIA–Spirit. Mecz rozstrzygnęła trzecia mapa, Mirage, wygrana przez FURIĘ 13:8."
+        },
+        "ig": [
+          "hyperros"
+        ],
+        "insta": {
+          "tytul": "FURIA wyrzuciła Spirit z majora, a Hyper nazwał to przedwczesnym finałem",
+          "opis": "2:1 po dogrywce na Dust II. Dziś FURIA gra półfinał z The One, finał w niedzielę o 11:00."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/gA8PkyicvD8/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/gA8PkyicvD8/hqdefault.jpg",
+          "credit": "Officialhyper / YouTube",
+          "href": "https://www.youtube.com/watch?v=gA8PkyicvD8",
+          "alt": "Miniatura filmu Officialhypera o meczu FURIA kontra Spirit",
+          "caption": "Miniatura filmu Officialhypera z ćwierćfinału PGL Major Singapore 2026."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-11",
+        "who": "White 2115",
+        "initials": "W",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "White 2115 wypuścił singiel „Wszystko Gucci” z teledyskiem",
+        "summary": "White 2115 wydał w piątek nowy numer „Wszystko Gucci”. Kawałek od razu dostał teledysk na YouTube.",
+        "body": [
+          "White 2115 opublikował 11 grudnia singiel „Wszystko Gucci”. Premiera odbyła się razem z teledyskiem na YouTube.",
+          "To kolejny numer rapera z ekipy 2115 w grudniowym wysypie premier polskiego rapu: w tym samym tygodniu klipy wrzucili m.in. Sarius z Blagą, Bonus RPK z Jurasem i Białas, a Young Multi wydał album „Lost Media”."
+        ],
+        "sources": [
+          {
+            "name": "White 2115 / YouTube",
+            "url": "https://www.youtube.com/watch?v=whu71BQnD9I",
+            "origin": true
+          },
+          {
+            "name": "influworld.pl",
+            "url": "https://influworld.pl/influnews-7/"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=whu71BQnD9I",
+        "caption": {
+          "credit": "White 2115 / YouTube",
+          "text": "Miniatura teledysku do „Wszystko Gucci”, opublikowanego 11 grudnia. To główny materiał promujący nowy singiel."
+        },
+        "insta": {
+          "tytul": "White 2115 wrzucił nowy numer „Wszystko Gucci” od razu z klipem",
+          "opis": "Premiera była w piątek, teledysk już jest na YouTube."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/whu71BQnD9I/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/whu71BQnD9I/hqdefault.jpg",
+          "credit": "White 2115 / YouTube",
+          "href": "https://www.youtube.com/watch?v=whu71BQnD9I",
+          "alt": "Miniatura teledysku White 2115 „Wszystko Gucci”",
+          "caption": "Miniatura teledysku „Wszystko Gucci”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-12",
         "who": "Hazelight Studios",
         "initials": "HS",
         "category": "Gry",
@@ -177,6 +336,215 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-12",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Pod luksusowym hotelem w Wirginii Zachodniej przez 30 lat ukrywano schron atomowy dla całego Kongresu USA",
+        "summary": "Bunkier pod resortem The Greenbrier miał pomieścić wszystkich 535 kongresmenów na wypadek wojny jądrowej. Ujawnił go dziennikarz „Washington Post” w 1992 roku.",
+        "body": [
+          "Budowę zaczęto w 1957 roku, a skończono w październiku 1962. Dwupoziomowy schron ma ok. 10 tys. m² i był utrzymywany w gotowości przez kilkanaście osób udających firmę naprawiającą telewizory.",
+          "Po artykule Teda Gupa w „Washington Post” w 1992 roku bunkier szybko wycofano z użytku. Od 1995 roku zwiedzają go goście hotelu, a od 2006 także turyści z zewnątrz, choć aparatów wnosić nie wolno."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/The_Greenbrier"
+          },
+          {
+            "name": "Atomic Heritage Foundation",
+            "url": "https://ahf.nuclearmuseum.org/ahf/history/greenbrier-bunker/"
+          }
+        ],
+        "caption": {
+          "credit": "Richard Rosendale / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Budynek resortu The Greenbrier. To pod nim przez trzy dekady czekał tajny schron dla Kongresu."
+        },
+        "insta": {
+          "tytul": "Pod luksusowym hotelem w USA przez 30 lat czekał schron dla całego Kongresu",
+          "opis": "Bunkier pod The Greenbrier miał pomieścić 535 polityków na wypadek wojny atomowej. Wydało się dopiero w 1992."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Greenbrier1.jpg",
+          "credit": "Richard Rosendale / Wikimedia Commons, CC BY-SA 3.0",
+          "href": "https://commons.wikimedia.org/wiki/File:Greenbrier1.jpg",
+          "alt": "Biały, kolumnowy budynek hotelu The Greenbrier",
+          "caption": "Resort The Greenbrier w Wirginii Zachodniej."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-12",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Jeden z założycieli nowojorskiej giełdy nazywał się Preserved Fish, czyli „Konserwowana Ryba”",
+        "summary": "Preserved Fish (1766–1846) był armatorem z Nowego Jorku i jednym z 28 maklerów, od których zaczęła się giełda. Imię nie było żartem.",
+        "body": [
+          "Fish w wieku 21 lat dowodził statkiem wielorybniczym, a potem zrobił karierę jako armator w Nowym Jorku. Był jednym z 28 maklerów nowojorskiej giełdy, a od 1836 roku prezesem Tradesman's Bank i Bank of America.",
+          "Preserved to tradycyjne imię kwakrów. Oznacza kogoś „zachowanego” od grzechu, a wymawiano je w trzech sylabach."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Preserved_Fish"
+          },
+          {
+            "name": "American Aristocracy",
+            "url": "https://americanaristocracy.com/people/preserved-fish"
+          }
+        ],
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons, domena publiczna",
+          "text": "Portret Preserveda Fisha. Kupiec z Nowego Jorku żył w latach 1766–1846."
+        },
+        "insta": {
+          "tytul": "Współtwórca nowojorskiej giełdy nazywał się… Konserwowana Ryba",
+          "opis": "Preserved Fish to było prawdziwe imię i nazwisko. „Preserved” to stare imię kwakrów, a Fish był potem prezesem banku."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Preserved_Fish_%281766%E2%80%931846%29_1900_4.jpeg",
+          "credit": "nieznany autor / Wikimedia Commons, domena publiczna",
+          "href": "https://commons.wikimedia.org/wiki/File:Preserved_Fish_(1766%E2%80%931846)_1900_4.jpeg",
+          "alt": "Czarno-biały portret starszego mężczyzny w surducie",
+          "caption": "Portret Preserveda Fisha."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-12",
+        "who": "Mrówki",
+        "initials": "MR",
+        "category": "Przyroda",
+        "hype": 4,
+        "title": "U niektórych gatunków mrówek w ogóle nie ma królowej. Jajka składa robotnica, która wygrała walkę o pozycję",
+        "summary": "Taką rozmnażającą się robotnicę nazywa się gamergate, z greckiego „zamężna robotnica”. Zjawisko występuje u ok. 100–200 gatunków mrówek.",
+        "body": [
+          "Gamergate to robotnica, która kopuluje i składa zapłodnione jaja. U części gatunków działa obok królowej, ale u innych kasta królowych zniknęła zupełnie, jak u brazylijskiej Dinoponera quadriceps.",
+          "Tam robotnice ustalają hierarchię, a zapłodniona zostaje tylko jedna z nich. Termin wymyślił w 1983 roku entomolog William L. Brown."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Gamergate_(ant)"
+          },
+          {
+            "name": "Science Advances (PMC)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7494347"
+          }
+        ],
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons, CC BY 4.0",
+          "text": "Mrówka Pachycondyla berthoudi z bliska. To u tego gatunku w 1984 roku po raz pierwszy opisano w literaturze rozmnażające się robotnice."
+        },
+        "insta": {
+          "tytul": "Są mrówki bez królowej. Jajka składa robotnica, która wygrała walkę o władzę",
+          "opis": "Taką robotnicę nazywa się gamergate, czyli „zamężna robotnica”. Tak żyje ok. 100–200 gatunków."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Pachycondyla_berthoudi_sam-hym-c007394a_profile_1.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Pachycondyla_berthoudi_sam-hym-c007394a_profile_1.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, CC BY 4.0",
+          "alt": "Mrówka Pachycondyla berthoudi sfotografowana z boku na białym tle",
+          "caption": "Mrówka Pachycondyla berthoudi, gatunek, u którego rozmnażają się robotnice."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-12",
+        "who": "Niemcy",
+        "initials": "DE",
+        "category": "Historia",
+        "hype": 3,
+        "title": "W XVI wieku w Augsburgu namalowano księgę samych złych znaków: komet, potopów i deszczów z nieba",
+        "summary": "„Augsburska księga cudów” to rękopis z połowy XVI wieku, pełen obrazów zjawisk uznawanych wtedy za zapowiedź końca świata. Odnaleziono ją w bibliotece bawarskiego zamku.",
+        "body": [
+          "Księga powstała prawdopodobnie między 1545 a 1552 rokiem. Ma ponad sto kart z kolorowymi ilustracjami: potopy, trzęsienia ziemi, komety, plagi szarańczy i wizje z Apokalipsy.",
+          "Rękopis odkryto ponownie ok. 20 lat temu w bibliotece zamku w Bawarii. Według Smithsonian Magazine w grudniu 2026 trafił na aukcję Christie's z wyceną ok. 0,9–1,3 mln dolarów."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Augsburg_Book_of_Miracles"
+          },
+          {
+            "name": "Smithsonian Magazine",
+            "url": "https://www.smithsonianmag.com/smart-news/medieval-readers-saw-floods-plagues-and-comets-as-omens-of-doom-so-they-created-a-mysterious-manuscript-of-apocalyptic-artworks-to-peruse-at-will-180989891/"
+          }
+        ],
+        "caption": {
+          "credit": "Heinrich Vogtherr Młodszy / Wikimedia Commons, domena publiczna",
+          "text": "Ilustracja z „Augsburskiej księgi cudów”, przypisywana Heinrichowi Vogtherrowi Młodszemu. Takie obrazy znaków i katastrof wypełniają cały rękopis."
+        },
+        "insta": {
+          "tytul": "W XVI wieku ktoś namalował całą księgę złych znaków z nieba",
+          "opis": "Komety, potopy, szarańcza i Apokalipsa. Rękopis z Augsburga znaleziono w bibliotece bawarskiego zamku."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Book_of_Miracles%2C_Taschen_2013%2C_front_cover.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Book_of_Miracles,_Taschen_2013,_front_cover.jpg",
+          "credit": "Heinrich Vogtherr Młodszy / Wikimedia Commons, domena publiczna",
+          "alt": "XVI-wieczna kolorowa ilustracja z Augsburskiej księgi cudów",
+          "caption": "Ilustracja z „Augsburskiej księgi cudów”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-12",
+        "who": "Matematyka",
+        "initials": "MA",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "„Gra w życie” Conwaya to gra bez graczy. Na jej kratkach da się zbudować działający komputer",
+        "summary": "Matematyk John Conway wymyślił ją w 1970 roku: komórki na planszy żyją albo umierają według kilku prostych zasad. Mimo to gra potrafi policzyć wszystko, co komputer.",
+        "body": [
+          "Komórka przeżywa, gdy ma dwóch lub trzech sąsiadów, umiera z samotności albo ze ścisku, a nowa rodzi się tam, gdzie sąsiadów jest dokładnie trzech. Po ustawieniu startowego układu nikt już nie gra: plansza zmienia się sama.",
+          "Grę spopularyzował Martin Gardner w „Scientific American” w październiku 1970. Jeszcze w tym samym roku zespół Billa Gospera z MIT znalazł „działo”, które bez końca wypuszcza nowe wzory. Dziś wiadomo, że gra ma moc uniwersalnej maszyny Turinga."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life"
+          },
+          {
+            "name": "LifeWiki",
+            "url": "https://conwaylife.com/wiki/Conway's_Game_of_Life"
+          },
+          {
+            "name": "Martin Gardner, Scientific American (1970)",
+            "url": "https://www.ibiblio.org/lifepatterns/october1970.html"
+          }
+        ],
+        "caption": {
+          "credit": "Lucas Vieira / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "„Działo” Gospera w Grze w życie. Ten układ co 30 pokoleń wypuszcza nowy „szybowiec”."
+        },
+        "insta": {
+          "tytul": "Jest gra, w którą nikt nie gra, a da się w niej zbudować komputer",
+          "opis": "„Gra w życie” Conwaya ma trzy proste zasady. Wystarczą, żeby na planszy policzyć wszystko, co liczy komputer."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Gospers_glider_gun.gif",
+          "credit": "Lucas Vieira / Wikimedia Commons, CC BY-SA 3.0",
+          "href": "https://commons.wikimedia.org/wiki/File:Gospers_glider_gun.gif",
+          "alt": "Animacja: kratkowana plansza, z której układu wylatują małe wzory",
+          "caption": "„Działo” Gospera w Grze w życie."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-12",
