@@ -1,5 +1,20 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-12": {
+  "luz": [
+   "artykuly/2026-12-12/tworcy-it-takes-two-zapowiedzieli-kontynuacje-it-takes-another-two.html",
+   "artykuly/2026-12-12/arkadikuss-switch-2-wygral-black-friday-w-usa-a-sony-wyznaczylo.html",
+   "artykuly/2026-12-12/linus-tech-tips-sprawdzil-tanie-tablety-z-34-gb-ram-wiekszosc-tej.html",
+   "artykuly/2026-12-12/wakacje-w-bockowie-dobiegaja-konca-bociekls-wrzucil-przedostatni.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-12/w-1976-r-dmuchana-swinia-pink-floyd-zerwala-sie-nad-londynem.html",
+   "artykuly/2026-12-12/w-latach-30-rodzina-z-wyspy-man-twierdzila-ze-mieszka-u-niej-gadajaca.html",
+   "artykuly/2026-12-12/celebrity-big-brother-wygrala-dziewczyna-ktora-wcale-nie-byla.html",
+   "artykuly/2026-12-12/w-1947-r-stan-georgia-mial-naraz-trzech-gubernatorow-pieczec-schowano.html",
+   "artykuly/2026-12-12/usmiechnieta-twarz-z-wesolego-miasteczka-w-new-jersey-ma-swoich.html"
+  ]
+ },
  "2026-12-11": {
   "luz": [
    "artykuly/2026-12-11/wersow-zrobila-swiateczne-pizama-party-dla-przyjaciolek-w-czwartym.html",

@@ -1,5 +1,389 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-12": {
+    "date": "2026-12-12",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "world",
+        "published": "2026-12-12",
+        "who": "Hazelight Studios",
+        "initials": "HS",
+        "category": "Gry",
+        "hype": 4,
+        "title": "Twórcy „It Takes Two” zapowiedzieli kontynuację. „It Takes Another Two” wyjdzie w 2028 r.",
+        "summary": "Hazelight Studios Josefa Faresa pokazało pierwszy zwiastun „It Takes Another Two”. Tym razem w kooperacyjną przygodę wyruszają Cody i jego córka Rose. Premiera w 2028 roku.",
+        "body": [
+          "Na kanale PlayStation pojawił się zwiastun „It Takes Another Two”, kontynuacji kooperacyjnej gry „It Takes Two”, która w 2021 roku zdobyła tytuł gry roku. Materiał jest oznaczony hasztagiem The Game Awards 2026.",
+          "Według opisu studia tym razem bohaterami są Cody i jego córka Rose. Ruszają w podróż przez świat „za progiem domu”, pełen niespodziewanych wyzwań. Gra znów ma być przygodą dla dwóch osób.",
+          "Za projektem stoi szwedzkie Hazelight Studios założone w 2014 roku przez reżysera Josefa Faresa. Studio zrobiło wcześniej „A Way Out” (2018), „It Takes Two” (2021) i „Split Fiction” (2025).",
+          "Premiera jest zapowiedziana na 2028 rok. Grę można już dodać do listy życzeń, dokładnej daty ani platform poza PS5 opis zwiastuna nie podaje."
+        ],
+        "sources": [
+          {
+            "name": "PlayStation / YouTube",
+            "url": "https://www.youtube.com/watch?v=T4Fh6bnPTuQ",
+            "origin": true
+          },
+          {
+            "name": "gameranx / YouTube",
+            "url": "https://www.youtube.com/watch?v=whDyhGm2GBc"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=T4Fh6bnPTuQ",
+        "caption": {
+          "credit": "PlayStation / YouTube",
+          "text": "Oficjalny zwiastun z kanału PlayStation. To pierwszy materiał z nowej gry Hazelight, opis podaje bohaterów i rok premiery."
+        },
+        "insta": {
+          "tytul": "„It Takes Two” dostanie kontynuację. Wyjdzie w 2028",
+          "opis": "Tym razem w kooperacji grają Cody i jego córka Rose. Hazelight pokazało pierwszy zwiastun."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/T4Fh6bnPTuQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/T4Fh6bnPTuQ/hqdefault.jpg",
+          "credit": "PlayStation / YouTube",
+          "href": "https://www.youtube.com/watch?v=T4Fh6bnPTuQ",
+          "alt": "Kadr ze zwiastuna gry It Takes Another Two",
+          "caption": "Miniatura zwiastuna „It Takes Another Two” z kanału PlayStation."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-11",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Arkadikuss: Switch 2 wygrał Black Friday w USA, a Sony wyznaczyło ostatni termin na płyty",
+        "summary": "Arkadikuss omówił dane Circany: Switch 2 miał 45% sprzedanych konsol w tygodniu Black Friday w USA, PS5 21%. W tym samym filmie mówi o terminie, do którego wydawcy mogą zamawiać płyty z grami na PlayStation.",
+        "body": [
+          "Arkadikuss opublikował film „Switch 2 zdetronizował PS5 w Black Friday. Sony odlicza dni do końca płyt”. Jak podaje w opisie, opiera się na danych Circany, które opublikował analityk Mat Piscatella.",
+          "Według tych danych Switch 2 odpowiadał za 45% konsol sprzedanych w USA w tygodniu Black Friday. PlayStation 5 było drugie z udziałem 21%, a trzecie miejsce znów zajęła NEX Playground, konsola sterowana ruchami ciała. Nintendo pomogły m.in. edycja konsoli z Zeldą i zestaw z Mario Kart World, a Sony nie obniżyło ceny sprzętu.",
+          "Druga część filmu dotyczy płyt. Według opisu Sony przekazało wydawcom, że zamówienia na płyty z nowymi grami trzeba złożyć do 1 grudnia 2027 roku. Twórca omawia też patent Sony na uruchamianie gry od momentu obejrzanego u streamera oraz ponad 50 usprawnień konsol Xbox w 2026 roku.",
+          "Widzowie w komentarzach dyskutują głównie o końcu płyt i o tym, co dzieje się z grami kupionymi cyfrowo, gdy znikają ze sklepu."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=WMXdE25AilM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=WMXdE25AilM",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Film Arkadikussa z danymi o sprzedaży konsol w tygodniu Black Friday. Dane o udziałach i terminie na płyty pochodzą z opisu filmu."
+        },
+        "insta": {
+          "tytul": "Switch 2 rozbił PS5 w Black Friday w USA",
+          "opis": "45% sprzedanych konsol to Switch 2, PS5 miało 21%. Arkadikuss mówi też o terminie, po którym Sony przestaje przyjmować zamówienia na płyty."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/WMXdE25AilM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/WMXdE25AilM/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=WMXdE25AilM",
+          "alt": "Miniatura filmu Arkadikussa o sprzedaży Switcha 2 i PS5",
+          "caption": "Miniatura filmu Arkadikussa o Black Friday i płytach z grami."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-11",
+        "who": "Linus Tech Tips",
+        "initials": "LT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips sprawdził tanie tablety z „34 GB RAM”. Większość tej pamięci jest udawana",
+        "summary": "Linus kupił na Amazonie tablety za mniej niż 200 dolarów, które reklamują się ogromną ilością RAM-u. W filmie pokazuje, że w liczbę wliczana jest pamięć wirtualna.",
+        "body": [
+          "Linus Tech Tips wrzucił film „These Tablets are Lying to You”. W opisie pyta, jak można zmieścić 34 GB RAM w tablecie za mniej niż 200 dolarów, i od razu odpowiada, że się nie da.",
+          "Ekipa kupiła kilka takich urządzeń na Amazonie (w opisie: „Scamazon”). Według opisu sprzedawcy wliczają do RAM-u pamięć wirtualną, czyli część zwykłej pamięci na dane, i w ten sposób zawyżają parametry wobec mniej zorientowanych kupujących.",
+          "Z rozdziałów filmu wynika, że Linus sprawdza, czy procesor zgadza się z opisem, tłumaczy, czym jest pamięć wirtualna, porównuje tablety ze sprzętem znanych marek i rozkręca jeden z nich.",
+          "Film miał ok. 806 tys. wyświetleń (odczyt 12 grudnia, ok. 6:15)."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=uuXSg6BG2ZI",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=uuXSg6BG2ZI",
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "Film, w którym Linus testuje tanie tablety reklamowane ogromną ilością RAM-u. Opis i rozdziały pokazują, co sprawdzał."
+        },
+        "insta": {
+          "tytul": "Tablet za 200 dolarów z 34 GB RAM? Linus sprawdził, w czym haczyk",
+          "opis": "Sprzedawcy doliczają do RAM-u pamięć wirtualną, żeby liczby lepiej wyglądały w ogłoszeniu."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/uuXSg6BG2ZI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/uuXSg6BG2ZI/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=uuXSg6BG2ZI",
+          "alt": "Miniatura filmu Linus Tech Tips o tanich tabletach",
+          "caption": "Miniatura filmu „These Tablets are Lying to You”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-11",
+        "who": "bociekLS",
+        "initials": "BL",
+        "category": "Vlog",
+        "hype": 2,
+        "title": "„Wakacje w Boćkowie” dobiegają końca. bociekLS wrzucił przedostatni odcinek sezonu",
+        "summary": "W nowym odcinku są grzybobranie, zdejmowanie kabiny z gepelka i nowy nabytek z przetargu. Twórca zapowiada, że zbliża się podsumowanie roku u wuja.",
+        "body": [
+          "bociekLS opublikował odcinek „Wakacje w Boćkowie – grzybobranie, ściąganie kabiny z gepelka i nowy nabytek z przetargu”. W opisie pisze, że to przedostatni odcinek tego sezonu.",
+          "Zapowiada też, że seria zbliża się do „podsumowania roku u wuja”, czyli finału sezonu.",
+          "Widzowie w komentarzach żałują, że za tydzień koniec, i piszą, że liczą na kolejne sezony. Film miał ok. 109 tys. wyświetleń i prawie 7 tys. polubień (odczyt 12 grudnia, ok. 6:15)."
+        ],
+        "sources": [
+          {
+            "name": "bociekLS / YouTube",
+            "url": "https://www.youtube.com/watch?v=bunlYhX7GwA",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=bunlYhX7GwA",
+        "caption": {
+          "credit": "bociekLS / YouTube",
+          "text": "Przedostatni odcinek sezonu serii z gospodarstwa wuja. Tytuł i opis wymieniają, co dzieje się w odcinku."
+        },
+        "insta": {
+          "tytul": "„Wakacje w Boćkowie” za tydzień się kończą",
+          "opis": "bociekLS wrzucił przedostatni odcinek sezonu: grzyby, kabina z gepelka i nowy nabytek z przetargu."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/bunlYhX7GwA/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/bunlYhX7GwA/hqdefault.jpg",
+          "credit": "bociekLS / YouTube",
+          "href": "https://www.youtube.com/watch?v=bunlYhX7GwA",
+          "alt": "Miniatura odcinka Wakacje w Boćkowie",
+          "caption": "Miniatura przedostatniego odcinka sezonu „Wakacji w Boćkowie”."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-12",
+        "who": "Pink Floyd",
+        "initials": "PF",
+        "category": "Muzyka",
+        "hype": 4,
+        "title": "W 1976 r. dmuchana świnia Pink Floyd zerwała się nad Londynem i wstrzymała loty na Heathrow",
+        "summary": "Podczas sesji do okładki płyty „Animals” 12-metrowy balon w kształcie świni wyrwał się z uwięzi nad elektrownią Battersea. Wylądował w nocy na farmie w hrabstwie Kent.",
+        "body": [
+          "3 grudnia 1976 roku, drugiego dnia zdjęć do okładki albumu „Animals”, podmuch wiatru zerwał z uwięzi wypełniony helem balon w kształcie świni. Miał 12 metrów i był przywiązany do komina elektrowni Battersea.",
+          "Świnia, nazywana Algie, poleciała w stronę tras lotniczych i loty na Heathrow odwołano. Wieczorem spadła na farmę w Kent, gdzie wystraszyła krowy. Dmuchane świnie zostały potem stałym elementem koncertów zespołu."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Pink_Floyd_pigs"
+          },
+          {
+            "name": "Ultimate Classic Rock",
+            "url": "https://ultimateclassicrock.com/pink-floyd-inflatable-pig-breaks-free/"
+          }
+        ],
+        "insta": {
+          "tytul": "Świnia Pink Floyd uciekła nad Londynem i zatrzymała loty na Heathrow",
+          "opis": "12-metrowy balon zerwał się przy sesji do okładki „Animals” w 1976 r. Wylądował na farmie w Kent, gdzie wystraszył krowy 🐖"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Coachella_pigstage.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Coachella_pigstage.jpg",
+          "credit": "Michael Simone / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Wielka dmuchana świnia unosząca się nad sceną koncertową",
+          "caption": "Dmuchana świnia nad sceną podczas koncertu Rogera Watersa na Coachelli, kontynuacja tradycji z czasów Pink Floyd."
+        },
+        "caption": {
+          "credit": "Michael Simone / Wikimedia Commons",
+          "text": "Dmuchana świnia nad sceną podczas koncertu Rogera Watersa na Coachelli, kontynuacja tradycji z czasów Pink Floyd. Zdjęcie pokazuje to, o czym jest ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-12",
+        "who": "Wyspa Man",
+        "initials": "WM",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W latach 30. rodzina z Wyspy Man twierdziła, że mieszka u niej gadająca mangusta",
+        "summary": "Mangusta Gef miała mówić, że urodziła się w Delhi w 1852 roku, i budzić domowników, gdy zaspali. Badacze uznali to za mistyfikację.",
+        "body": [
+          "We wrześniu 1931 roku rodzina Irvingów z farmy w Cashen's Gap na Wyspie Man ogłosiła, że w ścianach ich domu mieszka mówiące zwierzę. Gef miał przedstawiać się jako mangusta urodzona w New Delhi w 1852 roku, pilnować domu i budzić tych, którzy zaspali.",
+          "Sprawą zajmowały się tabloidy i łowcy duchów. Rzekome ślady, sierść i plamy okazały się należeć do psa pasterskiego rodziny, a książka z 1936 roku uznała historię za mistyfikację. Część badaczy uważa, że głos udawała rodzina."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Gef"
+          },
+          {
+            "name": "National Geographic",
+            "url": "https://www.nationalgeographic.com/history/article/gef-talking-mongoose-isle-of-man"
+          }
+        ],
+        "insta": {
+          "tytul": "Rodzina z Wyspy Man przysięgała, że mieszka u nich gadająca mangusta",
+          "opis": "Gef miał mówić, że urodził się w Delhi w 1852 r. „Dowody” okazały się sierścią psa rodziny."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Gef_the_talking_mongoose.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Gef_the_talking_mongoose.png",
+          "credit": "Harry Price and Richard Lambert / Wikimedia Commons, Public domain",
+          "alt": "Stare czarno-białe zdjęcie rzekomej mangusty Gef",
+          "caption": "Zdjęcie, które miało przedstawiać Gefa, z książki o tej sprawie z 1936 roku."
+        },
+        "caption": {
+          "credit": "Harry Price and Richard Lambert / Wikimedia Commons",
+          "text": "Zdjęcie, które miało przedstawiać Gefa, z książki o tej sprawie z 1936 roku. Zdjęcie pokazuje to, o czym jest ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-12",
+        "who": "Wielka Brytania",
+        "initials": "WB",
+        "category": "Telewizja",
+        "hype": 4,
+        "title": "„Celebrity Big Brother” wygrała dziewczyna, która wcale nie była celebrytką",
+        "summary": "W 2006 roku Chantelle Houghton weszła do domu jako zwykła osoba z zadaniem przekonania gwiazd, że jest sławna. Wygrała cały sezon.",
+        "body": [
+          "Czwarta edycja brytyjskiego „Celebrity Big Brother” w 2006 roku miała jedną nie-gwiazdę. Chantelle Houghton dostała zadanie, by przekonać współlokatorów, że jest znana. Producenci kazali jej udawać wokalistkę zespołu, który nie istniał.",
+          "Houghton wygrała cały program i 25 tys. funtów nagrody, a potem sama została osobowością telewizyjną."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Chantelle_Houghton"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/media/2006/jan/27/dailystar.pressandpublishing"
+          }
+        ],
+        "insta": {
+          "tytul": "„Celebrity Big Brother” wygrała dziewczyna, która nie była żadną celebrytką",
+          "opis": "Miała udawać wokalistkę nieistniejącego zespołu. Gwiazdy się nabrały, a ona wygrała cały sezon."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Chantelle_Houghton_2011.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Chantelle_Houghton_2011.jpg",
+          "credit": "See Li / Wikimedia Commons, CC BY 2.0",
+          "alt": "Chantelle Houghton na wydarzeniu w 2011 roku",
+          "caption": "Chantelle Houghton w 2011 roku, kilka lat po wygranej w programie."
+        },
+        "caption": {
+          "credit": "See Li / Wikimedia Commons",
+          "text": "Chantelle Houghton w 2011 roku, kilka lat po wygranej w programie. Zdjęcie pokazuje to, o czym jest ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-12",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W 1947 r. stan Georgia miał naraz trzech gubernatorów. Pieczęć schowano w wózku inwalidzkim",
+        "summary": "Wybrany gubernator zmarł przed objęciem urzędu, a konstytucja stanu nie mówiła, kto go zastępuje. Władzę zgłosiło trzech polityków.",
+        "body": [
+          "Eugene Talmadge wygrał wybory na gubernatora Georgii, ale zmarł, zanim objął urząd. Konstytucja stanu nie przewidywała takiej sytuacji, więc do władzy zgłosili się ustępujący gubernator Ellis Arnall, wybrany wicegubernator Melvin Thompson i syn zmarłego Herman Talmadge.",
+          "Sekretarz stanu Benjamin Fortson schował w tym czasie pieczęć stanową w swoim wózku inwalidzkim, żeby nikt nie mógł oficjalnie rządzić, dopóki spór się nie rozstrzygnie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Three_governors_controversy"
+          },
+          {
+            "name": "Statesboro Herald",
+            "url": "https://www.statesboroherald.com/local/the-3-governors-controversy/"
+          }
+        ],
+        "insta": {
+          "tytul": "Georgia miała kiedyś trzech gubernatorów naraz",
+          "opis": "Wybrany gubernator zmarł przed zaprzysiężeniem. Sekretarz stanu schował pieczęć w wózku, żeby nikt nie rządził."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Arnall_denied_entry_to_Capitol_office.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Arnall_denied_entry_to_Capitol_office.png",
+          "credit": "Universal Studios / Wikimedia Commons, CC0",
+          "alt": "Kadr z kroniki filmowej: Ellis Arnall przed drzwiami biura w Kapitolu",
+          "caption": "Kadr z kroniki filmowej, na którym Ellis Arnall nie zostaje wpuszczony do gabinetu w Kapitolu."
+        },
+        "caption": {
+          "credit": "Universal Studios / Wikimedia Commons",
+          "text": "Kadr z kroniki filmowej, na którym Ellis Arnall nie zostaje wpuszczony do gabinetu w Kapitolu. Zdjęcie pokazuje to, o czym jest ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-12",
+        "who": "USA",
+        "initials": "US",
+        "category": "Sztuka",
+        "hype": 3,
+        "title": "Uśmiechnięta twarz z wesołego miasteczka w New Jersey ma swoich obrońców i imię: Tillie",
+        "summary": "Mural z szeroko uśmiechniętą twarzą zdobił budynek Palace Amusements w Asbury Park. Gdy budynek zburzono, fani walczyli o jego ocalenie.",
+        "body": [
+          "Tillie to przydomek dwóch murali z wyszczerzoną twarzą na ścianie budynku Palace Amusements w Asbury Park w New Jersey. Namalowano je zimą 1955–1956 jako „wesołą twarz” wesołego miasteczka.",
+          "Imię to prawdopodobnie ukłon w stronę George'a C. Tilyou, właściciela Steeplechase Park na Coney Island, gdzie wisiała podobna uśmiechnięta twarz. Budynek Palace Amusements zburzono, a obrońcy Tillie prowadzili kampanię o zachowanie muralu."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Tillie_(murals)"
+          },
+          {
+            "name": "Save Tillie",
+            "url": "https://savetillie.homestead.com/home.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Ta wyszczerzona twarz ma imię i fanów, którzy walczyli o jej ocalenie",
+          "opis": "Tillie zdobiła wesołe miasteczko w Asbury Park od lat 50. Gdy budynek miał zniknąć, ludzie ruszyli ją ratować."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Tillywb.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Tillywb.jpg",
+          "credit": "George C. Tilyou (prawdopodobnie) / Wikimedia Commons, Public domain",
+          "alt": "Malowana twarz z bardzo szerokim uśmiechem",
+          "caption": "Twarz Tillie, uśmiechnięty symbol wesołego miasteczka w Asbury Park."
+        },
+        "caption": {
+          "credit": "George C. Tilyou (prawdopodobnie) / Wikimedia Commons",
+          "text": "Twarz Tillie, uśmiechnięty symbol wesołego miasteczka w Asbury Park. Zdjęcie pokazuje to, o czym jest ciekawostka."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-11": {
     "date": "2026-12-11",
     "ryby": [],
