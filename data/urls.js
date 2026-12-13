@@ -1,5 +1,21 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-13": {
+  "luz": [
+   "artykuly/2026-12-13/kacper-rietz-otworzyl-paczki-od-widzow-w-tytule-zapowiada-ze-juz.html",
+   "artykuly/2026-12-13/fortnite-pokazal-animowany-zwiastun-winterfestu-zrobiony-z-sony.html",
+   "artykuly/2026-12-13/arkadikuss-o-powrocie-remake-u-kotor-a-walka-z-taktyczna-pauza.html",
+   "artykuly/2026-12-13/rembol-szukal-miejsc-ktore-google-maps-ukrywa-w-opisie-zacheca.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-13/kapitan-niemieckiego-okretu-podwodnego-mial-twierdzic-ze-jego-u-boota.html",
+   "artykuly/2026-12-13/w-1900-r-z-latarni-na-szkockiej-wyspie-zniknelo-trzech-latarnikow.html",
+   "artykuly/2026-12-13/w-1971-r-wiezien-pozwal-w-sadzie-federalnym-usa-szatana-i-jego-slugi.html",
+   "artykuly/2026-12-13/w-anglii-jest-publiczna-droga-po-dnie-morza-nazywana.html",
+   "artykuly/2026-12-13/filipinczyk-startowal-w-kazdych-wyborach-prezydenckich-przez-ponad-50.html",
+   "artykuly/2026-12-13/kaspar-hauser-twierdzil-ze-cale-dziecinstwo-spedzil-w-ciemnej-celi.html"
+  ]
+ },
  "2026-12-12": {
   "luz": [
    "artykuly/2026-12-12/ishowspeed-w-chinskiej-wiosce-bujejow-i-na-moscie-nad-przepascia.html",

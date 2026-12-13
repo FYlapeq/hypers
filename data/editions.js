@@ -1,5 +1,435 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-13": {
+    "date": "2026-12-13",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-12",
+        "who": "Kacper Rietz",
+        "initials": "KR",
+        "category": "Vlog",
+        "hype": 3,
+        "title": "Kacper Rietz otworzył paczki od widzów. W tytule zapowiada, że już nigdy nie poda adresu",
+        "summary": "Kacper Rietz wrzucił ponad półgodzinny film, w którym rozpakowuje paczki przysłane przez widzów. Już w tytule zaznacza, że więcej nie udostępni swojego adresu.",
+        "body": [
+          "Kacper Rietz opublikował w sobotę po południu film „Dostałem paczki od widzów (*już nigdy nie udostępnię mojego adresu*)”. Materiał trwa ok. 34 minut i jest poświęcony przesyłkom, które dostał od widzów.",
+          "Dopisek w nawiasie sugeruje, że nie wszystkie prezenty były trafione, ale bez napisów do filmu nie opisujemy, co konkretnie było w paczkach.",
+          "W opisie twórca promuje m.in. „nasz sklep z akcesoriami dla psiaków”, czyli markę Hauki, oraz odsyła na swój Instagram i X.",
+          "W niedzielę ok. 6:20 film miał ok. 104 tys. wyświetleń, 5,6 tys. polubień i ok. 400 komentarzy. Widzowie najczęściej żartują z konkretnych momentów filmu i dopytują o planszówkę, która się w nim pojawia."
+        ],
+        "sources": [
+          {
+            "name": "Kacper Rietz / YouTube",
+            "url": "https://www.youtube.com/watch?v=sBYbOy-TwWE",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=sBYbOy-TwWE",
+        "caption": {
+          "credit": "Kacper Rietz / YouTube",
+          "text": "Miniatura filmu, w którym Kacper Rietz rozpakowuje paczki od widzów. To ten materiał omawiamy w tekście."
+        },
+        "ig": [
+          "kacper.rietz"
+        ],
+        "insta": {
+          "tytul": "Kacper Rietz dostał paczki od widzów i chyba żałuje, że podał adres",
+          "opis": "W tytule filmu pisze wprost: już nigdy nie udostępni adresu. Ponad pół godziny rozpakowywania 📦"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/sBYbOy-TwWE/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/sBYbOy-TwWE/hqdefault.jpg",
+          "credit": "Kacper Rietz / YouTube",
+          "href": "https://www.youtube.com/watch?v=sBYbOy-TwWE",
+          "alt": "Miniatura filmu Kacpra Rietza o paczkach od widzów",
+          "caption": "Kadr z filmu „Dostałem paczki od widzów”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-12",
+        "who": "Fortnite",
+        "initials": "FN",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Fortnite pokazał animowany zwiastun Winterfestu zrobiony z Sony Pictures Animation",
+        "summary": "Epic wypuścił świąteczny zwiastun Fortnite'a przygotowany razem z Sony Pictures Animation. Winterfest 2026 startuje 17 grudnia.",
+        "body": [
+          "Na oficjalnym kanale Fortnite'a pojawił się „Winterfest 2026 Cinematic Trailer”, podpisany jako wspólny projekt z Sony Pictures Animation. Z opisu wynika, że zimowe wydarzenie w grze zacznie się 17 grudnia.",
+          "Zwiastun szybko stał się jednym z najchętniej oglądanych filmów doby: w niedzielę ok. 6:20 miał ok. 647 tys. wyświetleń i 23 tys. polubień. Ten sam materiał wrzucił też kanał PlayStation.",
+          "W najwyżej ocenianych komentarzach widzowie chwalą animację zrobioną ręcznie i przy okazji wbijają szpilę szefowi Epic Games, Timowi Sweeneyowi, w związku z dyskusją o używaniu AI w grach."
+        ],
+        "sources": [
+          {
+            "name": "Fortnite / YouTube",
+            "url": "https://www.youtube.com/watch?v=c-cwALLuNqs",
+            "origin": true
+          },
+          {
+            "name": "PlayStation / YouTube",
+            "url": "https://www.youtube.com/watch?v=EMy3_dPvKus"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=c-cwALLuNqs",
+        "caption": {
+          "credit": "Fortnite / YouTube",
+          "text": "Miniatura zwiastuna Winterfestu 2026 z oficjalnego kanału Fortnite'a. Animację przygotowano z Sony Pictures Animation."
+        },
+        "insta": {
+          "tytul": "Fortnite zrobił świąteczny zwiastun z Sony Pictures Animation",
+          "opis": "Winterfest rusza 17 grudnia. Widzowie w komentarzach cieszą się, że animację robili ludzie, a nie AI."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/c-cwALLuNqs/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/c-cwALLuNqs/hqdefault.jpg",
+          "credit": "Fortnite / YouTube",
+          "href": "https://www.youtube.com/watch?v=c-cwALLuNqs",
+          "alt": "Miniatura zwiastuna Fortnite Winterfest 2026",
+          "caption": "Kadr ze zwiastuna Winterfestu 2026."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-12",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 2,
+        "title": "Arkadikuss o powrocie remake'u KOTOR-a: walka z taktyczną pauzą i stara obsada",
+        "summary": "Remake Star Wars: Knights of the Old Republic dostał nowy zwiastun na The Game Awards. Arkadikuss zebrał, co wiadomo o grze, i przypomniał wpadkę Microsoftu przed galą.",
+        "body": [
+          "Arkadikuss opublikował film o remake'u Star Wars: Knights of the Old Republic, który po latach ciszy wrócił na The Game Awards 2026. Grą zajmuje się Saber Interactive.",
+          "Jak pisze twórca w opisie, zwiastun pokazał m.in. Endar Spire, Taris, Malaka, Bastilę, Carth i HK-47. Jeszcze przed galą Microsoft Store wrzucił kartę gry ze zwiastunem i screenami.",
+          "Saber zapowiada walkę w czasie rzeczywistym z taktyczną pauzą, w pełni udźwiękowionego bohatera (Ben Starr i Alix Wilton Regan) i powrót oryginalnej obsady, z Jennifer Hale jako Bastilą. Gra ma zostać w kanonie Legend.",
+          "Według filmu karta na Steamie nie ma jeszcze daty premiery ani polskiej wersji językowej, a oficjalny pokaz nie potwierdził premiery w Game Passie od pierwszego dnia."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=8kAhFLQSbkg",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=8kAhFLQSbkg",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu Arkadikussa o remake'u KOTOR-a. W materiale omawia zwiastun z The Game Awards i zapowiedzi Saber Interactive."
+        },
+        "insta": {
+          "tytul": "Remake KOTOR-a żyje. Wraca Bastila z tym samym głosem",
+          "opis": "Saber pokazał zwiastun na The Game Awards: walka z taktyczną pauzą, udźwiękowiony bohater. Daty premiery dalej brak."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/8kAhFLQSbkg/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/8kAhFLQSbkg/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=8kAhFLQSbkg",
+          "alt": "Miniatura filmu Arkadikussa o remake'u KOTOR",
+          "caption": "Kadr z filmu Arkadikussa o remake'u KOTOR-a."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-12",
+        "who": "REMBOL",
+        "initials": "RE",
+        "category": "Rozrywka",
+        "hype": 2,
+        "title": "Rembol szukał miejsc, które Google Maps „ukrywa”. W opisie zachęca do Szlachetnej Paczki",
+        "summary": "Rembol wrócił do formatu z dziwnymi miejscami w Google Maps. Pod filmem zachęca widzów do pomocy w Szlachetnej Paczce.",
+        "body": [
+          "Rembol opublikował w sobotę film „Google Maps ukrywa przed nami te miejsca…”, w którym przegląda zagadkowe miejsca na mapach. Bez napisów nie opisujemy, które dokładnie lokalizacje pokazał.",
+          "W opisie, obok merchu i płyty, zamieścił link do Szlachetnej Paczki z dopiskiem, że zachęca do pomocy.",
+          "W niedzielę ok. 6:20 film miał ok. 65 tys. wyświetleń i ponad 450 komentarzy. Widzowie piszą, że lubią odcinki z dziwnymi miejscami w Google Maps, a część żartuje, że miało być strasznie, a wyszło zabawnie."
+        ],
+        "sources": [
+          {
+            "name": "REMBOL / YouTube",
+            "url": "https://www.youtube.com/watch?v=n_29g2giRrQ",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=n_29g2giRrQ",
+        "caption": {
+          "credit": "REMBOL / YouTube",
+          "text": "Miniatura filmu Rembola o miejscach w Google Maps. To ten materiał opisujemy w tekście."
+        },
+        "ig": [
+          "rembolek"
+        ],
+        "insta": {
+          "tytul": "Rembol znowu przekopał Google Maps w poszukiwaniu dziwnych miejsc",
+          "opis": "A pod filmem zamiast samej reklamy merchu zachęca do pomocy w Szlachetnej Paczce."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/n_29g2giRrQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/n_29g2giRrQ/hqdefault.jpg",
+          "credit": "REMBOL / YouTube",
+          "href": "https://www.youtube.com/watch?v=n_29g2giRrQ",
+          "alt": "Miniatura filmu Rembola o miejscach w Google Maps",
+          "caption": "Kadr z filmu Rembola o Google Maps."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-13",
+        "who": "I wojna światowa",
+        "initials": "UB",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Kapitan niemieckiego okrętu podwodnego miał twierdzić, że jego U-Boota uszkodził morski potwór",
+        "summary": "W 1918 r. UB-85 nie mógł się zanurzyć i został przechwycony przez Brytyjczyków. Według relacji jego kapitan obwiniał o to wielkie morskie stworzenie.",
+        "body": [
+          "SM UB-85 wszedł do służby w listopadzie 1917 r. Już 30 kwietnia 1918 r. został zatopiony przez brytyjski okręt patrolowy, bo nie był w stanie zejść pod wodę.",
+          "Według krążącej od lat historii dowódca, Günther Krech, miał potem twierdzić, że okręt uszkodził morski potwór, który wdrapał się na pokład. Historycy szukają prozaicznego wyjaśnienia awarii."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/SM_UB-85"
+          },
+          {
+            "name": "NZ Herald",
+            "url": "https://www.nzherald.co.nz/world/experts-move-a-step-closer-to-uncovering-the-mystery-of-the-german-submarine-attacked-by-a-sea-monster-in-ww1/BDBFBUGU7W4QBLYE3UPR7MJQQY/"
+          }
+        ],
+        "insta": {
+          "tytul": "Niemiecki U-Boot w 1918 r. wynurzył się i dał się złapać. Winny? Podobno morski potwór",
+          "opis": "Tak miał to tłumaczyć kapitan UB-85. Bardziej prawdopodobna jest zwykła awaria."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/UB_148_at_sea_2.jpeg",
+          "href": "https://commons.wikimedia.org/wiki/File:UB_148_at_sea_2.jpeg",
+          "credit": "USN / Wikimedia Commons, Public domain",
+          "alt": "Niemiecki okręt podwodny typu UB III na powierzchni morza",
+          "caption": "UB-148, okręt tego samego typu UB III co UB-85."
+        },
+        "caption": {
+          "credit": "USN / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje okręt tego samego typu UB III, do którego należał UB-85. Tak wyglądał U-Boot, który według legendy spotkał morskiego potwora."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-13",
+        "who": "Szkocja",
+        "initials": "SZ",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W 1900 r. z latarni na szkockiej wyspie zniknęło trzech latarników. Do dziś nie wiadomo jak",
+        "summary": "Latarnia Flannan Isles stoi na wyspie Eilean Mòr u zachodnich wybrzeży Szkocji. Zaginięcie jej obsady jest jedną z najsłynniejszych zagadek morskich.",
+        "body": [
+          "Latarnia stoi niemal na szczycie Eilean Mòr, jednej z wysp Flannan na Hebrydach Zewnętrznych. W 1900 r. jej trzej latarnicy zniknęli w niewyjaśnionych okolicznościach.",
+          "Historia od ponad stu lat obrasta teoriami i inspiruje książki, wiersze i muzykę."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+          },
+          {
+            "name": "Lighthouses of the United Kingdom (ibiblio.org)",
+            "url": "https://www.ibiblio.org/lighthouse/heb.htm"
+          }
+        ],
+        "insta": {
+          "tytul": "W 1900 r. z tej latarni zniknęło trzech latarników i nikt nie wie, co się stało",
+          "opis": "Wyspa Eilean Mòr u wybrzeży Szkocji. Zagadka bez rozwiązania od ponad 120 lat."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/St._Flannan%27s_Cell_and_Flannan_Isles_Lighthouse_-_geograph.org.uk_-_623920.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:St._Flannan%27s_Cell_and_Flannan_Isles_Lighthouse_-_geograph.org.uk_-_623920.jpg",
+          "credit": "JJM / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Latarnia Flannan Isles i ruiny kapliczki na trawiastej wyspie",
+          "caption": "Latarnia Flannan Isles na wyspie Eilean Mòr."
+        },
+        "caption": {
+          "credit": "JJM / Wikimedia Commons",
+          "text": "Na zdjęciu latarnia Flannan Isles na Eilean Mòr. To z niej w 1900 r. zniknęła cała trzyosobowa obsada."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-13",
+        "who": "USA",
+        "initials": "US",
+        "category": "Prawo",
+        "hype": 4,
+        "title": "W 1971 r. więzień pozwał w sądzie federalnym USA Szatana i jego sługi",
+        "summary": "Sprawa „United States ex rel. Gerald Mayo v. Satan and His Staff” naprawdę trafiła do sądu w Pensylwanii. Stała się klasykiem prawniczych ciekawostek.",
+        "body": [
+          "Gerald Mayo, osadzony w więzieniu, złożył pozew w Sądzie Okręgowym USA dla Zachodniego Dystryktu Pensylwanii przeciwko Szatanowi i jego sługom.",
+          "Sprawa ma nawet swoją oficjalną sygnaturę w zbiorach orzeczeń (54 F.R.D. 282) i do dziś jest przytaczana jako jeden z najdziwniejszych pozwów w historii amerykańskich sądów."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/United_States_ex_rel._Gerald_Mayo_v._Satan_and_His_Staff"
+          },
+          {
+            "name": "Lowering the Bar",
+            "url": "http://loweringthebar.net/case-law-hall-of-fame/mayo"
+          }
+        ],
+        "insta": {
+          "tytul": "W 1971 r. ktoś pozwał w USA samego Szatana. Sprawa ma oficjalną sygnaturę",
+          "opis": "Pozew złożył więzień w sądzie federalnym w Pensylwanii. Pozwani: Szatan i jego sługi 😈"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Pennsylvania-western.gif",
+          "href": "https://commons.wikimedia.org/wiki/File:Pennsylvania-western.gif",
+          "credit": "Federal government of the United States / Wikimedia Commons, Public domain",
+          "alt": "Mapa Pensylwanii z zaznaczonym zachodnim dystryktem sądowym",
+          "caption": "Zachodni Dystrykt Pensylwanii, czyli obszar sądu, do którego trafił pozew."
+        },
+        "caption": {
+          "credit": "Federal government of the United States / Wikimedia Commons",
+          "text": "Mapa pokazuje Zachodni Dystrykt Pensylwanii. Właśnie tamtejszy sąd federalny rozpatrywał pozew przeciwko Szatanowi."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-13",
+        "who": "Anglia",
+        "initials": "AN",
+        "category": "Miejsca",
+        "hype": 4,
+        "title": "W Anglii jest publiczna droga po dnie morza, nazywana najniebezpieczniejszą ścieżką Wielkiej Brytanii",
+        "summary": "Broomway biegnie po piaskach Maplin Sands u wybrzeży Essex i da się nią przejść tylko przy odpływie. Ma ponad 600 lat.",
+        "body": [
+          "Broomway to oficjalna droga publiczna prowadząca po odsłanianym przez odpływ dnie morza do wyspy Foulness. Ma ok. 9,7 km i biegnie ok. 400 m od brzegu. Pierwsza wzmianka o niej pochodzi z 1419 r.",
+          "Do 1922 r., gdy powstał most, była jedyną drogą na wyspę. BBC nazwała ją najbardziej zabójczą ścieżką w Wielkiej Brytanii, bo przypływ potrafi szybko odciąć spacerowiczów."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/The_Broomway"
+          },
+          {
+            "name": "BBC Travel",
+            "url": "http://www.bbc.com/travel/story/20170110-why-the-broomway-is-the-most-dangerous-path-in-britain"
+          }
+        ],
+        "insta": {
+          "tytul": "W Anglii jest droga po dnie morza. Przejdziesz nią tylko przy odpływie",
+          "opis": "Broomway ma ponad 600 lat i prawie 10 km. BBC nazwała ją najbardziej zabójczą ścieżką w Wielkiej Brytanii."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Wakering_Stairs_-_geograph.org.uk_-_902355.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Wakering_Stairs_-_geograph.org.uk_-_902355.jpg",
+          "credit": "helen miller / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Wakering Stairs, wejście na piaski Maplin Sands przy odpływie",
+          "caption": "Wakering Stairs, miejsce, z którego wchodzi się na Broomway."
+        },
+        "caption": {
+          "credit": "helen miller / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje Wakering Stairs, skąd prowadzi wejście na piaski Maplin Sands. Tędy biegnie Broomway."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-13",
+        "who": "Filipiny",
+        "initials": "FI",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Filipińczyk startował w każdych wyborach prezydenckich przez ponad 50 lat. Obiecywał rządy „przez satelitę”",
+        "summary": "Pascual Racuyal kandydował na prezydenta Filipin od 1935 do 1986 r. Wśród jego obietnic były drogi z plastiku.",
+        "body": [
+          "Pascual Racuyal (1911–2004) próbował zostać prezydentem w każdych wyborach od 1935 r., gdy jego rywalami byli Manuel Quezon i Emilio Aguinaldo, aż po 1986 r. i starcie Ferdinanda Marcosa z Corazon Aquino.",
+          "Uporem zyskał status ludowej postaci. Obiecywał m.in. budowę plastikowych dróg i rządzenie krajem za pomocą satelity."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Pascual_Racuyal"
+          },
+          {
+            "name": "Inquirer Opinion",
+            "url": "http://opinion.inquirer.net/89633/president-pascual-racuyal"
+          }
+        ],
+        "insta": {
+          "tytul": "Ten pan startował na prezydenta Filipin przez ponad 50 lat",
+          "opis": "Od 1935 do 1986, w każdych wyborach. Obiecywał plastikowe drogi i rządzenie przez satelitę."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Pascual_Racuyal_1949.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Pascual_Racuyal_1949.jpg",
+          "credit": "Philippines Free Press / Wikimedia Commons, Public domain",
+          "alt": "Czarno-białe zdjęcie Pascuala Racuyala z 1949 roku",
+          "caption": "Pascual Racuyal w 1949 r."
+        },
+        "caption": {
+          "credit": "Philippines Free Press / Wikimedia Commons",
+          "text": "Na zdjęciu Pascual Racuyal w 1949 r. Startował wtedy w kolejnych wyborach prezydenckich."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-13",
+        "who": "Niemcy",
+        "initials": "KH",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Kaspar Hauser twierdził, że całe dzieciństwo spędził w ciemnej celi. Kim był, nie wiadomo do dziś",
+        "summary": "Chłopak pojawił się w Norymberdze w XIX w. i twierdził, że wychował się w całkowitej izolacji. Plotki łączyły go z rodem książęcym z Badenii.",
+        "body": [
+          "Kaspar Hauser (1812–1833) mówił, że dorastał w zupełnej izolacji, w zaciemnionej celi. Jego historia wywołała ogromne poruszenie w Norymberdze i za granicą.",
+          "Już wtedy pojawiła się teoria, że był ukrywanym członkiem wielkoksiążęcego rodu Badenii. Prawdziwa tożsamość Hausera wciąż pozostaje nieznana, a badania DNA nie potwierdziły tej legendy."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Kaspar_Hauser"
+          },
+          {
+            "name": "ScienceAlert",
+            "url": "https://www.sciencealert.com/dna-from-lost-european-prince-solves-a-200-year-old-conspiracy"
+          }
+        ],
+        "insta": {
+          "tytul": "Kaspar Hauser twierdził, że dorastał zamknięty w ciemnej celi",
+          "opis": "Plotki robiły z niego ukrytego księcia z Badenii. Kim był naprawdę, nie wiadomo do dziś."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/Hauser_Kreul.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Hauser_Kreul.jpg",
+          "credit": "Johann Lorenz Kreul / Wikimedia Commons, Public domain",
+          "alt": "Portret Kaspara Hausera namalowany przez Johanna Lorenza Kreula",
+          "caption": "Portret Kaspara Hausera pędzla Johanna Lorenza Kreula."
+        },
+        "caption": {
+          "credit": "Johann Lorenz Kreul / Wikimedia Commons",
+          "text": "Portret pokazuje Kaspara Hausera namalowany za jego życia. To on twierdził, że dorastał w ciemnej celi."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-12": {
     "date": "2026-12-12",
     "ryby": [],
