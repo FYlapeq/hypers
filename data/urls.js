@@ -2,12 +2,21 @@
 window.HYPERS_URLS = {
  "2026-12-13": {
   "luz": [
+   "artykuly/2026-12-13/zenciak-namawia-widzow-do-wplat-na-zbiorke-w-siepomaga-link-wrzucil.html",
+   "artykuly/2026-12-13/arkadikuss-zwiastun-exodusa-z-queen-byl-najlepszym-momentem-the-game.html",
+   "artykuly/2026-12-13/projektant-kingdom-come-2-chwali-gta-6-za-drobiazgi-arkadikuss-omowil.html",
    "artykuly/2026-12-13/kacper-rietz-otworzyl-paczki-od-widzow-w-tytule-zapowiada-ze-juz.html",
    "artykuly/2026-12-13/fortnite-pokazal-animowany-zwiastun-winterfestu-zrobiony-z-sony.html",
    "artykuly/2026-12-13/arkadikuss-o-powrocie-remake-u-kotor-a-walka-z-taktyczna-pauza.html",
    "artykuly/2026-12-13/rembol-szukal-miejsc-ktore-google-maps-ukrywa-w-opisie-zacheca.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-13/adam-rainer-to-jedyny-znany-czlowiek-ktory-byl-w-zyciu-i-karlem.html",
+   "artykuly/2026-12-13/w-xix-wiecznej-anglii-jedzono-kanapke-z-tostem-w-srodku-czyli-chleb.html",
+   "artykuly/2026-12-13/szekspir-nie-zapisywal-swojego-nazwiska-jako-shakespeare-pisownia.html",
+   "artykuly/2026-12-13/jest-cma-nazwana-na-czesc-donalda-trumpa-ma-pomaranczowo-zlote-luski.html",
+   "artykuly/2026-12-13/haydn-napisal-symfonie-w-ktorej-muzycy-po-kolei-wychodza-z-sali.html",
+   "artykuly/2026-12-13/australijczyk-wymyslil-sztuciec-ktory-jest-naraz-lyzka-widelcem.html",
    "artykuly/2026-12-13/kapitan-niemieckiego-okretu-podwodnego-mial-twierdzic-ze-jego-u-boota.html",
    "artykuly/2026-12-13/w-1900-r-z-latarni-na-szkockiej-wyspie-zniknelo-trzech-latarnikow.html",
    "artykuly/2026-12-13/w-1971-r-wiezien-pozwal-w-sadzie-federalnym-usa-szatana-i-jego-slugi.html",

@@ -6,6 +6,145 @@ window.HYPERS_EDITIONS = {
     "luz": [
       {
         "region": "pl",
+        "published": "2026-12-13",
+        "who": "ZenciaK",
+        "initials": "ZK",
+        "category": "Charytatywnie",
+        "hype": 3,
+        "title": "ZenciaK namawia widzów do wpłat na zbiórkę w Siepomaga. Link wrzucił trzy razy w opisie filmu",
+        "summary": "ZenciaK opublikował film „Donejtuje SAGIEGO po to by...”, a w opisie trzy razy podlinkował skarbonkę „smpzenciak” w serwisie Siepomaga. Widzowie w komentarzach zachęcają się nawzajem do wpłat.",
+        "body": [
+          "W niedzielę 13 grudnia na kanale ZenciaKa pojawił się ponad 20-minutowy film „Donejtuje SAGIEGO po to by...”. Opis zaczyna się od trzykrotnie powtórzonego linku do skarbonki „smpzenciak” w serwisie Siepomaga.pl, czyli zbiórki prowadzonej przez społeczność jego serwera.",
+          "Pod filmem najwyżej oceniany komentarz to wezwanie do wpłat i do zebrania „miliona”. Inni widzowie chwalą twórcę za to, że angażuje swoją widownię w pomoc.",
+          "Do 14:15 film obejrzało ok. 4,4 tys. osób, zebrał ok. 620 polubień i 67 komentarzy. Tytuł nie zdradza, na co dokładnie zbierane są pieniądze. Szczegóły są na stronie zbiórki."
+        ],
+        "sources": [
+          {
+            "name": "ZenciaK / YouTube",
+            "url": "https://www.youtube.com/watch?v=i_PM7NhzWz4",
+            "origin": true
+          },
+          {
+            "name": "Siepomaga.pl: skarbonka smpzenciak",
+            "url": "https://www.siepomaga.pl/smpzenciak"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=i_PM7NhzWz4",
+        "caption": {
+          "credit": "ZenciaK / YouTube",
+          "text": "Miniatura filmu, pod którym ZenciaK podlinkował zbiórkę. To ten materiał rozkręcił akcję w komentarzach."
+        },
+        "ig": [
+          "dawissek"
+        ],
+        "insta": {
+          "tytul": "ZenciaK zbiera z widzami na Siepomaga",
+          "opis": "W opisie nowego filmu wrzucił link do zbiórki aż trzy razy, a widzowie w komentarzach piszą, że celują w milion 💪"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/i_PM7NhzWz4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/i_PM7NhzWz4/hqdefault.jpg",
+          "credit": "ZenciaK / YouTube",
+          "href": "https://www.youtube.com/watch?v=i_PM7NhzWz4",
+          "alt": "Miniatura filmu ZenciaKa „Donejtuje SAGIEGO po to by...”",
+          "caption": "Kadr z filmu ZenciaKa z linkiem do zbiórki."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-13",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Arkadikuss: zwiastun Exodusa z Queen był najlepszym momentem The Game Awards. Demo już jest",
+        "summary": "Arkadikuss omówił nowy zwiastun Exodusa, gry od weteranów Mass Effecta, z przearanżowanym „Who Wants to Live Forever” Queen. Premiera 7 kwietnia 2027 r., a ponad godzinne demo można pobrać już teraz.",
+        "body": [
+          "Arkadikuss poświęcił osobny film zwiastunowi Exodusa z gali The Game Awards 2026. W opisie nazywa go najlepszym momentem całej gali.",
+          "Według opisu filmu kompozytor gry przearanżował „Who Wants to Live Forever” Queen, a utwór pasuje do fabuły, w której przez dylatację czasu ludzie wokół bohatera starzeją się szybciej niż on. Twórca wskazuje też na nawiązania do Mass Effecta, m.in. ujęcie przypominające przekaźnik masy. Jako jedyny minus wymienia modele postaci.",
+          "Wydawca Wizards of the Coast i studio Archetype Entertainment potwierdzili w komunikacie premierę 7 kwietnia 2027 r. na PS5, Xbox Series X|S i PC. Darmowe demo z ponad godziną gry (misja na Khonsu) jest już dostępne, ruszyło też zamówienie przedpremierowe.",
+          "Widzowie w komentarzach dzielą się wrażeniami z dema: chwalą płynną walkę i klimat, część narzeka na brak polskich napisów."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=QEfuVqQ55lU",
+            "origin": true
+          },
+          {
+            "name": "Gamespress (komunikat Wizards of the Coast)",
+            "url": "https://www.gamespress.com/EXODUS-Debuts-All-New-Who-Lives-Forever-Trailer-at-The-Game-Awards-Fre"
+          },
+          {
+            "name": "Game Informer",
+            "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/a-free-demo-for-exodus-an-upcoming-rpg-from-former-mass-effect-devs"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=QEfuVqQ55lU",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu, w którym Arkadikuss rozkłada zwiastun Exodusa. Odnosi się w nim do muzyki Queen i nawiązań do Mass Effecta."
+        },
+        "insta": {
+          "tytul": "Exodus z Queen w zwiastunie i demo do pobrania już teraz",
+          "opis": "Gra od ludzi z Mass Effecta wychodzi 7 kwietnia 2027. Arkadikuss uważa ten zwiastun za najlepszy moment całego TGA."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/QEfuVqQ55lU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/QEfuVqQ55lU/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=QEfuVqQ55lU",
+          "alt": "Miniatura filmu Arkadikussa o zwiastunie gry Exodus",
+          "caption": "Kadr z filmu Arkadikussa o Exodusie."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-13",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 2,
+        "title": "Projektant Kingdom Come 2 chwali GTA 6 za drobiazgi. Arkadikuss omówił jego wywiad",
+        "summary": "Prokop Jirsa z Warhorse w rozmowie z PCGamesN mówił, że siła GTA 6 leży w małych gestach postaci. Arkadikuss zestawił to z planami studia, które pracuje nad grą w Śródziemiu i nowym Kingdom Come.",
+        "body": [
+          "Arkadikuss wrzucił film o wywiadzie, którego Prokop Jirsa, główny projektant Kingdom Come: Deliverance 2, udzielił serwisowi PCGamesN.",
+          "Jak streszcza opis filmu, Jirsa chwali GTA 6 za drobiazgi: powitania Jasona i Lucii, rozmowy po przebudzeniu czy trzymanie się za ręce. Mówi też, że NPC w Kingdom Come celowo nie traktują Henryka jak bohatera i że taki świat jest „absurdalnie trudny” do zrobienia.",
+          "W drugiej części Arkadikuss zestawia to z wypowiedziami Martina Klimy i Daniela Vávry oraz zastanawia się, co to oznacza dla RPG w Śródziemiu i nowego Kingdom Come, nad którymi według niego pracuje Warhorse."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=sgK4bi0H61s",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=sgK4bi0H61s",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu Arkadikussa o wywiadzie z projektantem Warhorse. W tytule łączy temat GTA 6 z planami czeskiego studia."
+        },
+        "insta": {
+          "tytul": "Twórca Kingdom Come 2 zachwyca się drobiazgami w GTA 6",
+          "opis": "Powitania Jasona i Lucii, trzymanie się za ręce, takie rzeczy. Arkadikuss rozłożył ten wywiad na czynniki pierwsze."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/sgK4bi0H61s/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/sgK4bi0H61s/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=sgK4bi0H61s",
+          "alt": "Miniatura filmu Arkadikussa o Warhorse i GTA 6",
+          "caption": "Kadr z filmu Arkadikussa o wywiadzie z Prokopem Jirsą."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
         "published": "2026-12-12",
         "who": "Kacper Rietz",
         "initials": "KR",
@@ -182,6 +321,260 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-13",
+        "who": "Austria",
+        "initials": "AT",
+        "category": "Ludzkie ciało",
+        "hype": 4,
+        "title": "Adam Rainer to jedyny znany człowiek, który był w życiu i karłem, i olbrzymem",
+        "summary": "Austriak urodzony w 1899 r. jako młody mężczyzna był bardzo niski, a potem zaczął gwałtownie rosnąć. Prawdopodobnie miał akromegalię.",
+        "body": [
+          "Adam Rainer (1899–1950) przez lata był tak niski, że uznawano go za karła. Po dwudziestce zaczął jednak rosnąć w zaskakującym tempie i pod koniec życia był już olbrzymem.",
+          "Lekarze przypuszczali, że przyczyną była akromegalia, czyli nadmiar hormonu wzrostu. Do dziś jest jedyną osobą w historii medycyny opisaną jako jednocześnie karzeł i olbrzym."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Adam_Rainer"
+          },
+          {
+            "name": "Damn Interesting",
+            "url": "http://www.damninteresting.com/?p=239"
+          }
+        ],
+        "insta": {
+          "tytul": "Ten facet był w życiu i karłem, i olbrzymem",
+          "opis": "Adam Rainer z Austrii jako młody był bardzo niski, a potem zaczął rosnąć jak szalony. Lekarze podejrzewali akromegalię."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Adam_Rainer_%281899-1950%29_circa_1930.webp",
+          "href": "https://commons.wikimedia.org/wiki/File:Adam_Rainer_(1899-1950)_circa_1930.webp",
+          "credit": "Autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Archiwalne zdjęcie Adama Rainera ok. 1930 r.",
+          "caption": "Adam Rainer na zdjęciu z ok. 1930 r."
+        },
+        "caption": {
+          "credit": "Autor nieznany / Wikimedia Commons",
+          "text": "Archiwalne zdjęcie Adama Rainera z ok. 1930 r. Pokazuje bohatera ciekawostki, który w dorosłym życiu urósł z karła do olbrzyma."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-13",
+        "who": "Anglia",
+        "initials": "EN",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "W XIX-wiecznej Anglii jedzono kanapkę z tostem w środku, czyli chleb z chlebem",
+        "summary": "Kanapka z tostem to dwie kromki chleba, a między nimi cienka kromka tostowa. Przepis z 1861 r. radzi doprawić ją solą i pieprzem.",
+        "body": [
+          "Przepis na „toast sandwich” trafił do słynnej „Book of Household Management” pani Beeton z 1861 r. Między dwie kromki chleba z masłem kładzie się cienki, chrupiący tost, a całość doprawia solą i pieprzem.",
+          "Danie słynie z tego, że jest wręcz ekstrawagancko nijakie. Mimo to co jakiś czas wraca w Wielkiej Brytanii jako kulinarna ciekawostka i najtańsza kanapka świata."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Toast_sandwich"
+          },
+          {
+            "name": "Project Gutenberg: Mrs Beeton, The Book of Household Management",
+            "url": "http://www.gutenberg.org/cache/epub/10136/pg10136-images.html#id10241"
+          }
+        ],
+        "insta": {
+          "tytul": "Anglicy wymyślili kanapkę z chlebem w środku chleba",
+          "opis": "Dwie kromki, między nimi tost. Przepis z 1861 r. mówi tylko: sól i pieprz do smaku. Tyle."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/An_image_of_a_toast_sandwich%2C_shot_from_the_side.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:An_image_of_a_toast_sandwich,_shot_from_the_side.jpg",
+          "credit": "Qwantz / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Kanapka z tostem między dwiema kromkami chleba, widok z boku",
+          "caption": "Kanapka z tostem widziana z boku: tost między dwiema kromkami chleba."
+        },
+        "caption": {
+          "credit": "Qwantz / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje kanapkę z tostem w przekroju. Widać cienki tost włożony między dwie zwykłe kromki."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-13",
+        "who": "Szekspir",
+        "initials": "WS",
+        "category": "Język",
+        "hype": 3,
+        "title": "Szekspir nie zapisywał swojego nazwiska jako „Shakespeare”. Pisownia ustaliła się dopiero w XX wieku",
+        "summary": "Za życia dramaturga jego nazwisko zapisywano na wiele sposobów, także on sam. Forma „Shakespeare” była najczęstsza w druku, ale nie ma jej w żadnym z jego własnoręcznych podpisów.",
+        "body": [
+          "W epoce elżbietańskiej pisownia nazwisk nie była ustalona. Nazwisko Williama Szekspira (1564–1616) zapisywano różnie, a on sam też podpisywał się na kilka sposobów.",
+          "Forma „Shakespeare” była najczęstsza w drukach za jego życia, ale żaden z zachowanych podpisów jej nie ma. Jedna wersja pisowni utrwaliła się dopiero w XX wieku."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Spelling_of_Shakespeare%27s_name"
+          },
+          {
+            "name": "shakespeareauthorship.com",
+            "url": "http://shakespeareauthorship.com/name1.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Szekspir nigdy nie podpisał się jako „Shakespeare”",
+          "opis": "Za jego życia nazwisko pisano na różne sposoby, on sam też. Jedna wersja ustaliła się dopiero w XX wieku."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Dedication_page_of_The_Rape_of_Lucrece_by_William_Shakespeare_1594.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Dedication_page_of_The_Rape_of_Lucrece_by_William_Shakespeare_1594.jpg",
+          "credit": "William Shakespeare / Wikimedia Commons, domena publiczna",
+          "alt": "Strona dedykacji z poematu Szekspira z 1594 r. z drukowanym nazwiskiem autora",
+          "caption": "Dedykacja z wydania poematu Szekspira z 1594 r. z drukowanym nazwiskiem autora."
+        },
+        "caption": {
+          "credit": "William Shakespeare / Wikimedia Commons",
+          "text": "Strona z druku z 1594 r., na której widać, jak zapisano nazwisko autora. To przykład drukowanej formy, która dominowała za jego życia."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-13",
+        "who": "Przyroda",
+        "initials": "PR",
+        "category": "Przyroda",
+        "hype": 3,
+        "title": "Jest ćma nazwana na cześć Donalda Trumpa. Ma pomarańczowo-złote łuski na głowie",
+        "summary": "Neopalpa donaldtrumpi opisał w 2017 r. kanadyjski badacz Vazrick Nazari. Ćma żyje w południowej Kalifornii i północnym Meksyku.",
+        "body": [
+          "Gatunek opisano w 2017 r. w czasopiśmie naukowym. Autor, Vazrick Nazari, nadał mu nazwę od Donalda Trumpa, bo na głowie ćmy rosną charakterystyczne żółto-pomarańczowe łuski.",
+          "Ta drobna ćma występuje w południowej Kalifornii i w Kalifornii Dolnej w Meksyku."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Neopalpa_donaldtrumpi"
+          },
+          {
+            "name": "ZooKeys / PMC (opis gatunku)",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5299441"
+          }
+        ],
+        "insta": {
+          "tytul": "Jest ćma nazwana na cześć Trumpa. Przez fryzurę",
+          "opis": "Ma na głowie żółto-pomarańczowe łuski, więc badacz nazwał ją Neopalpa donaldtrumpi. Żyje w Kalifornii i Meksyku."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Neopalpa_donaldtrumpi_adult_male%2C_Imperial_County%2C_California.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Neopalpa_donaldtrumpi_adult_male,_Imperial_County,_California.jpg",
+          "credit": "Vazrick Nazari / Wikimedia Commons, CC BY 4.0",
+          "alt": "Ćma Neopalpa donaldtrumpi z jasnymi łuskami na głowie",
+          "caption": "Samiec Neopalpa donaldtrumpi z hrabstwa Imperial w Kalifornii."
+        },
+        "caption": {
+          "credit": "Vazrick Nazari / Wikimedia Commons",
+          "text": "Zdjęcie autora opisu gatunku. Widać jasne łuski na głowie ćmy, od których wzięła się jej nazwa."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-13",
+        "who": "Haydn",
+        "initials": "JH",
+        "category": "Muzyka",
+        "hype": 4,
+        "title": "Haydn napisał symfonię, w której muzycy po kolei wychodzą z sali. To była aluzja do księcia",
+        "summary": "W 1772 r. książę Esterházy przedłużył pobyt w letniej rezydencji, a muzycy tęsknili za rodzinami. W finale „Symfonii pożegnalnej” muzycy po kolei gaszą świece i wychodzą.",
+        "body": [
+          "Muzycy Haydna spędzali lato z dworem w pałacu Eszterháza, bez rodzin. Gdy w listopadzie 1772 r. książę Mikołaj Esterházy postanowił zostać jeszcze dwa miesiące, Haydn odpowiedział muzyką.",
+          "W finale Symfonii nr 45 kolejni muzycy przestają grać, gaszą świece na pulpitach i wychodzą. Książę zrozumiał aluzję: według przekazów powiedział, że skoro wszyscy wychodzą, to on też, i następnego dnia dwór wyjechał."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Symphony_No._45_(Haydn)"
+          },
+          {
+            "name": "UC Davis Arts",
+            "url": "https://arts.ucdavis.edu/post/haydn-symphony-no-45-farewell"
+          },
+          {
+            "name": "London Symphony Orchestra",
+            "url": "https://www.lso.co.uk/what-you-should-know-about-joseph-haydn/"
+          }
+        ],
+        "insta": {
+          "tytul": "Haydn dał szefowi do zrozumienia, że czas wracać. Symfonią",
+          "opis": "W finale muzycy po kolei gaszą świece i wychodzą. Książę zrozumiał aluzję i następnego dnia wszyscy pojechali do domu."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Haydnportrait.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Haydnportrait.jpg",
+          "credit": "Ludwig Guttenbrunn / Wikimedia Commons, domena publiczna",
+          "alt": "Portret Josepha Haydna pędzla Ludwiga Guttenbrunna",
+          "caption": "Joseph Haydn na portrecie Ludwiga Guttenbrunna."
+        },
+        "caption": {
+          "credit": "Ludwig Guttenbrunn / Wikimedia Commons",
+          "text": "Portret Josepha Haydna, autora „Symfonii pożegnalnej”. Namalowano go mniej więcej w czasach, gdy kompozytor pracował dla Esterházych."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-13",
+        "who": "Australia",
+        "initials": "AU",
+        "category": "Wynalazki",
+        "hype": 3,
+        "title": "Australijczyk wymyślił sztuciec, który jest naraz łyżką, widelcem i nożem: splayd",
+        "summary": "Splayd wynalazł William McArthur w latach 40. XX wieku. Ma kształt łyżki, ząbki widelca i ostre boki do krojenia.",
+        "body": [
+          "Splayd łączy trzy sztućce w jednym: wgłębienie łyżki, ząbki widelca i dwie twarde krawędzie po bokach, którymi da się kroić miękkie jedzenie.",
+          "Wymyślił go Australijczyk William McArthur w 1943 r. Prawdziwą popularność sztuciec zdobył po 1962 r., gdy prawa kupił producent i wypuścił własny projekt."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Splayd"
+          },
+          {
+            "name": "World Wide Words",
+            "url": "https://worldwidewords.org/ar-kno1.html"
+          },
+          {
+            "name": "Boing Boing",
+            "url": "https://boingboing.net/2023/07/12/the-splayd-outdoes-the-spork-as-the-most-dynamic-utensil.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Łyżka, widelec i nóż w jednym. Wymyślił to Australijczyk",
+          "opis": "Splayd ma ząbki i ostre boki do krojenia. William McArthur wymyślił go w 1943 r."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Splayds.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Splayds.jpg",
+          "credit": "Celcom / Wikimedia Commons, CC BY-SA 2.5",
+          "alt": "Kilka sztućców splayd",
+          "caption": "Sztućce splayd: łyżka z ząbkami i bocznymi ostrzami."
+        },
+        "caption": {
+          "credit": "Celcom / Wikimedia Commons",
+          "text": "Zdjęcie kilku splaydów. Widać ząbki na końcu i płaskie krawędzie po bokach, które służą do krojenia."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-13",
