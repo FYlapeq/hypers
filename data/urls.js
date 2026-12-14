@@ -2,6 +2,7 @@
 window.HYPERS_URLS = {
  "2026-12-14": {
   "luz": [
+   "artykuly/2026-12-14/arkadikuss-zagral-w-demo-exodusa-i-ostudzil-swoj-zachwyt-jedzie-ale.html",
    "artykuly/2026-12-14/ksiazulo-odwiedzil-restauracje-chajzerow-tatar-za-90-zl-zupa-za-55.html",
    "artykuly/2026-12-14/friz-i-tromba-wspominaja-poczatki-ekipy-jest-pierwsze-wspolne-zdjecie.html",
    "artykuly/2026-12-14/blowek-i-pasha-znow-testuja-produkty-influencerow-tym-razem-17-rzeczy.html",
@@ -10,6 +11,13 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-14/sidemen-wrocili-z-trzecia-silent-library-kary-trzeba-znosic.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-14/w-kanadzie-jest-wzgorze-ktore-z-lotu-ptaka-wyglada-jak-ludzka-glowa.html",
+   "artykuly/2026-12-14/w-oblezonej-odessie-zrobiono-69-prowizorycznych-czolgow-z-traktorow.html",
+   "artykuly/2026-12-14/predzej-swinie-zaczna-latac-mowi-sie-od-xvii-w-w-1909-r-lotnik-zabral.html",
+   "artykuly/2026-12-14/na-antarktydzie-sa-koscioly-w-jednej-kaplicy-odprawiano-tez-ceremonie.html",
+   "artykuly/2026-12-14/para-labedzi-z-bostonu-nazwana-romeo-i-julia-okazala-sie-dwiema.html",
+   "artykuly/2026-12-14/na-arktycznym-spitsbergenie-dziala-zapasowy-magazyn-nasion-dla-calego.html",
+   "artykuly/2026-12-14/jedzenie-na-czas-to-w-usa-kanadzie-i-japonii-zawodowy-sport.html",
    "artykuly/2026-12-14/bobry-w-czechach-zbudowaly-tamy-na-ktore-rzad-od-lat-nie-mogl-sie.html",
    "artykuly/2026-12-14/w-mali-dziala-stowarzyszenie-swietych-klaunow-nosza-smieci-i-ucza.html",
    "artykuly/2026-12-14/w-angielskiej-wiosce-od-xviii-wieku-gra-sie-w-kopanie-butelek-butelka.html",

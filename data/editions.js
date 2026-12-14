@@ -6,6 +6,48 @@ window.HYPERS_EDITIONS = {
     "luz": [
       {
         "region": "pl",
+        "published": "2026-12-14",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Arkadikuss zagrał w demo Exodusa i ostudził swój zachwyt. „Jedzie, ale stuka”",
+        "summary": "Dzień po entuzjastycznym filmie o zwiastunie z The Game Awards Arkadikuss wrzucił recenzję dema Exodusa. Chwali kosmos, muzykę i dźwięk walki w próżni, ale wylicza sztywne sterowanie, przeciwników-gąbki i gadatliwych towarzyszy.",
+        "body": [
+          "Arkadikuss opublikował 14 grudnia film „Demo EXODUS to był błąd...”. W opisie przypomina, że po zwiastunie z utworem „Who Wants to Live Forever” na The Game Awards Exodus był jedną z gier, na które czekał najbardziej. Demo przeszedł w około godzinę czterdzieści na normalnym poziomie trudności, klasą Prodigy (odpowiednikiem biotyka z Mass Effecta), w 2K na ustawieniach Epic.",
+          "Na plus wymienia wizję kosmosu, muzykę kojarzącą mu się z Deus Ex: Human Revolution, HUD w stylu Mass Effecta, ukryte rejony i przede wszystkim udźwiękowienie walki w próżni.",
+          "Gorzej ocenia resztę: przeciwnicy to według niego „gąbki na pociski”, broń przegrywa z mocami, sterowanie jest sztywne, a jeden klawisz (Ctrl) odpowiada naraz za koło mocy i zmianę strony kamery. Narzeka też na towarzyszy, którzy teleportują się i ciągle mówią, oraz eksplorację sprowadzoną do wciskania Tab.",
+          "Podsumowuje, że to nadal nie jest zła gra, a do premiery 7 kwietnia 2027 r. twórcy mają kilka miesięcy na poprawki. Po demie porównuje ją jednak do „poloneza od szwagra: jedzie, ale stuka”. Według odczytu z 14 grudnia (ok. 14:16) film miał ok. 8,7 tys. wyświetleń i 88 komentarzy. Widzowie w komentarzach są podzieleni: część dzieli rozczarowanie, inni uważają, że demo to szansa na poprawki przed premierą."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=FSEtkYkjB8s",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=FSEtkYkjB8s",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu, w którym Arkadikuss omawia swoje wrażenia z darmowego dema Exodusa. Dzień wcześniej chwalił zwiastun gry z gali The Game Awards, teraz punkt po punkcie wylicza, co go w demie rozczarowało."
+        },
+        "insta": {
+          "tytul": "Arkadikuss zagrał w demo Exodusa i hype mu trochę opadł",
+          "opis": "Kosmos i dźwięk na plus, ale sztywne sterowanie i przeciwnicy-gąbki już nie. Premiera 7 kwietnia 2027, jest czas na poprawki."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/FSEtkYkjB8s/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/FSEtkYkjB8s/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=FSEtkYkjB8s",
+          "alt": "Miniatura filmu Arkadikussa o demie gry Exodus",
+          "caption": "Kadr z filmu „Demo EXODUS to był błąd...”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
         "published": "2026-12-13",
         "who": "Książulo",
         "initials": "KS",
@@ -291,6 +333,293 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-14",
+        "who": "Kanada",
+        "initials": "KA",
+        "category": "Przyroda",
+        "hype": 4,
+        "title": "W Kanadzie jest wzgórze, które z lotu ptaka wygląda jak ludzka głowa z profilu",
+        "summary": "Formacja Badlands Guardian w Albercie widziana z góry przypomina twarz człowieka. Odkryła ją w 2005 r. internautka, przeglądając Google Earth.",
+        "body": [
+          "Badlands Guardian to twór terenu niedaleko miasta Medicine Hat w południowo-wschodniej Albercie. Z ziemi nie widać w nim nic szczególnego, ale na zdjęciach satelitarnych erozja ułożyła się w kształt ludzkiej głowy widzianej z profilu.",
+          "Formację wypatrzyła w 2005 r. Lynn Hickox, która przeglądała okolicę w Google Earth. Zdjęcia szybko obiegły internet."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Badlands_Guardian"
+          },
+          {
+            "name": "Sydney Morning Herald",
+            "url": "https://www.smh.com.au/technology/grans-canyon-is-a-net-sensation-20061113-gdotdh.html"
+          }
+        ],
+        "insta": {
+          "tytul": "W Kanadzie jest wzgórze, które z góry wygląda jak głowa człowieka",
+          "opis": "Badlands Guardian w Albercie wypatrzyła w 2005 r. kobieta, która po prostu przeglądała Google Earth."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Area_around_Badlands_Guardian.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Area_around_Badlands_Guardian.png",
+          "credit": "Autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Zdjęcie satelitarne okolic formacji Badlands Guardian w Albercie",
+          "caption": "Widok z góry na okolice formacji Badlands Guardian."
+        },
+        "caption": {
+          "credit": "Autor nieznany / Wikimedia Commons",
+          "text": "Zdjęcie satelitarne pokazuje teren, w którym widać kształt głowy z profilu. To ten sam widok, dzięki któremu formację odkryto w Google Earth."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-14",
+        "who": "Odessa",
+        "initials": "OD",
+        "category": "Historia",
+        "hype": 3,
+        "title": "W oblężonej Odessie zrobiono 69 prowizorycznych czołgów z traktorów. Miały głównie straszyć",
+        "summary": "Gdy w 1941 r. w Odessie zabrakło czołgów, obrońcy zbudowali własne na bazie ciągników. Nazwano je NI, od rosyjskiego „na postrach”.",
+        "body": [
+          "Podczas oblężenia Odessy w 1941 r. Armii Czerwonej brakowało pojazdów pancernych. W miejscowych zakładach obłożono więc ciągniki rolnicze blachą i uzbrojono je. Powstało 69 takich maszyn.",
+          "Nazwa NI pochodzi od rosyjskiego „na ispug”, czyli „na postrach”: liczono, że wyglądem przestraszą przeciwnika. Po zdobyciu miasta przez Rumunię prawie wszystkie wpadły w jego ręce."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/NI_tank"
+          },
+          {
+            "name": "Tank Encyclopedia",
+            "url": "http://www.tanks-encyclopedia.com/ww2/soviet/soviet_NI_Odessa_tank.php"
+          }
+        ],
+        "insta": {
+          "tytul": "W Odessie zrobiono czołgi z traktorów. Nazwa znaczyła „na postrach”",
+          "opis": "Podczas oblężenia w 1941 r. powstało 69 takich maszyn. Prawie wszystkie przejęli potem Rumuni."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/NI_tank.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:NI_tank.jpg",
+          "credit": "Autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Prowizoryczny czołg NI zbudowany na bazie ciągnika",
+          "caption": "Czołg NI z Odessy, zbudowany na podwoziu ciągnika."
+        },
+        "caption": {
+          "credit": "Autor nieznany / Wikimedia Commons",
+          "text": "Na zdjęciu jeden z czołgów NI zbudowanych w Odessie. Widać, że to opancerzony ciągnik, a nie fabryczny czołg."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-14",
+        "who": "Lotnictwo",
+        "initials": "LO",
+        "category": "Język",
+        "hype": 4,
+        "title": "„Prędzej świnie zaczną latać” mówi się od XVII w. W 1909 r. lotnik zabrał świnię do samolotu",
+        "summary": "Powiedzenie o latających świniach od stuleci oznacza coś niemożliwego. Brytyjski pionier lotnictwa John Moore-Brabazon w 1909 r. postanowił to sprawdzić.",
+        "body": [
+          "Angielskie „when pigs fly” to figura opisująca rzecz niemożliwą. W różnych wersjach używa się go sarkastycznie od XVII wieku.",
+          "W 1909 r. brytyjski lotnik John Moore-Brabazon zabrał w lot małą świnię w koszu przymocowanym do samolotu, żeby pokazać, że świnie jednak latają. Zdjęcie z tego lotu przetrwało do dziś."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/When_pigs_fly"
+          },
+          {
+            "name": "Project Gutenberg",
+            "url": "https://www.gutenberg.org/files/1200/1200-h/1200-h.htm"
+          }
+        ],
+        "insta": {
+          "tytul": "W 1909 r. lotnik zabrał świnię do samolotu, bo „świnie nie latają”",
+          "opis": "John Moore-Brabazon wsadził prosiaka do kosza przy maszynie i poleciał. Zdjęcie z tego lotu przetrwało do dziś 🐷"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/First_pig_to_fly%2C_1909._01_Crop.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:First_pig_to_fly,_1909._01_Crop.jpg",
+          "credit": "Prawdopodobnie John Moore-Brabazon / Wikimedia Commons, domena publiczna",
+          "alt": "Świnia w koszu przymocowanym do samolotu z 1909 roku",
+          "caption": "„Pierwsza latająca świnia”, zdjęcie z 1909 roku."
+        },
+        "caption": {
+          "credit": "Prawdopodobnie John Moore-Brabazon / Wikimedia Commons",
+          "text": "Zdjęcie z 1909 r. pokazuje świnię w koszu przy samolocie Moore-Brabazona. To ten lot, którym lotnik zażartował z powiedzenia."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-14",
+        "who": "Antarktyda",
+        "initials": "AN",
+        "category": "Kraje",
+        "hype": 3,
+        "title": "Na Antarktydzie są kościoły. W jednej kaplicy odprawiano też ceremonie buddyjskie i bahaickie",
+        "summary": "Jedynymi budynkami religijnymi na Antarktydzie są kościoły chrześcijańskie. Kaplica Chapel of the Snows służyła jednak także innym wyznaniom.",
+        "body": [
+          "Na kontynencie bez stałych mieszkańców też są świątynie. Wszystkie religijne budynki na Antarktydzie to kościoły chrześcijańskie, a część najstarszych jest chroniona jako zabytki historyczne.",
+          "Kaplica Chapel of the Snows, używana regularnie do nabożeństw chrześcijańskich, gościła także ceremonie buddyjskie i bahaickie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Religion_in_Antarctica"
+          },
+          {
+            "name": "WorldAtlas",
+            "url": "https://www.worldatlas.com/articles/religious-composition-of-antarctica.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Na Antarktydzie też są kościoły, a jedna kaplica służy kilku religiom",
+          "opis": "Chapel of the Snows to miejsce nabożeństw chrześcijańskich, ale odbywały się tam też ceremonie buddyjskie i bahaickie."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Chapel_of_the_Snows_-_Antarctica.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Snows_-_Antarctica.jpg",
+          "credit": "Gdr05a at English Wikipedia / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Kaplica Chapel of the Snows na Antarktydzie",
+          "caption": "Chapel of the Snows na Antarktydzie."
+        },
+        "caption": {
+          "credit": "Gdr05a at English Wikipedia / Wikimedia Commons",
+          "text": "Na zdjęciu Chapel of the Snows, kaplica, o której mowa w ciekawostce. To jeden z nielicznych budynków religijnych na kontynencie."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-14",
+        "who": "Boston",
+        "initials": "BO",
+        "category": "Przyroda",
+        "hype": 3,
+        "title": "Para łabędzi z Bostonu nazwana Romeo i Julia okazała się dwiema samicami",
+        "summary": "Od 2003 r. w bostońskim Public Garden co roku pływała para łabędzi Romeo i Julia. Dopiero w 2005 r. wyszło na jaw, że oba ptaki to samice.",
+        "body": [
+          "Dwa łabędzie nieme wypuszczano na staw w Public Garden w Bostonie każdej wiosny od 2003 r. Nazwano je Romeo i Julia, jak bohaterów Szekspira.",
+          "W 2005 r. okazało się, że to dwie samice: jaja z ich gniazda się nie wykluwały. Hodowca, od którego miasto kupiło ptaki, uprzedzał wcześniej, że obie są samicami, bo samce bywają agresywne."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Romeo_and_Juliet_(swans)"
+          },
+          {
+            "name": "ABC News",
+            "url": "https://abcnews.com/GMA/Science/story?id=1034434"
+          }
+        ],
+        "insta": {
+          "tytul": "Romeo i Julia z bostońskiego parku okazali się dwiema samicami łabędzi",
+          "opis": "Pływały tam co roku od 2003 r. Prawda wyszła, gdy jaja się nie wykluwały."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Boston_Public_Garden_Swan_Nesting_Area_%28cropped%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Boston_Public_Garden_Swan_Nesting_Area_(cropped).jpg",
+          "credit": "Education Prof / Wikimedia Commons, CC0",
+          "alt": "Miejsce lęgowe łabędzi w bostońskim Public Garden",
+          "caption": "Miejsce lęgowe łabędzi w Public Garden w Bostonie."
+        },
+        "caption": {
+          "credit": "Education Prof / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje miejsce lęgowe łabędzi w Public Garden, gdzie co roku pływały Romeo i Julia."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-14",
+        "who": "Norwegia",
+        "initials": "NO",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "Na arktycznym Spitsbergenie działa zapasowy magazyn nasion dla całego świata",
+        "summary": "Globalny Bank Nasion na Svalbardzie przechowuje kopie zapasowe nasion z banków genów z całego świata. Budowę w całości zapłaciła Norwegia.",
+        "body": [
+          "Svalbard Global Seed Vault to zabezpieczony magazyn na norweskiej wyspie Spitsbergen, daleko w Arktyce. Trzyma duplikaty nasion roślin uprawnych z banków genów z całego świata, na wypadek gdyby oryginały zginęły.",
+          "Budowa ruszyła w 2006 r. i kosztowała ok. 45 mln koron norweskich, które w całości wyłożył rząd Norwegii. Magazynem zarządzają wspólnie norweski rząd, organizacja Crop Trust i nordycki ośrodek NordGen."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault"
+          },
+          {
+            "name": "BBC News",
+            "url": "http://news.bbc.co.uk/1/hi/sci/tech/5094450.stm"
+          }
+        ],
+        "insta": {
+          "tytul": "W Arktyce stoi zapasowy magazyn nasion dla całego świata",
+          "opis": "Na Spitsbergenie trzymane są kopie nasion z banków genów z całego świata. Budowę opłaciła Norwegia."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Logo_Svalbard_Global_Seed_Vault.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Logo_Svalbard_Global_Seed_Vault.png",
+          "credit": "Svalbard Global Seed Vault / Wikimedia Commons, domena publiczna",
+          "alt": "Logo Globalnego Banku Nasion na Svalbardzie",
+          "caption": "Logo Svalbard Global Seed Vault."
+        },
+        "caption": {
+          "credit": "Svalbard Global Seed Vault / Wikimedia Commons",
+          "text": "Logo Globalnego Banku Nasion na Svalbardzie, czyli magazynu, o którym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-14",
+        "who": "Sport",
+        "initials": "SP",
+        "category": "Jedzenie",
+        "hype": 3,
+        "title": "Jedzenie na czas to w USA, Kanadzie i Japonii zawodowy sport z nagrodami pieniężnymi",
+        "summary": "W zawodach w szybkim jedzeniu wygrywa ten, kto zje najwięcej w wyznaczonym czasie. Najczęściej to 8–10 minut, choć bywają konkursy na pół godziny.",
+        "body": [
+          "Competitive eating, czyli jedzenie na czas, polega na tym, żeby w krótkim czasie zjeść jak najwięcej. Zawody trwają zwykle od ośmiu do dziesięciu minut, niektóre nawet trzydzieści.",
+          "Najpopularniejsze są w Stanach Zjednoczonych, Kanadzie i Japonii. Tam organizuje się zawodowe konkursy, w których do wygrania są m.in. nagrody pieniężne."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Competitive_eating"
+          },
+          {
+            "name": "Lapham’s Quarterly",
+            "url": "https://www.laphamsquarterly.org/roundtable/pie-fight"
+          }
+        ],
+        "insta": {
+          "tytul": "Jedzenie na czas to zawodowy sport. Są nawet nagrody pieniężne",
+          "opis": "Zwykle masz 8–10 minut, żeby zjeść jak najwięcej. Najpopularniejsze w USA, Kanadzie i Japonii."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Eating_Comp_21aug2005.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Eating_Comp_21aug2005.jpg",
+          "credit": "Brian Chu / Wikimedia Commons, CC BY 2.5",
+          "alt": "Uczestnicy zawodów w jedzeniu na czas przy stole",
+          "caption": "Zawody w jedzeniu na czas, 2005 r."
+        },
+        "caption": {
+          "credit": "Brian Chu / Wikimedia Commons",
+          "text": "Zdjęcie z zawodów w jedzeniu na czas z 2005 r. Pokazuje dokładnie ten rodzaj konkursu, o którym mowa w ciekawostce."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-14",
