@@ -1,5 +1,466 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-14": {
+    "date": "2026-12-14",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-13",
+        "who": "Książulo",
+        "initials": "KS",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "Książulo odwiedził restaurację Chajzerów. Tatar za 90 zł, zupa za 55 zł i pytanie o najdroższą pizzę w Polsce",
+        "summary": "Książulo wrzucił odcinek z restauracji, którą w tytule nazywa „restauracją państwa Chajzerów”, i pyta, czy to najdroższa pizza w Polsce. Do filmu dorzucił trzy shorty o cenach: tatarze za 90 zł i zupie za 55 zł. Główny film miał w poniedziałek rano ponad milion wyświetleń.",
+        "body": [
+          "W niedzielę wieczorem na kanale Książula pojawił się ponad 39-minutowy odcinek „RESTAURACJA PAŃSTWA CHAJZERÓW czyli najdroższa pizza w Polsce?”. Tytuł zapowiada test lokalu kojarzonego z Filipem Chajzerem i jego cen.",
+          "Tego samego wieczoru wyszły trzy krótkie wycinki: „test pizzy Filipa Chajzera”, „ODKLEJKA u CHAJZERA: TATAR 90zł” i „55zł zupinka bździnka u Chajzera”. Już same tytuły pokazują, że ceny były głównym tematem wizyty.",
+          "Odcinek o 6:15 miał ok. 1,04 mln wyświetleń i ok. 18,5 tys. polubień. Najwyżej oceniane komentarze dotyczą jednak nie jedzenia, tylko powrotu Wojka, który znów pojawia się w filmach kanału. Widzowie dyskutują też, czy ceny wynikają z jakości, czy z rozpoznawalnego nazwiska.",
+          "Film nie ma napisów, więc nie opisujemy ocen, które padają w odcinku. Restauracja nie odniosła się publicznie do materiału."
+        ],
+        "sources": [
+          {
+            "name": "Książulo / YouTube",
+            "url": "https://www.youtube.com/watch?v=26O_vivBK_8",
+            "origin": true
+          },
+          {
+            "name": "Książulo / YouTube (short: tatar)",
+            "url": "https://www.youtube.com/shorts/E9VD8ZSOrqU"
+          },
+          {
+            "name": "Książulo / YouTube (short: zupa)",
+            "url": "https://www.youtube.com/shorts/qg8ocjWhJfI"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=26O_vivBK_8",
+        "caption": {
+          "credit": "Książulo / YouTube",
+          "text": "Miniatura odcinka, w którym Książulo sprawdza lokal Chajzerów. Ceny z tytułów shortów (90 zł za tatar, 55 zł za zupę) to sedno całej wizyty."
+        },
+        "ig": [
+          "ksiazulo"
+        ],
+        "insta": {
+          "tytul": "Książulo poszedł do restauracji Chajzerów. Tatar za 90 zł",
+          "opis": "Do tego zupa za 55 zł i pytanie, czy to najdroższa pizza w Polsce. Odcinek ma już ponad milion wyświetleń."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/26O_vivBK_8/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/26O_vivBK_8/hqdefault.jpg",
+          "credit": "Książulo / YouTube",
+          "href": "https://www.youtube.com/watch?v=26O_vivBK_8",
+          "alt": "Miniatura filmu Książula o restauracji Chajzerów",
+          "caption": "Kadr z odcinka „RESTAURACJA PAŃSTWA CHAJZERÓW czyli najdroższa pizza w Polsce?”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-13",
+        "who": "Friz",
+        "initials": "FR",
+        "category": "Wspomnienia",
+        "hype": 4,
+        "title": "Friz i Tromba wspominają początki Ekipy. Jest pierwsze wspólne zdjęcie i historie z pierwszego domu",
+        "summary": "Friz wrzucił ponad godzinny film, w którym z Trombą przegląda stare zdjęcia i opowiada o początkach Ekipy. W opisie są rozdziały o pierwszym domu, wyjeździe do USA i podróży poślubnej do Japonii.",
+        "body": [
+          "Film „oto NASZE NAJLEPSZE WSPOMNIENIA Z EKIPY” trwa ponad 76 minut. Według rozdziałów w opisie Friz i Tromba oglądają pierwsze wspólne zdjęcie, zdjęcia z Mini Majkiem i pierwsze ekipowe fotki, a potem wracają do meetupu, na którym ogłoszono Ekipę.",
+          "Są też rozdziały o czasach przed domem Ekipy, historiach Tromby z pierwszego domu, pierwszym wyjeździe do Stanów i o tym, czy Tromba tęskni za „OG Ekipą”. W filmie pojawia się Wersow, a jeden z punktów to „spotkanie po latach Tromby i Wersow”.",
+          "Wątkiem pobocznym są karty kolekcjonerskie: Friz otwiera boostery i mówi o kartach z Japonii. W opisie jest też rozdział o podróży poślubnej do Japonii i pytanie, skąd pomysł na siedem tygodni w Azji.",
+          "O 6:15 film miał ok. 573 tys. wyświetleń. W najpopularniejszych komentarzach widzowie piszą, że to jedna z najbardziej niespodziewanych rzeczy w roku, i proszą o więcej odcinków w tym składzie."
+        ],
+        "sources": [
+          {
+            "name": "Friz / YouTube",
+            "url": "https://www.youtube.com/watch?v=ewNaaBNoRhE",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=ewNaaBNoRhE",
+        "caption": {
+          "credit": "Friz / YouTube",
+          "text": "Miniatura filmu, w którym Friz i Tromba przeglądają stare zdjęcia Ekipy. Rozdziały w opisie prowadzą od pierwszego wspólnego zdjęcia po pierwszy dom Ekipy."
+        },
+        "ig": [
+          "frizoluszek"
+        ],
+        "insta": {
+          "tytul": "Friz i Tromba usiedli razem i wspominają początki Ekipy",
+          "opis": "Stare zdjęcia, pierwszy dom, wyjazd do USA, a w filmie pojawia się też Wersow. Widzowie już proszą o więcej."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/ewNaaBNoRhE/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/ewNaaBNoRhE/hqdefault.jpg",
+          "credit": "Friz / YouTube",
+          "href": "https://www.youtube.com/watch?v=ewNaaBNoRhE",
+          "alt": "Miniatura filmu Friza o wspomnieniach z Ekipy",
+          "caption": "Kadr z filmu „oto NASZE NAJLEPSZE WSPOMNIENIA Z EKIPY”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-13",
+        "who": "Blowek",
+        "initials": "BL",
+        "category": "Jedzenie",
+        "hype": 3,
+        "title": "Blowek i Pasha znów testują produkty influencerów. Tym razem 17 rzeczy, od najtańszej do najdroższej",
+        "summary": "Blowek z Pashą ocenili 17 produktów spożywczych sygnowanych przez influencerów w skali od 1 do 5. To kolejny odcinek tej serii, a Blowek obiecuje „szlak szarlotkowy” z Pashą przy 20 tys. łapek.",
+        "body": [
+          "W filmie „Testujemy WSZYSTKIE Produkty Influencerów z Pashą (znowu)” Blowek i Pasha sprawdzają 17 produktów. Jak piszą w opisie, idą od najtańszego do najdroższego i każdy oceniają od 1 do 5, a na koniec wybierają najlepszy.",
+          "Blowek w opisie żartuje, że każdy influencer ma już swój produkt spożywczy, a kto nie ma, to pewnie nad nim pracuje. Zapowiada też, że przy 20 tys. polubień nagra z Pashą „szlak szarlotkowy”.",
+          "O 6:15 film miał ok. 91 tys. wyświetleń. Widzowie w komentarzach chwalą duet i proszą o więcej wspólnych odcinków."
+        ],
+        "sources": [
+          {
+            "name": "Blowek / YouTube",
+            "url": "https://www.youtube.com/watch?v=RtAjlr5djQc",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=RtAjlr5djQc",
+        "caption": {
+          "credit": "Blowek / YouTube",
+          "text": "Miniatura odcinka, w którym Blowek i Pasha oceniają produkty influencerów. To druga część tej serii z Pashą."
+        },
+        "insta": {
+          "tytul": "Blowek i Pasha zjedli 17 produktów od influencerów i dali im oceny",
+          "opis": "Od najtańszego do najdroższego, skala 1–5. Przy 20 tys. łapek obiecują szlak szarlotkowy."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/RtAjlr5djQc/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/RtAjlr5djQc/hqdefault.jpg",
+          "credit": "Blowek / YouTube",
+          "href": "https://www.youtube.com/watch?v=RtAjlr5djQc",
+          "alt": "Miniatura filmu Blowka z Pashą o produktach influencerów",
+          "caption": "Kadr z filmu „Testujemy WSZYSTKIE Produkty Influencerów z Pashą (znowu)”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-13",
+        "who": "FURIA",
+        "initials": "FU",
+        "category": "Esport",
+        "hype": 4,
+        "title": "FURIA wygrała majora CS2 w Singapurze. W finale pokonała NaVi 3:1, polskie streamy śledziły to na żywo",
+        "summary": "Brazylijska FURIA ograła NaVi 3:1 w finale PGL Major Singapore 2026 i zdobyła pierwszego majora w historii klubu. Finał komentowali po polsku m.in. Officialhyper i izak.",
+        "body": [
+          "Wielki finał PGL CS2 Major Singapore 2026 rozegrano w niedzielę 13 grudnia. FURIA wygrała Dust2 13:5 i Ancient 13:7, przegrała Inferno 8:13, a zamknęła mecz na Cache wynikiem 13:4.",
+          "Według GosuGamers, Strafe i Fragstera to pierwszy major w historii FURII i pierwszy w ogóle dla brazylijskiej organizacji. Zwycięzcy dostali 500 tys. dolarów. Dla kapitana Gabriela „FalleNa” Toledo to trzeci major, blisko dziesięć lat po dwóch tytułach z 2016 roku.",
+          "Najlepszym graczem finału był snajper Danil „molodoy” Golubenko, którego Strafe i Fragster wymieniają jako MVP turnieju. W czterech mapach miał 77 fragów przy 40 zgonach.",
+          "W Polsce finał można było oglądać m.in. na transmisji izak LIVE i u Officialhypera, który wrzucił potem na YouTube zapis „WIELKI FINAŁ MAJORA! - FURIA vs NaVi”."
+        ],
+        "sources": [
+          {
+            "name": "Dot Esports",
+            "url": "https://dotesports.com/counter-strike/news/furia-win-pgl-cs2-major-singapore-2026"
+          },
+          {
+            "name": "GosuGamers",
+            "url": "https://www.gosugamers.net/counterstrike/news/79608-furia-defeat-navi-to-win-the-cs2-singapore-major"
+          },
+          {
+            "name": "Strafe",
+            "url": "https://www.strafe.com/news/read/furia-defeat-navi-to-win-the-pgl-major-singapore-2026/"
+          },
+          {
+            "name": "Fragster",
+            "url": "https://www.fragster.com/furia-win-pgl-major-singapore-2026/"
+          },
+          {
+            "name": "Officialhyper / YouTube",
+            "url": "https://www.youtube.com/watch?v=7CtdWqKowOI",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=7CtdWqKowOI",
+        "caption": {
+          "credit": "Officialhyper / YouTube",
+          "text": "Miniatura zapisu finału z komentarzem Officialhypera. To na tej transmisji polscy widzowie oglądali, jak FURIA wygrywa 3:1 z NaVi."
+        },
+        "ig": [
+          "hyperros"
+        ],
+        "insta": {
+          "tytul": "FURIA wygrała majora w Singapurze. NaVi przegrało w finale 1:3",
+          "opis": "To pierwszy major w historii klubu i 500 tys. dolarów nagrody. FalleN ma już trzeci tytuł 🏆"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/7CtdWqKowOI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/7CtdWqKowOI/hqdefault.jpg",
+          "credit": "Officialhyper / YouTube",
+          "href": "https://www.youtube.com/watch?v=7CtdWqKowOI",
+          "alt": "Miniatura transmisji Officialhypera z finału FURIA – NaVi",
+          "caption": "Kadr z filmu „WIELKI FINAŁ MAJORA! - FURIA vs NaVi (PGL Major Singapore 2026)”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-14",
+        "who": "Markiplier",
+        "initials": "MA",
+        "category": "Film",
+        "hype": 3,
+        "title": "Markiplier przez osiem godzin tłumaczył swój film „Iron Lung”. Wydania DVD i Blu-ray już w sprzedaży",
+        "summary": "Markiplier zrobił wielki stream, na którym omówił cały swój film „Iron Lung” i kulisy jego powstawania. Zapis ma ponad 8 godzin, a w opisie odsyła do wydań DVD i Blu-ray.",
+        "body": [
+          "Zapis streamu „Iron Lung: EXPLAINED” trafił na kanał Markipliera w poniedziałek nad ranem polskiego czasu. Według opisu youtuber przechodzi przez cały film, opowiada o jego produkcji i pokazuje materiały zza kulis.",
+          "Sam Markiplier pisze, że to zamknięcie „szalonego rozdziału” w jego życiu. „Iron Lung” to film, który wyreżyserował na podstawie gry Davida Szymanskiego. W opisie jest link do sklepu z wydaniami DVD i Blu-ray.",
+          "Nagranie trwa ponad 8 godzin, a o 6:15 miało ok. 2,4 mln wyświetleń. Widzowie w komentarzach piszą, że obejrzeli całość, i zwracają uwagę, że Markiplier wzruszył się, mówiąc o zakończeniu historii głównego bohatera."
+        ],
+        "sources": [
+          {
+            "name": "Markiplier / YouTube",
+            "url": "https://www.youtube.com/watch?v=wvAgDpJC_yM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=wvAgDpJC_yM",
+        "caption": {
+          "credit": "Markiplier / YouTube",
+          "text": "Miniatura ośmiogodzinnego streamu, na którym Markiplier rozkłada na części swój film. To nim zamyka kilkuletni projekt „Iron Lung”."
+        },
+        "insta": {
+          "tytul": "Markiplier przez 8 godzin tłumaczył swój własny film",
+          "opis": "Na streamie przeszedł przez cały „Iron Lung” i kulisy produkcji. Film jest już na DVD i Blu-ray."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/wvAgDpJC_yM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/wvAgDpJC_yM/hqdefault.jpg",
+          "credit": "Markiplier / YouTube",
+          "href": "https://www.youtube.com/watch?v=wvAgDpJC_yM",
+          "alt": "Miniatura streamu Markipliera „Iron Lung: EXPLAINED”",
+          "caption": "Kadr z nagrania „Iron Lung: EXPLAINED”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-13",
+        "who": "Sidemen",
+        "initials": "SI",
+        "category": "Rozrywka",
+        "hype": 3,
+        "title": "Sidemen wrócili z trzecią „Silent Library”. Kary trzeba znosić w całkowitej ciszy",
+        "summary": "Brytyjscy Sidemen wrzucili trzecią odsłonę formatu „Silent Library”, w którym przegrany losuje karę, a reszta nie może się zaśmiać. Gośćmi byli Jack Joseph i Randolph. Film miał rano ponad 1,6 mln wyświetleń.",
+        "body": [
+          "„SIDEMEN SILENT LIBRARY 3” to niedzielny odcinek grupy. W opisie Sidemen dziękują dwóm gościom: Jackowi Josephowi i Randolphowi.",
+          "W formacie uczestnicy losują karty, a ten, komu trafi się kara, musi ją przejść w bibliotecznej ciszy, tak jak reszta, która nie może się głośno śmiać.",
+          "O 6:15 film miał ok. 1,63 mln wyświetleń i ponad 2,3 tys. komentarzy. Najczęściej widzowie piszą o tym, że Harry (W2S) wyjątkowo często trafiał na kary, i chwalą formę Randolpha."
+        ],
+        "sources": [
+          {
+            "name": "Sidemen / YouTube",
+            "url": "https://www.youtube.com/watch?v=d772c1ucOZs",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=d772c1ucOZs",
+        "caption": {
+          "credit": "Sidemen / YouTube",
+          "text": "Miniatura trzeciej „Silent Library” Sidemenów. Format polega na znoszeniu kar w ciszy, a goście w tym odcinku to Jack Joseph i Randolph."
+        },
+        "ig": [
+          "sidemen"
+        ],
+        "insta": {
+          "tytul": "Sidemen znowu w bibliotece. Kary w ciszy, część trzecia",
+          "opis": "Kto wylosuje karę, musi ją znieść bez słowa, a reszta nie może się śmiać. Gośćmi byli Jack Joseph i Randolph."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/d772c1ucOZs/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/d772c1ucOZs/hqdefault.jpg",
+          "credit": "Sidemen / YouTube",
+          "href": "https://www.youtube.com/watch?v=d772c1ucOZs",
+          "alt": "Miniatura filmu Sidemen Silent Library 3",
+          "caption": "Kadr z filmu „SIDEMEN SILENT LIBRARY 3”."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-14",
+        "who": "Czechy",
+        "initials": "CZ",
+        "category": "Przyroda",
+        "hype": 4,
+        "title": "Bobry w Czechach zbudowały tamy, na które rząd od lat nie mógł się zebrać. Oszczędność: ok. 1,2 mln dolarów",
+        "summary": "W Brdach rodzina bobrów sama odtworzyła mokradło, które państwo planowało od 2018 roku. Czesi oszczędzili w ten sposób ok. 1,2 mln dolarów.",
+        "body": [
+          "Na początku 2025 roku bobry w obszarze chronionego krajobrazu Brdy zbudowały serię tam. Efekt pokrył się z tym, co zakładał rządowy projekt odbudowy mokradła, wstrzymywany od 2018 roku z powodów biurokratycznych i finansowych.",
+          "Szacuje się, że praca bobrów zaoszczędziła ok. 1,2 mln dolarów. Przy okazji poprawiła się jakość wody i retencja, a na terenie przybyło gatunków."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Beaver-engineered_dam_in_the_Czech_Republic"
+          },
+          {
+            "name": "ZME Science",
+            "url": "https://www.zmescience.com/science/news-science/beavers-in-the-czech-republic-built-dams-that-saved-authorities-1-25-million/"
+          }
+        ],
+        "insta": {
+          "tytul": "Bobry zrobiły za czeski rząd projekt za 1,2 mln dolarów",
+          "opis": "Państwo od 2018 roku zwlekało z odbudową mokradła w Brdach. Bobry po prostu zbudowały tamy same."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Tayside_Beaver_mother_and_kit_June_5%2C_2010_Ray_Scott.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Tayside_Beaver_mother_and_kit_June_5,_2010_Ray_Scott.jpg",
+          "credit": "Ray Scott / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Samica bobra z młodym przy wodzie",
+          "caption": "Bobrzyca z młodym. Taka rodzina bobrów zbudowała tamy w czeskich Brdach."
+        },
+        "caption": {
+          "credit": "Ray Scott / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje bobrzycę z młodym, czyli taką rodzinę jak ta z Brd. To one, nie koparki, odtworzyły czeskie mokradło."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-14",
+        "who": "Mali",
+        "initials": "ML",
+        "category": "Kultura",
+        "hype": 3,
+        "title": "W Mali działa stowarzyszenie świętych klaunów. Noszą śmieci i uczą mądrości",
+        "summary": "Kôrêdugaw to święci klauni z Mali, związani z tajnymi stowarzyszeniami ludu Bambara. Ubierają się w odpadki, a łączą żart z nauką moralności.",
+        "body": [
+          "Kôrêdugaw (l.poj. kôrêduga) należą do tajnych stowarzyszeń, m.in. stowarzyszenia Kore u Bambarów. Kojarzy się ich z komedią, ale też z mądrością i moralnością.",
+          "Charakterystyczny jest ich strój: zrobiony ze śmieci i rzeczy wyrzuconych przez innych."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/K%C3%B4r%C3%AAdugaw"
+          },
+          {
+            "name": "Techniques & Culture (OpenEdition)",
+            "url": "https://journals.openedition.org/tc/8122"
+          }
+        ],
+        "insta": {
+          "tytul": "W Mali są święci klauni, którzy chodzą ubrani w śmieci",
+          "opis": "Nazywają się kôrêdugaw. Rozśmieszają, ale przy okazji uczą, co dobre, a co złe."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Photo_prise_lors_du_festival_sur_le_Niger_%28cropped%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Photo_prise_lors_du_festival_sur_le_Niger_(cropped).jpg",
+          "credit": "BenArts1 / Wikimedia Commons, CC0",
+          "alt": "Kôrêduga w stroju z odpadków na festiwalu nad Nigrem",
+          "caption": "Kôrêduga na festiwalu nad Nigrem w Mali."
+        },
+        "caption": {
+          "credit": "BenArts1 / Wikimedia Commons",
+          "text": "Na zdjęciu kôrêduga w stroju z odpadków podczas festiwalu nad Nigrem. Taki strój to znak rozpoznawczy świętych klaunów."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-14",
+        "who": "Anglia",
+        "initials": "AN",
+        "category": "Sport",
+        "hype": 4,
+        "title": "W angielskiej wiosce od XVIII wieku gra się w „kopanie butelek”. Butelka to beczułka, a zasad prawie nie ma",
+        "summary": "W każdy Poniedziałek Wielkanocny Hallaton walczy z sąsiednim Medbourne o to, kto przepchnie beczułki za strumień rywali. Zakazane jest właściwie tylko wydłubywanie oczu, duszenie i broń.",
+        "body": [
+          "Bottle-kicking to zwyczaj z Leicestershire, odnotowywany od końca XVIII wieku. Dwie drużyny na terenie długim na ok. milę próbują przenieść drewnianą beczułkę („butelkę”) za strumień przeciwnika. Gra się do dwóch wygranych z trzech beczułek: dwie są z piwem, trzecia to pełna drewniana atrapa.",
+          "Wcześniej poświęcony przez pastora placek jest kroiony i rzucany w tłum. Imprezę odwołano tylko w 2001 roku (pryszczyca) i w 2020 (COVID-19)."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Bottle-kicking"
+          },
+          {
+            "name": "Countryfile",
+            "url": "https://www.countryfile.com/walks/bottle-kicking-in-hallaton-leicestershire"
+          }
+        ],
+        "insta": {
+          "tytul": "W angielskiej wiosce co Wielkanoc walczą o beczułki z piwem",
+          "opis": "Hallaton kontra Medbourne, od XVIII wieku. Zasad prawie nie ma: nie wolno tylko dusić, wydłubywać oczu i używać broni."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Bottle_Kicking.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Bottle_Kicking.jpg",
+          "credit": "Michael Trolove / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Tłum uczestników przepychających się podczas bottle-kicking w Hallaton",
+          "caption": "Przepychanka o beczułkę podczas bottle-kicking."
+        },
+        "caption": {
+          "credit": "Michael Trolove / Wikimedia Commons",
+          "text": "Tak wygląda walka o beczułkę w Hallaton: zbity tłum i prawie zero zasad. Gra trwa, aż beczułka przejdzie za strumień rywali."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-14",
+        "who": "USA",
+        "initials": "US",
+        "category": "Kraje",
+        "hype": 4,
+        "title": "W Nevadzie jest „państwo” Molossia z własną walutą wycenianą w cieście na ciasteczka",
+        "summary": "Mikronację Molossia koło Dayton w Nevadzie prowadzi Kevin Baugh, który wymyślił ją jeszcze jako nastolatek w 1977 roku. Ma własną walutę valora i, jak twierdzi, od 1983 roku jest w „wojnie” z NRD.",
+        "body": [
+          "Republika Molossii leży na prywatnej działce koło Dayton w Nevadzie. Jej „prezydent” Kevin Baugh wymyślił swoje państwo w 1977 roku, a obecną nazwę i teren ma od końca lat 90. Żaden kraj ONZ jej nie uznaje.",
+          "Walutą jest valora, powiązana z wartością surowego ciasta na ciasteczka. Według prezydenta Molossia od 1983 roku formalnie toczy „wojnę” z Niemiecką Republiką Demokratyczną. Raz w miesiącu, po zapisach, można ją zwiedzić i dostać pieczątkę w paszporcie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Republic_of_Molossia"
+          },
+          {
+            "name": "Travel Nevada",
+            "url": "https://travelnevada.com/weird-nevada/republic-of-molossia/"
+          },
+          {
+            "name": "WorldAtlas",
+            "url": "https://www.worldatlas.com/articles/the-republic-of-molossia-a-micronation-in-the-united-states.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Facet z Nevady ma własne „państwo”. Waluta stoi na cieście na ciasteczka",
+          "opis": "Molossia to kilka akrów koło Dayton. Ma prezydenta, paszportowe pieczątki i od 1983 roku „wojnę” z NRD."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Molossia_-_Government_House.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Molossia_-_Government_House.jpg",
+          "credit": "Kevin Baugh or someone acting as an agent of Kevin Baugh / Wikimedia Commons, CC BY 3.0",
+          "alt": "Budynek rządowy Republiki Molossii",
+          "caption": "„Dom rządowy” Republiki Molossii w Nevadzie."
+        },
+        "caption": {
+          "credit": "Kevin Baugh or someone acting as an agent of Kevin Baugh / Wikimedia Commons",
+          "text": "To „dom rządowy” Molossii, czyli zabudowania na działce Kevina Baugha koło Dayton. Właśnie tu zwiedzający dostają pieczątkę w paszporcie."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-13": {
     "date": "2026-12-13",
     "ryby": [],

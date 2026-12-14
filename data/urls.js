@@ -1,5 +1,21 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-14": {
+  "luz": [
+   "artykuly/2026-12-14/ksiazulo-odwiedzil-restauracje-chajzerow-tatar-za-90-zl-zupa-za-55.html",
+   "artykuly/2026-12-14/friz-i-tromba-wspominaja-poczatki-ekipy-jest-pierwsze-wspolne-zdjecie.html",
+   "artykuly/2026-12-14/blowek-i-pasha-znow-testuja-produkty-influencerow-tym-razem-17-rzeczy.html",
+   "artykuly/2026-12-14/furia-wygrala-majora-cs2-w-singapurze-w-finale-pokonala-navi-3-1.html",
+   "artykuly/2026-12-14/markiplier-przez-osiem-godzin-tlumaczyl-swoj-film-iron-lung-wydania.html",
+   "artykuly/2026-12-14/sidemen-wrocili-z-trzecia-silent-library-kary-trzeba-znosic.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-14/bobry-w-czechach-zbudowaly-tamy-na-ktore-rzad-od-lat-nie-mogl-sie.html",
+   "artykuly/2026-12-14/w-mali-dziala-stowarzyszenie-swietych-klaunow-nosza-smieci-i-ucza.html",
+   "artykuly/2026-12-14/w-angielskiej-wiosce-od-xviii-wieku-gra-sie-w-kopanie-butelek-butelka.html",
+   "artykuly/2026-12-14/w-nevadzie-jest-panstwo-molossia-z-wlasna-waluta-wyceniana-w-ciescie.html"
+  ]
+ },
  "2026-12-13": {
   "luz": [
    "artykuly/2026-12-13/zenciak-namawia-widzow-do-wplat-na-zbiorke-w-siepomaga-link-wrzucil.html",
