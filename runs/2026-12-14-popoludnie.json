@@ -1,0 +1,1958 @@
+{
+ "run": {
+  "date": "2026-12-14",
+  "slot": "popoludnie",
+  "generated_at": "2026-12-14T13:16:37.099Z",
+  "candidates": 99,
+  "with_free_image": 36,
+  "ready": 9
+ },
+ "status": {
+  "wiki-pl:Szablon:Czy wiesz": "ok 6",
+  "wiki-en:Template:Did you know": "ok 9",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 10",
+  "wiki-en:Wikipedia:Recent additions": "ok 170",
+  "rss:Atlas Obscura": "ok 12",
+  "rss:Mental Floss": "ok 12",
+  "rss:Smithsonian Smart News": "ok 12",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4268",
+  "drugie-zrodlo": "ok 9/31"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…co zagraża Parkowi Narodowemu Laguna del Tigre?",
+   "article": {
+    "title": "Park Narodowy Laguna del Tigre",
+    "url": "https://pl.wikipedia.org/wiki/Park_Narodowy_Laguna_del_Tigre",
+    "extract": "Park Narodowy Laguna del Tigre (hiszp. Parque nacional Laguna del Tigre) – największy park narodowy w Gwatemali, położony w departamencie Petén. Został utworzony 30 stycznia 1990 roku i zajmuje obszar 2899,12 km². Stanowi główną część rezerwatu biosfery Majów."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że widoczny na zdjęciu oktagon to niejedyny, choć najbardziej rozpoznawalny, rodzaj klatek MMA?",
+   "article": {
+    "title": "Klatka MMA",
+    "url": "https://pl.wikipedia.org/wiki/Klatka_MMA",
+    "extract": "Klatka MMA – ogrodzona przestrzeń przeznaczona do rozgrywania pojedynków mieszanych sztuk walki (MMA). Składa się z powierzchni walki otoczonej ogrodzeniem, które oddziela zawodników od otoczenia. Jednym z najbardziej rozpoznawalnych rodzajów klatek jest ośmiokątny oktagon, wykorzystywany przez organizację UFC.\nPojedynki MMA mogą odbywać się zarówno w klatkach, jak i na ringach, zgodnie z regulacjami przyjętymi przez właściwe organizacje sportowe i komisje nadzorujące. Klatki MMA występują w różnych kształtach i rozmiarach."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:PLMMA Cage-Octagon MMA.JPG)"
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kiedy legendarny Żyd Wieczny Tułacz miał pojawić się w Gdańsku?",
+   "article": {
+    "title": "Żyd Wieczny Tułacz",
+    "url": "https://pl.wikipedia.org/wiki/%C5%BByd_Wieczny_Tu%C5%82acz",
+    "extract": "Żyd Wieczny Tułacz (Ahaswerus, Ahasver, także Kartofilus lub Józef) – postać legendarna o niejednoznacznym pochodzeniu, bohater średniowiecznej opowieści o człowieku skazanym na nieustanną wędrówkę po świecie aż do dnia Sądu Ostatecznego za odmowę udzielenia odpoczynku Jezusowi podczas drogi krzyżowej.\nLegenda, znana z okresu średniowiecza, rozpowszechniła się w całej Europie, stając się tematem utworów literackich, druków popularnych i przekazów tradycji ustnej. Postać Ahaswerusa interpretowano zarówno jako religijną przestrogę o karze za odrzucenie Jezusa, jak i symbol wiecznej wędrówki, wygnania oraz losów diaspory żydowskiej. Legenda była również wykorzystywana do rozpowszechniania antysemickich stereotypów."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Wandering jew - Gustave Dore (125363872).jpg)"
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…który polski muzyk występuje w masce wilka?",
+   "article": {
+    "title": "Hiob Dylan",
+    "url": "https://pl.wikipedia.org/wiki/Hiob_Dylan",
+    "extract": "Hiob Dylan – polski muzyk, autor piosenek, wokalista i bandżysta, występujący w masce wilka. Jego twórczość nawiązuje do amerykańskiego folku i country, w tym anti-folku i outlaw country. Śpiewa po polsku. W swoich piosenkach opowiada m.in."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Hiob_Dylan_Kapela.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hiob_Dylan_Kapela.png",
+    "file": "File:Hiob Dylan Kapela.png",
+    "artist": "Tomekurens",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 632,
+    "height": 337,
+    "ok": true
+   }
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…które studio Rockstar Games odpowiadało za stworzenie gry Bully, znanej też jako Canis Canem Edit?",
+   "article": {
+    "title": "Rockstar Vancouver",
+    "url": "https://pl.wikipedia.org/wiki/Rockstar_Vancouver",
+    "extract": "Rockstar Vancouver (dawniej Barking Dog Studios) – kanadyjski producent gier komputerowych z siedzibą w Vancouver. Studio zasłynęło produkcją gry Bully (2006), znanej w Europie jako Canis Canem Edit.\nFirma została założona w maju 1998 roku pod nazwą Barking Dog Studios przez sześciu byłych pracowników Radical Entertainment: Glenna Barnesa, Petera Granta, Michaela Gyoriego, Christophera Maira, Briana Thalkena oraz Seana Thompsona. W początkowym okresie działalności studio współpracowało z Relic Entertainment przy grze Homeworld (1999), a następnie otrzymało zlecenie na stworzenie dodatku Homeworld: Cataclysm (2000)."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Rockstar Vancouver Logo.svg)"
+  },
+  {
+   "id": "c6",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto przeprowadzał seanse lecznicze na Jasnej Górze i w gdańskiej Bazylice Mariackiej?",
+   "article": {
+    "title": "Anatolij Kaszpirowski",
+    "url": "https://pl.wikipedia.org/wiki/Anatolij_Kaszpirowski",
+    "extract": "Anatolij Michajłowicz Kaszpirowski (ros. Анатолий Михайлович Кашпировский; ur. 11 sierpnia 1939 w Stawnyci, zm. 3 października 2026 w Moskwie) – radziecki oraz rosyjski psychiatra i psychoterapeuta, kandydat nauk medycznych."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/%D0%9A%D0%B0%D1%88%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9-%D0%90%D0%B1%D0%B0%D0%BA%D0%B0%D0%BD-1_%D1%84%D0%B5%D0%B2%D1%80_2016-%D0%92%D0%B8%D0%BA%D0%B8_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%88%D0%BF%D0%B8%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9-%D0%90%D0%B1%D0%B0%D0%BA%D0%B0%D0%BD-1_%D1%84%D0%B5%D0%B2%D1%80_2016-%D0%92%D0%B8%D0%BA%D0%B8_(cropped).JPG",
+    "file": "File:Кашпировский-Абакан-1 февр 2016-Вики (cropped).JPG",
+    "artist": "Annenkoan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 329,
+    "height": 398,
+    "ok": true
+   }
+  },
+  {
+   "id": "c7",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że wirus grypy A odpowiadał za pandemie hiszpanki, grypy azjatyckiej, grypy hongkońskiej i świńskiej grypy?",
+   "article": {
+    "title": "Wirus grypy A",
+    "url": "https://pl.wikipedia.org/wiki/Wirus_grypy_A",
+    "extract": "Wirus grypy A (ang. influenza A virus, IAV) – patogen, którego szczepy wywołują u ludzi grypę sezonową; może również zakażać ptaki i niektóre ssaki. Szczepy IAV stale krążą w populacjach nietoperzy, świń, koni i psów, podczas gdy inne ssaki mogą ulegać zakażeniom sporadycznie. Wirus ten był również przyczyną szeregu pandemii, zwłaszcza pandemii grypy hiszpanki z lat 1918–1920."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 4.0 (File:Viruses-12-00504-g001.webp)"
+  },
+  {
+   "id": "c8",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak głębokie jest jezioro Dajat Ifni w Maroku?",
+   "article": {
+    "title": "Dajat Ifni",
+    "url": "https://pl.wikipedia.org/wiki/Dajat_Ifni",
+    "extract": "Dajat Ifni (mar. arab. ‏ضاية إفني‎, Ḑāyat Ifnī; berb. ⴰⴳⵍⵎⴰⵎ ⵏ ⵉⴼⵏⵉ, trl."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Ifni_Lake-01-notcreative123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ifni_Lake-01-notcreative123.jpg",
+    "file": "File:Ifni Lake-01-notcreative123.jpg",
+    "artist": "notcreative123",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 1024,
+    "height": 768,
+    "ok": true
+   }
+  },
+  {
+   "id": "c9",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…gdzie koszykarz boliwijski kryje się w zaroślach?",
+   "article": {
+    "title": "Koszykarz boliwijski",
+    "url": "https://pl.wikipedia.org/wiki/Koszykarz_boliwijski",
+    "extract": "Koszykarz boliwijski (Asthenes heterura) – gatunek małego ptaka z rodziny garncarzowatych (Furnariidae). Jak większość gatunków z rodzaju Asthenes, które kojarzone są z Andami, koszykarz boliwijski zamieszkuje górskie obszary Boliwii i Argentyny. W Czerwonej księdze gatunków zagrożonych Międzynarodowej Unii Ochrony Przyrody (IUCN) klasyfikowany jest jako gatunek najmniejszej troski."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC0 (File:Maquis Canastero imported from iNaturalist photo 339334024 on 14 February 2024.jpg)"
+  },
+  {
+   "id": "c10",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kiedy powstała instytucja Naczelnego Rabinatu Izraela?",
+   "article": {
+    "title": "Naczelny Rabinat Izraela",
+    "url": "https://pl.wikipedia.org/wiki/Naczelny_Rabinat_Izraela",
+    "extract": "Naczelny Rabinat Izraela (hebr. ‏הָרַבָּנוּת הָרָאשִׁית לְיִשְׂרָאֵל‎, Ha-Rabanut Ha-Raszit Le-Jisrael) – uznana prawnie najwyższa żydowska instytucja religijna w Izraelu. Podlega pod Ministerstwo Spraw Religijnych, na jego czele stoi dwóch naczelnych rabinów – sefardyjski i aszkenazyjski."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:צבי בן יעקב, בית הדין הרבני הגדול, הצהרת אמונים בבית הנשיא.jpg)"
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Anthropodermic bibliopegy: The practice of binding books in human skin.",
+   "article": {
+    "title": "Anthropodermic bibliopegy",
+    "url": "https://en.wikipedia.org/wiki/Anthropodermic_bibliopegy",
+    "extract": "Anthropodermic bibliopegy is the practice of binding books in human skin. As of April 2024, The Anthropodermic Book Project has examined 32 out of 51 books in public institutions supposed to have anthropodermic bindings, of which 18 have been confirmed as human and 14 have been demonstrated to be non-human leather instead. It is also a trope used in a large amount of fictional literature compared to actual cases, and is common in horror and fantasy works."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:William Burke's death mask and pocket book, Surgeons' Hall Museum, Edinburgh.JPG)"
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Piggate: Supposedly, former British prime minister David Cameron put his genitalia into a pig's mouth as part of an… initiating ceremony. Sound familiar?",
+   "article": {
+    "title": "Piggate",
+    "url": "https://en.wikipedia.org/wiki/Piggate",
+    "extract": "\"Piggate\" refers to a claim that, during his time at Oxford University, future British prime minister David Cameron inserted his penis or scrotum into a dead pig's mouth as part of an initiation ceremony for the Piers Gaveston Society. The anecdote was reported by Michael Ashcroft and Isabel Oakeshott in their unauthorised biography of Cameron, Call Me Dave, attributing the story to an anonymous Member of Parliament who was allegedly a contemporary of Cameron's at the University of Oxford. Extracts from the book were published in the Daily Mail on 20 September 2015, prior to its publication.\nDowning Street sources responded by saying that Cameron would not dignify the anecdote with a response, while friends reported him saying that it was \"utter nonsense.\" Cameron said later that \"a very specific denial was made a week ago.\" Ashcroft and Oakeshott failed to receive a response from the pu"
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Literal music video: What happens when you replace the lyrics in a music video with lyrics that describe what's actually happening in the music video? Hilarity ensues.",
+   "article": {
+    "title": "Literal music video",
+    "url": "https://en.wikipedia.org/wiki/Literal_music_video",
+    "extract": "A literal music video, also called a literal video version, is a satirical remix of an official music video clip in which the lyrics have been replaced with lyrics that describe the visuals in the video.\nLiteral video versions are usually based on music videos in which the imagery appears illogical, disconnected with the lyrics, and more concerned with impressive visuals than actual meaning. Most of the literal videos have been based on music videos from the 1980s and 1990s. Literal videos generally have new lyrics dubbed over those of the original video, and often include subtitles for better clarity."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Burning Mountain: A straightforwardly named mountain that has been on fire for over 6000 years.",
+   "article": {
+    "title": "Burning Mountain",
+    "url": "https://en.wikipedia.org/wiki/Burning_Mountain",
+    "extract": "Burning Mountain, the common name for Mount Wingen, is a hill near Wingen, New South Wales, Australia, approximately 224 km (139 mi) north of Sydney just off the New England Highway. It takes its name from a smouldering coal seam running underground through the sandstone. Burning Mountain is contained within the Burning Mountain Nature Reserve, which is administered by the NSW National Parks and Wildlife Service.\nA trail with information panels runs from the parking lots to the site where smoke emanates from the ground."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Burning_Mountain_Summit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Burning_Mountain_Summit.jpg",
+    "file": "File:Burning Mountain Summit.jpg",
+    "artist": "Beruthiel at English Wikipedia",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 746,
+    "height": 1000,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.environment.nsw.gov.au/nationalparks/parkHome.aspx?id=N0503"
+   }
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "2014 Hiram vs. Mount St. Joseph women's basketball game: How a dying teenager's wish became one of the year's biggest stories in American sports.",
+   "article": {
+    "title": "2014 Hiram vs. Mount St. Joseph women's basketball game",
+    "url": "https://en.wikipedia.org/wiki/2014_Hiram_vs._Mount_St._Joseph_women%27s_basketball_game",
+    "extract": "The 2014 Hiram vs. Mount St. Joseph women's basketball game, billed as Play for 22, was the first game of the 2014–15 NCAA basketball regular season. The Division III game between Hiram College and Mount St."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Lawn mower racing: Leaves the lawn in a very poor condition.",
+   "article": {
+    "title": "Lawn mower racing",
+    "url": "https://en.wikipedia.org/wiki/Lawn_mower_racing",
+    "extract": "Lawnmower racing is a form of motorsport in which competitors race modified lawnmowers, usually of the ride-on or self-propelled variety. The original mower engines are retained, but the blades are removed for safety. The sport attracts all ages and is usually entered into in a spirit of fun rather than extreme competitiveness, though many participants do take it seriously."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "GFDL 1.2 (File:2007 swifts creek lawnmower races04 edit.jpg)"
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ernst Thälmann Island: An island off the coast of Cuba that was (sort of) ceded to East Germany and thus (sort of) remains part of East Germany, which doesn't exist anymore (sort of).",
+   "article": {
+    "title": "Ernst Thälmann Island",
+    "url": "https://en.wikipedia.org/wiki/Ernst_Th%C3%A4lmann_Island",
+    "extract": "Ernst Thälmann Island or Ernst Thälmann Cay (Spanish: Cayo Ernesto Thaelmann or Cayo Blanco del Sur; German: Ernst-Thälmann-Insel or Südliche weiße Insel) is a 15 km (9.3 mi) long and 500 m (1,600 ft) wide island in the Gulf of Cazones. In the 1970s, Cuba promised to donate an island in its archipelago to East Germany, and subsequently renamed what was then known as Cayo Blanco del Sur after German communist Ernst Thälmann. Because the island was not mentioned in later documents incorporating East Germany into reunified Germany, various parties have argued that it remains a territory of the former nation, but Cuba has rejected this argument and claims jurisdiction over it."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Raccoon of Kherson: A zoo animal becomes a prisoner of war after the liberation of Kherson.",
+   "article": {
+    "title": "Raccoon of Kherson",
+    "url": "https://en.wikipedia.org/wiki/Raccoon_of_Kherson",
+    "extract": "The raccoon of Kherson (Ukrainian: єнот з Херсона, romanized: yenot z Khersona) is a raccoon that was stolen from the city of Kherson in November 2022 by Russian zookeeper Oleg Zubkov.  The theft occurred during the Russian retreat from Kherson during the Russian invasion of Ukraine, with Zubkov stating that he took the raccoon, along with several other animals, from Kherson to his safari park in Crimea to protect them from the war. The animal became a subject of satirical memes in Ukraine while in Russia it became a reported source of morale and tool in pro-Russian propaganda, receiving the call name Kherson in Russian media."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Timberwolves Brasil: A Twitter account run by a Minnesota Timberwolves fan with very… interesting tastes.",
+   "article": {
+    "title": "Timberwolves Brasil",
+    "url": "https://en.wikipedia.org/wiki/Timberwolves_Brasil",
+    "extract": "Timberwolves Brasil was a fan account for the Minnesota Timberwolves of the National Basketball Association that posted under the handle @twolvesbrazil on X (formerly Twitter). The account was created in 2018 by Rodrigo Barbosa, a social media manager based in Rio de Janeiro, Brazil, and not endorsed by the Timberwolves organization.\nDuring the 2023–24 Timberwolves season, the account became a viral phenomenon, attracting media attention for its \"unhinged\", \"disturbing\", sometimes \"fetishistic\" and \"extremely NSFW\" posts. The account passed 100,000 followers in December 2023."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Lithopedion: The rare condition of an unborn fetus calcifying.",
+   "article": {
+    "title": "Lithopedion",
+    "url": "https://en.wikipedia.org/wiki/Lithopedion",
+    "extract": "A lithopedion (also spelled lithopaedion or lithopædion; from Ancient Greek: λίθος \"stone\" and Ancient Greek: παιδίον \"small child, infant\"), or stone baby, is a rare phenomenon which occurs most commonly when a fetus dies during an abdominal pregnancy, is too large to be reabsorbed by the body, and calcifies on the outside as part of a foreign body reaction, shielding the host's body from the dead tissue of the fetus and preventing septic infection.\nLithopedia may occur from 14 weeks gestation to full term. It is not unusual for a stone baby to remain undiagnosed for decades and to be found well after natural menopause; diagnosis often happens when the patient is examined for other conditions that require being subjected to an X-ray study. A review of 128 cases by T.S.P. Tien found that the mean age at diagnosis of women with lithopedia was 55 years, with the oldest being 100 years old."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Lithopedion_1897_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lithopedion_1897_front.jpg",
+    "file": "File:Lithopedion 1897 front.jpg",
+    "artist": "JG Clark",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 542,
+    "height": 800,
+    "ok": true
+   },
+   "second_source": {
+    "name": "ncbi.nlm.nih.gov",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11175556",
+    "title": "Calcified abdominal pregnancy with eighteen years of evolution: case report - PMC",
+    "matched": [
+     "lithopedion",
+     "condition",
+     "fetus",
+     "calcifying"
+    ]
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Cultural depictions of Napoleon: Fictional characters believing they are Napoleon are often used to suggest ill mental health.",
+   "article": {
+    "title": "Cultural depictions of Napoleon",
+    "url": "https://en.wikipedia.org/wiki/Cultural_depictions_of_Napoleon",
+    "extract": "Napoleon I, previous Emperor of the French, has become an infamous cultural icon generally associated with militarism, authoritarianism, ambition, and political power. His historical importance have made him a recognizable character in popular culture. A major figure in not just the history of France, but also worldwide, Napoleon is known for the scope of his military conquests as well as his detrimental defeats.\nNapoleon has been portrayed in many works of fiction, his depiction varying greatly with the author's perception of the historical character."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Napoleon_in_1806.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Napoleon_in_1806.PNG",
+    "file": "File:Napoleon in 1806.PNG",
+    "artist": "Édouard Detaille",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1200,
+    "height": 1740,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.davidserero.com/single-post/2018/08/15/david-serero-to-star-as-napoleon-s-title-role-in-napoleon-by-stanley-kubrick-the-greatest"
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Lord Uxbridge's leg: The grisly afterlife of a leg lost during the Battle of Waterloo, formerly owned by Henry Paget, 1st Marquess of Anglesey.",
+   "article": {
+    "title": "Lord Uxbridge's leg",
+    "url": "https://en.wikipedia.org/wiki/Lord_Uxbridge%27s_leg",
+    "extract": "Lord Uxbridge's leg was shattered, probably by a piece of case shot, at the Battle of Waterloo and removed by a surgeon. The amputated right limb became a tourist attraction in the village of Waterloo, Belgium, where it had been removed and interred."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Henry_William_Paget00a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Henry_William_Paget00a.jpg",
+    "file": "File:Henry William Paget00a.jpg",
+    "artist": "Henry Edridge",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 584,
+    "height": 800,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.thegazette.co.uk/London/issue/17340/page/473"
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Architecture terrible: An architectural style advocated by French architect Jacques-François Blondel.",
+   "article": {
+    "title": "Architecture terrible",
+    "url": "https://en.wikipedia.org/wiki/Architecture_terrible",
+    "extract": "Architecture terrible ([aʁ.ʃi.tɛk.tyʁ tɛ.ʁibl], lit. 'architecture which evokes terror') was an architectural style advocated by French architect Jacques-François Blondel in his nine-volume treatise Cours d'architecture (1771–77). Blondel promoted the style for the exterior design of prisons: the form of the building itself would proclaim its function and serve as a deterrent, and so achieve a \"repulsive style\" of heaviness that would \"declare to the spectators outside the confused lives of those detained inside, along with the force required for those in charge to hold them confined\". Blondel further described it as \"...a style where the principles of art seem to be crushed under the weight of the Artist's ignorance\".\nLondon's second Newgate Prison, built between 1768 and 1775, is an example of this style of architecture: reinforced walls almost without windows, a deliberate inelegance,"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/West_View_of_Newgate_by_George_Shepherd_%281784-1862%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:West_View_of_Newgate_by_George_Shepherd_(1784-1862)_(cropped).jpg",
+    "file": "File:West View of Newgate by George Shepherd (1784-1862) (cropped).jpg",
+    "artist": "George Shepherd",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 573,
+    "height": 376,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 2,
+    "closest": "https://www.cambridge.org/core/journals/architectural-history/article/abs/newgate-prison/AD6033D58F752DD8F5472DA86B6A508A"
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Stinky tofu: Fermented soybean curd is apparently a delicacy for some people. One external link describes its scent as \"a used tampon baking in the desert.\"",
+   "article": {
+    "title": "Stinky tofu",
+    "url": "https://en.wikipedia.org/wiki/Stinky_tofu",
+    "extract": "Stinky tofu (Chinese: 臭豆腐; pinyin: chòu dòufu) is a traditional Chinese delicacy made from fermented tofu, renowned for its distinctive and pungent aroma. Despite its strong odor, it typically has a surprisingly mild and savoury flavour. \nIt is commonly sold as a snack at night markets or roadside stalls, or served as a side dish in casual eateries rather than in formal restaurants. Traditionally, stinky tofu is fermented for several months in a brine containing vegetables and meat."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Stinkender_Tofu_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stinkender_Tofu_1.JPG",
+    "file": "File:Stinkender Tofu 1.JPG",
+    "artist": "Pilzland",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 1280,
+    "height": 957,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://doed.gov.taipei/cp.aspx?n=901DAFB134FA9A12&s=C999872AA6AC0528"
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Wise Men of Gotham: So-named after they acted like idiots so the king would go away.",
+   "article": {
+    "title": "Wise Men of Gotham",
+    "url": "https://en.wikipedia.org/wiki/Wise_Men_of_Gotham",
+    "extract": "Wise Men of Gotham is the early name given to the people of the village of Gotham, Nottinghamshire, in allusion to an incident where they supposedly feigned idiocy to avoid a Royal visit."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wise_Men_of_Gotham_1_-_WW_Denslow_-_Project_Gutenberg_etext_18546.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wise_Men_of_Gotham_1_-_WW_Denslow_-_Project_Gutenberg_etext_18546.jpg",
+    "file": "File:Wise Men of Gotham 1 - WW Denslow - Project Gutenberg etext 18546.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 385,
+    "height": 500,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 3,
+    "closest": "https://www.bbc.co.uk/news/uk-england-nottinghamshire-24760791"
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Dennis Hof: An American pimp who owned several legal brothels in Nevada and won the Nevada 36th district election in 2018… While he was dead.",
+   "article": {
+    "title": "Dennis Hof",
+    "url": "https://en.wikipedia.org/wiki/Dennis_Hof",
+    "extract": "Dennis Allan Hof (October 14, 1946 – October 16, 2018) was an American businessman and politician. He owned seven legal brothels in Nevada, most notably the Moonlite Bunny Ranch. Hof was also a Republican candidate in 2018 for the Nevada Assembly, to which he was posthumously elected less than one month after his death."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/88/Dennis_Hof%2C_Heidi_Fleiss%2C_Ron_Jeremy_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dennis_Hof,_Heidi_Fleiss,_Ron_Jeremy_(cropped).jpg",
+    "file": "File:Dennis Hof, Heidi Fleiss, Ron Jeremy (cropped).jpg",
+    "artist": "Daniel Dacumos, from Valencia, USA, robotgoboom at Flickr.",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 510,
+    "height": 680,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://abcnews.com/Business/Economy/story?id=6815445&page=1"
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "V-Tech Rampage: Another game based on a real-world school shooting. No, not associated with the company VTech.",
+   "article": {
+    "title": "V-Tech Rampage",
+    "url": "https://en.wikipedia.org/wiki/V-Tech_Rampage",
+    "extract": "V-Tech Rampage is a 2007 action game created by Australian amateur video game developer Ryan Lambourn. The game recreates the Virginia Tech shooting, and was released on 12 May 2007 on Newgrounds, less than a month after the shooting occurred.\nThe previous prominent virtual school shooting reenactment Super Columbine Massacre RPG!, a role-playing video game, has received praise for artistic merit as well as condemnation. V-Tech Rampage was created to be offensive\nwithout redeeming value."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/V-Tech_Rampage_title_screen.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:V-Tech_Rampage_title_screen.png",
+    "file": "File:V-Tech Rampage title screen.png",
+    "artist": "Ryan Lambourn",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 845,
+    "height": 678,
+    "ok": true
+   },
+   "second_source": {
+    "name": "smh.com.au",
+    "url": "https://www.smh.com.au/technology/outrage-over-virginia-tech-game-20070516-gdq5k1.html",
+    "title": "Outrage over Virginia Tech game",
+    "matched": [
+     "rampage",
+     "another",
+     "based",
+     "world",
+     "school",
+     "shooting"
+    ]
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Mercy Brown vampire incident: One of the best documented cases of vampire investigation.",
+   "article": {
+    "title": "Mercy Brown vampire incident",
+    "url": "https://en.wikipedia.org/wiki/Mercy_Brown_vampire_incident",
+    "extract": "The Mercy Brown vampire incident occurred in Rhode Island in January 1892. It is one of the best documented cases of the exhumation of a corpse in order to perform rituals to banish an undead manifestation. The incident was part of the wider New England vampire panic.\nSeveral cases of consumption (tuberculosis) occurred in the family of George Thomas (April 1, 1842 – November 17, 1922) and Mary Eliza \"Elizabeth\" Arnold Brown (October 11, 1847 – December 8, 1883) in Exeter, Rhode Island."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/MercyBrownGravestone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:MercyBrownGravestone.jpg",
+    "file": "File:MercyBrownGravestone.jpg",
+    "artist": "Cbarry123",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1200,
+    "height": 1600,
+    "ok": true
+   },
+   "second_source": {
+    "name": "rihs.org",
+    "url": "https://www.rihs.org/have-mercy/",
+    "title": "Have Mercy… – The Rhode Island Historical Society",
+    "matched": [
+     "mercy",
+     "brown",
+     "vampire",
+     "documented"
+    ]
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Expanding Earth: A theory that the Earth is growing.",
+   "article": {
+    "title": "Expanding Earth",
+    "url": "https://en.wikipedia.org/wiki/Expanding_Earth",
+    "extract": "The expanding Earth or growing Earth was a hypothesis attempting to explain the position and relative movement of continents by increase in the volume of Earth. With the recognition of plate tectonics in the 20th century, the idea has been abandoned and considered a pseudoscience."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Vom_wachsenden_Erdball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vom_wachsenden_Erdball.jpg",
+    "file": "File:Vom wachsenden Erdball.jpg",
+    "artist": "Helge Hilgenberg alias Ninjalakie , Tochter von Ott Christoph Hilgenberg",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 958,
+    "height": 719,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://repository.tudelft.nl/islandora/object/uuid:72ed93c0-d13e-427c-8c5f-f013b737750e/datastream/OBJ/download"
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "The staff ate it later: A nice bit of reassurance for those of us who are fans of Japanese cookery shows but not of food waste.",
+   "article": {
+    "title": "The staff ate it later",
+    "url": "https://en.wikipedia.org/wiki/The_staff_ate_it_later",
+    "extract": "\"The staff ate it later\" (Japanese: この後、スタッフが美味しくいただきました, Hepburn: Kono ato, sutaffu ga oishiku itadakimashita; more fully translated as the staff ate and enjoyed it later) is a caption shown on screen in a Japanese TV program to indicate that the food presented during the program was not thrown away after filming. Some have questioned the authenticity of displaying the caption."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cake_%28and_telop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cake_(and_telop).jpg",
+    "file": "File:Cake (and telop).jpg",
+    "artist": "逃亡者 (ja:利用者:逃亡者)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 772,
+    "height": 480,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://news.aol.jp/2014/04/16/tv/"
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that Jonathan Powell played the world premiere of Kaikhosru Shapurji Sorabji's eight-hour composition for piano, Sequentia cyclica, in 2010?",
+   "article": {
+    "title": "Jonathan Powell (musician)",
+    "url": "https://en.wikipedia.org/wiki/Jonathan_Powell_(musician)",
+    "extract": "Jonathan Powell (12 November 1969 – 27 December 2025) was a British pianist, musicologist, music editor and self-taught composer. He wrote piano sonatas and string quartets, among other chamber music. As a player and musicologist, he focused on music from Russia and Eastern Europe around 1900, such as Alexander Scriabin, whose biography he contributed to The New Grove Dictionary of Music and Musicians. He recorded rarely played music from the period, piano solo works by Georgi Conus, Konstantin Eiges, Aleksandr Goldenweiser, Egon Kornauth, Joseph Marx and Leonid Sabaneyev, among others, and piano concertos by Hans Winterberg and Xaver Scharwenka."
+   },
+   "related": [
+    "Kaikhosru Shapurji Sorabji",
+    "Sequentia cyclica"
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Jonathanpowellpianist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jonathanpowellpianist.jpg",
+    "file": "File:Jonathanpowellpianist.jpg",
+    "artist": "Smerus",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 892,
+    "height": 588,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.classicstoday.com/review/a-stunning-sorabji-premiere-from-jonathan-powell/"
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Jesus nut: Not your local Bible-thumping preacher but the bolt on the top of a helicopter that connects it to the rotor blades.",
+   "article": {
+    "title": "Jesus nut",
+    "url": "https://en.wikipedia.org/wiki/Jesus_nut",
+    "extract": "The main rotor retaining nut or mast nut, often colloquially referred to as the Jesus nut, holds the main rotor to the mast of some helicopters. The related slang term Jesus pin refers to the lock pin used to secure the retaining nut. A failure of this nut is likely to result in a crash."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Jesus_nut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jesus_nut.jpg",
+    "file": "File:Jesus nut.jpg",
+    "artist": "Alan Radecki Akradecki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1200,
+    "height": 600,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.airspacemag.com/military-aviation/legends-of-an-ocean-crossing-seaplane-180971743/"
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that Pak Kasur used a live cat to teach reading?",
+   "article": {
+    "title": "Pak Kasur",
+    "url": "https://en.wikipedia.org/wiki/Pak_Kasur",
+    "extract": "Soerjono (Enhanced Spelling: Suryono, 26 July 1912 – 26 June 1992), better known as Pak Kasur, was an Indonesian educator, entertainer, and songwriter. Born in Purbalingga, he served as a teacher in Yogyakarta and Bandung in the 1930s. In 1950, after having fought as a guerrilla in the Indonesian National Revolution, he moved to Jakarta with his wife Sandiah (better known as Ibu Kasur). The two established several schools, including a kindergarten that grew to involve a thousand children."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Pak_Kasur%2C_Varia%2C_1958-07-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pak_Kasur,_Varia,_1958-07-09.jpg",
+    "file": "File:Pak Kasur, Varia, 1958-07-09.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 388,
+    "height": 395,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://filmindonesia.or.id/film/lf-h011-79-129339/kredit"
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Curry Shop Shimizu: A famous restaurant known for its \"poo-flavored curry\", also founded by a former porn star.",
+   "article": {
+    "title": "Curry Shop Shimizu",
+    "url": "https://en.wikipedia.org/wiki/Curry_Shop_Shimizu",
+    "extract": "Curry Shop Shimizu (Japanese: カレーショップ志み津, Hepburn: Karēshoppu shimizu) was a restaurant in Tokyo. Owned by Japanese pornographic actor Ken Shimizu, it was infamous for serving feces-flavored curry."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Joypark_Chitose-funabashi_20210811.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Joypark_Chitose-funabashi_20210811.jpg",
+    "file": "File:Joypark Chitose-funabashi 20210811.jpg",
+    "artist": "逃亡者",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 936,
+    "height": 640,
+    "ok": true
+   },
+   "second_source": {
+    "name": "philstar.com",
+    "url": "https://www.philstar.com/pang-masa/para-malibang/2016/08/19/1615025/tae-pinagkakitaan-sa-isang-resto-sa-japan",
+    "title": "‘Tae’ pinagkakitaan sa isang resto sa Japan! | Pang-Masa",
+    "matched": [
+     "curry",
+     "shimizu",
+     "restaurant",
+     "flavored"
+    ]
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Zyzyxia: The last plant name and animal name in the dictionary, respectively.",
+   "article": {
+    "title": "Zyzyxia",
+    "url": "https://en.wikipedia.org/wiki/Zyzyxia",
+    "extract": "Zyzyxia is a genus of tropical shrubs in the family Asteraceae native to Central America. There is only one known species, Zyzyxia lundellii."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Zyzyxia_lundelli.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Zyzyxia_lundelli.png",
+    "file": "File:Zyzyxia lundelli.png",
+    "artist": "Smithsonian Institution, NMNH, Botany",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 864,
+    "height": 1219,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://npgsweb.ars-grin.gov/gringlobal/taxonomygenus.aspx?id=13087"
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Chen Sheng and Wu Guang uprising: When you're subject to execution for being late, what else can you do but revolt?",
+   "article": {
+    "title": "Chen Sheng and Wu Guang uprising",
+    "url": "https://en.wikipedia.org/wiki/Chen_Sheng_and_Wu_Guang_uprising",
+    "extract": "The Chen Sheng and Wu Guang uprising (simplified Chinese: 陈胜吴广起义; traditional Chinese: 陳勝吳廣起義; pinyin: Chén Shèng Wú Guǎng Qǐyì), August 209 B.C.– January 208 B.C., was the first uprising against the Qin dynasty following the death of Qin Shi Huang. Led by Chen Sheng and Wu Guang, the uprising was unsuccessful."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Qin_Uprisings.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Qin_Uprisings.png",
+    "file": "File:Qin Uprisings.png",
+    "artist": "SY",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1276,
+    "height": 902,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 1,
+    "closest": "https://api.semanticscholar.org/CorpusID:143585546"
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Masabumi Hosono: The only Japanese survivor of the Titanic sinking, and someone who wasn't welcomed in his home country after the disaster.",
+   "article": {
+    "title": "Masabumi Hosono",
+    "url": "https://en.wikipedia.org/wiki/Masabumi_Hosono",
+    "extract": "Masabumi Hosono (細野 正文, Hosono Masabumi; 15 October 1870 – 14 March 1939) was a Japanese civil servant.  He survived the sinking of the Titanic on 15 April 1912 but found himself condemned and ostracized by the Japanese public, press, and government because of a misconception that he decided to save himself rather than go down with the ship. Hosono's grandson is Haruomi Hosono, leading member of the Japanese band Yellow Magic Orchestra."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Masabumi_Hosono.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Masabumi_Hosono.jpeg",
+    "file": "File:Masabumi Hosono.jpeg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 300,
+    "height": 420,
+    "ok": true
+   },
+   "second_source": {
+    "name": "vice.com",
+    "url": "https://www.vice.com/en/article/haruomi-hosono-guide-playlists-essay/",
+    "title": "The Guide to Getting into Haruomi Hosono, Japan's Vibrant Pop Shape-Shifter",
+    "matched": [
+     "hosono",
+     "japanese",
+     "survivor",
+     "titanic",
+     "country"
+    ]
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Kvissel murder: An incident when a 16 year old girl whose boyfriend is actually a 29 year-old Iraqi Islamist extremist. The couple was not known for their age gap, but rather for the killing of said 16 year old girl's mother.",
+   "article": {
+    "title": "Kvissel murder",
+    "url": "https://en.wikipedia.org/wiki/Kvissel_murder",
+    "extract": "On 8 October 2014 in the Danish village of Kvissel, 40-year-old Tine Rømer Holtegaard was fatally stabbed in her sleep. On 14 September 2015, her 16-year-old daughter Lisa Borch was sentenced to nine years' imprisonment for her mother's murder. Borch's boyfriend, 29-year-old Bakhtiar Mohammed Abdullah, was sentenced to 13 years in prison, followed by deportation. The murder received international coverage, with sources highlighting Borch's viewing of videos of Islamic State of Iraq and the Levant executions immediately prior to the murder."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Map_DK_Frederikshavn.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Map_DK_Frederikshavn.PNG",
+    "file": "File:Map DK Frederikshavn.PNG",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 465,
+    "height": 550,
+    "ok": true
+   },
+   "second_source": {
+    "name": "nbcnews.com",
+    "url": "https://www.nbcnews.com/news/world/lisa-borch-teen-inspired-isis-jailed-9-years-over-mothers-n428331",
+    "title": "ISIS-Inspired Teen Lisa Borch Jailed Over Mom&#x27;s Stabbing Death",
+    "matched": [
+     "16",
+     "29",
+     "kvissel",
+     "murder",
+     "boyfriend",
+     "iraqi",
+     "islamist",
+     "killing"
+    ]
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that Habil Bey, an Ottoman Circassian who rescued Greeks during the Greek genocide, was buried in a Christian cemetery with a Muslim gravestone placed by those whom he saved?",
+   "article": {
+    "title": "Habil Bey",
+    "url": "https://en.wikipedia.org/wiki/Habil_Bey",
+    "extract": "Habil Bey, also known as Bikmezzade Habil Bey (Ottoman Turkish: بيكمززاده هابيل بك) or Dipsheu Habil Bey (Adyghe: Дыпшъо Хьэбил-бей; died 1926), was an Ottoman Circassian landowner and philanthropist from Bafra.\nNicknamed Bafra's Oskar Schindler, he helped rescue 122 Greek civilians from his native region during the Greek genocide in 1921, personally paying for their escape. He later fled to Greece, where he died in 1926. He was buried with Muslim rites in a Christian cemetery."
+   },
+   "related": [
+    "Greek genocide"
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Habil_Bey.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Habil_Bey.png",
+    "file": "File:Habil Bey.png",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 336,
+    "height": 492,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.brthaber.com/bafranin-sakli-tarihinden-bir-ozel-sayfa-surgun-yollarini-dostlukla-astilar"
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Phallic architecture: Does the Washington Monument, Ypsilanti Water Tower or People's Daily building remind you of something?",
+   "article": {
+    "title": "Phallic architecture",
+    "url": "https://en.wikipedia.org/wiki/Phallic_architecture",
+    "extract": "Phallic architecture consciously or unconsciously creates a symbolic representation of the human penis. Buildings intentionally or unintentionally resembling the human penis are a source of amusement to locals and tourists in various places around the world. Deliberate phallic imagery is found in ancient cultures and in the links to ancient cultures found in traditional artifacts.\nThe ancient Greeks and Romans celebrated phallic festivals and built a shrine with an erect phallus to honor Hermes, messenger of the gods."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Phallic_tombstone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Phallic_tombstone.jpg",
+    "file": "File:Phallic tombstone.jpg",
+    "artist": "Dr. Blofeld at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 315,
+    "height": 585,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://api.semanticscholar.org/CorpusID:161710461"
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Fnord: Deliberately misleading, irrelevant or false information meant to suggest conspiracy. A popular word among Discordians.",
+   "article": {
+    "title": "Fnord",
+    "url": "https://en.wikipedia.org/wiki/Fnord",
+    "extract": "Fnord () is a word coined in 1965 by Kerry Thornley and Greg Hill in the Discordian religious text Principia Discordia.  It entered into popular culture after appearing in The Illuminatus! Trilogy (1975) of novels written by Robert Shea and Robert Anton Wilson. Here, the interjection fnord is given hypnotic power over the unenlightened, and children in grade school are taught to be unable to see the word consciously."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Fnord_text.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Fnord_text.png",
+    "file": "File:Fnord text.png",
+    "artist": "The Anome",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1110,
+    "height": 512,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.earlsdon.org.uk/history/anarchybridge.html"
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Cannibalism in poultry: See: tastes like chicken.",
+   "article": {
+    "title": "Cannibalism in poultry",
+    "url": "https://en.wikipedia.org/wiki/Cannibalism_in_poultry",
+    "extract": "Cannibalism in poultry is the act of one individual of a poultry species consuming all or part of another individual of the same species as food.  It occurs commonly in flocks of domestic hens reared for egg production, although it can also occur in domestic turkeys, pheasants and other poultry species. Poultry create a social order of dominance known as pecking order. When pressure occurs within the flock, pecking can increase in aggression and escalate to cannibalism."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Edward_Brown_Races_of_Domestic_Poultry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Edward_Brown_Races_of_Domestic_Poultry.jpg",
+    "file": "File:Edward Brown Races of Domestic Poultry.jpg",
+    "artist": "Edward Brown",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1275,
+    "height": 1134,
+    "ok": true
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Abel Ramírez Águilar: A Mexican sculptor who made a name for himself in ice and snow sculpture after winning gold at the 1992 Winter Olympics.",
+   "article": {
+    "title": "Abel Ramírez Águilar",
+    "url": "https://en.wikipedia.org/wiki/Abel_Ram%C3%ADrez_%C3%81guilar",
+    "extract": "Abel Ramírez Águilar (22 May 1943 – 19 July 2021)  was a Mexican sculptor who won many prizes not only for traditional pieces in wood, stone and metal, but also for ice and snow sculptures in the United States, Canada, Japan and Europe. He was trained as a sculptor in Mexico and the Netherlands and has exhibited his work individually and collectively since the 1960s. He discovered snow and ice sculpting while visiting Quebec in the 1980s, first experiencing snow in his forties. The challenge intrigued him and he began sculpting this medium as an amateur."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Abel_Ram%C3%ADrez_%C3%81guilar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Abel_Ram%C3%ADrez_%C3%81guilar.jpg",
+    "file": "File:Abel Ramírez Águilar.jpg",
+    "artist": "MarianaPA, Escasalv, erickdavid_perez",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 447,
+    "height": 555,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://mexico.as.com/mexico/2021/07/21/tikitakas/1626902559_415426.html"
+   }
+  },
+  {
+   "id": "c44",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "NI tank: 69 improvised tanks made due to Soviet shortages during the Siege of Odessa; almost all were captured after the city fell to Romania.",
+   "article": {
+    "title": "NI tank",
+    "url": "https://en.wikipedia.org/wiki/NI_tank",
+    "extract": "The NI tank also known as the Odessa tank (; Russian: Танк НИ tank NI, abbr."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/NI_tank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:NI_tank.jpg",
+    "file": "File:NI tank.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 850,
+    "height": 619,
+    "ok": true
+   },
+   "second_source": {
+    "name": "tanks-encyclopedia.com",
+    "url": "http://www.tanks-encyclopedia.com/ww2/soviet/soviet_NI_Odessa_tank.php",
+    "title": "Odessa Tank / NI - Tank Encyclopedia",
+    "matched": [
+     "69",
+     "improvised",
+     "tanks",
+     "soviet",
+     "shortages",
+     "siege",
+     "odessa",
+     "almost",
+     "captured",
+     "romania"
+    ]
+   }
+  },
+  {
+   "id": "c45",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Beast of Gévaudan: A mammal(s) that went on a killing spree in southern France in the 1700s, causing significant and expensive Royal intervention.",
+   "article": {
+    "title": "Beast of Gévaudan",
+    "url": "https://en.wikipedia.org/wiki/Beast_of_G%C3%A9vaudan",
+    "extract": "The Beast of Gévaudan (French: La Bête du Gévaudan, IPA: [la bɛt dy ʒevodɑ̃]; Occitan: La Bèstia de Gavaudan) is the historic name associated with a man-eating animal or animals that terrorized the former province of Gévaudan (consisting of the modern-day department of Lozère and part of Haute-Loire), in the Margeride Mountains of south-central France between 30 June 1764 and 19 June 1767.\nThe attacks, which covered an area spanning 90 by 80 kilometres (56 by 50 mi), were said to have been committed by one or more beasts of a tawny/russet colour with dark streaks/stripes and a dark stripe down its back, a tail \"longer than a wolf's\" ending in a tuft according to contemporary eyewitnesses. It was said to attack with formidable teeth and claws, and appeared to be the size of a calf or cow and seemed to fly or bound across fields towards its victims. These descriptions from the period could"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Gevaudanwolf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Gevaudanwolf.jpg",
+    "file": "File:Gevaudanwolf.jpg",
+    "artist": "\"AF\"",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 514,
+    "height": 419,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.smithsonianmag.com/history/beast-gevaudan-terrorized-france-countryside-180963820/"
+   }
+  },
+  {
+   "id": "c46",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Law of holes: If you find yourself in a hole, stop digging!",
+   "article": {
+    "title": "Law of holes",
+    "url": "https://en.wikipedia.org/wiki/Law_of_holes",
+    "extract": "The law of holes, or the first law of holes, is an adage that states: \"If you find yourself in a hole, stop digging.\" It is used as a metaphor, warning that when in an untenable position, it is best to stop making the situation worse."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Stop_Digging_%5E_-_geograph.org.uk_-_195319.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stop_Digging_%5E_-_geograph.org.uk_-_195319.jpg",
+    "file": "File:Stop Digging ^ - geograph.org.uk - 195319.jpg",
+    "artist": "Chris Wimbush",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 561,
+    "height": 429,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 4,
+    "closest": "https://lccn.loc.gov/89657447"
+   }
+  },
+  {
+   "id": "c47",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Free Hugs Campaign: Just what the world needs.",
+   "article": {
+    "title": "Free Hugs Campaign",
+    "url": "https://en.wikipedia.org/wiki/Free_Hugs_Campaign",
+    "extract": "The Free Hugs Campaign is a social movement involving individuals who offer hugs to strangers in public places. The hugs are meant to be random acts of kindness—selfless acts performed just to make others feel better. Individuals participating in the campaign are sometimes referred to simply as huggers and may also refer to themselves by that term. International Free Hugs Month is celebrated on the first Saturday of July and continues until August first."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Juan_Mann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Juan_Mann.jpg",
+    "file": "File:Juan Mann.jpg",
+    "artist": "Miles Li",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 480,
+    "height": 640,
+    "ok": true
+   }
+  },
+  {
+   "id": "c48",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Dogs at polling stations: Vote with your feet (all four of them).",
+   "article": {
+    "title": "Dogs at polling stations",
+    "url": "https://en.wikipedia.org/wiki/Dogs_at_polling_stations",
+    "extract": "Dogs at polling stations or #dogsatpollingstations is a popular hashtag and Internet meme on social media during an election in the UK and other countries such as Australia.  Typically, the dogs are photographed waiting for their owners outside the polling station and the pictures then posted on services such as Instagram or Twitter. In the UK dogs are normally excluded from inside polling stations although assistance dogs are allowed and the local authority may choose to allow dogs in general in.\nUnder UK law, broadcasters are forbidden to report on election issues or campaign details while polls are open."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Pip_the_dog_at_a_polling_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Pip_the_dog_at_a_polling_station.jpg",
+    "file": "File:Pip the dog at a polling station.jpg",
+    "artist": "nieznany autor",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 1080,
+    "height": 1080,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.bbc.co.uk/news/uk-50755053"
+   }
+  },
+  {
+   "id": "c49",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of fictional primates in comics: A curious abundance of gorillas in comic book plots during the Silver Age of Comics.",
+   "article": {
+    "title": "List of fictional primates in comics",
+    "url": "https://en.wikipedia.org/wiki/List_of_fictional_primates_in_comics",
+    "extract": "This is a list of fictional non-human primates in comics. It is a subsidiary to the list of fictional primates."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Rulah2401.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Rulah2401.jpg",
+    "file": "File:Rulah2401.jpg",
+    "artist": "Jack Kamen",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 945,
+    "height": 1346,
+    "ok": true
+   },
+   "second_source": {
+    "name": "lambiek.net",
+    "url": "https://www.lambiek.net/artists/c/cuvelier.htm",
+    "title": "Paul Cuvelier - Lambiek Comiclopedia",
+    "matched": [
+     "fictional",
+     "comics",
+     "gorillas",
+     "comic",
+     "silver"
+    ]
+   }
+  },
+  {
+   "id": "c50",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Académie de la Carpette anglaise: A French organisation that \"rewards\" people who are doormats for the English language.",
+   "article": {
+    "title": "Académie de la Carpette anglaise",
+    "url": "https://en.wikipedia.org/wiki/Acad%C3%A9mie_de_la_Carpette_anglaise",
+    "extract": "The Académie de la Carpette anglaise, which may be translated as the \"English Doormat Academy\" (the word carpette means both \"rug\" and \"fawner\"), is a French organisation that awards an annual prize to \"members of the French élite who distinguish themselves by relentlessly promoting the domination of the English language over the French language in France and in European institutions.\"  Whether admired or despised for its tongue-in-cheek rhetoric, the Academy has captured the attention of many in the French-speaking world who genuinely fear that the growing pervasiveness of English will lead to the decline and ultimate demise of French.\nThe Academy was created in 1999 by a group of four French-language associations. In 2001 a second award was introduced to spotlight \"key figures and constituent bodies among the European and international nomenklatura who actively conspire to promote the "
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Made_for_sharing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Made_for_sharing.jpg",
+    "file": "File:Made for sharing.jpg",
+    "artist": "Gilbertus",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 432,
+    "height": 370,
+    "ok": true
+   },
+   "second_source": {
+    "name": "news.bbc.co.uk",
+    "url": "https://news.bbc.co.uk/2/hi/europe/1892853.stm",
+    "title": "BBC News | EUROPE | Parlez-vous verlan?",
+    "matched": [
+     "academie",
+     "carpette",
+     "anglaise",
+     "french",
+     "people",
+     "english",
+     "language"
+    ]
+   }
+  },
+  {
+   "id": "c51",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Shi Yousan: Early 20th-century Chinese general who seemingly made it his life mission to betray everyone he met.",
+   "article": {
+    "title": "Shi Yousan",
+    "url": "https://en.wikipedia.org/wiki/Shi_Yousan",
+    "extract": "Shi Yousan (1 December 1891 – 1 December 1940), courtesy name Hanzhang, was a Chinese general of the National Revolutionary Army (NRA) who served as the 9th Governor of the Chahar and 3rd Governor of Anhui provinces in the Republic of China.\nShi joined, defected from, then subsequently betrayed the forces of Wu Peifu, Feng Yuxiang, Chiang Kai-shek, Wang Jingwei, Zhang Xueliang, and the Chinese Communist Party (CCP). Due to his numerous betrayals and defections, most notably the triple betrayal of Feng Yuxiang in 1926, 1929, and 1930, he is known as the 'Defector General' (倒戈將軍; Dǎogē Jiāngjūn), 'Shi Sanfan' (石三翻; Shí sānfān; 'Shi [who] turns three times'), and the 'Slave of Six Surnames' (六姓家奴; Liù xìng jiānú).\nIn 1940, while leading the 39th Army Group of the NRA, he planned to defect to the Japanese."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Shi_Yousan2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Shi_Yousan2_(cropped).jpg",
+    "file": "File:Shi Yousan2 (cropped).jpg",
+    "artist": "Unknown; scanned by Internet Archive (https://archive.org/)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 429,
+    "height": 685,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://generals.dk/general/Shi_Yousan/_/China.html"
+   }
+  },
+  {
+   "id": "c52",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "AO’s Most Viral Reddit Moments of 2026",
+   "article": {
+    "title": "AO’s Most Viral Reddit Moments of 2026",
+    "url": "https://www.atlasobscura.com/articles/viral-reddit-moments-2026",
+    "extract": "We’re big Reddit fans here at Atlas Obscura. There’s no better place for discussing the world’s weirdest and most wonderful places, and we’re lucky enough that, from time to time, our stories make waves across the platform. In 2026, AO readers flocked to Reddit with tales of oyster-obsessed New Yorkers, tight-lipped weathermen, and umbrella shamers (yes, that was a real thing). We’re so honored th"
+   },
+   "published": "Sat, 12 Dec 2026 12:02:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c53",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam",
+   "article": {
+    "title": "Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam",
+    "url": "https://www.atlasobscura.com/places/puppy-farm-nong-tr-i-cun",
+    "extract": "Da Lat sits 1,500 meters up in Vietnam's Central Highlands, cool enough to be called the city of eternal spring, but it never snows here. That hasn't stopped one hillside farm in the Mang Lin pine forest from building its own winter. Puppy Farm started as a place to meet dogs, and it still is: more than 100 of them from 36 breeds, many happy to shake a paw or stand on their hind legs for a photo. "
+   },
+   "published": "Fri, 11 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c54",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Chu Dang Ya Volcano in Bien Ho, Vietnam",
+   "article": {
+    "title": "Chu Dang Ya Volcano in Bien Ho, Vietnam",
+    "url": "https://www.atlasobscura.com/places/chu-dang-ya-volcano",
+    "extract": "Rising silently above the basalt plains of Gia Lai, Chu Dang Ya presents a mesmerizing geological juxtaposition of violent ancient origins and serene highland life. Millions of years ago, this land was a raging inferno of molten magma, leaving behind an extraordinary volcanic complex defined by three massive, adjacent funnel-shaped craters. Known in the indigenous Jrai language as the \"wild ginger"
+   },
+   "published": "Fri, 11 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c55",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Tikaboo Valley in Nevada",
+   "article": {
+    "title": "Tikaboo Valley in Nevada",
+    "url": "https://www.atlasobscura.com/places/tikaboo-valley",
+    "extract": "Along a dusty desert backroad in southern Nevada lies the convergence zone of two diverging species of yuccas. Tikaboo Valley is the sole meeting point of eastern and western Joshua trees. Western Joshua trees (yucca brevifolia), like those in Joshua Tree National Park, are found in the Mojave Desert regions of eastern California and western Nevada. Eastern Joshua trees (yucca jaegeriana) are pres"
+   },
+   "published": "Fri, 11 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c56",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Museu da Fábrica da Baleia do Boqueirão in Santa Cruz das Flores, Portugal",
+   "article": {
+    "title": "Museu da Fábrica da Baleia do Boqueirão in Santa Cruz das Flores, Portugal",
+    "url": "https://www.atlasobscura.com/places/museu-da-fabrica-da-baleia-do-boqueirao",
+    "extract": "This museum gives you the history of the industry as well as the stories of the people involved in both Portuguese and English. There is a lifesize sperm whale mid-process in front of the building to give you a perspective of the giants these hunters were after. All of the equipment used in the factory is still there as are replicas of boats. The stories link the island of Flores with other whalin"
+   },
+   "published": "Fri, 11 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Kurukuru Wanko in Tokyo, Japan",
+   "article": {
+    "title": "Kurukuru Wanko in Tokyo, Japan",
+    "url": "https://www.atlasobscura.com/places/kurukuru-wanko",
+    "extract": "Wanko soba is an eating custom from Iwate Prefecture in northern Japan, said to have been passed down for around 400 years in the Hanamaki area. Traditionally, a server stands beside each diner and flips a single mouthful of soba into their bowl the moment it's empty, again and again, until the diner surrenders by closing the lid. On the fifth floor of a building in Tokyo's Kabukicho district, Kur"
+   },
+   "published": "Fri, 11 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Hong Kong Railway Museum in Hong Kong",
+   "article": {
+    "title": "Hong Kong Railway Museum in Hong Kong",
+    "url": "https://www.atlasobscura.com/places/hong-kong-railway-museum",
+    "extract": "When passing between Tai Po Market and Tai Wo stations on the MTR's East Rail line, passengers might notice several older trains and carriages off to the side on a separate piece of track. These retired pieces of rolling stock are part of the exhibits at the Hong Kong Railway Museum, which occupies the former Tai Po Market train station. The beautiful main station building was completed in 1913 an"
+   },
+   "published": "Fri, 11 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Stoney Hill School in Fredonia, Wisconsin",
+   "article": {
+    "title": "Stoney Hill School in Fredonia, Wisconsin",
+    "url": "https://www.atlasobscura.com/places/stoney-hill-school",
+    "extract": "In this small schoolhouse a teacher turned an assignment into what is now the national holiday of Flag Day in the United States. The first united states flag was adopted by the second continental congress on June 14, 1777. The first flag resolution stated “That the flag of the thirteen United States be thirteen stripes, alternate red and white; that the union be thirteen stars, white in a blue fie"
+   },
+   "published": "Thu, 10 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Light Circus Nevada Neon Museum in Reno, Nevada",
+   "article": {
+    "title": "Light Circus Nevada Neon Museum in Reno, Nevada",
+    "url": "https://www.atlasobscura.com/places/light-circus-nevada-neon-museum",
+    "extract": "Reno has a wonderful new museum showcasing the neon sign collection of Will Durham. It is located on the bottom floor of the National Bowling Stadium. This collection has so much historical and cultural importance to a changing Nevada. For those who've lived here, many of the signs are like seeing old friends after a long time away. But even if you're visiting, the signs are a reminder of a lost a"
+   },
+   "published": "Thu, 10 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Black Madonna of Marija Bistrica in Marija Bistrica, Croatia",
+   "article": {
+    "title": "The Black Madonna of Marija Bistrica in Marija Bistrica, Croatia",
+    "url": "https://www.atlasobscura.com/places/the-black-madonna-of-marija-bistrica",
+    "extract": "The statue that draws pilgrims to Marija Bistrica was once hidden inside the very church where it is now venerated. Carved from wood in the late 15th century, it depicts the Virgin Mary holding the infant Jesus. It originally stood at a shrine on nearby Vinski Vrh. According to the sanctuary’s account, the statue was brought to the parish church in 1545 and hidden there to protect it from Ottoman "
+   },
+   "published": "Thu, 10 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Tay Son Heaven and Earth Esplanade in Binh Phu, Vietnam",
+   "article": {
+    "title": "Tay Son Heaven and Earth Esplanade in Binh Phu, Vietnam",
+    "url": "https://www.atlasobscura.com/places/tay-son-heaven-and-earth-esplanade",
+    "extract": "Rising atop the sacred summit of An Son Mountain in Tay Son district, the Tay Son Heaven and Earth Esplanade (Đàn Tế Trời Đất) stands as a monumental stone reconstruction of the ancient imperial altar where the Tay Son brothers petitioned the cosmos before launching their historic military campaigns. Built upon a site steeped in eighteenth-century rebellion lore, the grand complex is engineered st"
+   },
+   "published": "Thu, 10 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Stone Knoll Henge in Chapel Hill, North Carolina",
+   "article": {
+    "title": "Stone Knoll Henge in Chapel Hill, North Carolina",
+    "url": "https://www.atlasobscura.com/places/stone-knoll-henge",
+    "extract": "Tucked back along Old Hwy 86 lies the Stone Knoll subdivision and the stone henge the architect John Hartley created for the neighborhood. Harley created several subdivisions and independent homes in the Triangle area, and many of them included elements of community engagement and meditation. The henge is one of the better known structures that he built because of the visibility it has from the ma"
+   },
+   "published": "Wed, 09 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Christmas Dishes and Drinks You’d Find on a Wealthy Gilded Age Dinner Table",
+   "article": {
+    "title": "The Christmas Dishes and Drinks You’d Find on a Wealthy Gilded Age Dinner Table",
+    "url": "https://www.mentalfloss.com/holidays/christmas/christmas-food-drinks-gilded-age-dinner?utm_source=RSS",
+    "extract": "Some courses are still popular at holiday dinners today. Read more about eight dishes and drinks you’d find at a Gilded Age Christmas dinner."
+   },
+   "published": "Mon, 14 Dec 2026 13:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "10 Things Jane Austen's Characters Did for Fun Before Television Existed",
+   "article": {
+    "title": "10 Things Jane Austen's Characters Did for Fun Before Television Existed",
+    "url": "https://www.mentalfloss.com/literature/authors/things-jane-austen-characters-did-fun-before-television?utm_source=RSS",
+    "extract": "\"A woman must have a thorough knowledge of music, singing, drawing, dancing, and the modern languages...\""
+   },
+   "published": "Sun, 13 Dec 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Career Dick Van Dyke Dreamed of Pursuing Before Becoming an Actor",
+   "article": {
+    "title": "The Career Dick Van Dyke Dreamed of Pursuing Before Becoming an Actor",
+    "url": "https://www.mentalfloss.com/entertainment/career-dick-van-dyke-dreamed-before-becoming-actor?utm_source=RSS",
+    "extract": "Though his career path evolved from his childhood dream, Dick Van Dyke always wanted to be an entertainer."
+   },
+   "published": "Sun, 13 Dec 2026 21:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "5 Creepy Christmas Traditions From Around the World",
+   "article": {
+    "title": "5 Creepy Christmas Traditions From Around the World",
+    "url": "https://www.mentalfloss.com/holidays/christmas/creepy-christmas-traditions-around-the-world?utm_source=RSS",
+    "extract": "From spiders being hung on Christmas trees in Ukraine to tales of a vicious cat prowling around Iceland, these five unusual holiday traditions are stranger than you might expect!"
+   },
+   "published": "Sun, 13 Dec 2026 17:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Best American Cities to Celebrate New Year's Eve, Mapped",
+   "article": {
+    "title": "The Best American Cities to Celebrate New Year's Eve, Mapped",
+    "url": "https://www.mentalfloss.com/geography/cities/best-american-cities-celebrate-new-year-s-eve-mapped?utm_source=RSS",
+    "extract": "If you're planning to ditch your couch for the crowds and countdowns this year, consider celebrating in one of these fun cities!"
+   },
+   "published": "Sun, 13 Dec 2026 15:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Dick Van Dyke Is Turning 101—Here's What the World Looked Like When He Was Born",
+   "article": {
+    "title": "Dick Van Dyke Is Turning 101—Here's What the World Looked Like When He Was Born",
+    "url": "https://www.mentalfloss.com/history/dick-van-dyke-101-what-world-looked-like-born?utm_source=RSS",
+    "extract": "Dick Van Dyke turns 101 on December 13, 2026. From silent movies and unnumbered highways to pre-TV living rooms, here is what the world looked like in 1925."
+   },
+   "published": "Sat, 12 Dec 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Christmas Classic That Became the First Song Played in Space",
+   "article": {
+    "title": "The Christmas Classic That Became the First Song Played in Space",
+    "url": "https://www.mentalfloss.com/holidays/christmas/christmas-classic-first-song-played-space?utm_source=RSS",
+    "extract": "An instrumental rendition of the song was played in space in 1965."
+   },
+   "published": "Sat, 12 Dec 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The States With the Most—And Least—Hours of Sunlight on the Shortest Day of the Year",
+   "article": {
+    "title": "The States With the Most—And Least—Hours of Sunlight on the Shortest Day of the Year",
+    "url": "https://www.mentalfloss.com/geography/maps/states-most-least-hours-sunlight-shortest-day?utm_source=RSS",
+    "extract": "Check in to see how many hours of sunlight you can expect in your state on December 21, which marks the winter solstice."
+   },
+   "published": "Sat, 12 Dec 2026 19:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "6 Valuable Vintage Christmas Decorations Your Grandparents Might Still Own",
+   "article": {
+    "title": "6 Valuable Vintage Christmas Decorations Your Grandparents Might Still Own",
+    "url": "https://www.mentalfloss.com/live-smarter/money/valuable-vintage-christmas-decorations-grandparents-still-own?utm_source=RSS",
+    "extract": "It's the most wonderful time of the year to dust off those old boxes of Christmas decorations stashed in your grandparents' attic!"
+   },
+   "published": "Sat, 12 Dec 2026 17:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Why Frank Sinatra Didn't Fight in World War II, According to His FBI File",
+   "article": {
+    "title": "Why Frank Sinatra Didn't Fight in World War II, According to His FBI File",
+    "url": "https://www.mentalfloss.com/entertainment/music/frank-sinatra-fbi-file-reveals-surprising-reason-he-didn-t-fight-world-war-ii?utm_source=RSS",
+    "extract": "The examiner had a few notes after speaking with Ol' Blue Eyes, ultimately deeming him unfit for service."
+   },
+   "published": "Sat, 12 Dec 2026 13:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "8 Things Every ‘90s Kid Remembers About the First Snow Day of the Year",
+   "article": {
+    "title": "8 Things Every ‘90s Kid Remembers About the First Snow Day of the Year",
+    "url": "https://www.mentalfloss.com/nostalgia/90s/things-90s-kids-remember-first-snow-day?utm_source=RSS",
+    "extract": "From internet-free games to delicious drinks, snow days in the 1990s were certainly a vibe."
+   },
+   "published": "Fri, 11 Dec 2026 23:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Best Christmas Movie Trivia Questions for Die-Hard Holiday Fans",
+   "article": {
+    "title": "The Best Christmas Movie Trivia Questions for Die-Hard Holiday Fans",
+    "url": "https://www.mentalfloss.com/holidays/christmas/christmas-movie-trivia-quiz-questions?utm_source=RSS",
+    "extract": "Forget the nice and naughty list: 'tis the season to crack into your Christmas watchlist. Simply watching holiday classics like Home Alone and It's a Wonderful"
+   },
+   "published": "Fri, 11 Dec 2026 22:19:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Neil the Seal Has Caused So Much Chaos in Tasmania That the Australian State Just Released a 27-Page Management Plan",
+   "article": {
+    "title": "Neil the Seal Has Caused So Much Chaos in Tasmania That the Australian State Just Released a 27-Page Management Plan",
+    "url": "https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/",
+    "extract": "The government put the system in place to protect both the pinniped and the public"
+   },
+   "published": "Fri, 11 Dec 2026 22:30:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Punch, the Lonely Monkey Who Clung to His Stuffed Animal Toy After Being Abandoned by His Mother, Has Died in Japan",
+   "article": {
+    "title": "Punch, the Lonely Monkey Who Clung to His Stuffed Animal Toy After Being Abandoned by His Mother, Has Died in Japan",
+    "url": "https://www.smithsonianmag.com/smart-news/punch-the-lonely-monkey-who-clung-to-his-stuffed-animal-toy-after-being-abandoned-by-his-mother-has-died-in-japan-180990026/",
+    "extract": "Veterinarians are still determining the cause of death. But an examination of the 16-month-old Japanese macaque's feces earlier this week revealed he was suffering from balantidiasis, an intestinal parasitic infection"
+   },
+   "published": "Fri, 11 Dec 2026 21:53:29 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "The Records of the World Went Digital. But in the Age of Cyberattacks and Deepfakes, One Camera Company Is Manifesting a Microfilm Revival",
+   "article": {
+    "title": "The Records of the World Went Digital. But in the Age of Cyberattacks and Deepfakes, One Camera Company Is Manifesting a Microfilm Revival",
+    "url": "https://www.smithsonianmag.com/smart-news/the-records-of-the-world-went-digital-but-in-the-age-of-cyberattacks-and-deepfakes-one-camera-company-is-manifesting-a-microfilm-revival-180990024/",
+    "extract": "Kodak announced the relaunch of its microfilm line, which it discontinued just three years ago. It boasts a 500-year lifespan at a time when digital records appear increasingly vulnerable"
+   },
+   "published": "Fri, 11 Dec 2026 21:51:53 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "These Strange Twin Cyclones Were Spinning in Opposite Directions Next to Each Other on Either Side of the Equator",
+   "article": {
+    "title": "These Strange Twin Cyclones Were Spinning in Opposite Directions Next to Each Other on Either Side of the Equator",
+    "url": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/",
+    "extract": "Scientists have never seen a cyclone—also called a hurricane or typhoon, depending on location—cross the Equator. But two of these swirling tropical storms, named Bertrand and Kaani, got awfully close to Earth's midline in the Indian Ocean"
+   },
+   "published": "Fri, 11 Dec 2026 21:00:37 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Philadelphia's Penn Museum Overhauls Its Ancient Egyptian Gallery to 'Humanize the Ancient Egyptians,' Pharaohs and Fishermen Alike",
+   "article": {
+    "title": "Philadelphia's Penn Museum Overhauls Its Ancient Egyptian Gallery to 'Humanize the Ancient Egyptians,' Pharaohs and Fishermen Alike",
+    "url": "https://www.smithsonianmag.com/smart-news/philadelphia-penn-museum-overhauls-its-ancient-egyptian-gallery-to-humanize-the-ancient-egyptians-pharaohs-and-fishermen-alike-180990022/",
+    "extract": "While the centerpiece of the revamped gallery is a monumental, 4,300-year-old tomb, the museum is aiming to highlight the lives, relationships, desires and daily habits of everyday ancient Egyptians"
+   },
+   "published": "Fri, 11 Dec 2026 19:37:26 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Rumors of Tunnels Under Hagia Sophia Circulated for Centuries. Archaeologists Are Uncovering a Sprawling Subterranean Network",
+   "article": {
+    "title": "Rumors of Tunnels Under Hagia Sophia Circulated for Centuries. Archaeologists Are Uncovering a Sprawling Subterranean Network",
+    "url": "https://www.smithsonianmag.com/smart-news/rumors-of-tunnels-under-hagia-sophia-circulated-for-centuries-archaeologists-are-uncovering-a-sprawling-subterranean-network-180990021/",
+    "extract": "The Byzantine landmark in Turkey dates back 1,500 years, but some of the newly excavated passages may be older. Workers have so far removed debris from six chambers and nine tunnels"
+   },
+   "published": "Fri, 11 Dec 2026 16:19:43 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "This Squid's Brain Goes Through an Explosive Growth Spurt After Hatching. How? Most New Nerve Cells Come From a Different Organ",
+   "article": {
+    "title": "This Squid's Brain Goes Through an Explosive Growth Spurt After Hatching. How? Most New Nerve Cells Come From a Different Organ",
+    "url": "https://www.smithsonianmag.com/smart-news/this-squids-brain-goes-through-an-explosive-growth-spurt-after-hatching-how-most-new-nerve-cells-come-from-a-different-organ-180990018/",
+    "extract": "Scientists have long wondered how baby cephalopods' brains balloon so much so quickly. Now, a team has found that in at least one squid species, new neurons form in an organ tucked behind the creatures' eyes, then travel to the brain"
+   },
+   "published": "Fri, 11 Dec 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Researchers in Ethiopia Unearthed the Earliest Evidence of Human Ancestors Butchering an Elephant, 2.6 Million Years Ago",
+   "article": {
+    "title": "Researchers in Ethiopia Unearthed the Earliest Evidence of Human Ancestors Butchering an Elephant, 2.6 Million Years Ago",
+    "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
+    "extract": "Scientists found fossilized bones with cut marks, surrounded by hundreds of stone tools, as well as evidence that hominins may have competed with prehistoric crocodiles and hyenas for the bounty"
+   },
+   "published": "Fri, 11 Dec 2026 13:10:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Princess Diana's Iconic 'Revenge Dress' Sat in a Wooden Chest in Scotland for Decades. It Just Sold for a Record $7.2 Million at Auction",
+   "article": {
+    "title": "Princess Diana's Iconic 'Revenge Dress' Sat in a Wooden Chest in Scotland for Decades. It Just Sold for a Record $7.2 Million at Auction",
+    "url": "https://www.smithsonianmag.com/smart-news/princess-dianas-iconic-revenge-dress-sat-in-a-wooden-chest-in-scotland-for-decades-it-just-sold-for-a-record-7-million-at-auction-180990019/",
+    "extract": "The black silk dress first made headlines as Diana's supposed response to her then-estranged husband's infidelity. Now, it's making history once again as the most expensive fashion garment ever sold at auction"
+   },
+   "published": "Thu, 10 Dec 2026 21:08:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "El Niño Has Been Sending Sea-Level Raising Kelvin Waves to California's Coast—and Another One Might Arrive Next Week",
+   "article": {
+    "title": "El Niño Has Been Sending Sea-Level Raising Kelvin Waves to California's Coast—and Another One Might Arrive Next Week",
+    "url": "https://www.smithsonianmag.com/smart-news/el-nino-has-been-sending-sea-level-raising-kelvin-waves-to-californias-coast-and-another-one-might-arrive-next-week-180990017/",
+    "extract": "The Golden State has had a rough autumn season, with record-breaking high tides causing damage along its coastline. Unfortunately, there will be more flood-risk events this month"
+   },
+   "published": "Thu, 10 Dec 2026 19:45:14 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "From 'Finding Nemo' to '9 to 5,' These 25 'Culturally, Historically or Aesthetically' Significant Movies Are Now Joining the National Film Registry for Preservation",
+   "article": {
+    "title": "From 'Finding Nemo' to '9 to 5,' These 25 'Culturally, Historically or Aesthetically' Significant Movies Are Now Joining the National Film Registry for Preservation",
+    "url": "https://www.smithsonianmag.com/smart-news/from-finding-nemo-to-9-to-5-these-25-culturally-historically-or-aesthetically-significant-movies-are-now-joining-the-national-film-registry-for-preservation-180990015/",
+    "extract": "The Library of Congress also added a 60-second, hand-colored clip from 1906, several iconic children's movies and just one Best Picture Oscar winner: \"Rain Man\""
+   },
+   "published": "Thu, 10 Dec 2026 18:50:34 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "These Iconic, Fearsome Velociraptors May Have Belonged to Four Different Species, According to New Research",
+   "article": {
+    "title": "These Iconic, Fearsome Velociraptors May Have Belonged to Four Different Species, According to New Research",
+    "url": "https://www.smithsonianmag.com/smart-news/these-iconic-fearsome-velociraptors-may-have-belonged-to-four-different-species-according-to-new-research-180990010/",
+    "extract": "Scientists first described the most famous species of this turkey-size predator—Velociraptor mongoliensis—around 100 years ago. But a new statistical model trained on crocodile skulls hints that some V. mongoliensis specimens belong to three previously undescribed species"
+   },
+   "published": "Thu, 10 Dec 2026 16:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+   "article": {
+    "title": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/06/krol-leopold-ii-jak-belgijski-monarcha-zdobyl-prywatna-kolonie-w-afryce/",
+    "extract": "Pod płaszczykiem niesienia pomocy humanitarnej i cywilizowania Afryki Leopold II stworzył własne kolonialne imperium. W realizacji jego ambicji ważną rolę odegrali Brytyjczycy. Dlaczego Londyn przez lata przymykał oko na zbrodnie popełniane w Kongu? The post Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce? first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 06 Dec 2026 11:38:16 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+   "article": {
+    "title": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/mroczne-poczatki-ameryki-co-zastali-pasazerowie-mayflower/",
+    "extract": "W listopadzie 1620 roku do wybrzeży Ameryki dotarł słynny statek Mayflower. Zamiast tętniących życiem indiańskich osad angielscy pielgrzymi zastali opuszczone domy, puste pola i ludzkie szczątki. Zaledwie kilka lat wcześniej Europejczycy opisywali tę krainę jako raj na ziemi. Co się wydarzyło? The post Mroczne początki Ameryki. Co zastali pasażerowie Mayflower? first appeared on CiekawostkiHistory"
+   },
+   "published": "Sat, 05 Dec 2026 17:19:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+   "article": {
+    "title": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/seks-zakazany-przez-kosciol-kiedy-malzonkowie-musieli-zachowac-wstrzemiezliwosc/",
+    "extract": "W średniowieczu nawet małżonkowie nie mogli cieszyć się pełną swobodą w sypialni. Kościół określał, kiedy, w jaki sposób i w jakim celu wolno było współżyć. Lista zakazów i zaleceń była tak długa, że według niektórych historyków okresy wstrzemięźliwości mogły obejmować nawet osiem miesięcy w roku. The post Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość? first appe"
+   },
+   "published": "Sat, 05 Dec 2026 10:43:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+   "article": {
+    "title": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/cia-pomogla-zestrzelic-samolot-z-misjonarzami-potem-probowala-ukryc-prawde/",
+    "extract": "W kwietniu 2001 roku nad amazońską dżunglą doszło do tragedii. W ramach walki z przemytem narkotyków zestrzelono samolot, którym podróżowała rodzina amerykańskich misjonarzy. Początkowo CIA przedstawiała zdarzenie jako nieszczęśliwy wyjątek w doskonale prowadzonej operacji. W rzeczywistości za tragedią kryła się znacznie mroczniejsza historia. The post CIA pomogła zestrzelić samolot z misjonarzami"
+   },
+   "published": "Fri, 04 Dec 2026 17:19:37 +0000",
+   "image": null
+  },
+  {
+   "id": "c92",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+   "article": {
+    "title": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/sowieckie-wyzwolenie-kulisy-agresji-na-polske-w-1939-roku/",
+    "extract": "17 września 1939 roku Armia Czerwona wkroczyła na terytorium Polski bez wypowiedzenia wojny. Sowiecka propaganda przedstawiała agresję jako misję wyzwoleńczą, która miała przynieść ludności pokój i bezpieczeństwo. Jednak już na kilka dni przed przekroczeniem polskiej granicy Stalin dysponował potężnymi siłami przygotowanymi do inwazji. Jak wyglądały kulisy tej rzekomo pokojowej operacji? The post "
+   },
+   "published": "Fri, 04 Dec 2026 16:40:05 +0000",
+   "image": null
+  },
+  {
+   "id": "c93",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+   "article": {
+    "title": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/29/krwawa-sched%d0%b0-po-karolu-wielkim-bratobojcza-bitwa-pod-fontenoy/",
+    "extract": "„Ludwik Pobożny zmarł 20 czerwca 840 roku. Niemal dokładnie rok później jego synowie próbowali wzajemnie się pozabijać. Wszystko, co próbował zbudować, zostało zniweczone, a kruki i wilki ucztowały na ciałach Franków”. Ten cytat idealnie oddaje kontekst bitwy pod Fontenoy. The post Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 29 Nov 2026 14:54:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c94",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c95",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c96",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c97",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c98",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  },
+  {
+   "id": "c99",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+   "article": {
+    "title": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/pokrzywy-biczowanie-i-upuszczanie-krwi-jak-dawniej-walczono-z-pozadaniem/",
+    "extract": "Przez stulecia pożądanie uważano za niebezpieczną pokusę, którą należało za wszelką cenę poskromić. Święci rzucali się w pokrzywy, duchowni poddawali się bolesnym umartwieniom, a lekarze zalecali upuszczanie krwi, zimne kąpiele i specjalne diety. Niektóre sposoby walki z popędem seksualnym były równie pomysłowe, co przerażające. The post Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczon"
+   },
+   "published": "Mon, 23 Nov 2026 20:29:15 +0000",
+   "image": null
+  }
+ ]
+}
