@@ -1,0 +1,1872 @@
+{
+ "run": {
+  "date": "2026-12-15",
+  "slot": "popoludnie",
+  "generated_at": "2026-12-15T13:16:39.795Z",
+  "candidates": 95,
+  "with_free_image": 32,
+  "ready": 12
+ },
+ "status": {
+  "wiki-pl:Szablon:Czy wiesz": "ok 3",
+  "wiki-en:Template:Did you know": "ok 9",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 8",
+  "rss:Atlas Obscura": "ok 12",
+  "wiki-en:Wikipedia:Recent additions": "ok 179",
+  "rss:Mental Floss": "ok 12",
+  "rss:Smithsonian Smart News": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4269",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "drugie-zrodlo": "ok 12/30"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…która gra uważana jest za jedną z najważniejszych i najbardziej poruszających wyobraźnię gier w początkach historii gier wideo?",
+   "article": {
+    "title": "Spacewar!",
+    "url": "https://pl.wikipedia.org/wiki/Spacewar!",
+    "extract": "Spacewar! – gra komputerowa o walce w przestrzeni kosmicznej, opracowana w 1962 roku przez Steve'a Russella we współpracy z Martinem Graetzem, Wayne'em Wiitanenem, Bobem Saundersem, Steve'em Pinerem i innymi. Powstała na świeżo zainstalowanym w Massachusetts Institute of Technology minikomputerze PDP-1 firmy DEC. Później rozbudowali ją inni studenci i pracownicy uczelni z okolicy, między innymi Dan Edwards i Peter Samson. Gra trafiła też na inne komputery PDP-1 i uważa się ją za pierwszą grę wideo, w którą grano na kilku komputerach."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 2.0 (File:Spacewar!-PDP-1-20070512.jpg)"
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…gdzie można spotkać widocznego na zdjęciu obok wzdętka śnieżystego?",
+   "article": {
+    "title": "Wzdętek śnieżysty",
+    "url": "https://pl.wikipedia.org/wiki/Wzd%C4%99tek_%C5%9Bnie%C5%BCysty",
+    "extract": "Wzdętek śnieżysty, garbatka śnieżysta (Thalloidima candidum (Weber) A. Massal.) – gatunek grzybów z rodziny odnożycowatych (Ramalinaceae). Ze względu na współżycie z glonami zaliczany jest do grupy porostów."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Thalloidima candidum P35 (1).jpg)"
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…które studio Rockstar Games stworzyło grę Bully, znaną też jako Canis Canem Edit?",
+   "article": {
+    "title": "Rockstar Vancouver",
+    "url": "https://pl.wikipedia.org/wiki/Rockstar_Vancouver",
+    "extract": "Rockstar Vancouver (dawniej Barking Dog Studios) – kanadyjski producent gier komputerowych z siedzibą w Vancouver. Studio zasłynęło produkcją gry Bully (2006), znanej w Europie jako Canis Canem Edit.\nFirma została założona w maju 1998 roku pod nazwą Barking Dog Studios przez sześciu byłych pracowników Radical Entertainment: Glenna Barnesa, Petera Granta, Michaela Gyoriego, Christophera Maira, Briana Thalkena oraz Seana Thompsona. W początkowym okresie działalności studio współpracowało z Relic Entertainment przy grze Homeworld (1999), a następnie otrzymało zlecenie na stworzenie dodatku Homeworld: Cataclysm (2000)."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Rockstar Vancouver Logo.svg)"
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak głębokie jest jezioro Dajat Ifni w Maroku?",
+   "article": {
+    "title": "Dajat Ifni",
+    "url": "https://pl.wikipedia.org/wiki/Dajat_Ifni",
+    "extract": "Dajat Ifni (mar. arab. ‏ضاية إفني‎, Ḑāyat Ifnī; berb. ⴰⴳⵍⵎⴰⵎ ⵏ ⵉⴼⵏⵉ, trl."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Ifni_Lake-01-notcreative123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ifni_Lake-01-notcreative123.jpg",
+    "file": "File:Ifni Lake-01-notcreative123.jpg",
+    "artist": "notcreative123",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 1024,
+    "height": 768,
+    "ok": true
+   }
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że wirus grypy A odpowiadał za pandemię hiszpanki, grypy azjatyckiej, grypy hongkońskiej i świńskiej grypy?",
+   "article": {
+    "title": "Wirus grypy A",
+    "url": "https://pl.wikipedia.org/wiki/Wirus_grypy_A",
+    "extract": "Wirus grypy A (ang. influenza A virus, IAV) – patogen, którego szczepy wywołują u ludzi grypę sezonową; może również zakażać ptaki i niektóre ssaki. Szczepy IAV stale krążą w populacjach nietoperzy, świń, koni i psów, podczas gdy inne ssaki mogą ulegać zakażeniom sporadycznie. Wirus ten był również przyczyną szeregu pandemii, zwłaszcza pandemii grypy hiszpanki z lat 1918–1920."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 4.0 (File:Viruses-12-00504-g001.webp)"
+  },
+  {
+   "id": "c6",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że choć Bajarza polskiego krytykowano za przedstawianie pod szyldem polskiego folkloru baśni pochodzenia rosyjskiego i litewskiego, był on najpopularniejszym polskim zbiorem baśni w XIX wieku?",
+   "article": {
+    "title": "Bajarz polski",
+    "url": "https://pl.wikipedia.org/wiki/Bajarz_polski",
+    "extract": "Bajarz polski (pełny tytuł: Bajarz polski. Zbiór baśni, powieści i gawęd ludowych) – czterotomowy zbiór baśni, bajek ludowych i innych opowieści opracowanych przez polskiego pisarza Antoniego Józefa Glińskiego, wydany w Wilnie w 1853 roku. Obejmuje 47 utworów, w większości opartych na wątkach folklorystycznych. Był najpopularniejszym polskim zbiorem baśni w XIX wieku i odegrał istotną rolę w rozwoju polskiej literatury dla dzieci."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c7",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak nieoficjalnie nazywano projekt utworzenia stałej bazy wojskowej Sił Zbrojnych Stanów Zjednoczonych na terytorium Polski?",
+   "article": {
+    "title": "Fort Trump",
+    "url": "https://pl.wikipedia.org/wiki/Fort_Trump",
+    "extract": "Fort Trump – robocza, nieoficjalna nazwa projektu utworzenia stałej bazy wojskowej Sił Zbrojnych Stanów Zjednoczonych na terytorium Polski. Pomysł pojawił się publicznie we wrześniu 2018 roku, gdy ówczesny prezydent Polski Andrzej Duda, podczas wspólnej konferencji prasowej w Białym Domu z prezydentem Donaldem Trumpem, zaproponował, by amerykańska baza nosiła imię ówczesnego prezydenta. Nazwa ta nigdy nie została nadana formalnie; funkcjonowała jako opis potoczny i skrót myślowy dla całego przedsięwzięcia.\nPierwotna propozycja nie została zrealizowana w zakładanej formie."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:President Trump and the First Lady Welcome the President of the Republic of Poland and Mrs. Agata Kornhauser-Duda (44720924352).jpg)"
+  },
+  {
+   "id": "c8",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kiedy powstała instytucja Naczelnego Rabinatu Izraela?",
+   "article": {
+    "title": "Naczelny Rabinat Izraela",
+    "url": "https://pl.wikipedia.org/wiki/Naczelny_Rabinat_Izraela",
+    "extract": "Naczelny Rabinat Izraela (hebr. ‏הָרַבָּנוּת הָרָאשִׁית לְיִשְׂרָאֵל‎, Ha-Rabanut Ha-Raszit Le-Jisrael) – uznana prawnie najwyższa żydowska instytucja religijna w Izraelu. Podlega pod Ministerstwo Spraw Religijnych, na jego czele stoi dwóch naczelnych rabinów – sefardyjski i aszkenazyjski."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:צבי בן יעקב, בית הדין הרבני הגדול, הצהרת אמונים בבית הנשיא.jpg)"
+  },
+  {
+   "id": "c9",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "2014 Midwest FurFest gas attack: A bad smell at Midwest FurFest that wasn't the result of sweaty attendees.",
+   "article": {
+    "title": "2014 Midwest FurFest gas attack",
+    "url": "https://en.wikipedia.org/wiki/2014_Midwest_FurFest_gas_attack",
+    "extract": "On December 7, 2014, Midwest FurFest was targeted by a chlorine gas attack, hospitalizing 19 attendees. At the time, Midwest FurFest was the second-largest furry convention in the United States, with over 5,400 attendees. The convention took place at the Hyatt Regency O'Hare hotel in Rosemont, Illinois, from December 5 to 7."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Midwest_FurFest_2014_attendees_returning_after_evacuation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Midwest_FurFest_2014_attendees_returning_after_evacuation.jpg",
+    "file": "File:Midwest FurFest 2014 attendees returning after evacuation.jpg",
+    "artist": "Adders Otter, User:Adders on WikiFur",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1280,
+    "height": 852,
+    "ok": true
+   },
+   "second_source": {
+    "name": "chicagotribune.com",
+    "url": "https://www.chicagotribune.com/news/local/breaking/chi-19-hospitalized-thousands-evacuated-in-gas-leak-at-rosemont-hotel-20141207-story.html",
+    "title": "‘Furry’ convention disrupted as ‘intentional’ gas incident sends 19 to hospitals – Chicago Tribune",
+    "matched": [
+     "2014",
+     "midwest",
+     "furfest",
+     "smell",
+     "attendees"
+    ]
+   }
+  },
+  {
+   "id": "c10",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Colletto Fava: A 1,500-metre (4,900 ft) hill with a 61-metre (200 ft) stuffed pink bunny on top.",
+   "article": {
+    "title": "Colletto Fava",
+    "url": "https://en.wikipedia.org/wiki/Colletto_Fava",
+    "extract": "Colletto Fava is a 1,600 metres (5,200 feet) hill near the village and ski-station of Artesina in the commune of Frabosa Sottana in the northern Piedmont region of Italy. In 2005, artists created a massive pink bunny lying on the mountain as part of an installation."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that brookies were presented on Shark Tank?",
+   "article": {
+    "title": "Brookie (food)",
+    "url": "https://en.wikipedia.org/wiki/Brookie_(food)",
+    "extract": "A brookie is a type of bar cookie and hybrid dessert that combines aspects and ingredients from both cookies and brownies. The batter of a brownie and the dough of a cookie are usually made separately and then combined before baking. This can either be done by layering the batter and dough or by scooping one after the other into a pan.\nBrookies are usually baked in square or rectangular baking pans, like brownies."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Homemade brookie with no crumbs.jpg)"
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "MKUltra: The CIA's dabblings in brainwashing, sensory deprivation and LSD experiments that may have inadvertently started the entire hippie subculture.",
+   "article": {
+    "title": "MKUltra",
+    "url": "https://en.wikipedia.org/wiki/MKUltra",
+    "extract": "MKUltra was an illegal human experimentation program designed and undertaken by the United States Central Intelligence Agency (CIA) to develop procedures and identify drugs that could be used in altering human behavior. The program has been widely condemned as a violation of individual rights and an example of the CIA's abuse of power, with critics highlighting its disregard for consent and its corrosive impact on democratic principles.\nProject MKUltra began in 1953 and was terminated in 1972. MKUltra used numerous methods to manipulate its subjects' mental states and brain functions, such as the covert administration of high doses of psychoactive drugs (especially LSD) and other chemicals without the subjects' consent."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/DeclassifiedMKULTRA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:DeclassifiedMKULTRA.jpg",
+    "file": "File:DeclassifiedMKULTRA.jpg",
+    "artist": "Central Intelligence Agency",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 553,
+    "height": 713,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.smithsonianmag.com/history/true-story-brainwashing-and-how-it-shaped-america-180963400/"
+   }
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Let's trim our hair in accordance with the socialist lifestyle: A television show produced by the North Korean government intended to educate the public on good and bad hairstyles.",
+   "article": {
+    "title": "Let's trim our hair in accordance with the socialist lifestyle",
+    "url": "https://en.wikipedia.org/wiki/Let%27s_trim_our_hair_in_accordance_with_the_socialist_lifestyle",
+    "extract": "Let's trim our hair in accordance with the socialist lifestyle (Korean: 사회주의적생활양식에 맞게 머리단장을 하자; alternatively translated as Let us trim our hair in accordance with Socialist lifestyle) was a television program broadcast on state-run Korean Central Television in North Korea between 2004 and 2005 as part of a longstanding  government propaganda against haircuts and fashions deemed at odds with \"socialist values\". The program claimed that long hair could adversely affect hygiene and human intelligence, as growing it \"consumed nutrition\" which would ultimately starve the brain of energy and reduce human intelligence."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "2008 French mistaken virginity case: France's most bizarre lawsuit: an angry man takes legal action against his newly married wife for not being a virgin.",
+   "article": {
+    "title": "2008 French mistaken virginity case",
+    "url": "https://en.wikipedia.org/wiki/2008_French_mistaken_virginity_case",
+    "extract": "On 1 April 2008, the high court of Lille (France) annulled a marriage on the grounds of \"mistaken essential qualities of the spouse\" in accordance with article 180 paragraph 2 [archive] of the French civil code. The woman was not a virgin at the time of the marriage ceremony, but had not admitted this to the man even though she knew that her status as a virgin was a determining factor in his motivation and consent to marry her. According to this initial court ruling, this was sufficient to declare the marriage annulled and therefore not to be recognized as a lawful marriage.\nAt the end of May 2008, a controversy ensued, and several public figures, politicians, religious figures, and intellectuals reacted to the decision."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Love lock: Padlock your love to a fence, and throw away the key. That is if it doesn't get removed first.",
+   "article": {
+    "title": "Love lock",
+    "url": "https://en.wikipedia.org/wiki/Love_lock",
+    "extract": "A love lock or  love padlock is a padlock that couples lock to a bridge, fence, gate, monument, or similar public fixture to symbolize their love. Typically the sweethearts' names or initials, and perhaps the date, are inscribed on the padlock, and its key is thrown away (often into a nearby river) to symbolize unbreakable love.\nSince the 2000s, love locks have proliferated at an increasing number of locations worldwide. They are treated by some municipal authorities as litter or vandalism, and there is some cost to their removal."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Love padlocks on the Butchers' Bridge (Ljubljana).jpg)"
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that the videogame Stupid Never Dies has been criticized for \"brazenly and literally\" relying on a woman in a refrigerator?",
+   "article": {
+    "title": "Stupid Never Dies",
+    "url": "https://en.wikipedia.org/wiki/Stupid_Never_Dies",
+    "extract": "Stupid Never Dies is a 2026 action role-playing game with roguelike elements developed by GPTRACK50, the studio founded by former Capcom producer Hiroyuki Kobayashi. It was published by GPTRACK50 and Sega for PlayStation 5 and Windows on October 21, 2026. The player controls Davy, a weak zombie in a world ruled by monsters, who descends through a dungeon to revive a frozen human woman. It is the studio's first game."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Concrete bus shelters in Canberra: These brutalist cylindrical bus shelters are an icon of Australia's capital city.",
+   "article": {
+    "title": "Concrete bus shelters in Canberra",
+    "url": "https://en.wikipedia.org/wiki/Concrete_bus_shelters_in_Canberra",
+    "extract": "Concrete bus shelters are considered an icon of Australia's capital city Canberra. Installation of the cylindrical bus shelters began in 1975 and continued into the early 1990s. At least 477 were purchased, of which 455 remained in use by ACTION buses as of 2016.\nThe bus shelters were designed by the architect Clem Cummings for the National Capital Development Commission."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:ACTION bus shelter.jpg)"
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "2021 Indianapolis FedEx shooting: A mass shooting at a FedEx perpetrated by a Brony.",
+   "article": {
+    "title": "2021 Indianapolis FedEx shooting",
+    "url": "https://en.wikipedia.org/wiki/2021_Indianapolis_FedEx_shooting",
+    "extract": "On April 15, 2021, a mass shooting occurred at a FedEx Ground facility in Indianapolis, Indiana, United States. The perpetrator, nineteen-year-old Brandon Scott Hole, killed eight people and wounded four before committing suicide. Three others were injured by other causes. The Federal Bureau of Investigation (FBI) concluded that the shooting was \"an act of suicidal murder\" driven by Hole's desire to prove his masculinity and experience killing."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:Marion County Indiana Incorporated and Unincorporated areas Indianapolis Highlighted.svg)"
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Yukio Mishima: The only Literature Nobel nominee to attempt a bloody coup of his government (with only four supporters). It's still unclear exactly why.",
+   "article": {
+    "title": "Yukio Mishima",
+    "url": "https://en.wikipedia.org/wiki/Yukio_Mishima",
+    "extract": "Kimitake Hiraoka (平岡 公威, Hiraoka Kimitake; 14 January 1925 – 25 November 1970), known by his pen name Yukio Mishima (三島 由紀夫, Mishima Yukio), was a Japanese novelist, playwright, critic, and political activist. He is considered one of the most important postwar stylists of the Japanese language.\nMishima was nominated for the Nobel Prize in Literature five times, in 1963, 1964, 1965, 1967 and 1968; the 1968 award went to his countryman and benefactor Yasunari Kawabata. Mishima's works include the novels Confessions of a Mask and The Temple of the Golden Pavilion, and the autobiographical essay Sun and Steel."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Yukio_Mishima%2C_1955_%28cropped_850%C3%97950_px%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Yukio_Mishima,_1955_(cropped_850%C3%97950_px).jpg",
+    "file": "File:Yukio Mishima, 1955 (cropped 850×950 px).jpg",
+    "artist": "Ken Domon",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 850,
+    "height": 950,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.lexico.com/en/definition/mishima,_yukio"
+   }
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Radio hat: A strange-looking (and strange-sounding) piece of headgear.",
+   "article": {
+    "title": "Radio hat",
+    "url": "https://en.wikipedia.org/wiki/Radio_hat",
+    "extract": "The radio hat was a portable radio built into a pith helmet that would bring in stations within a 20-mile (32 km) radius. It was introduced in early 1949 for $7.95 as the \"Man-from-Mars Radio Hat.\" Thanks to a successful publicity campaign, the radio hat was sold at stores from coast to coast in the United States.\nThe radio hat was manufactured by American Merri-Lei Corporation of Brooklyn N.Y. The company was a leading supplier of party hats, noise makers and other novelty items. Its founder, Victor Hoeflich, had invented a machine to make paper Hawaiian leis while still in high-school (1914), and by 1949 the company shipped millions of leis to Hawaii each year."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Radio_Electronics_Cover_June_1949.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Radio_Electronics_Cover_June_1949.jpg",
+    "file": "File:Radio Electronics Cover June 1949.jpg",
+    "artist": "Radio-Electronics staff, Avery Slack photographer.",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1275,
+    "height": 1673,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://patents.google.com/patent/US2280582"
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Uraba lugens: It's called the mad hatterpillar for a reason…",
+   "article": {
+    "title": "Uraba lugens",
+    "url": "https://en.wikipedia.org/wiki/Uraba_lugens",
+    "extract": "Uraba lugens, the gum-leaf skeletoniser, is a moth of the family Nolidae. It is found in Australia and New Zealand. The larvae are a serious pest of Eucalyptus species and their close relatives. The wingspan is 25–30 mm."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Uraba_lugens_female.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Uraba_lugens_female.jpg",
+    "file": "File:Uraba lugens female.jpg",
+    "artist": "Birgit E. Rhode, Landcare Research New Zealand Ltd.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "width": 600,
+    "height": 327,
+    "ok": true
+   },
+   "second_source": {
+    "name": "wired.com",
+    "url": "https://www.wired.com/2014/01/the-mad-hatterpillar/",
+    "title": "The Mad Hatterpillar | WIRED",
+    "matched": [
+     "uraba",
+     "lugens",
+     "hatterpillar",
+     "reason"
+    ]
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Hằng Nga Guesthouse: Vietnam's most fantastical building?",
+   "article": {
+    "title": "Hằng Nga Guesthouse",
+    "url": "https://en.wikipedia.org/wiki/H%E1%BA%B1ng_Nga_Guesthouse",
+    "extract": "Hằng Nga guesthouse (Vietnamese: Biệt thự Hằng Nga), popularly known as the “Crazy House” (Vietnamese: Ngôi nhà quái dị), is an unconventional building designed and constructed by Vietnamese architect Đặng Việt Nga in Đà Lạt, Vietnam.\nDescribed as a “fairy tale house” (Hằng Nga,  \nchữ Hán:  姮娥, is the Chinese goddess of the Moon), the building's overall design resembles a giant tree, incorporating sculptured design elements representing natural forms such as animals, mushrooms, spider webs and caves. Its architecture, comprising complex, organic, non-rectilinear shapes, has been described as expressionist. Nga has acknowledged the inspiration of Catalan architect Antoni Gaudí in the building's design, and visitors have variously drawn parallels between it and the works of artists such as Salvador Dalí and Walt Disney."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/HangNgaCrazyHouse3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:HangNgaCrazyHouse3.jpg",
+    "file": "File:HangNgaCrazyHouse3.jpg",
+    "artist": "Kelisi",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 1200,
+    "height": 1600,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.unusual-travel-destinations.com/Crazy_House.html"
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that the 2012 Crittenden–Piner tornado would be the last EF4 tornado in Kentucky in over nine years?",
+   "article": {
+    "title": "2012 Crittenden–Piner tornado",
+    "url": "https://en.wikipedia.org/wiki/2012_Crittenden%E2%80%93Piner_tornado",
+    "extract": "On March 2, 2012, a violent, short-lived, and deadly tornado impacted the southern Cincinnati metropolitan area, causing devastating damage across the communities of Crittenden, Piner, Fiskburg, and Morning View, in northern Kentucky. This tornado was one of two tornadoes rated EF4 on the Enhanced Fujita scale during a large two-day tornado outbreak across the central and eastern United States, particularly in the Ohio Valley region, from March 2 to 3; it was also responsible for four of the 41 direct fatalities from the outbreak. The Crittenden–Piner tornado, as it is referred to in both official reports and news sources, was part of a cyclic supercell, or tornado family, that had previously dropped a fatal and long-tracked EF4 tornado in southern Indiana, impacting the community of Henryville.\nThe worst damage caused by the tornado was a streak of EF4 damage just to the east of Interst"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/CVG_Piner_Reflectivity.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:CVG_Piner_Reflectivity.png",
+    "file": "File:CVG Piner Reflectivity.png",
+    "artist": "NWS Wilmington, OH",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 964,
+    "height": 910,
+    "ok": true
+   },
+   "second_source": {
+    "name": "weather.gov",
+    "url": "https://www.weather.gov/iln/20120302_crittenden",
+    "title": "March 2, 2012 -- Tornado near Crittenden and Piner",
+    "matched": [
+     "2012",
+     "crittenden",
+     "piner",
+     "tornado",
+     "kentucky"
+    ]
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Overtoun Bridge: A 50-foot-high bridge that dogs keep jumping off.",
+   "article": {
+    "title": "Overtoun Bridge",
+    "url": "https://en.wikipedia.org/wiki/Overtoun_Bridge",
+    "extract": "Overtoun Bridge is a category B-listed structure over the Overtoun Burn on the approach road from the west to Overtoun House, near Dumbarton in West Dunbartonshire, Scotland. It was completed in 1895, based on a design by the landscape architect H. E. Milner. It spans a ditch known as Spardie Linn.\nSince the 1950s, numerous accounts of dogs either falling or jumping from the bridge have been reported."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Overtoun_Bridge_-_geograph.org.uk_-_4625800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Overtoun_Bridge_-_geograph.org.uk_-_4625800.jpg",
+    "file": "File:Overtoun Bridge - geograph.org.uk - 4625800.jpg",
+    "artist": "Lairich Rig",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 1168,
+    "height": 1600,
+    "ok": true
+   },
+   "second_source": {
+    "name": "allthatsinteresting.com",
+    "url": "https://allthatsinteresting.com/overtoun-bridge",
+    "title": "Overtoun Bridge: Solving The Mystery Of Scotland's Dog Suicide Hotspot",
+    "matched": [
+     "50",
+     "overtoun",
+     "bridge",
+     "jumping"
+    ]
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Testicle festival: \"Would you like to supersize those?\"",
+   "article": {
+    "title": "Testicle festival",
+    "url": "https://en.wikipedia.org/wiki/Testicle_festival",
+    "extract": "A testicle festival is an event where the featured activity is the consumption of animal testicles, usually battered and fried.\nThe oldest of such festivals takes place in Byron, Illinois, and features turkey testicles. Similar festivals in the US are held in Deerfield, Michigan; Olean, Missouri; Tiro, Ohio; Oakdale, California; Ashland, Nebraska; Huntley, Illinois; Stillwater, Oklahoma; Salmon, Idaho; Clinton, Montana; Suring, Wisconsin, Dundas, Wisconsin, LaValle, Wisconsin, Severance, Colorado, and Bentonville, Arkansas, some of which feature Rocky mountain oysters (cattle testicles). \nThe Montana State Society has held an annual Rocky Mountain Oyster Festival in Clinton, Montana, since 2005."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Tiro_Testicle_Festival_-veal_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tiro_Testicle_Festival_-veal_2.jpg",
+    "file": "File:Tiro Testicle Festival -veal 2.jpg",
+    "artist": "(WT-en) 2old at English Wikivoyage",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 478,
+    "height": 443,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.nbcnews.com/id/wbna29923711"
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bouncing ball (music): That thing in music videos that helps you sing along to the lyrics. It dates back to 1924.",
+   "article": {
+    "title": "Bouncing ball (music)",
+    "url": "https://en.wikipedia.org/wiki/Bouncing_ball_(music)",
+    "extract": "The bouncing ball is a virtual device used in motion picture films and video recordings to visually indicate the rhythm of a song, helping audiences to sing along with live or prerecorded music. As the song's lyrics are displayed on the screen in a lower third of projected or character-generated text, an animated ball bounces across the top of the words, landing on each syllable when it is to be sung.\nThe bouncing ball is mainly used for English language songs in video recordings, but in Japan, a similar device is used where the text changes color as it is sung, just like in karaoke."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Screen_Songs_bouncing_ball.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Screen_Songs_bouncing_ball.gif",
+    "file": "File:Screen Songs bouncing ball.gif",
+    "artist": "Republic Pictures Inc.",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 338,
+    "height": 254,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "brak przypisów online"
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that 19th-century inventor Amanda Jones was also a poet, business leader, and Spiritualist?",
+   "article": {
+    "title": "Amanda Jones (inventor)",
+    "url": "https://en.wikipedia.org/wiki/Amanda_Jones_(inventor)",
+    "extract": "Amanda Theodosia Jones (October 19, 1835 – March 31, 1914) was an American inventor, poet, author, businesswoman, and Spiritualist. She is best known for developing the Jones Process, a vacuum method of canning devised in 1872 and covered by a series of patents the following year. The process preserved fruits and vegetables without extensive cooking and became the basis of the Woman's Canning and Preserving Company, which Jones founded in Chicago in 1890 as a business operated primarily by women. She also developed an oil burner, valves, and other mechanical devices, and later published technical writing on the use of liquid fuel."
+   },
+   "related": [
+    "Spiritualism (movement)"
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Amanda_T_Jones_1870_Geary_history_cropped_infobox.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Amanda_T_Jones_1870_Geary_history_cropped_infobox.png",
+    "file": "File:Amanda T Jones 1870 Geary history cropped infobox.png",
+    "artist": "Same as prior, cropped by me.",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1092,
+    "height": 1440,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bake-danuki: Uses its testicles as a weapon.",
+   "article": {
+    "title": "Bake-danuki",
+    "url": "https://en.wikipedia.org/wiki/Bake-danuki",
+    "extract": "Bake-danuki (化け狸) are a kind of yōkai (supernatural beings) found in the classics and in the folklore and legends of various places in Japan, commonly associated with the Japanese raccoon dog or tanuki.\nAlthough the tanuki is a real, extant animal, the bake-danuki that appears in literature has always been depicted as a strange, even supernatural animal. In some regions of Japan, bake-danuki are reputed to have abilities similar to those attributed to kitsune (foxes): they can shapeshift into other things or people, and can possess human beings.\nMany legends of tanuki exist in the Sado Islands of Niigata Prefecture and in Shikoku, and among them, like the Danzaburou-danuki of Sado, the Kinchō-tanuki and Rokuemon-tanuki of Awa Province (Tokushima Prefecture), and the Yashima no Hage-tanuki of Kagawa Prefecture, the tanuki that possessed special abilities were given names, and even became "
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SekienTanuki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SekienTanuki.jpg",
+    "file": "File:SekienTanuki.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 384,
+    "height": 512,
+    "ok": true
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of barefooters: No shirt, no shoes, no service?",
+   "article": {
+    "title": "List of barefooters",
+    "url": "https://en.wikipedia.org/wiki/List_of_barefooters",
+    "extract": "This is a list of notable barefooters, real and fictional; notable people who are known for going barefoot as a part of their public image, and whose barefoot appearance was consistently reported by media or other reliable sources, or depicted in works of fiction dedicated to them.\nA barefoot appearance can be a notable characteristic for an individual, as it has been associated with various cultural contexts throughout human history. In Ancient Greece, philosophers like Socrates and Diogenes adopted a barefoot lifestyle, and since the Middle Ages, it was seen as a sign of religious ascetism. In particular, discalceation, the practice of going constantly barefoot or clad only in sandals, is a common feature of Christian mendicant orders, practiced by the Discalced Carmelites (1568), the Feuillant Cistercians (1575), the Trinitarians (1594), the Mercedarians (1604), the Passionists, the P"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Isadora_Duncan_%28grayscale%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Isadora_Duncan_(grayscale).jpg",
+    "file": "File:Isadora Duncan (grayscale).jpg",
+    "artist": "Arnold Genthe (1869–1942)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 910,
+    "height": 1416,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://theconversation.com/is-the-barefoot-boy-summer-trend-bad-for-your-feet-experts-explain-208901"
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that the gravesite of dance caller Dudley Laufman (video shown) was marked by a bouquet of timothy grass?",
+   "article": {
+    "title": "Dudley Laufman",
+    "url": "https://en.wikipedia.org/wiki/Dudley_Laufman",
+    "extract": "William Dudley Laufman (February 7, 1931 – July 13, 2026) was an American contra and barn dance caller and musician widely credited with having helped spur the revival of contra dance in the 20th century.\nLaufman grew up in Massachusetts and first encountered contra dancing at a dairy farm in New Hampshire. He moved to New Hampshire in 1952 and began calling and playing for \"Dudley Dances\", which became popular with hippies in the 1960s and led to him averaging 300 or more engagements per year in the 1970s. He later turned his focus to traditional barn dances, which he taught to children."
+   },
+   "related": [
+    "Timothy (grass)"
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Dudley_Laufman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dudley_Laufman.jpg",
+    "file": "File:Dudley Laufman.jpg",
+    "artist": "Tom Pich",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 250,
+    "height": 322,
+    "ok": true
+   },
+   "second_source": {
+    "name": "concordmonitor.com",
+    "url": "https://www.concordmonitor.com/2026/07/24/obit-w-dudley-laufman-211897408/",
+    "title": "W. Dudley Laufman - Concord Monitor",
+    "matched": [
+     "gravesite",
+     "dance",
+     "caller",
+     "dudley",
+     "laufman",
+     "timothy"
+    ]
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Wet feet, dry feet policy: America seems to not like wet feet.",
+   "article": {
+    "title": "Wet feet, dry feet policy",
+    "url": "https://en.wikipedia.org/wiki/Wet_feet,_dry_feet_policy",
+    "extract": "The wet feet, dry feet policy or wet foot, dry foot policy is a 1995 interpretation, followed until 2017, of the United States Cuban Adjustment Act of 1966. The original Act directs that anyone who emigrated from Cuba and entered the United States would be allowed to pursue residency a year later; prior to 1995, the U.S. government allowed all Cubans who reached U.S. territorial waters to remain in the U.S. After talks with the Cuban government, the Clinton administration came to an agreement with Cuba that it would stop admitting people intercepted in U.S. waters. \nUnder this 1995 interpretation, a Cuban caught on the waters between the two nations (having \"wet feet\") would summarily be returned to Cuba or sent to a third country, while one who made it to shore (\"dry feet\") got a chance to remain in the United States, and later would qualify for expedited \"legal permanent resident\" stat"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Cuba-Florida_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cuba-Florida_map.jpg",
+    "file": "File:Cuba-Florida map.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 490,
+    "height": 544,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://obamawhitehouse.archives.gov/the-press-office/2017/01/12/statement-president-cuban-immigration-policy"
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Lazarus taxon: Leaping Lazarus! Somewhat like Monty Python's Dead Parrot, it's not really dead; it's just resting.",
+   "article": {
+    "title": "Lazarus taxon",
+    "url": "https://en.wikipedia.org/wiki/Lazarus_taxon",
+    "extract": "A Lazarus taxon is a taxon that undergoes a period, either in the fossil record or in life, where it goes undetected before being rediscovered. The concept tends to be divided between its paleontological and ecological definitions. In paleontology, it is defined as a taxon which disappears from the fossil record for a time; in ecology, it is defined as a species mistakenly believed extinct before being rediscovered. The term was coined by Karl W. Flessa and David Jablonski in 1983 in reference to the story of Lazarus, who in the Christian biblical tradition was raised from the dead by Jesus."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Takahe_and_chick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Takahe_and_chick.jpg",
+    "file": "File:Takahe and chick.jpg",
+    "artist": "Duncan Wright",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 977,
+    "height": 755,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.cambridge.org/core/product/identifier/S0094837300007776/type/journal_article"
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of classical music concerts with an unruly audience response: Concerts which didn't work out quite as well as hoped.",
+   "article": {
+    "title": "List of classical music concerts with an unruly audience response",
+    "url": "https://en.wikipedia.org/wiki/List_of_classical_music_concerts_with_an_unruly_audience_response",
+    "extract": "There have been many notable instances of unruly behaviour at classical music concerts, often at the premiere of a new work or production. Audience members displayed unruly behavior for a variety of reasons."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Artaxerxes_riots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Artaxerxes_riots.jpg",
+    "file": "File:Artaxerxes riots.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 955,
+    "height": 602,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.hberlioz.com/Special/cwasselin_1e.htm"
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Wise Men of Gotham: So-named after they acted like idiots so the king would go away.",
+   "article": {
+    "title": "Wise Men of Gotham",
+    "url": "https://en.wikipedia.org/wiki/Wise_Men_of_Gotham",
+    "extract": "Wise Men of Gotham is the early name given to the people of the village of Gotham, Nottinghamshire, in allusion to an incident where they supposedly feigned idiocy to avoid a Royal visit."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wise_Men_of_Gotham_1_-_WW_Denslow_-_Project_Gutenberg_etext_18546.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Wise_Men_of_Gotham_1_-_WW_Denslow_-_Project_Gutenberg_etext_18546.jpg",
+    "file": "File:Wise Men of Gotham 1 - WW Denslow - Project Gutenberg etext 18546.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 385,
+    "height": 500,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 3,
+    "closest": "https://www.bbc.co.uk/news/uk-england-nottinghamshire-24760791"
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Operation Cottage: The only walkover victory in all of military history",
+   "article": {
+    "title": "Operation Cottage",
+    "url": "https://en.wikipedia.org/wiki/Operation_Cottage",
+    "extract": "Operation Cottage was a joint American-Canadian plan to complete the recapture of the Aleutian Islands from the Japanese in 1943. Allied military forces landed on Kiska Island, which had been occupied by Japanese forces since June 1942. However, the Japanese had secretly abandoned the island two weeks earlier, and so the Allied landings were unopposed. Allied forces suffered over 300 casualties during the operation from Japanese mines and booby traps, friendly fire incidents, and vehicle accidents."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/US_landings_on_Kiska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:US_landings_on_Kiska.jpg",
+    "file": "File:US landings on Kiska.jpg",
+    "artist": "US Navy",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 720,
+    "height": 572,
+    "ok": true
+   },
+   "second_source": {
+    "name": "canadianheroes.org",
+    "url": "https://canadianheroes.org/private-henri-richard/kiska-alaska/article-the-battle-for-kiska/",
+    "title": "Article: The Battle for Kiska - Canadian Heroes",
+    "matched": [
+     "operation",
+     "victory",
+     "military",
+     "history"
+    ]
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "The Conqueror (1956 film): John Wayne IS Genghis Khan! The filming location IS radioactive!",
+   "article": {
+    "title": "The Conqueror (1956 film)",
+    "url": "https://en.wikipedia.org/wiki/The_Conqueror_(1956_film)",
+    "extract": "The Conqueror is a 1956 American epic historical adventure film directed and produced by Dick Powell and written by Oscar Millard. It stars John Wayne as the Mongol conqueror Genghis Khan and co-stars Susan Hayward, Agnes Moorehead and Pedro Armendáriz. Co-produced by entrepreneur Howard Hughes, the film was principally shot near St. George, Utah."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_Conqueror_%281956%29_film_poster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Conqueror_(1956)_film_poster.jpg",
+    "file": "File:The Conqueror (1956) film poster.jpg",
+    "artist": "Reynold Brown",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 754,
+    "height": 1154,
+    "ok": true
+   },
+   "second_source": {
+    "name": "the-numbers.com",
+    "url": "https://www.the-numbers.com/movie/Conqueror-The",
+    "title": "The Conqueror (1956) - Box Office and Financial Information",
+    "matched": [
+     "1956",
+     "conqueror",
+     "wayne",
+     "genghis"
+    ]
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "SpaceGhostPurrp: Rapper credited with inventing or coining at least 3 separate sub-genres of hip hop single-handedly, also known for his extremely profane social media rants.",
+   "article": {
+    "title": "SpaceGhostPurrp",
+    "url": "https://en.wikipedia.org/wiki/SpaceGhostPurrp",
+    "extract": "Markese Money Rolle (born April 1, 1991), known professionally as SpaceGhostPurrp, is an American rapper and record producer from Miami, Florida. He is the founder of the now-defunct Florida hip-hop group Raider Klan, and a co-founder of the collective BMB Deathrow. He coined and pioneered the phonk subgenre.\nSuccessful Raider Klan members and associates that SpaceGhostPurrp worked with include Denzel Curry, Robb Banks, Pouya, Chris Travis, Black Kray, Lil Ugly Mane, Yung Simmie, Xavier Wulf, and the late Luci4."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/SpaceGhostPurrp_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SpaceGhostPurrp_2013.jpg",
+    "file": "File:SpaceGhostPurrp 2013.jpg",
+    "artist": "7EVENSIQS",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 719,
+    "height": 808,
+    "ok": true
+   },
+   "second_source": {
+    "name": "miaminewtimes.com",
+    "url": "https://www.miaminewtimes.com/music/spaceghostpurrp-and-gunplay-will-stamp-carol-city-on-the-hip-hop-map-or-die-tryin-6393228",
+    "title": "SpaceGhostPurrp and Gunplay Will Stamp Carol City on the Hip-Hop Map or Die Tryin' | Miami New Times",
+    "matched": [
+     "spaceghostpurrp",
+     "rapper",
+     "credited",
+     "single",
+     "known",
+     "extremely"
+    ]
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Die Glocke (conspiracy theory): An alleged bell-like device whose greatest power was fueling hundreds of \"Nazis with occult tech win WW2\" stories.",
+   "article": {
+    "title": "Die Glocke (conspiracy theory)",
+    "url": "https://en.wikipedia.org/wiki/Die_Glocke_(conspiracy_theory)",
+    "extract": "Die Glocke (German: [diː ˈɡlɔkə], 'The Bell') is collection of hoaxes surrounding an alleged Wunderwaffe developed in the 1940s in Nazi Germany. Proponents associate it with Nazi occultism, anti-gravity, and free energy research. \nRumors of this device have persisted for decades after WW2 and were used as a plot trope in the fiction novel Lightning by Dean Koontz (1988), in the fiction television series 12 Monkeys (Season 4) and the multimedia franchise Assassin's Creed. First fully described by Polish journalist and author Igor Witkowski in Prawda o Wunderwaffe (2000), it was later popularized by military journalist and author Nick Cook, who associated it with Nazi occultism, anti-gravity, and free energy research."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Die_Glocke_%28the_Nazi_Bell%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Die_Glocke_(the_Nazi_Bell).png",
+    "file": "File:Die Glocke (the Nazi Bell).png",
+    "artist": "Zusurs",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 309,
+    "height": 403,
+    "ok": true
+   },
+   "second_source": {
+    "name": "jasoncolavito.com",
+    "url": "http://www.jasoncolavito.com/blog/review-of-in-search-of-aliens-s01e02-nazi-time-travelers",
+    "title": "Review of In Search of Aliens S01E02 \"Nazi Time Travelers\" - JASON COLAVITO",
+    "matched": [
+     "glocke",
+     "alleged",
+     "device",
+     "greatest",
+     "power",
+     "nazis",
+     "occult",
+     "stories"
+    ]
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Unabomber for President: 1996 saw a presidential campaign for an infamous domestic terrorist serving eight life sentences in a supermax prison.",
+   "article": {
+    "title": "Unabomber for President",
+    "url": "https://en.wikipedia.org/wiki/Unabomber_for_President",
+    "extract": "Unabomber for President was a political campaign with the aim of electing mathematician and domestic terrorist Ted Kaczynski (known as the \"Unabomber\") as a write-in candidate in the 1996 presidential election. The campaign's slogan was the Shermanesque statement \"if elected, he will not serve.\"\nThe campaign was launched in Boston in September 1995 by Lydia Eccles – a Boston artist who had long harbored concerns about \"totalitarian tendencies in technology\" – and antinatalist Chris Korda. It took the overt form of a political action committee, Unabomber Political Action Committee (UNAPACK). Influenced initially by ideas of the Situationist International, the group included anarchists, hardcore punks, 1960s counter-culturalists, eco-socialists, pacifists, militants and primitivists."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/Unabomberforpresident.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Unabomberforpresident.jpg",
+    "file": "File:Unabomberforpresident.jpg",
+    "artist": "Frankpeterson999",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 290,
+    "height": 453,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.notbored.org/manley.html"
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Non-human electoral candidate: Why be ruled by some monkey, RINO or pig when you can get a real chimp, rhino or pig into office?",
+   "article": {
+    "title": "Non-human electoral candidate",
+    "url": "https://en.wikipedia.org/wiki/Non-human_electoral_candidate",
+    "extract": "Non-human electoral candidates have been found in a number of countries. Often, the candidacies are a means of casting a protest vote or satirizing the political system. At other times, it is simply done for entertainment value.\nElectoral regulations may explicitly require candidates to be human (or equivalent wording), or they may require candidates to do things which animals cannot reasonably do (such as sign their names legibly on legal forms); most constituencies require candidates to be of the age of a legal adult, which eliminates many animals whose life expectancies usually make them too young to ever qualify."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Mayor_Stubbs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mayor_Stubbs.jpg",
+    "file": "File:Mayor Stubbs.jpg",
+    "artist": "Jenni Konrad",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 1181,
+    "height": 522,
+    "ok": true
+   },
+   "second_source": {
+    "name": "bundeswahlleiterin.de",
+    "url": "https://www.bundeswahlleiterin.de/en/info/presse/mitteilungen/europawahl-2024/11_24_eingereichte-wahlvorschlaege.html",
+    "title": "2024 European election: 59 lists of nominated candidates submitted within the prescribed time limit - The Federal Returning Officer",
+    "matched": [
+     "human",
+     "electoral",
+     "candidate",
+     "office"
+    ]
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "The All-Joking, All-Drunken Synod of Fools and Jesters: Started by Peter the Great, and consisted mostly of drinking and partying.",
+   "article": {
+    "title": "The All-Joking, All-Drunken Synod of Fools and Jesters",
+    "url": "https://en.wikipedia.org/wiki/The_All-Joking,_All-Drunken_Synod_of_Fools_and_Jesters",
+    "extract": "The All-Joking, All-Drunken Synod of Fools and Jesters (1692–1725) was a club founded by Peter I of Russia. The group included many of Peter's closest friends, and its activities centered mostly around drinking and reveling. The group was not without controversies; some of its parodies against the Russian Orthodox Church in particular were heavily criticized."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Lefort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lefort.jpg",
+    "file": "File:Lefort.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 413,
+    "height": 600,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 1,
+    "closest": "https://api.semanticscholar.org/CorpusID:164057552"
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Dan Saunders ATM glitch: Next time you're drunk in Australia, go to a National Australia Bank ATM. It could bring you fortunes! Note: Do not try this at home. Or anywhere else, for that matter.",
+   "article": {
+    "title": "Dan Saunders ATM glitch",
+    "url": "https://en.wikipedia.org/wiki/Dan_Saunders_ATM_glitch",
+    "extract": "In 2011, Dan Saunders, an Australian man from Wangaratta, found a glitch in National Australia Bank (NAB) ATMs which allowed him to withdraw an unlimited amount of Australian dollars from the machines. Over the next four and half months Saunders obtained AU$1.6 million, before he outed himself on A Current Affair."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Just_an_ATM_%286624824597%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Just_an_ATM_(6624824597).jpg",
+    "file": "File:Just an ATM (6624824597).jpg",
+    "artist": "Michael Coghlan from Adelaide, Australia",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 610,
+    "height": 981,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.nzherald.co.nz/business/companies/banking-finance/dan-saunders-my-high-roller-life-after-an-atm-mistake/QAODIWV5DMWANPLO2XU5H6PHQQ/"
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Nasra Ali Abukar: Possibly the record holder for the slowest ever competitive 100-meter dash, after she got into the University Games by being related to the chair of the Somali Athletics Committee.",
+   "article": {
+    "title": "Nasra Ali Abukar",
+    "url": "https://en.wikipedia.org/wiki/Nasra_Ali_Abukar",
+    "extract": "Nasra Abukar Ali (Somali: Nasra Abuukar Cali; born September 15, 2004) is a Somali university student known for her participation in the 100-meter race at the XXXI FISU World University Games in Chengdu, China, in 2023, where she came last. Her remarkably poor result and perceived lack of athleticism caused international outrage and accusations of nepotism when she was found out to have family ties with the chair of the Somali Athletics Committee."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Nasra_Ali_Abukar_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nasra_Ali_Abukar_2023_(cropped).jpg",
+    "file": "File:Nasra Ali Abukar 2023 (cropped).jpg",
+    "artist": "SONNA",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 510,
+    "height": 741,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.bbc.com/somali/articles/c72lnlek6j8o"
+   }
+  },
+  {
+   "id": "c44",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Elections in the Soviet Union: Over 100 million votes. Only one party to vote for.",
+   "article": {
+    "title": "Elections in the Soviet Union",
+    "url": "https://en.wikipedia.org/wiki/Elections_in_the_Soviet_Union",
+    "extract": "The electoral system of the Union of Soviet Socialist Republics was varying over time, being based upon Chapter XIII of the provisional Fundamental Law of 1922, articles 9 and 10 of the 1924 Constitution and Chapter XI of the 1936 Constitution, with the electoral laws enacted in conformity with those. The Constitution and laws applied to elections in all Soviets, from the Supreme Soviet of the Soviet Union, the Union republics and  autonomous republics, through to regions, districts and towns. Voting was claimed to be secret and direct with universal suffrage. However, in practice, between 1936 and 1989, voters could vote against candidates preselected by the Communist Party only by spoiling their ballots, or by voting against the only candidate, whereas votes for the party candidates could be cast simply by submitting a blank ballot."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Stamp_of_USSR_1499.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stamp_of_USSR_1499.jpg",
+    "file": "File:Stamp of USSR 1499.jpg",
+    "artist": "Post of USSR",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 321,
+    "height": 439,
+    "ok": true
+   },
+   "second_source": {
+    "name": "marxists.org",
+    "url": "https://www.marxists.org/reference/archive/stalin/works/1936/12/05.htm",
+    "title": "Constitution (Fundamental law) of the Union of Soviet Socialist Republics",
+    "matched": [
+     "100",
+     "elections",
+     "soviet",
+     "union",
+     "votes",
+     "party"
+    ]
+   }
+  },
+  {
+   "id": "c45",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that member-elect of the U.S. House of Representatives Bob Brooks has worked as a bartender, truck driver, cook, pizza deliveryman, dishwasher, and firefighter?",
+   "article": {
+    "title": "Bob Brooks (Pennsylvania politician)",
+    "url": "https://en.wikipedia.org/wiki/Bob_Brooks_(Pennsylvania_politician)",
+    "extract": "Bob Brooks (born 1972 or 1973) is an American politician, labor leader, and firefighter. A member of the Democratic Party, he is the U.S. representative-elect for Pennsylvania's 7th congressional district after being elected in 2026."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Bob_Brooks_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bob_Brooks_Portrait.jpg",
+    "file": "File:Bob Brooks Portrait.jpg",
+    "artist": "United States House of Representatives",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 982,
+    "height": 1228,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.ppffa.org/index_blank.cfm?zone=/unionactive/officers.cfm"
+   }
+  },
+  {
+   "id": "c46",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Guy Standing (economist): Observed sitting in his infobox photo, which somehow led to an edit war. Not only that, there also happened to be a sir Guy Standing with the same name!",
+   "article": {
+    "title": "Guy Standing (economist)",
+    "url": "https://en.wikipedia.org/wiki/Guy_Standing_(economist)",
+    "extract": "Guy Maxwell Standing (born 9 February 1948) is a British labour economist. He is a professorial research associate at SOAS University of London. Standing co-founded the Basic Income Earth Network (BIEN) in 1986 and has written widely in the areas of labour economics, active labour market policies, unemployment, labour market flexibility, structural adjustment programs and social protection.\nHis best known book is the 2011 publication The Precariat: The New Dangerous Class, which has been translated into 25 languages."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Guy_Standing_at_Occupy_Washington_DC_2011_%28cropped_and_rotated%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Guy_Standing_at_Occupy_Washington_DC_2011_(cropped_and_rotated).jpg",
+    "file": "File:Guy Standing at Occupy Washington DC 2011 (cropped and rotated).jpg",
+    "artist": "Geneva2009",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 437,
+    "height": 582,
+    "ok": true
+   },
+   "second_source": {
+    "name": "eteron.org",
+    "url": "https://eteron.org/en/guy-standing-to-be-in-the-precariat-is-like-running-on-sinking-sand/",
+    "title": "Guy Standing: “To be in the precariat is like running on sinking sand” - ETERON",
+    "matched": [
+     "standing",
+     "somehow",
+     "there",
+     "happened"
+    ]
+   }
+  },
+  {
+   "id": "c47",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Auto-brewery syndrome: Like a microbrewery in your digestive system.",
+   "article": {
+    "title": "Auto-brewery syndrome",
+    "url": "https://en.wikipedia.org/wiki/Auto-brewery_syndrome",
+    "extract": "Auto-brewery syndrome (ABS) (also known as gut fermentation syndrome or endogenous ethanol fermentation) is an extremely rare and underdiagnosed medical condition characterized by the fermentation of ingested carbohydrates in the gastrointestinal tract caused by bacteria or fungi.\nIntoxicating amounts of ethanol are produced through endogenous fermentation within the digestive system. The organisms responsible for ABS include various yeasts and bacteria, including Saccharomyces cerevisiae, S. boulardii, Candida albicans, C. tropicalis, P. kudriavzevii, N. glabratus, C. parapsilosis, Kluyveromyces marxianus, Klebsiella pneumoniae, and Enterococcus faecium. These organisms undergo lactic acid fermentation or mixed acid fermentation pathways to produce an ethanol end product."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/2401_Components_of_the_Digestive_System.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2401_Components_of_the_Digestive_System.jpg",
+    "file": "File:2401 Components of the Digestive System.jpg",
+    "artist": "OpenStax College",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 936,
+    "height": 1185,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3484320"
+   }
+  },
+  {
+   "id": "c48",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "A Séance With Victor in Saint Peter Port, Guernsey",
+   "article": {
+    "title": "A Séance With Victor in Saint Peter Port, Guernsey",
+    "url": "https://www.atlasobscura.com/places/a-seance-with-victor",
+    "extract": "When the States of Guernsey resurfaced Market Street up to the bottom of Mill Street in 2019, they inlaid a Victor Hugo quotation directly into the granite paving celebrating the island where the French author spent fifteen years in political exile (1855–1870). Most passers-by cross the stone on their way toward High Street or Hauteville House without noticing a quieter digital ghost hovering dire"
+   },
+   "published": "Mon, 14 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c49",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Fjellet P-Hus (Fjellet Parking House or Fjellet Parking Tunnel) in Tromsø, Norway",
+   "article": {
+    "title": "Fjellet P-Hus (Fjellet Parking House or Fjellet Parking Tunnel) in Tromsø, Norway",
+    "url": "https://www.atlasobscura.com/places/fjellet-p-hus-fjellet-parking-house-or-fjellet-parking-tunnel",
+    "extract": "Fjellet P-Hus is a massive underground tunnel system which spans most of Tromsø, Norway's city center. It is currently used as a parking facility with car and pedestrian access throughout the city. The complex was originally constructed during the 1980s as a dual-use facility, built primarily to function as a Cold War-era nuclear/civil shelter during emergencies and secondarily as an everyday car "
+   },
+   "published": "Mon, 14 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c50",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Physicians’ Gallery in Edinburgh, Scotland",
+   "article": {
+    "title": "Physicians’ Gallery in Edinburgh, Scotland",
+    "url": "https://www.atlasobscura.com/places/physicians-gallery",
+    "extract": "This free museum is small but it's packed with interesting stories about the weird and wonderful history of medicine, as well as modern medicine, health and the human body. The Physicians' Gallery has two rooms. In the first you'll find the temporary exhibition, which can range from topics such as death, skin, blood and infectious diseases. In the second room you'll find the permanent gallery whic"
+   },
+   "published": "Mon, 14 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c51",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Historic Taftsville Covered Bridge in Woodstock, Vermont",
+   "article": {
+    "title": "Historic Taftsville Covered Bridge in Woodstock, Vermont",
+    "url": "https://www.atlasobscura.com/places/historic-taftsville-covered-bridge",
+    "extract": "Just east of picturesque Woodstock, Vermont, sits the Historic Taftsville Covered Bridge. Truly one of the most beautiful and widely photographed covered bridges in the U.S. Built in 1836 by local resident Solomon Emmons III, it took the place of three previous iterations that had been lost to severe floods in 1807, 1811, and 1828. Unlike its predecessors that used standardized, patented designs, "
+   },
+   "published": "Mon, 14 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c52",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "AO’s Most Viral Reddit Moments of 2026",
+   "article": {
+    "title": "AO’s Most Viral Reddit Moments of 2026",
+    "url": "https://www.atlasobscura.com/articles/viral-reddit-moments-2026",
+    "extract": "We’re big Reddit fans here at Atlas Obscura. There’s no better place for discussing the world’s weirdest and most wonderful places, and we’re lucky enough that, from time to time, our stories make waves across the platform. In 2026, AO readers flocked to Reddit with tales of oyster-obsessed New Yorkers, tight-lipped weathermen, and umbrella shamers (yes, that was a real thing). We’re so honored th"
+   },
+   "published": "Sat, 12 Dec 2026 12:02:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c53",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam",
+   "article": {
+    "title": "Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam",
+    "url": "https://www.atlasobscura.com/places/puppy-farm-nong-tr-i-cun",
+    "extract": "Da Lat sits 1,500 meters up in Vietnam's Central Highlands, cool enough to be called the city of eternal spring, but it never snows here. That hasn't stopped one hillside farm in the Mang Lin pine forest from building its own winter. Puppy Farm started as a place to meet dogs, and it still is: more than 100 of them from 36 breeds, many happy to shake a paw or stand on their hind legs for a photo. "
+   },
+   "published": "Fri, 11 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c54",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Chu Dang Ya Volcano in Bien Ho, Vietnam",
+   "article": {
+    "title": "Chu Dang Ya Volcano in Bien Ho, Vietnam",
+    "url": "https://www.atlasobscura.com/places/chu-dang-ya-volcano",
+    "extract": "Rising silently above the basalt plains of Gia Lai, Chu Dang Ya presents a mesmerizing geological juxtaposition of violent ancient origins and serene highland life. Millions of years ago, this land was a raging inferno of molten magma, leaving behind an extraordinary volcanic complex defined by three massive, adjacent funnel-shaped craters. Known in the indigenous Jrai language as the \"wild ginger"
+   },
+   "published": "Fri, 11 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c55",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Tikaboo Valley in Nevada",
+   "article": {
+    "title": "Tikaboo Valley in Nevada",
+    "url": "https://www.atlasobscura.com/places/tikaboo-valley",
+    "extract": "Along a dusty desert backroad in southern Nevada lies the convergence zone of two diverging species of yuccas. Tikaboo Valley is the sole meeting point of eastern and western Joshua trees. Western Joshua trees (yucca brevifolia), like those in Joshua Tree National Park, are found in the Mojave Desert regions of eastern California and western Nevada. Eastern Joshua trees (yucca jaegeriana) are pres"
+   },
+   "published": "Fri, 11 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c56",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Museu da Fábrica da Baleia do Boqueirão in Santa Cruz das Flores, Portugal",
+   "article": {
+    "title": "Museu da Fábrica da Baleia do Boqueirão in Santa Cruz das Flores, Portugal",
+    "url": "https://www.atlasobscura.com/places/museu-da-fabrica-da-baleia-do-boqueirao",
+    "extract": "This museum gives you the history of the industry as well as the stories of the people involved in both Portuguese and English. There is a lifesize sperm whale mid-process in front of the building to give you a perspective of the giants these hunters were after. All of the equipment used in the factory is still there as are replicas of boats. The stories link the island of Flores with other whalin"
+   },
+   "published": "Fri, 11 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Kurukuru Wanko in Tokyo, Japan",
+   "article": {
+    "title": "Kurukuru Wanko in Tokyo, Japan",
+    "url": "https://www.atlasobscura.com/places/kurukuru-wanko",
+    "extract": "Wanko soba is an eating custom from Iwate Prefecture in northern Japan, said to have been passed down for around 400 years in the Hanamaki area. Traditionally, a server stands beside each diner and flips a single mouthful of soba into their bowl the moment it's empty, again and again, until the diner surrenders by closing the lid. On the fifth floor of a building in Tokyo's Kabukicho district, Kur"
+   },
+   "published": "Fri, 11 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Hong Kong Railway Museum in Hong Kong",
+   "article": {
+    "title": "Hong Kong Railway Museum in Hong Kong",
+    "url": "https://www.atlasobscura.com/places/hong-kong-railway-museum",
+    "extract": "When passing between Tai Po Market and Tai Wo stations on the MTR's East Rail line, passengers might notice several older trains and carriages off to the side on a separate piece of track. These retired pieces of rolling stock are part of the exhibits at the Hong Kong Railway Museum, which occupies the former Tai Po Market train station. The beautiful main station building was completed in 1913 an"
+   },
+   "published": "Fri, 11 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Stoney Hill School in Fredonia, Wisconsin",
+   "article": {
+    "title": "Stoney Hill School in Fredonia, Wisconsin",
+    "url": "https://www.atlasobscura.com/places/stoney-hill-school",
+    "extract": "In this small schoolhouse a teacher turned an assignment into what is now the national holiday of Flag Day in the United States. The first united states flag was adopted by the second continental congress on June 14, 1777. The first flag resolution stated “That the flag of the thirteen United States be thirteen stripes, alternate red and white; that the union be thirteen stars, white in a blue fie"
+   },
+   "published": "Thu, 10 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "6 U.S. Christmas Markets That Look Like They're Straight Out of Europe",
+   "article": {
+    "title": "6 U.S. Christmas Markets That Look Like They're Straight Out of Europe",
+    "url": "https://www.mentalfloss.com/geography/wanderlust/u-s-christmas-markets-look-like-europe?utm_source=RSS",
+    "extract": "One stroll through these Christmas markets will make you feel like you were transported across the pond for the holidays!"
+   },
+   "published": "Mon, 14 Dec 2026 23:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Cursed Christmas Eve Cocktails That Sobered New York in 1926",
+   "article": {
+    "title": "The Cursed Christmas Eve Cocktails That Sobered New York in 1926",
+    "url": "https://www.mentalfloss.com/holidays/christmas/christmas-eve-poisonings-new-york-1926?utm_source=RSS",
+    "extract": "How government-spiked industrial alcohol turned 1926 Christmas Eve drinks lethal across NYC—and fueled public backlash against Prohibition."
+   },
+   "published": "Mon, 14 Dec 2026 22:26:29 +0000",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Christmas Party Game Victorians Played With Burning Raisins",
+   "article": {
+    "title": "The Christmas Party Game Victorians Played With Burning Raisins",
+    "url": "https://www.mentalfloss.com/holidays/christmas/snap-dragon-victorian-christmas-game-burning-raisins?utm_source=RSS",
+    "extract": "Long before modern safety warnings, 19th-century revelers celebrated Christmas Eve by plunging bare hands into flaming brandy to snatch burning raisins. Here’s the bizarre history of snap-dragon—and why almost nobody actually got burned."
+   },
+   "published": "Mon, 14 Dec 2026 19:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "5 Creepy Christmas Traditions From Around the World",
+   "article": {
+    "title": "5 Creepy Christmas Traditions From Around the World",
+    "url": "https://www.mentalfloss.com/holidays/christmas/creepy-christmas-traditions-around-the-world?utm_source=RSS",
+    "extract": "From spiders being hung on Christmas trees in Ukraine to tales of a vicious cat prowling around Iceland, these five unusual holiday traditions are stranger than you might expect!"
+   },
+   "published": "Sun, 13 Dec 2026 17:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Why Do We Celebrate Christmas Eve? The History Behind the Holiday",
+   "article": {
+    "title": "Why Do We Celebrate Christmas Eve? The History Behind the Holiday",
+    "url": "https://www.mentalfloss.com/holidays/why-we-celebrate-christmas-eve-history-behind-holiday?utm_source=RSS",
+    "extract": "The origins, traditions, and historical significance of the day before Christmas."
+   },
+   "published": "Mon, 14 Dec 2026 16:59:58 +0000",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Christmas Dishes and Drinks You’d Find on a Wealthy Gilded Age Dinner Table",
+   "article": {
+    "title": "The Christmas Dishes and Drinks You’d Find on a Wealthy Gilded Age Dinner Table",
+    "url": "https://www.mentalfloss.com/holidays/christmas/christmas-food-drinks-gilded-age-dinner?utm_source=RSS",
+    "extract": "Some courses are still popular at holiday dinners today. Read more about eight dishes and drinks you’d find at a Gilded Age Christmas dinner."
+   },
+   "published": "Mon, 14 Dec 2026 13:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "10 Things Jane Austen's Characters Did for Fun Before Television Existed",
+   "article": {
+    "title": "10 Things Jane Austen's Characters Did for Fun Before Television Existed",
+    "url": "https://www.mentalfloss.com/literature/authors/things-jane-austen-characters-did-fun-before-television?utm_source=RSS",
+    "extract": "\"A woman must have a thorough knowledge of music, singing, drawing, dancing, and the modern languages...\""
+   },
+   "published": "Sun, 13 Dec 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Career Dick Van Dyke Dreamed of Pursuing Before Becoming an Actor",
+   "article": {
+    "title": "The Career Dick Van Dyke Dreamed of Pursuing Before Becoming an Actor",
+    "url": "https://www.mentalfloss.com/entertainment/career-dick-van-dyke-dreamed-before-becoming-actor?utm_source=RSS",
+    "extract": "Though his career path evolved from his childhood dream, Dick Van Dyke always wanted to be an entertainer."
+   },
+   "published": "Sun, 13 Dec 2026 21:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Best American Cities to Celebrate New Year's Eve, Mapped",
+   "article": {
+    "title": "The Best American Cities to Celebrate New Year's Eve, Mapped",
+    "url": "https://www.mentalfloss.com/geography/cities/best-american-cities-celebrate-new-year-s-eve-mapped?utm_source=RSS",
+    "extract": "If you're planning to ditch your couch for the crowds and countdowns this year, consider celebrating in one of these fun cities!"
+   },
+   "published": "Sun, 13 Dec 2026 15:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Dick Van Dyke Is Turning 101—Here's What the World Looked Like When He Was Born",
+   "article": {
+    "title": "Dick Van Dyke Is Turning 101—Here's What the World Looked Like When He Was Born",
+    "url": "https://www.mentalfloss.com/history/dick-van-dyke-101-what-world-looked-like-born?utm_source=RSS",
+    "extract": "Dick Van Dyke turns 101 on December 13, 2026. From silent movies and unnumbered highways to pre-TV living rooms, here is what the world looked like in 1925."
+   },
+   "published": "Sat, 12 Dec 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Christmas Classic That Became the First Song Played in Space",
+   "article": {
+    "title": "The Christmas Classic That Became the First Song Played in Space",
+    "url": "https://www.mentalfloss.com/holidays/christmas/christmas-classic-first-song-played-space?utm_source=RSS",
+    "extract": "An instrumental rendition of the song was played in space in 1965."
+   },
+   "published": "Sat, 12 Dec 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The States With the Most—And Least—Hours of Sunlight on the Shortest Day of the Year",
+   "article": {
+    "title": "The States With the Most—And Least—Hours of Sunlight on the Shortest Day of the Year",
+    "url": "https://www.mentalfloss.com/geography/maps/states-most-least-hours-sunlight-shortest-day?utm_source=RSS",
+    "extract": "Check in to see how many hours of sunlight you can expect in your state on December 21, which marks the winter solstice."
+   },
+   "published": "Sat, 12 Dec 2026 19:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "After 20 Years of Work, the Fourth and Largest Guggenheim Museum Opens Its Doors in Abu Dhabi",
+   "article": {
+    "title": "After 20 Years of Work, the Fourth and Largest Guggenheim Museum Opens Its Doors in Abu Dhabi",
+    "url": "https://www.smithsonianmag.com/smart-news/after-20-years-of-work-the-fourth-and-largest-guggenheim-museum-opens-its-doors-in-abu-dhabi-180990048/",
+    "extract": "The contemporary art museum designed by architect Frank Gehry, who died last year, showcases more than 1,300 artworks across 28 galleries. Like the other Guggenheims, the building itself is a work of art"
+   },
+   "published": "Mon, 14 Dec 2026 21:19:06 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A 36-Year-Old Missouri Man Died After Eating a Cheesesteak. It's the Second U.S. Death Linked to a Rare Red Meat Allergy Caused by Ticks",
+   "article": {
+    "title": "A 36-Year-Old Missouri Man Died After Eating a Cheesesteak. It's the Second U.S. Death Linked to a Rare Red Meat Allergy Caused by Ticks",
+    "url": "https://www.smithsonianmag.com/smart-news/a-36-year-old-missouri-man-died-after-eating-a-cheesteak-its-the-second-us-death-linked-to-a-rar-red-meat-allergy-caused-by-ticks-180990050/",
+    "extract": "The allergy, called alpha-gal syndrome, can be tough to diagnose, as symptoms like abdominal pain tend to show up several hours after consuming reaction-triggering food"
+   },
+   "published": "Mon, 14 Dec 2026 19:42:19 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "This Looted Bronze Sculpture of a Dancing, Eight-Headed Buddhist Deity Is Heading Back to Cambodia After Nearly Three Decades in Chicago",
+   "article": {
+    "title": "This Looted Bronze Sculpture of a Dancing, Eight-Headed Buddhist Deity Is Heading Back to Cambodia After Nearly Three Decades in Chicago",
+    "url": "https://www.smithsonianmag.com/smart-news/this-looted-bronze-sculpture-of-a-dancing-eight-headed-buddhist-deity-is-heading-back-to-cambodia-after-nearly-three-decades-in-chicago-180990047/",
+    "extract": "The Art Institute of Chicago proactively contacted federal prosecutors after examining the provenance of \"Dancing Hevajra,\" a sculpture acquired in 1997 from a dealer later indicted for smuggling Cambodian antiquities"
+   },
+   "published": "Mon, 14 Dec 2026 19:07:08 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Did Astronomers Find the First Known Moons Beyond Our Solar System? New Detections Point to the 'Best Exomoon Candidates to Date'",
+   "article": {
+    "title": "Did Astronomers Find the First Known Moons Beyond Our Solar System? New Detections Point to the 'Best Exomoon Candidates to Date'",
+    "url": "https://www.smithsonianmag.com/smart-news/did-astronomers-find-the-first-known-moons-beyondo-our-solar-system-new-detections-point-to-the-best-exomoon-candidates-to-date-180990023/",
+    "extract": "A team of researchers used an exoplanet-hunting technique to search for distant moons orbiting young “rogue” planets, which don’t have host stars. They found three strong candidates"
+   },
+   "published": "Mon, 14 Dec 2026 17:53:51 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Archaeologists Found Hundreds of Skulls Buried Beneath a Roman Amphitheater in Spain. The Bones May Belong to Victims of a 209 B.C.E. Massacre",
+   "article": {
+    "title": "Archaeologists Found Hundreds of Skulls Buried Beneath a Roman Amphitheater in Spain. The Bones May Belong to Victims of a 209 B.C.E. Massacre",
+    "url": "https://www.smithsonianmag.com/smart-news/archaeologists-found-hundreds-of-skulls-buried-beneath-a-roman-amphitheater-in-spain-the-bones-may-belong-to-victims-of-a-209-bce-massacre-180990035/",
+    "extract": "Excavations in Cartagena unearthed at least 390 human skulls and 22 horse skulls. Researchers suspect that the mass grave is connected to Scipio Africanus' conquest of Qart Hadasht during the Second Punic War"
+   },
+   "published": "Mon, 14 Dec 2026 17:16:25 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "These Deep-Sea Snails Decorate Their Shells—and They're Very Picky About Their Accessories, Study Suggests",
+   "article": {
+    "title": "These Deep-Sea Snails Decorate Their Shells—and They're Very Picky About Their Accessories, Study Suggests",
+    "url": "https://www.smithsonianmag.com/smart-news/these-deep-sea-snails-decorate-their-shells-and-theyre-very-picky-about-their-accessories-study-suggests-180990016/",
+    "extract": "Carrier snails go to great lengths to choose which objects they embed in their shells, a process that can take up to ten hours. Different species also seem to sport different styles"
+   },
+   "published": "Mon, 14 Dec 2026 16:13:29 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Archaeologists Kept Finding Mysterious, Doughy Blobs in the Amazon. What They Thought Was Fungus Turned Out to Be Centuries-Old Loaves of Bread",
+   "article": {
+    "title": "Archaeologists Kept Finding Mysterious, Doughy Blobs in the Amazon. What They Thought Was Fungus Turned Out to Be Centuries-Old Loaves of Bread",
+    "url": "https://www.smithsonianmag.com/smart-news/archaeologists-kept-finding-mysterious-doughy-blobs-in-the-amazon-what-they-thought-was-fungus-turned-out-to-be-centuries-old-loaves-of-bread-180990042/",
+    "extract": "New research confirms that Indigenous residents of the Amazon have a long and independent tradition of making bread out of ingredients like maize, palm fruit, peppers and cassava"
+   },
+   "published": "Mon, 14 Dec 2026 15:02:14 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Neil the Seal Has Caused So Much Chaos in Tasmania That the Australian State Just Released a 27-Page Management Plan",
+   "article": {
+    "title": "Neil the Seal Has Caused So Much Chaos in Tasmania That the Australian State Just Released a 27-Page Management Plan",
+    "url": "https://www.smithsonianmag.com/smart-news/neil-the-seal-has-caused-so-much-chaos-in-tasmania-that-the-australian-state-just-released-a-27-page-management-plan-180989995/",
+    "extract": "The government put the system in place to protect both the pinniped and the public"
+   },
+   "published": "Fri, 11 Dec 2026 22:30:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Punch, the Lonely Monkey Who Clung to His Stuffed Animal Toy After Being Abandoned by His Mother, Has Died in Japan",
+   "article": {
+    "title": "Punch, the Lonely Monkey Who Clung to His Stuffed Animal Toy After Being Abandoned by His Mother, Has Died in Japan",
+    "url": "https://www.smithsonianmag.com/smart-news/punch-the-lonely-monkey-who-clung-to-his-stuffed-animal-toy-after-being-abandoned-by-his-mother-has-died-in-japan-180990026/",
+    "extract": "Veterinarians are still determining the cause of death. But an examination of the 16-month-old Japanese macaque's feces earlier this week revealed he was suffering from balantidiasis, an intestinal parasitic infection"
+   },
+   "published": "Fri, 11 Dec 2026 21:53:29 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "The Records of the World Went Digital. But in the Age of Cyberattacks and Deepfakes, One Camera Company Is Manifesting a Microfilm Revival",
+   "article": {
+    "title": "The Records of the World Went Digital. But in the Age of Cyberattacks and Deepfakes, One Camera Company Is Manifesting a Microfilm Revival",
+    "url": "https://www.smithsonianmag.com/smart-news/the-records-of-the-world-went-digital-but-in-the-age-of-cyberattacks-and-deepfakes-one-camera-company-is-manifesting-a-microfilm-revival-180990024/",
+    "extract": "Kodak announced the relaunch of its microfilm line, which it discontinued just three years ago. It boasts a 500-year lifespan at a time when digital records appear increasingly vulnerable"
+   },
+   "published": "Fri, 11 Dec 2026 21:51:53 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "These Strange Twin Cyclones Were Spinning in Opposite Directions Next to Each Other on Either Side of the Equator",
+   "article": {
+    "title": "These Strange Twin Cyclones Were Spinning in Opposite Directions Next to Each Other on Either Side of the Equator",
+    "url": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/",
+    "extract": "Scientists have never seen a cyclone—also called a hurricane or typhoon, depending on location—cross the Equator. But two of these swirling tropical storms, named Bertrand and Kaani, got awfully close to Earth's midline in the Indian Ocean"
+   },
+   "published": "Fri, 11 Dec 2026 21:00:37 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Philadelphia's Penn Museum Overhauls Its Ancient Egyptian Gallery to 'Humanize the Ancient Egyptians,' Pharaohs and Fishermen Alike",
+   "article": {
+    "title": "Philadelphia's Penn Museum Overhauls Its Ancient Egyptian Gallery to 'Humanize the Ancient Egyptians,' Pharaohs and Fishermen Alike",
+    "url": "https://www.smithsonianmag.com/smart-news/philadelphia-penn-museum-overhauls-its-ancient-egyptian-gallery-to-humanize-the-ancient-egyptians-pharaohs-and-fishermen-alike-180990022/",
+    "extract": "While the centerpiece of the revamped gallery is a monumental, 4,300-year-old tomb, the museum is aiming to highlight the lives, relationships, desires and daily habits of everyday ancient Egyptians"
+   },
+   "published": "Fri, 11 Dec 2026 19:37:26 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+   "article": {
+    "title": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/06/krol-leopold-ii-jak-belgijski-monarcha-zdobyl-prywatna-kolonie-w-afryce/",
+    "extract": "Pod płaszczykiem niesienia pomocy humanitarnej i cywilizowania Afryki Leopold II stworzył własne kolonialne imperium. W realizacji jego ambicji ważną rolę odegrali Brytyjczycy. Dlaczego Londyn przez lata przymykał oko na zbrodnie popełniane w Kongu? The post Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce? first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 06 Dec 2026 11:38:16 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+   "article": {
+    "title": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/mroczne-poczatki-ameryki-co-zastali-pasazerowie-mayflower/",
+    "extract": "W listopadzie 1620 roku do wybrzeży Ameryki dotarł słynny statek Mayflower. Zamiast tętniących życiem indiańskich osad angielscy pielgrzymi zastali opuszczone domy, puste pola i ludzkie szczątki. Zaledwie kilka lat wcześniej Europejczycy opisywali tę krainę jako raj na ziemi. Co się wydarzyło? The post Mroczne początki Ameryki. Co zastali pasażerowie Mayflower? first appeared on CiekawostkiHistory"
+   },
+   "published": "Sat, 05 Dec 2026 17:19:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+   "article": {
+    "title": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/seks-zakazany-przez-kosciol-kiedy-malzonkowie-musieli-zachowac-wstrzemiezliwosc/",
+    "extract": "W średniowieczu nawet małżonkowie nie mogli cieszyć się pełną swobodą w sypialni. Kościół określał, kiedy, w jaki sposób i w jakim celu wolno było współżyć. Lista zakazów i zaleceń była tak długa, że według niektórych historyków okresy wstrzemięźliwości mogły obejmować nawet osiem miesięcy w roku. The post Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość? first appe"
+   },
+   "published": "Sat, 05 Dec 2026 10:43:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+   "article": {
+    "title": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/cia-pomogla-zestrzelic-samolot-z-misjonarzami-potem-probowala-ukryc-prawde/",
+    "extract": "W kwietniu 2001 roku nad amazońską dżunglą doszło do tragedii. W ramach walki z przemytem narkotyków zestrzelono samolot, którym podróżowała rodzina amerykańskich misjonarzy. Początkowo CIA przedstawiała zdarzenie jako nieszczęśliwy wyjątek w doskonale prowadzonej operacji. W rzeczywistości za tragedią kryła się znacznie mroczniejsza historia. The post CIA pomogła zestrzelić samolot z misjonarzami"
+   },
+   "published": "Fri, 04 Dec 2026 17:19:37 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+   "article": {
+    "title": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/sowieckie-wyzwolenie-kulisy-agresji-na-polske-w-1939-roku/",
+    "extract": "17 września 1939 roku Armia Czerwona wkroczyła na terytorium Polski bez wypowiedzenia wojny. Sowiecka propaganda przedstawiała agresję jako misję wyzwoleńczą, która miała przynieść ludności pokój i bezpieczeństwo. Jednak już na kilka dni przed przekroczeniem polskiej granicy Stalin dysponował potężnymi siłami przygotowanymi do inwazji. Jak wyglądały kulisy tej rzekomo pokojowej operacji? The post "
+   },
+   "published": "Fri, 04 Dec 2026 16:40:05 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+   "article": {
+    "title": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/29/krwawa-sched%d0%b0-po-karolu-wielkim-bratobojcza-bitwa-pod-fontenoy/",
+    "extract": "„Ludwik Pobożny zmarł 20 czerwca 840 roku. Niemal dokładnie rok później jego synowie próbowali wzajemnie się pozabijać. Wszystko, co próbował zbudować, zostało zniweczone, a kruki i wilki ucztowały na ciałach Franków”. Ten cytat idealnie oddaje kontekst bitwy pod Fontenoy. The post Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 29 Nov 2026 14:54:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c92",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c93",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c94",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  },
+  {
+   "id": "c95",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+   "article": {
+    "title": "Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczono z pożądaniem?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/23/pokrzywy-biczowanie-i-upuszczanie-krwi-jak-dawniej-walczono-z-pozadaniem/",
+    "extract": "Przez stulecia pożądanie uważano za niebezpieczną pokusę, którą należało za wszelką cenę poskromić. Święci rzucali się w pokrzywy, duchowni poddawali się bolesnym umartwieniom, a lekarze zalecali upuszczanie krwi, zimne kąpiele i specjalne diety. Niektóre sposoby walki z popędem seksualnym były równie pomysłowe, co przerażające. The post Pokrzywy, biczowanie i upuszczanie krwi. Jak dawniej walczon"
+   },
+   "published": "Mon, 23 Nov 2026 20:29:15 +0000",
+   "image": null
+  }
+ ]
+}
