@@ -6,6 +6,108 @@ window.HYPERS_EDITIONS = {
     "luz": [
       {
         "region": "pl",
+        "published": "2026-12-15",
+        "who": "AJ the Polish American",
+        "initials": "AJ",
+        "category": "Akcja charytatywna",
+        "hype": 5,
+        "title": "AJ „wchodzi na Everest” na schodach w studiu. Zbiórka dla Fundacji Dajemy Dzieciom Siłę celuje już w milion złotych",
+        "summary": "AJ the Polish American od poniedziałku prowadzi całodobowy stream, w którym na maszynie ze schodami chce pokonać wysokość Mount Everestu, czyli 8849 m. Pieniądze idą do Fundacji Dajemy Dzieciom Siłę, a cel zbiórki podniesiono ze 100–500 tys. do miliona złotych.",
+        "body": [
+          "Adam „Josef” Modzelewski, w sieci AJ the Polish American, wystartował 14 grudnia z akcją „Wchodzę dla dzieci na Mount Everest”. Transmisja na żywo ruszyła w poniedziałek około południa na jego kanale YouTube i ma trwać do 96 godzin. W tym czasie AJ chce przejść na stepperze, czyli maszynie z ruchomymi schodami, dystans odpowiadający wysokości Everestu: 8849 metrów.",
+          "Zasady są proste: może na urządzeniu odpoczywać, siedzieć i spać, ale nie może z niego zejść. Pierwszym przystankiem było 237 metrów, czyli wysokość Pałacu Kultury i Nauki. Według Wirtualnej Polski w poniedziałek doszedł do 3514 m i tam „rozbił obóz”, a we wtorek przed południem naszemiasto.pl pisało już o prawie 4000 metrach.",
+          "Cała zbiórka na zrzutka.pl idzie do Fundacji Dajemy Dzieciom Siłę, która pomaga dzieciom i młodzieży doświadczającym przemocy. W pierwszej godzinie wpadło ponad 40 tys. zł. We wtorek rano licznik pokazywał ok. 700 tys. zł, a cel podniesiono do miliona. Naszemiasto.pl podało przed południem, że razem z zadeklarowanymi wpłatami zbiórka doszła do 1 mln zł.",
+          "Na streamie pojawiają się goście, m.in. Jan Błachowicz, który trenował razem z AJ-em. Dzień przed startem AJ wrzucił rolkę sugerującą, że wejdzie na Everest w cztery dni bez tlenu i Szerpów, co część osób wzięła na serio i krytykowała. AJ wyjaśnił, że żadnej wyprawy nie planuje, a „Everest” to wysokość do przejścia w studiu."
+        ],
+        "sources": [
+          {
+            "name": "Wirtualna Polska Turystyka",
+            "url": "https://turystyka.wp.pl/w-cztery-dni-ma-w-planie-pokonac-wysokosc-mount-everestu-zbiorka-juz-przekroczyla-zakladany-cel-7361808602937376a"
+          },
+          {
+            "name": "WP SportoweFakty",
+            "url": "https://sportowefakty.wp.pl/sportowybar/1289408/prowadzi-transmisje-24-godziny-na-dobe-zamierza-zebrac-milion-zlotych"
+          },
+          {
+            "name": "naszemiasto.pl",
+            "url": "https://glucholazy.naszemiasto.pl/aj-the-polish-american-probuje-zdobyc-wirtualny-mount-everest-i-pomoc-dzieciom-trwa-niezwykly-stream-charytatywny/ar/c1p2-29614031"
+          },
+          {
+            "name": "NowyMarketing",
+            "url": "https://nowymarketing.pl/influencer-aj-zdobywa-mount-everest-na-schodkach-za-wyzwaniem-stoi-szczytny-cel/"
+          },
+          {
+            "name": "Na Czasie / X",
+            "url": "https://x.com/naczasienews/status/2132447130455347576"
+          }
+        ],
+        "embed": "https://x.com/naczasienews/status/2132447130455347576",
+        "caption": {
+          "credit": "Na Czasie / X",
+          "text": "Wpis Na Czasie z trwającej transmisji: AJ idzie na stepperze dystans równy wysokości Everestu w ramach akcji dla Fundacji Dajemy Dzieciom Siłę. Post pokazuje, jak wygląda całe wyzwanie w studiu."
+        },
+        "noImage": "nie udało się potwierdzić identyfikatora transmisji AJ na YouTube (brak dostępu do strony filmu), więc bez kadru",
+        "insta": {
+          "tytul": "AJ idzie na „Everest” po schodach w studiu, a zbiórka dla dzieci jest już blisko miliona",
+          "opis": "Stream trwa całą dobę, do przejścia ma 8849 m na stepperze. Wszystko idzie do Fundacji Dajemy Dzieciom Siłę 💪"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-15",
+        "who": "Kai Cenat",
+        "initials": "KC",
+        "category": "Stream",
+        "hype": 4,
+        "title": "Obsada „Avengers: Doomsday” wpadła na stream Kai Cenata. Aktorzy po premierze opowiadali, jak to przeżyli",
+        "summary": "Kai Cenat zakończył maraton filmów Marvela wizytą kilkunastu aktorów „Avengers: Doomsday” i Kevina Feige’a. Na premierze w Los Angeles 14 grudnia część obsady opowiadała, jak wspomina ten chaotyczny wieczór.",
+        "body": [
+          "Kai Cenat przez kilka dni oglądał na żywo 15 filmów Marvela w ramach maratonu zrobionego za zgodą Disneya. Według Kotaku oglądalność w szczycie przekroczyła 300 tys. osób, a streamer przy części „Avengers” przysypiał przed kamerą.",
+          "Na finał, w sobotę 12 grudnia, do jego studia przyszło kilkanaście osób z obsady „Avengers: Doomsday”, m.in. Robert Downey Jr., Chris Evans i Kelsey Grammer, a jako pierwszy pojawił się szef Marvel Studios Kevin Feige. Gdy w pokoju zrobiło się głośno, Cenat ostro kazał wszystkim być cicho, a potem przeprosił. Feige podarował mu czapkę dostępną tylko dla ekipy filmu. Transmisja skończyła się, gdy Downey zaczął klikać w komputer streamera.",
+          "O wizytę pytano aktorów na światowej premierze filmu w Los Angeles 14 grudnia. Anthony Mackie przyznał, że nie do końca rozumiał, co się dzieje. Sebastian Stan porównał atmosferę do imprezy albo pogrzebu, a Wyatt Russell nazwał to najbardziej nietypowym przystankiem w swoim życiu. Channing Tatum powiedział, że czasem ogląda klipy ze streamów Cenata, a Simu Liu, że dobrze się bawił.",
+          "„Avengers: Doomsday” wchodzi do kin w USA w piątek 18 grudnia."
+        ],
+        "sources": [
+          {
+            "name": "Kai Cenat Live / YouTube",
+            "url": "https://www.youtube.com/watch?v=o7RZhs3tSPo",
+            "origin": true
+          },
+          {
+            "name": "Just Jared",
+            "url": "https://justjared.com/2026/12/14/avengers-doomsday-cast-reacts-kai-cenat-livestream"
+          },
+          {
+            "name": "Kotaku",
+            "url": "https://kotaku.com/doomsday-cast-caps-off-kai-cenats-avengers-marathon-despite-the-streamer-dozing-off-halfway-through-2001008171"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=o7RZhs3tSPo",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/o7RZhs3tSPo/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/o7RZhs3tSPo/hqdefault.jpg",
+          "credit": "Kai Cenat Live / YouTube",
+          "href": "https://www.youtube.com/watch?v=o7RZhs3tSPo",
+          "alt": "Miniatura nagrania z kanału Kai Cenat Live z wizyty obsady Avengers: Doomsday",
+          "caption": "Kadr z nagrania z kanału Kai Cenat Live, w którym obsada „Avengers: Doomsday” odwiedza streamera na finał maratonu Marvela."
+        },
+        "caption": {
+          "credit": "Kai Cenat Live / YouTube",
+          "text": "Nagranie z kanału Kai Cenat Live z finału maratonu, gdy do studia weszła obsada „Avengers: Doomsday”. To o tym wieczorze aktorzy opowiadali dwa dni później na premierze w Los Angeles."
+        },
+        "ig": [
+          "kaicenat"
+        ],
+        "insta": {
+          "tytul": "Downey Jr., Evans i reszta Avengersów wpadli do Kai Cenata na stream",
+          "opis": "Kai kazał im być cicho, a Downey na koniec poklikał mu w komputer i stream się skończył. Na premierze aktorzy dalej to wspominali."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
         "published": "2026-12-14",
         "who": "Arkadikuss",
         "initials": "AR",
@@ -182,6 +284,293 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-15",
+        "who": "Australia",
+        "initials": "AU",
+        "category": "Przyroda",
+        "hype": 4,
+        "title": "Australijska gąsienica nosi na głowie wieżę ze swoich starych głów",
+        "summary": "Gąsienica ćmy Uraba lugens po każdej wylince zostawia sobie na głowie dawną puszkę głowową. Przez ten stos nazywa się ją „mad hatterpillar”, od Szalonego Kapelusznika.",
+        "body": [
+          "Uraba lugens to ćma z Australii i Nowej Zelandii o rozpiętości skrzydeł 25–30 mm. Jej gąsienice żerują na liściach eukaliptusów i są uważane za groźnego szkodnika tych drzew.",
+          "Najbardziej znana jest z wyglądu gąsienicy: zamiast zrzucać starą osłonę głowy przy linieniu, zostawia ją na sobie, więc z czasem na głowie rośnie jej coraz wyższy „kapelusz”. Magazyn Wired nazwał ją przez to „The Mad Hatterpillar”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Uraba_lugens"
+          },
+          {
+            "name": "Wired",
+            "url": "https://www.wired.com/2014/01/the-mad-hatterpillar/"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Uraba_lugens_female.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Uraba_lugens_female.jpg",
+          "credit": "Birgit E. Rhode, Landcare Research New Zealand Ltd. / Wikimedia Commons, CC BY 4.0",
+          "alt": "Samica ćmy Uraba lugens z rozłożonymi szarymi skrzydłami",
+          "caption": "Dorosła samica Uraba lugens, czyli ćma, w którą zmienia się „gąsienica w kapeluszu”."
+        },
+        "caption": {
+          "credit": "Birgit E. Rhode / Wikimedia Commons",
+          "text": "Tak wygląda dorosła ćma Uraba lugens. Słynna jest jednak jej gąsienica, która nosi na głowie stos starych puszek głowowych."
+        },
+        "insta": {
+          "tytul": "Ta gąsienica nosi na głowie wszystkie swoje stare głowy",
+          "opis": "Po każdej wylince zostawia sobie starą osłonę głowy i robi się z tego wieża. Wołają na nią „mad hatterpillar”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-15",
+        "who": "Wybory",
+        "initials": "WY",
+        "category": "Społeczeństwo",
+        "hype": 4,
+        "title": "Na świecie w wyborach startowały już zwierzęta. Kot przez lata był honorowym burmistrzem miasteczka na Alasce",
+        "summary": "Kandydatury zwierząt to sposób na głos protestu albo satyrę na polityków. Czasem robi się to po prostu dla zabawy.",
+        "body": [
+          "Zwierzęta jako kandydaci w wyborach pojawiały się w wielu krajach. Najczęściej to forma protestu albo satyra na system polityczny, a czasem zwykły żart dla rozrywki.",
+          "Przepisy zwykle to utrudniają: wymagają, żeby kandydat był człowiekiem, albo stawiają warunki, których zwierzę nie spełni, jak czytelny podpis na formularzu czy pełnoletność. Najbardziej znanym „urzędnikiem” był kot Stubbs, honorowy burmistrz miasteczka Talkeetna na Alasce."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Non-human_electoral_candidate"
+          },
+          {
+            "name": "Bundeswahlleiterin",
+            "url": "https://www.bundeswahlleiterin.de/en/info/presse/mitteilungen/europawahl-2024/11_24_eingereichte-wahlvorschlaege.html"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Mayor_Stubbs.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Mayor_Stubbs.jpg",
+          "credit": "Jenni Konrad / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Rudy kot Stubbs, honorowy burmistrz Talkeetny",
+          "caption": "Kot Stubbs, honorowy burmistrz miasteczka Talkeetna na Alasce."
+        },
+        "caption": {
+          "credit": "Jenni Konrad / Wikimedia Commons",
+          "text": "Na zdjęciu kot Stubbs, najsłynniejszy zwierzęcy „burmistrz”. Pokazuje, że kandydatury zwierząt to nie tylko teoria."
+        },
+        "insta": {
+          "tytul": "W wyborach startowały już zwierzęta, a kot był burmistrzem na Alasce",
+          "opis": "Zwykle to protest albo żart z polityków. Kot Stubbs był honorowym burmistrzem miasteczka Talkeetna 🐈"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-15",
+        "who": "Wietnam",
+        "initials": "WI",
+        "category": "Architektura",
+        "hype": 4,
+        "title": "W Wietnamie jest pensjonat w kształcie wielkiego drzewa. Miejscowi mówią na niego „Szalony Dom”",
+        "summary": "Hằng Nga Guesthouse w Đà Lạt zaprojektowała architektka Đặng Việt Nga. Budynek przypomina ogromne drzewo z grzybami, zwierzętami i pajęczynami.",
+        "body": [
+          "Pensjonat Hằng Nga w wietnamskim mieście Đà Lạt jest powszechnie nazywany „Crazy House”, czyli Szalony Dom. Zaprojektowała go i zbudowała architektka Đặng Việt Nga.",
+          "Cały budynek wygląda jak gigantyczne drzewo, w które wkomponowano rzeźby zwierząt, grzybów, pajęczyn i jaskiń. Prawie nie ma w nim prostych linii. Autorka przyznaje, że inspirował ją Antoni Gaudí, a odwiedzający porównują dom też do prac Dalego i Disneya."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/H%E1%BA%B1ng_Nga_Guesthouse"
+          },
+          {
+            "name": "Amazing Architecture",
+            "url": "https://amazingarchitecture.com/hospitality/crazy-house-in-vietnam-by-dang-viet-nga"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/HangNgaCrazyHouse3.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:HangNgaCrazyHouse3.jpg",
+          "credit": "Kelisi / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Fragment Crazy House w Đà Lạt o organicznych kształtach przypominających drzewo",
+          "caption": "„Szalony Dom” w Đà Lạt, czyli pensjonat Hằng Nga."
+        },
+        "caption": {
+          "credit": "Kelisi / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje fragment Crazy House: ściany jak pień i korzenie drzewa, bez prostych linii. Tak wygląda cały pensjonat."
+        },
+        "insta": {
+          "tytul": "W Wietnamie możesz nocować w domu, który wygląda jak wielkie drzewo",
+          "opis": "To „Crazy House” w Đà Lạt. Architektka inspirowała się Gaudím i prawie nie ma tam prostych ścian."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-15",
+        "who": "Australia",
+        "initials": "AU",
+        "category": "Pieniądze",
+        "hype": 4,
+        "title": "Australijski barman znalazł błąd w bankomatach i wypłacił 1,6 mln dolarów. Potem sam się przyznał w telewizji",
+        "summary": "W 2011 r. Dan Saunders z Wangaratty trafił na błąd w bankomatach NAB, który pozwalał wypłacać pieniądze bez limitu. Przez cztery i pół miesiąca uzbierał 1,6 mln dolarów australijskich.",
+        "body": [
+          "Dan Saunders, barman z australijskiego Wangaratta, w 2011 r. odkrył błąd w bankomatach banku National Australia Bank. Pozwalał on wypłacać dowolną kwotę dolarów australijskich.",
+          "Przez kolejne cztery i pół miesiąca Saunders wyciągnął w ten sposób 1,6 mln AUD. Na koniec sam ujawnił całą historię w programie telewizyjnym „A Current Affair”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Dan_Saunders_ATM_glitch"
+          },
+          {
+            "name": "VICE",
+            "url": "https://www.vice.com/en/article/this-australian-bartender-dan-saunders-found-an-atm-bank-glitch-hack-and-blew-16-million-dollars/"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Just_an_ATM_%286624824597%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Just_an_ATM_(6624824597).jpg",
+          "credit": "Michael Coghlan from Adelaide, Australia / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Bankomat w Australii",
+          "caption": "Bankomat w Adelaide. Saunders korzystał z błędu w bankomatach banku NAB."
+        },
+        "caption": {
+          "credit": "Michael Coghlan / Wikimedia Commons",
+          "text": "Zwykły australijski bankomat. Przez błąd w takich maszynach jeden barman wypłacał pieniądze bez limitu przez kilka miesięcy."
+        },
+        "insta": {
+          "tytul": "Barman znalazł błąd w bankomatach i wypłacił 1,6 mln dolarów",
+          "opis": "Działało to przez cztery i pół miesiąca. Na koniec sam się przyznał w telewizji 🏧"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-15",
+        "who": "Phonk",
+        "initials": "PH",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Phonk, który słychać dziś w tysiącach edytów, wymyślił raper z Miami SpaceGhostPurrp",
+        "summary": "SpaceGhostPurrp to amerykański raper i producent z Miami. To jemu przypisuje się nazwę i początki phonku.",
+        "body": [
+          "Markese Rolle, znany jako SpaceGhostPurrp, to raper i producent z Miami na Florydzie. Założył nieistniejącą już grupę Raider Klan, w której zaczynali m.in. Denzel Curry i Pouya.",
+          "To jemu przypisuje się ukucie nazwy i zapoczątkowanie phonku, podgatunku hip-hopu, który po latach rozlał się po całym internecie jako podkład do krótkich filmów."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/SpaceGhostPurrp"
+          },
+          {
+            "name": "Miami New Times",
+            "url": "https://www.miaminewtimes.com/music/spaceghostpurrp-and-gunplay-will-stamp-carol-city-on-the-hip-hop-map-or-die-tryin-6393228"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/SpaceGhostPurrp_2013.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:SpaceGhostPurrp_2013.jpg",
+          "credit": "7EVENSIQS / Wikimedia Commons, CC BY 3.0",
+          "alt": "Raper SpaceGhostPurrp w 2013 roku",
+          "caption": "SpaceGhostPurrp w 2013 roku."
+        },
+        "caption": {
+          "credit": "7EVENSIQS / Wikimedia Commons",
+          "text": "Na zdjęciu SpaceGhostPurrp, raper i producent z Miami, któremu przypisuje się wymyślenie phonku."
+        },
+        "insta": {
+          "tytul": "Phonk z twoich edytów wymyślił raper z Miami",
+          "opis": "Nazywa się SpaceGhostPurrp i to jemu przypisuje się nazwę i początki gatunku. Z jego ekipy wyszedł też Denzel Curry."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-15",
+        "who": "Die Glocke",
+        "initials": "DG",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Mit o nazistowskim „Dzwonie”, cudownej broni z antygrawitacją, pierwszy opisał polski dziennikarz",
+        "summary": "Die Glocke, czyli „Dzwon”, to zbiór mistyfikacji o rzekomej cudownej broni III Rzeszy. Pierwszy w pełni opisał go Igor Witkowski w książce z 2000 r.",
+        "body": [
+          "Die Glocke to rzekome urządzenie w kształcie dzwonu, nad którym mieli pracować naziści w latach 40. Zwolennicy teorii łączą je z okultyzmem, antygrawitacją i darmową energią. Historycy traktują całość jako mistyfikację.",
+          "Pierwszy w pełni opisał je polski dziennikarz Igor Witkowski w książce „Prawda o Wunderwaffe” z 2000 r., a spopularyzował brytyjski dziennikarz Nick Cook. „Dzwon” trafił potem m.in. do serialu „12 Monkeys” i serii Assassin’s Creed."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Die_Glocke_(conspiracy_theory)"
+          },
+          {
+            "name": "Jason Colavito",
+            "url": "http://www.jasoncolavito.com/blog/review-of-in-search-of-aliens-s01e02-nazi-time-travelers"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Die_Glocke_%28the_Nazi_Bell%29.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Die_Glocke_(the_Nazi_Bell).png",
+          "credit": "Zusurs / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Wyobrażenie urządzenia Die Glocke w kształcie dzwonu",
+          "caption": "Tak wyobrażają sobie „Dzwon” zwolennicy teorii."
+        },
+        "caption": {
+          "credit": "Zusurs / Wikimedia Commons",
+          "text": "Grafika pokazuje, jak zwolennicy teorii wyobrażają sobie Die Glocke. Urządzenia nigdy nie odnaleziono."
+        },
+        "insta": {
+          "tytul": "Mit o nazistowskim „Dzwonie” z antygrawitacją zaczął się od polskiej książki",
+          "opis": "Opisał go Igor Witkowski w 2000 r. Potem „Dzwon” trafił do seriali i Assassin’s Creed, choć to mistyfikacja."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-15",
+        "who": "Karaoke",
+        "initials": "KA",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Skacząca piłeczka nad tekstem piosenki, jak w karaoke, pojawiła się w kinie już w 1924 roku",
+        "summary": "Animowana piłeczka, która skacze po sylabach tekstu i podpowiada, kiedy śpiewać, ma ponad sto lat. Wymyślono ją dla widzów w kinie, żeby mogli śpiewać razem z filmem.",
+        "body": [
+          "„Bouncing ball” to animowana piłeczka, która skacze nad tekstem piosenki wyświetlanym w dolnej części ekranu i ląduje na każdej sylabie dokładnie wtedy, gdy trzeba ją zaśpiewać. Pomagała widzom śpiewać razem z muzyką na żywo albo z nagraniem.",
+          "Pomysł pochodzi z 1924 r. i z kreskówek z serii Song Car-Tunes braci Fleischerów. Dziś piłeczkę spotyka się głównie przy anglojęzycznych piosenkach, a w Japonii zamiast niej tekst zmienia kolor w trakcie śpiewania, jak w karaoke."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Bouncing_ball_(music)"
+          },
+          {
+            "name": "Fleischer Studios",
+            "url": "https://fleischerstudios.com/inkwellpart3"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Screen_Songs_bouncing_ball.gif",
+          "href": "https://commons.wikimedia.org/wiki/File:Screen_Songs_bouncing_ball.gif",
+          "credit": "Republic Pictures Inc. / Wikimedia Commons, Public domain",
+          "alt": "Animowana piłeczka skacząca nad tekstem piosenki w starej kreskówce",
+          "caption": "Skacząca piłeczka nad tekstem w kreskówce z serii Screen Songs."
+        },
+        "caption": {
+          "credit": "Republic Pictures Inc. / Wikimedia Commons",
+          "text": "Fragment starej kreskówki z serii Screen Songs: piłeczka skacze po słowach i pokazuje, kiedy śpiewać. Tak wyglądało „karaoke” w kinie."
+        },
+        "insta": {
+          "tytul": "Skacząca piłeczka nad tekstem piosenki ma już ponad 100 lat",
+          "opis": "Pierwszy raz pojawiła się w kinie w 1924 r., żeby widzowie mogli śpiewać razem z filmem 🎤"
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-15",

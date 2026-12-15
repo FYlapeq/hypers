@@ -2,12 +2,21 @@
 window.HYPERS_URLS = {
  "2026-12-15": {
   "luz": [
+   "artykuly/2026-12-15/aj-wchodzi-na-everest-na-schodach-w-studiu-zbiorka-dla-fundacji.html",
+   "artykuly/2026-12-15/obsada-avengers-doomsday-wpadla-na-stream-kai-cenata-aktorzy.html",
    "artykuly/2026-12-15/arkadikuss-o-powrocie-bioshocka-nowa-czesc-memento-mori-remake.html",
    "artykuly/2026-12-15/drwal-rebajlo-wzial-na-warsztat-zwiastun-serialu-o-harrym-potterze.html",
    "artykuly/2026-12-15/linus-tech-tips-anulowal-wszystkie-subskrypcje-chmurowe-i-przenosi.html",
    "artykuly/2026-12-15/avengers-doomsday-w-fortnite-w-trybie-reload-walczysz-po-stronie.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-15/australijska-gasienica-nosi-na-glowie-wieze-ze-swoich-starych-glow.html",
+   "artykuly/2026-12-15/na-swiecie-w-wyborach-startowaly-juz-zwierzeta-kot-przez-lata-byl.html",
+   "artykuly/2026-12-15/w-wietnamie-jest-pensjonat-w-ksztalcie-wielkiego-drzewa-miejscowi.html",
+   "artykuly/2026-12-15/australijski-barman-znalazl-blad-w-bankomatach-i-wyplacil-1-6-mln.html",
+   "artykuly/2026-12-15/phonk-ktory-slychac-dzis-w-tysiacach-edytow-wymyslil-raper-z-miami.html",
+   "artykuly/2026-12-15/mit-o-nazistowskim-dzwonie-cudownej-broni-z-antygrawitacja-pierwszy.html",
+   "artykuly/2026-12-15/skaczaca-pileczka-nad-tekstem-piosenki-jak-w-karaoke-pojawila-sie.html",
    "artykuly/2026-12-15/w-1946-r-wegrzy-wymieniali-400-kwadryliardow-pengo-na-jednego-forinta.html",
    "artykuly/2026-12-15/francuski-listonosz-przez-33-lata-zbieral-kamienie-na-trasie.html",
    "artykuly/2026-12-15/w-1955-r-wydano-ksiazke-w-ktorej-jest-tylko-milion-losowych-cyfr.html",
