@@ -1,5 +1,398 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-15": {
+    "date": "2026-12-15",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-14",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Arkadikuss o powrocie BioShocka: nowa część Memento Mori, remake jedynki i Judas Kena Levine'a",
+        "summary": "Arkadikuss zebrał w jednym filmie wszystko, co The Game Awards 2026 pokazało o BioShocku. Jest teaser nowej części, remake pierwszej gry na 2028 rok i kolekcja w Game Passie.",
+        "body": [
+          "Arkadikuss opublikował 14 grudnia film „BIOSHOCK WRACA”, w którym omawia zapowiedzi związane z serią z The Game Awards 2026.",
+          "Według opisu filmu pierwszy teaser BioShock Memento Mori pokazał zamarzniętą latarnię i ciała wokół niej, a po strzale śnieg zamienia się w tropiki. Grę robi studio Lightkeeper, czyli dawne Cloud Chamber Roda Fergusona. Twórca przypomina też zeszłoroczne przecieki o mroźnym mieście.",
+          "Drugą zapowiedzią jest remake pierwszego BioShocka od Certain Affinity, który ma wyjść na początku 2028 roku, czyli przed Memento Mori. BioShock: The Collection zmieniło się w Legacy Collection z darmową aktualizacją (60 klatek, nowe znajdźki i osiągnięcia) i trafiło do Game Passa.",
+          "Na koniec Arkadikuss omawia Judas od Ghost Story Games Kena Levine'a: reklamę technologii SOUL, statek Mayflower i system relacji, w którym sojusznicy pamiętają urazy. Premiera Judasa jest zapowiedziana na 2027 rok."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=VUu0h1SBWf0",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=VUu0h1SBWf0",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu, w którym Arkadikuss omawia zapowiedzi BioShocka z The Game Awards 2026. Rozdziały filmu prowadzą od Memento Mori przez remake jedynki po Judasa."
+        },
+        "insta": {
+          "tytul": "BioShock wraca na całego: nowa część, remake jedynki i Judas",
+          "opis": "Arkadikuss zebrał wszystko z The Game Awards. Remake pierwszego BioShocka ma wyjść na początku 2028, jeszcze przed Memento Mori."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/VUu0h1SBWf0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/VUu0h1SBWf0/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=VUu0h1SBWf0",
+          "alt": "Miniatura filmu Arkadikussa „BIOSHOCK WRACA”",
+          "caption": "Kadr z filmu Arkadikussa o zapowiedziach BioShocka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-14",
+        "who": "DRWAL Rębajło",
+        "initials": "DR",
+        "category": "Filmy i seriale",
+        "hype": 2,
+        "title": "DRWAL Rębajło wziął na warsztat zwiastun serialu o Harrym Potterze. „Zwiastun obiecuje, twórcy odlatują”",
+        "summary": "DRWAL Rębajło opublikował prawie półgodzinny materiał o zwiastunie serialowego Harry'ego Pottera i pomysłach jego twórców. W kilkanaście godzin film zebrał ok. 50 tys. wyświetleń.",
+        "body": [
+          "DRWAL Rębajło wrzucił 14 grudnia film „HARRY POTTER i WESOŁA TWÓRCZOŚĆ SHOWRUNNERÓW. Zwiastun obiecuje, twórcy odlatują”. Materiał trwa ok. 26 minut.",
+          "Jak wynika z tytułu, twórca ocenia zwiastun nowego serialu o Harrym Potterze dobrze, a zastrzeżenia ma do decyzji jego twórców.",
+          "Pod filmem widzowie żartują między innymi z tego, jak wygląda w serialu Snape grany przez Paapę Essiedu, i przypominają, że nową ekranizację zapowiadano jako wierniejszą książkom. Rano 15 grudnia (ok. 6:20) film miał ok. 50 tys. wyświetleń i ponad 270 komentarzy."
+        ],
+        "sources": [
+          {
+            "name": "DRWAL Rębajło / YouTube",
+            "url": "https://www.youtube.com/watch?v=YOjTEXDVzHw",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=YOjTEXDVzHw",
+        "caption": {
+          "credit": "DRWAL Rębajło / YouTube",
+          "text": "Miniatura filmu, w którym DRWAL Rębajło omawia zwiastun serialu o Harrym Potterze. Tytuł zapowiada krytykę twórców, nie samego zwiastuna."
+        },
+        "insta": {
+          "tytul": "DRWAL Rębajło rozłożył zwiastun serialowego Harry'ego Pottera",
+          "opis": "Zwiastun mu się podoba, gorzej z pomysłami twórców. Widzowie w komentarzach najwięcej mówią o nowym Snapie."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/YOjTEXDVzHw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/YOjTEXDVzHw/hqdefault.jpg",
+          "credit": "DRWAL Rębajło / YouTube",
+          "href": "https://www.youtube.com/watch?v=YOjTEXDVzHw",
+          "alt": "Miniatura filmu DRWALA Rębajło o serialu Harry Potter",
+          "caption": "Kadr z filmu DRWALA Rębajło o zwiastunie serialu."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-14",
+        "who": "Linus Tech Tips",
+        "initials": "LT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips anulował wszystkie subskrypcje chmurowe i przenosi dane na własny serwer",
+        "summary": "Linus Sebastian rezygnuje z chmury i stawia domowy serwer od zera na systemie HexOS. W kilkanaście godzin film obejrzało ponad 600 tys. osób.",
+        "body": [
+          "Na kanale Linus Tech Tips wyszedł 14 grudnia film „I Cancelled Every Cloud Subscription” (ok. 22 minuty).",
+          "Według opisu Linus zabezpieczył swoje dane na tymczasowym serwerze, żeby zacząć od nowa z czystą instalacją HexOS, systemu do domowych serwerów, i zobaczyć, jak korzysta się z niego jako zwykły użytkownik. Sprawdza przy tym maszyny wirtualne i aplikacje. W opisie twórcy zaznaczają, że „brzmi to trochę za łatwo”.",
+          "Rano 15 grudnia (ok. 6:20) film miał ponad 626 tys. wyświetleń i ok. 840 komentarzy. Widzowie żartują w nich z hasła „staruszek krzyczy na chmurę”."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=ERxntvNp4Kc",
+            "origin": true
+          },
+          {
+            "name": "Forum Linus Tech Tips",
+            "url": "https://linustechtips.com/topic/1645258-i-cancelled-every-cloud-subscription/"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=ERxntvNp4Kc",
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "Miniatura filmu o rezygnacji z chmury i przejściu na domowy serwer z HexOS. To kolejny odcinek, w którym Linus przebudowuje swój domowy sprzęt."
+        },
+        "insta": {
+          "tytul": "Linus z LTT rzucił wszystkie chmury i stawia własny serwer w domu",
+          "opis": "Dane przerzucił na tymczasowy serwer i zaczyna od zera na HexOS. Sam przyznaje, że brzmi to trochę za łatwo."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/ERxntvNp4Kc/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/ERxntvNp4Kc/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=ERxntvNp4Kc",
+          "alt": "Miniatura filmu Linus Tech Tips „I Cancelled Every Cloud Subscription”",
+          "caption": "Kadr z filmu Linus Tech Tips o rezygnacji z chmury."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-14",
+        "who": "Fortnite",
+        "initials": "FN",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Avengers: Doomsday w Fortnite. W trybie Reload walczysz po stronie Avengersów albo Doktora Dooma",
+        "summary": "Fortnite pokazał zwiastun wyspy Doomsday Island w trybie Reload, powiązanej z filmem Marvela. Krótki zwiastun ma prawie 900 tys. wyświetleń w niecałą dobę.",
+        "body": [
+          "Oficjalny kanał Fortnite opublikował 14 grudnia zwiastun „Doomsday x Fortnite Reload”. Według opisu gracze wybierają stronę: Avengersów albo Doktora Dooma.",
+          "Na nowej wyspie Doomsday Island są przedmioty z uniwersum Marvela: Stormbreaker, wizjer Cyclopsa i karty Gambita. Na mapie można też przejąć kocioł Doktora Dooma, który daje silniejszą wersję tej postaci.",
+          "Wracają lokacje Doom's Castle, Doomstadt i the Raft, a nowością jest X-Mansion. Tego samego dnia część twórców, m.in. Typical Gamer, nadawała na żywo z premiery „Avengers: Doomsday”. Rano 15 grudnia (ok. 6:20) zwiastun miał ok. 889 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Fortnite / YouTube",
+            "url": "https://www.youtube.com/shorts/3W4r9k3NP6k",
+            "origin": true
+          },
+          {
+            "name": "Typical Gamer / YouTube",
+            "url": "https://www.youtube.com/watch?v=_x60WaryjVU"
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/3W4r9k3NP6k",
+        "caption": {
+          "credit": "Fortnite / YouTube",
+          "text": "Kadr z oficjalnego zwiastuna Doomsday Island w Fortnite Reload. Zwiastun pokazuje wybór strony między Avengersami a Doktorem Doomem."
+        },
+        "ig": [
+          "fortnite"
+        ],
+        "insta": {
+          "tytul": "W Fortnite wybierasz: Avengersi albo Doktor Doom",
+          "opis": "Nowa wyspa w Reload ma Stormbreakera, karty Gambita i X-Mansion. Przejmiesz kocioł Dooma, to sam stajesz się mocniejszym Doomem."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/3W4r9k3NP6k/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/3W4r9k3NP6k/hqdefault.jpg",
+          "credit": "Fortnite / YouTube",
+          "href": "https://www.youtube.com/shorts/3W4r9k3NP6k",
+          "alt": "Kadr ze zwiastuna Doomsday x Fortnite Reload",
+          "caption": "Kadr z oficjalnego zwiastuna Fortnite."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-15",
+        "who": "Węgry",
+        "initials": "WĘ",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W 1946 r. Węgrzy wymieniali 400 kwadryliardów pengő na jednego forinta",
+        "summary": "Węgierska waluta pengő padła ofiarą najgorszej hiperinflacji w historii. Nowy forint był wart 4 z 29 zerami starych pengő.",
+        "body": [
+          "Pengő było walutą Węgier od 1927 do 31 lipca 1946 roku. Po II wojnie światowej ceny rosły tak szybko, że w szczycie, 10 lipca 1946 r., drożały o niemal 350% dziennie.",
+          "Bank wydrukował wtedy banknot o najwyższym nominale w historii: 100 trylionów pengő (1 z 20 zerami). Gdy w sierpniu wprowadzono forinta, jeden forint odpowiadał 400 kwadryliardom pengő."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Hungarian_peng%C5%91"
+          },
+          {
+            "name": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/highest-denomination-banknote"
+          },
+          {
+            "name": "MoneyWeek",
+            "url": "https://moneyweek.com/329219/10-july-1946-hungary-suffers-the-worlds-worst-hyperinflation"
+          }
+        ],
+        "caption": {
+          "credit": "Magyar Nemzeti Bank / Wikimedia Commons, domena publiczna",
+          "text": "Awers banknotu 100 milionów b.-pengő z 1946 roku. Nominały szły wtedy w miliony bilionów, bo pieniądz tracił wartość z godziny na godzinę."
+        },
+        "insta": {
+          "tytul": "Za jednego forinta trzeba było dać 400 kwadryliardów pengő",
+          "opis": "To Węgry w 1946 roku i najgorsza inflacja w historii. W szczycie ceny rosły o prawie 350% dziennie."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/HUP_100MB_1946_obverse.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:HUP_100MB_1946_obverse.jpg",
+          "credit": "Magyar Nemzeti Bank / Wikimedia Commons, domena publiczna",
+          "alt": "Węgierski banknot pengő z 1946 roku",
+          "caption": "Banknot 100 milionów b.-pengő z 1946 roku."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-15",
+        "who": "Francja",
+        "initials": "FR",
+        "category": "Architektura",
+        "hype": 4,
+        "title": "Francuski listonosz przez 33 lata zbierał kamienie na trasie i zbudował z nich pałac",
+        "summary": "Ferdinand Cheval w 1879 r. potknął się o dziwny kamień. Tak zaczął budowę Palais idéal, którą skończył w 1912 roku.",
+        "body": [
+          "Ferdinand Cheval (1836–1924) był listonoszem w Hauterives w departamencie Drôme. Podczas codziennych obchodów zbierał kamienie, a po pracy budował z nich w ogrodzie swój „Idealny Pałac”.",
+          "Budowa trwała 33 lata, od 1879 do 1912 roku. Za życia wyśmiewany, dziś Palais idéal uchodzi za wyjątkowy przykład architektury naiwnej. Od 1969 r. jest zabytkiem chronionym we Francji."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Ferdinand_Cheval"
+          },
+          {
+            "name": "France.fr",
+            "url": "https://www.france.fr/fr/article/palais-ideal-facteur-cheval-drome/"
+          }
+        ],
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "text": "Archiwalne zdjęcie Ferdinanda Chevala, listonosza z Hauterives. To on sam, z kamieni z trasy, zbudował Palais idéal."
+        },
+        "insta": {
+          "tytul": "Listonosz zbierał kamienie na trasie i po 33 latach miał z nich pałac",
+          "opis": "Ferdinand Cheval budował go po pracy od 1879 do 1912. Dziś to zabytek we Francji."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferdinand_Cheval.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Ferdinand_Cheval.jpg",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Archiwalne zdjęcie Ferdinanda Chevala",
+          "caption": "Ferdinand Cheval, listonosz i budowniczy Palais idéal."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-15",
+        "who": "Matematyka",
+        "initials": "MA",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "W 1955 r. wydano książkę, w której jest tylko milion losowych cyfr",
+        "summary": "„A Million Random Digits with 100,000 Normal Deviates” to dzieło RAND Corporation. Naukowcy naprawdę jej potrzebowali.",
+        "body": [
+          "W latach 40. i 50. fizycy i matematycy zaczęli masowo używać symulacji Monte Carlo, do których potrzeba ogromnej liczby losowych wartości. RAND Corporation wydał więc w 1955 r. książkę z milionem losowych cyfr.",
+          "Cyfry wygenerowała w 1947 r. elektroniczna „ruletka”, a potem jeszcze je przemieszano. Wcześniej największy taki zbiór, z 1939 r., miał tylko 100 tys. cyfr."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/A_Million_Random_Digits_with_100,000_Normal_Deviates"
+          },
+          {
+            "name": "RAND Corporation",
+            "url": "https://www.rand.org/pubs/monograph_reports/MR1418.html"
+          }
+        ],
+        "caption": {
+          "credit": "The RAND Corporation / Wikimedia Commons, domena publiczna",
+          "text": "Strona tytułowa wydania z 1955 roku. Dalej w książce są już tylko tabele cyfr."
+        },
+        "insta": {
+          "tytul": "Jest książka, w której jest tylko milion losowych cyfr. I tyle",
+          "opis": "Wydał ją RAND w 1955, bo naukowcy potrzebowali losowych liczb do symulacji. Cyfry wylosowała elektroniczna ruletka."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Title_page_of_1955_edition_of_A_Million_Random_Digits_with_100%2C000_Normal_Deviates.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Title_page_of_1955_edition_of_A_Million_Random_Digits_with_100,000_Normal_Deviates.jpg",
+          "credit": "The RAND Corporation / Wikimedia Commons, domena publiczna",
+          "alt": "Strona tytułowa książki A Million Random Digits z 1955 roku",
+          "caption": "Strona tytułowa książki z milionem losowych cyfr."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-15",
+        "who": "Brazylia",
+        "initials": "BR",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Na górze w Rio de Janeiro jest skała z „twarzą”. Niektórzy widzieli w niej napis Fenicjan",
+        "summary": "Pedra da Gávea ma wyżłobienia przypominające twarz i inskrypcję. Teorię o Fenicjanach w Brazylii obalono, a znaki są dziełem erozji.",
+        "body": [
+          "Pedra da Gávea to góra w lesie Tijuca w Rio de Janeiro. Nierównomierne wietrzenie skały stworzyło na jednej ścianie coś w rodzaju stylizowanej ludzkiej twarzy, a na innej znaki przypominające napis.",
+          "Bernardo de Azevedo da Silva Ramos twierdził, że to inskrypcja fenicka i dowód, że Fenicjanie dotarli do Ameryki przed Kolumbem. Pojawiały się też teorie o osadzie wikingów i UFO. Naukowcy uważają znaki za efekt erozji."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Archaeological_interest_of_Pedra_da_G%C3%A1vea"
+          },
+          {
+            "name": "csmonitor.com",
+            "url": "https://www.csmonitor.com/1982/1008/100889.html/(page)/2"
+          }
+        ],
+        "caption": {
+          "credit": "Parigot / Wikimedia Commons, domena publiczna",
+          "text": "Szczyt Pedra da Gávea z bliska. Na takiej zwietrzałej ścianie niektórzy dopatrywali się twarzy i fenickiego napisu."
+        },
+        "insta": {
+          "tytul": "W Rio jest skała z „twarzą”. Ktoś uznał, że to robota Fenicjan",
+          "opis": "Miał to być dowód, że dopłynęli do Brazylii przed Kolumbem. Okazało się, że to zwykła erozja."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Pedra_da_Gavea_proche.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Pedra_da_Gavea_proche.jpg",
+          "credit": "Parigot / Wikimedia Commons, domena publiczna",
+          "alt": "Skalny szczyt Pedra da Gávea w Rio de Janeiro",
+          "caption": "Pedra da Gávea w Rio de Janeiro."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-15",
+        "who": "Wielka Brytania",
+        "initials": "WB",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "Pewna Brytyjka 33 lata po śmierci Darwina ogłosiła, że wyparł się przed nią ewolucji",
+        "summary": "Lady Hope w 1915 r. opowiadała, że odwiedziła umierającego Darwina. Jego rodzina zaprzeczyła, a historia uchodzi za legendę.",
+        "body": [
+          "Elizabeth Reid Cotton, czyli Lady Hope (1842–1922), była brytyjską ewangelistką. W 1915 r. twierdziła, że krótko przed śmiercią Karola Darwina w 1882 r. odwiedziła go i usłyszała, że ma wątpliwości co do swojej teorii.",
+          "Rodzina Darwina zaprzeczyła tej wizycie. Historycy nie wykluczają, że Lady Hope go odwiedziła, ale to, co według niej powiedział, uważają za mało prawdopodobne. Nawet kreacjonistyczna organizacja Answers in Genesis nazywa tę historię legendą."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Elizabeth,_Lady_Hope"
+          },
+          {
+            "name": "Answers in Genesis",
+            "url": "https://www.answersingenesis.org/articles/2009/03/31/darwins-deathbed-conversion-legend"
+          }
+        ],
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "text": "Portret Elizabeth Reid Cotton, Lady Hope. To ona rozpowszechniła historię o nawróceniu Darwina na łożu śmierci."
+        },
+        "insta": {
+          "tytul": "Kobieta twierdziła, że Darwin przed śmiercią wyparł się ewolucji",
+          "opis": "Lady Hope ogłosiła to 33 lata po jego śmierci. Rodzina Darwina zaprzeczyła, a historia uchodzi za legendę."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Liz_Hope.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Liz_Hope.jpg",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Portret Elizabeth Reid Cotton, Lady Hope",
+          "caption": "Lady Hope na archiwalnym portrecie."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-14": {
     "date": "2026-12-14",
     "ryby": [],

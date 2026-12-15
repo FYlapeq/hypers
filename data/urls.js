@@ -1,5 +1,20 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-15": {
+  "luz": [
+   "artykuly/2026-12-15/arkadikuss-o-powrocie-bioshocka-nowa-czesc-memento-mori-remake.html",
+   "artykuly/2026-12-15/drwal-rebajlo-wzial-na-warsztat-zwiastun-serialu-o-harrym-potterze.html",
+   "artykuly/2026-12-15/linus-tech-tips-anulowal-wszystkie-subskrypcje-chmurowe-i-przenosi.html",
+   "artykuly/2026-12-15/avengers-doomsday-w-fortnite-w-trybie-reload-walczysz-po-stronie.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-15/w-1946-r-wegrzy-wymieniali-400-kwadryliardow-pengo-na-jednego-forinta.html",
+   "artykuly/2026-12-15/francuski-listonosz-przez-33-lata-zbieral-kamienie-na-trasie.html",
+   "artykuly/2026-12-15/w-1955-r-wydano-ksiazke-w-ktorej-jest-tylko-milion-losowych-cyfr.html",
+   "artykuly/2026-12-15/na-gorze-w-rio-de-janeiro-jest-skala-z-twarza-niektorzy-widzieli.html",
+   "artykuly/2026-12-15/pewna-brytyjka-33-lata-po-smierci-darwina-oglosila-ze-wyparl-sie.html"
+  ]
+ },
  "2026-12-14": {
   "luz": [
    "artykuly/2026-12-14/arkadikuss-zagral-w-demo-exodusa-i-ostudzil-swoj-zachwyt-jedzie-ale.html",
