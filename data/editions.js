@@ -1,5 +1,426 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-16": {
+    "date": "2026-12-16",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-15",
+        "who": "Książulo",
+        "initials": "KS",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "Książulo pojechał do knajpy po Kuchennych Rewolucjach. Właściciel opowiada, jak wyglądało nagranie",
+        "summary": "Nowy film Książula to wizyta w lokalu, który przeszedł Kuchenne Rewolucje. Według tytułu właściciel zdradza, jak przebiegało nagranie programu. Do 6:16 materiał zebrał ok. 938 tys. wyświetleń.",
+        "body": [
+          "Książulo opublikował we wtorek wieczorem film „Właściciel knajpy zdradza nam przebieg Kuchennych Rewolucji”. Materiał trwa ok. 40 minut, a jak zapowiada tytuł, właściciel restauracji opowiada w nim o kulisach udziału w programie.",
+          "Film szybko stał się najchętniej oglądanym materiałem polskich twórców z ostatniej doby: w środę o 6:16 miał ok. 938 tys. wyświetleń, ponad 14 tys. polubień i ok. 900 komentarzy.",
+          "Widzowie w komentarzach chwalą przede wszystkim samego właściciela, opisując go jako ciepłego i pozytywnego rozmówcę. Pod filmem pojawił się też komentarz z podziękowaniem za opinie i zaproszeniem do lokalu, nie brakuje też żartów o świątecznym cateringu Magdy Gessler."
+        ],
+        "sources": [
+          {
+            "name": "Książulo / YouTube",
+            "url": "https://www.youtube.com/watch?v=NxWLa__mT24",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=NxWLa__mT24",
+        "caption": {
+          "credit": "Książulo / YouTube",
+          "text": "Miniatura filmu, w którym Książulo odwiedza lokal po Kuchennych Rewolucjach. To ten materiał omawiamy w newsie."
+        },
+        "insta": {
+          "tytul": "Książulo odwiedził knajpę po Kuchennych Rewolucjach",
+          "opis": "Właściciel opowiedział mu, jak naprawdę wyglądało nagranie programu. Film w niecałą dobę zbliżył się do miliona wyświetleń."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/NxWLa__mT24/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/NxWLa__mT24/hqdefault.jpg",
+          "credit": "Książulo / YouTube",
+          "href": "https://www.youtube.com/watch?v=NxWLa__mT24",
+          "alt": "Miniatura filmu Książula o lokalu po Kuchennych Rewolucjach",
+          "caption": "Kadr z filmu Książula o kulisach Kuchennych Rewolucji."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-15",
+        "who": "bociekLS",
+        "initials": "BL",
+        "category": "Seria",
+        "hype": 3,
+        "title": "bociekLS zakończył sezon „Wakacji w Boćkowie”. Nowy obiecuje na 2027 rok",
+        "summary": "Ostatni odcinek tegorocznej serii nosi podtytuł „Rok pełen zmian”. Twórca dziękuje widzom i zapowiada, że kolejny sezon pojawi się w 2027 roku.",
+        "body": [
+          "bociekLS opublikował we wtorek odcinek „Wakacje w Boćkowie – To już koniec wakacyjnej przygody. Rok pełen zmian”, który zamyka tegoroczny sezon serii.",
+          "W opisie twórca dziękuje widzom za rok przygód w Boćkowie i zapowiada, że jeśli będą chcieli, spotkają się w 2027 roku przy nowym sezonie. Prosi też, by nie dopytywać, co będzie dalej, bo wszystko ma wyjaśnić się w kolejnej odsłonie.",
+          "W przypiętym komentarzu bociekLS wyjaśnił, że pomylił daty publikacji, więc finał trafił na kanał wcześniej, niż planował. Do 6:16 odcinek miał ok. 142 tys. wyświetleń, prawie 11 tys. polubień i ponad 1,6 tys. komentarzy. Widzowie dziękują za sezon i dopytują o zapowiadany wcześniej odcinek z pytaniami od widzów."
+        ],
+        "sources": [
+          {
+            "name": "bociekLS / YouTube",
+            "url": "https://www.youtube.com/watch?v=NbqluE1BVTI",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=NbqluE1BVTI",
+        "caption": {
+          "credit": "bociekLS / YouTube",
+          "text": "Miniatura finałowego odcinka tegorocznego sezonu „Wakacji w Boćkowie”. W opisie twórca zapowiada nowy sezon w 2027 roku."
+        },
+        "insta": {
+          "tytul": "„Wakacje w Boćkowie” skończyły sezon. Wracają w 2027",
+          "opis": "bociekLS przez pomyłkę w datach wrzucił finał wcześniej. Co dalej, mówi, wyjaśni się w nowym sezonie."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/NbqluE1BVTI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/NbqluE1BVTI/hqdefault.jpg",
+          "credit": "bociekLS / YouTube",
+          "href": "https://www.youtube.com/watch?v=NbqluE1BVTI",
+          "alt": "Miniatura finałowego odcinka serii Wakacje w Boćkowie",
+          "caption": "Kadr z ostatniego odcinka sezonu „Wakacji w Boćkowie”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-15",
+        "who": "Blowek",
+        "initials": "BW",
+        "category": "Lifestyle",
+        "hype": 3,
+        "title": "Blowek i Łatwogang otworzyli wszystkie kalendarze adwentowe, jakie dostali. Sprawdzali, czy któryś się opłaca",
+        "summary": "Zamiast vlogmasu Blowek pokazał test kalendarzy adwentowych z Łatwogangiem, od najtańszego do najdroższego. Chcieli wyłonić najlepszy i sprawdzić, czy na którymś da się wyjść na plus.",
+        "body": [
+          "Blowek opublikował we wtorek film „Otworzyliśmy WSZYSTKIE kalendarze adwentowe z Łatwogangiem”. Jak pisze w opisie, vlogmasu w tym roku nie ma, ale jest świąteczny akcent: po roku przerwy razem z Piotrkiem Łatwogangiem otwierają wszystkie kalendarze, które udało im się zdobyć.",
+          "Kalendarze testują w kolejności od najtańszego do najdroższego, wybierają najlepszy i sprawdzają, czy zawartość któregoś jest warta więcej niż jego cena. To kontynuacja wcześniejszego filmu Blowka z Pashą, w którym testowali produkty influencerów.",
+          "Do 6:16 film miał ok. 107 tys. wyświetleń i ok. 1,7 tys. polubień. Widzowie piszą, że wspólne testowanie kalendarzy przez tę dwójkę staje się dla nich świąteczną tradycją, a część chciałaby, żeby otwierali po kolei wszystkie okienka."
+        ],
+        "sources": [
+          {
+            "name": "Blowek / YouTube",
+            "url": "https://www.youtube.com/watch?v=ycDSy1OnyMI",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=ycDSy1OnyMI",
+        "caption": {
+          "credit": "Blowek / YouTube",
+          "text": "Miniatura filmu, w którym Blowek i Łatwogang porównują kalendarze adwentowe. Omawiamy tytuł, opis i reakcje widzów."
+        },
+        "insta": {
+          "tytul": "Blowek i Łatwogang otworzyli wszystkie kalendarze adwentowe",
+          "opis": "Od najtańszego do najdroższego. Sprawdzali, czy na którymś da się w ogóle wyjść na plus 🎄"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/ycDSy1OnyMI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/ycDSy1OnyMI/hqdefault.jpg",
+          "credit": "Blowek / YouTube",
+          "href": "https://www.youtube.com/watch?v=ycDSy1OnyMI",
+          "alt": "Miniatura filmu Blowka o kalendarzach adwentowych",
+          "caption": "Kadr z filmu Blowka i Łatwoganga o kalendarzach adwentowych."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-15",
+        "who": "Jacob",
+        "initials": "JA",
+        "category": "Turniej",
+        "hype": 3,
+        "title": "Jacob zorganizował turniej streamerów w Fortnite o 78 tys. zł. Drużyny liczyły po 12 osób",
+        "summary": "Squad Clash w ramach Jacob Cupa rozegrano w nowym trybie Fortnite z perspektywy pierwszej osoby. Jacob wrzucił podsumowanie z klipami i reakcjami streamerów.",
+        "body": [
+          "Jacob opublikował podsumowanie turnieju „Squad Clash”, który zorganizował w ramach Jacob Cupa. Pula nagród wynosiła 78 tys. zł, a streamerzy grali w 12-osobowych drużynach.",
+          "Jak pisze w opisie, rozgrywki odbyły się w nowym trybie Fortnite z perspektywy pierwszej osoby. Turniej trwał dwa dni, a pełne transmisje z obu są podlinkowane pod filmem.",
+          "Do 6:16 podsumowanie miało ok. 162 tys. wyświetleń. Widzowie chwalą pomysł na format, choć część uważa, że 12-osobowe składy to za dużo i wolałaby klasyczne drużyny."
+        ],
+        "sources": [
+          {
+            "name": "Jacob / YouTube",
+            "url": "https://www.youtube.com/watch?v=8qLS03PYS1w",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=8qLS03PYS1w",
+        "caption": {
+          "credit": "Jacob / YouTube",
+          "text": "Miniatura podsumowania turnieju Squad Clash. Jacob zebrał w nim klipy i reakcje streamerów z obu dni."
+        },
+        "insta": {
+          "tytul": "Jacob zrobił turniej streamerów w Fortnite o 78 tys. zł",
+          "opis": "Drużyny po 12 osób i nowy tryb z perspektywy pierwszej osoby. Widzowie chwalą pomysł, ale mówią, że był chaos."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/8qLS03PYS1w/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/8qLS03PYS1w/hqdefault.jpg",
+          "credit": "Jacob / YouTube",
+          "href": "https://www.youtube.com/watch?v=8qLS03PYS1w",
+          "alt": "Miniatura filmu Jacoba o turnieju streamerów w Fortnite",
+          "caption": "Kadr z podsumowania turnieju Squad Clash."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-15",
+        "who": "To Znowu Oni",
+        "initials": "TZ",
+        "category": "Gry",
+        "hype": 3,
+        "title": "To Znowu Oni zrecenzowali 10 najgorszych gier 2026 roku. Odcinek trwa ponad 75 minut",
+        "summary": "Coroczny ranking najgorszych gier wrócił na kanał To Znowu Oni. W tym roku oceniają je Szymon Liebert, Fanggotten, Grzegorz Bobrek, Mateusz Araszkiewicz i Serafine.",
+        "body": [
+          "Na kanale To Znowu Oni pojawił się odcinek „Recenzujemy 10 najgorszych gier 2026 roku”. To kontynuacja corocznego cyklu, w którym ekipa bierze na warsztat najsłabsze premiery roku i sprawdza, czy któraś mimo wszystko pozytywnie zaskoczy.",
+          "W opisie wymieniono skład: Szymon Liebert, Fanggotten, Grzegorz Bobrek, Mateusz Araszkiewicz i Serafine. Materiał trwa ok. 75 minut.",
+          "Do 6:16 odcinek miał ok. 113 tys. wyświetleń. Widzowie piszą, że to ich ulubiony moment w roku na kanale, a część dopisuje w komentarzach własne typy, których zabrakło w zestawieniu."
+        ],
+        "sources": [
+          {
+            "name": "To Znowu Oni / YouTube",
+            "url": "https://www.youtube.com/watch?v=CUJ_kQD0rhU",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=CUJ_kQD0rhU",
+        "ig": [
+          "toznowuoni"
+        ],
+        "caption": {
+          "credit": "To Znowu Oni / YouTube",
+          "text": "Miniatura odcinka z rankingiem najgorszych gier 2026 roku. Omawiamy opis, skład i reakcje widzów."
+        },
+        "insta": {
+          "tytul": "To Znowu Oni wzięli na warsztat 10 najgorszych gier 2026",
+          "opis": "Coroczny ranking wrócił, tym razem w pięcioosobowym składzie. Widzowie już dorzucają w komentarzach swoje typy."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/CUJ_kQD0rhU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/CUJ_kQD0rhU/hqdefault.jpg",
+          "credit": "To Znowu Oni / YouTube",
+          "href": "https://www.youtube.com/watch?v=CUJ_kQD0rhU",
+          "alt": "Miniatura odcinka To Znowu Oni o najgorszych grach 2026",
+          "caption": "Kadr z odcinka o 10 najgorszych grach 2026 roku."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-15",
+        "who": "Linus Tech Tips",
+        "initials": "LT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips przebudował całą sieć w biurze. „Teraz to ja jestem dostawcą internetu”",
+        "summary": "Po przeniesieniu serwerów do kolokacji przyszła kolej na serwerownię w biurze. Linus z AJ-em przeszli na sprzęt Ubiquiti, a film w niecałą dobę przekroczył milion wyświetleń.",
+        "body": [
+          "Linus Tech Tips opublikował film „Look at Me. I Am The ISP Now”. Jak wyjaśnia opis, kilka miesięcy temu zespół przeniósł serwery firmy do zewnętrznej kolokacji, żeby płacić mniej za wynajem, ale biurowa serwerownia nie dostała wtedy obiecanej modernizacji.",
+          "W nowym materiale Linus i AJ wymieniają cały sprzęt sieciowy w biurze na urządzenia Ubiquiti.",
+          "Do 6:16 film miał ok. 1,1 mln wyświetleń i ponad 21 tys. polubień. Widzowie żartują, że prawdziwą wskazówką z filmu jest robienie wielkich zmian w sieci w godzinach pracy, dla adrenaliny."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=b-MVZQAdhwE",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=b-MVZQAdhwE",
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "Miniatura filmu o przebudowie sieci w biurze Linus Media Group. Omawiamy opis i reakcje widzów."
+        },
+        "insta": {
+          "tytul": "Linus przebudował całą sieć w biurze i ogłosił, że jest teraz dostawcą internetu",
+          "opis": "Serwery już wcześniej wyjechały do kolokacji, teraz cały sprzęt w biurze poszedł do wymiany."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/b-MVZQAdhwE/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/b-MVZQAdhwE/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=b-MVZQAdhwE",
+          "alt": "Miniatura filmu Linus Tech Tips o przebudowie sieci",
+          "caption": "Kadr z filmu Linus Tech Tips o nowej sieci w biurze."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-16",
+        "who": "USA",
+        "initials": "US",
+        "category": "Technologia",
+        "hype": 4,
+        "title": "W 2013 r. hakerzy przejęli system alarmowy w telewizji USA i ostrzegli przed powstającymi zmarłymi",
+        "summary": "W lutym 2013 r. widzowie kilku stacji w USA usłyszeli komunikat, że ciała zmarłych wstają z grobów i atakują żywych. Władze uznały to za mistyfikację hakerów.",
+        "body": [
+          "11 lutego 2013 r. ktoś włamał się do sprzętu systemu ostrzegania EAS w pięciu stacjach telewizyjnych w Montanie, Michigan, Wisconsin i Nowym Meksyku. Program przerwał komunikat alarmowy: władze cywilne donoszą, że ciała zmarłych wstają z grobów i atakują żywych.",
+          "Pierwszy przypadek miał miejsce w Great Falls w Montanie, w trakcie popołudniowego talk show. Lokalne władze szybko ogłosiły, że to fałszywy alarm, a incydent pokazał, jak słabo zabezpieczony był sprzęt systemu ostrzegania."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/2013_Emergency_Alert_System_hijackings"
+          },
+          {
+            "name": "arstechnica.com",
+            "url": "https://arstechnica.com/information-technology/2013/02/bogus-zombie-apocolypse-warnings-undermine-us-emergency-alert-system/"
+          }
+        ],
+        "insta": {
+          "tytul": "W 2013 r. telewizja w USA ostrzegła widzów przed atakiem zombie",
+          "opis": "Hakerzy włamali się do systemu alarmowego kilku stacji i puścili komunikat o zmarłych wstających z grobów."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Great_falls_montana_night.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Great_falls_montana_night.jpg",
+          "credit": "Tim1965 / Wikimedia Commons, Public domain",
+          "alt": "Nocny widok miasta Great Falls w Montanie",
+          "caption": "Great Falls w Montanie, gdzie fałszywy alarm pojawił się jako pierwszy."
+        },
+        "caption": {
+          "credit": "Tim1965 / Wikimedia Commons",
+          "text": "Nocny widok Great Falls w Montanie. To tam fałszywy alarm o zombie pojawił się w telewizji jako pierwszy."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-16",
+        "who": "Muzyka",
+        "initials": "MU",
+        "category": "Język",
+        "hype": 3,
+        "title": "Kropki nad literami w nazwach Motörhead czy Mötley Crüe to „metalowy umlaut”. Nic nie zmieniają w wymowie",
+        "summary": "Zespoły hard rockowe i metalowe dodają umlauty do nazw dla ozdoby i „twardego”, germańskiego klimatu. Taki znak ma nawet parodystyczny zespół Spinal Tap.",
+        "body": [
+          "Metalowy umlaut, nazywany też „röck döts”, to dwie kropki dodane nad literą w nazwie zespołu wyłącznie dla ozdoby. Używają go m.in. Blue Öyster Cult, Queensrÿche, Motörhead, Mötley Crüe i Hüsker Dü.",
+          "Zabieg doczekał się też parodii: fikcyjny zespół Spın̈al Tap ma kropki nad literą n, czego nie spotyka się w żadnym prawdziwym języku."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Metal_umlaut"
+          },
+          {
+            "name": "mdpi.com",
+            "url": "https://www.mdpi.com/2076-0787/13/5/138#fn006-humanities-13-00138"
+          }
+        ],
+        "insta": {
+          "tytul": "Kropki w nazwie Mötley Crüe są tylko dla ozdoby",
+          "opis": "To „metalowy umlaut”: dodaje groźnego klimatu i nic więcej. Spinal Tap dał je nawet nad literę n."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/M%C3%B6tleyCr%C3%BCe_Star.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:M%C3%B6tleyCr%C3%BCe_Star.jpg",
+          "credit": "SaulJordison / Wikimedia Commons, CC0",
+          "alt": "Gwiazda z napisem Mötley Crüe z umlautami nad literami o i u",
+          "caption": "Gwiazda zespołu Mötley Crüe, z umlautami w nazwie."
+        },
+        "caption": {
+          "credit": "SaulJordison / Wikimedia Commons",
+          "text": "Gwiazda Mötley Crüe z umlautami nad o i u. Dobrze widać ozdobne kropki, o których jest ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-16",
+        "who": "Vanuatu",
+        "initials": "VU",
+        "category": "Kultura",
+        "hype": 3,
+        "title": "Na wyspie Tanna w Vanuatu jest ruch religijny czczący Johna Fruma, wyobrażanego jako amerykański żołnierz",
+        "summary": "John Frum to postać kultu cargo z wyspy Tanna. Wyznawcy przedstawiają go zwykle jako żołnierza USA z II wojny światowej, który przyniesie im dobrobyt.",
+        "body": [
+          "John Frum (także Jon Frum czy John Brum) to postać związana z kultami cargo na wyspie Tanna w Vanuatu, dawnych Nowych Hebrydach. Często przedstawia się go jako amerykańskiego żołnierza z czasów II wojny światowej, który przyniesie ludziom bogactwo, jeśli będą za nim podążać.",
+          "W 1959 r. David Attenborough zapytał przywódcę ruchu, jak wygląda John Frum. Usłyszał, że podobnie jak on: ma białą twarz."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/John_Frum"
+          },
+          {
+            "name": "theguardian.com",
+            "url": "https://www.theguardian.com/world/2021/nov/27/western-men-who-dream-of-being-south-pacific-kings-vanuatu-prophesy"
+          }
+        ],
+        "insta": {
+          "tytul": "Na jednej wyspie na Pacyfiku czczą amerykańskiego żołnierza, którego nie było",
+          "opis": "To John Frum z wyspy Tanna. Wyznawcy wierzą, że przyniesie im dobrobyt."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/John_Frum_gathering_area.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:John_Frum_gathering_area.jpg",
+          "credit": "Flickr user Charmaine Tham / Wikimedia Commons, CC BY 2.0",
+          "alt": "Miejsce zgromadzeń ruchu Johna Fruma na wyspie Tanna",
+          "caption": "Miejsce zgromadzeń wyznawców Johna Fruma na Tannie."
+        },
+        "caption": {
+          "credit": "Flickr user Charmaine Tham / Wikimedia Commons",
+          "text": "Miejsce zgromadzeń wyznawców Johna Fruma na wyspie Tanna. To tu działa opisany ruch."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-16",
+        "who": "Architektura",
+        "initials": "AR",
+        "category": "Architektura",
+        "hype": 2,
+        "title": "Z kontenerów morskich buduje się domy, a nawet punkty pierwszej pomocy. Ten styl nazywa się cargotecture",
+        "summary": "Stalowe kontenery transportowe są wytrzymałe, łatwo dostępne i tanie, więc coraz częściej służą jako główna konstrukcja budynków.",
+        "body": [
+          "Architektura kontenerowa używa stalowych kontenerów transportowych jako głównego elementu konstrukcji. Po angielsku mówi się na nią „cargotecture” albo „arkitainer”, od połączenia słów ładunek i architektura.",
+          "Kontenery zyskują popularność jako materiał budowlany, bo są mocne, łatwo dostępne i tanie. Ten styl łączy się często z ruchem małych domów i ekologicznego życia."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Shipping_container_architecture"
+          },
+          {
+            "name": "containerhomehub.com",
+            "url": "https://containerhomehub.com/are-container-homes-sustainable/"
+          }
+        ],
+        "insta": {
+          "tytul": "Z kontenerów ze statków robi się całe budynki. Nazywa się to cargotecture",
+          "opis": "Są mocne, tanie i łatwo je zdobyć. Na zdjęciu punkt pierwszej pomocy w Hongkongu."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/HK_HKAMS_YuenWoRdFirstAidStation.JPG",
+          "href": "https://commons.wikimedia.org/wiki/File:HK_HKAMS_YuenWoRdFirstAidStation.JPG",
+          "credit": "Chong Fat / Wikimedia Commons, Public domain",
+          "alt": "Punkt pierwszej pomocy w Hongkongu zbudowany z kontenerów",
+          "caption": "Punkt pierwszej pomocy przy Yuen Wo Road w Hongkongu, zbudowany z kontenerów."
+        },
+        "caption": {
+          "credit": "Chong Fat / Wikimedia Commons",
+          "text": "Punkt pierwszej pomocy w Hongkongu zbudowany z kontenerów. To przykład architektury kontenerowej."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-15": {
     "date": "2026-12-15",
     "ryby": [],

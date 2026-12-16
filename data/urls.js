@@ -1,5 +1,21 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-16": {
+  "luz": [
+   "artykuly/2026-12-16/ksiazulo-pojechal-do-knajpy-po-kuchennych-rewolucjach-wlasciciel.html",
+   "artykuly/2026-12-16/bociekls-zakonczyl-sezon-wakacji-w-bockowie-nowy-obiecuje-na-2027-rok.html",
+   "artykuly/2026-12-16/blowek-i-latwogang-otworzyli-wszystkie-kalendarze-adwentowe-jakie.html",
+   "artykuly/2026-12-16/jacob-zorganizowal-turniej-streamerow-w-fortnite-o-78-tys-zl-druzyny.html",
+   "artykuly/2026-12-16/to-znowu-oni-zrecenzowali-10-najgorszych-gier-2026-roku-odcinek-trwa.html",
+   "artykuly/2026-12-16/linus-tech-tips-przebudowal-cala-siec-w-biurze-teraz-to-ja-jestem.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-16/w-2013-r-hakerzy-przejeli-system-alarmowy-w-telewizji-usa-i-ostrzegli.html",
+   "artykuly/2026-12-16/kropki-nad-literami-w-nazwach-motorhead-czy-motley-crue-to-metalowy.html",
+   "artykuly/2026-12-16/na-wyspie-tanna-w-vanuatu-jest-ruch-religijny-czczacy-johna-fruma.html",
+   "artykuly/2026-12-16/z-kontenerow-morskich-buduje-sie-domy-a-nawet-punkty-pierwszej-pomocy.html"
+  ]
+ },
  "2026-12-15": {
   "luz": [
    "artykuly/2026-12-15/aj-wchodzi-na-everest-na-schodach-w-studiu-zbiorka-dla-fundacji.html",
