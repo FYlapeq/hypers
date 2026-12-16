@@ -2,6 +2,11 @@
 window.HYPERS_URLS = {
  "2026-12-16": {
   "luz": [
+   "artykuly/2026-12-16/mrbeast-przekaze-50-tys-dolarow-streamerom-ktorzy-na-zywo-zareaguja.html",
+   "artykuly/2026-12-16/drwal-rebajlo-obejrzal-pierwszy-zwiastun-polowania-na-golluma-werdykt.html",
+   "artykuly/2026-12-16/lootbox-o-nowych-szczegolach-wiedzmina-4-proba-traw-szkola-gryfa.html",
+   "artykuly/2026-12-16/fani-zrobili-o-flamingo-symulator-randek-albert-w-niego-zagral.html",
+   "artykuly/2026-12-16/bachus-wrocil-z-gta-6-news-mowi-o-spadku-zainteresowania-gra-i-banach.html",
    "artykuly/2026-12-16/ksiazulo-pojechal-do-knajpy-po-kuchennych-rewolucjach-wlasciciel.html",
    "artykuly/2026-12-16/bociekls-zakonczyl-sezon-wakacji-w-bockowie-nowy-obiecuje-na-2027-rok.html",
    "artykuly/2026-12-16/blowek-i-latwogang-otworzyli-wszystkie-kalendarze-adwentowe-jakie.html",
@@ -10,6 +15,11 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-16/linus-tech-tips-przebudowal-cala-siec-w-biurze-teraz-to-ja-jestem.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-16/jest-gra-w-ktorej-przejscie-trwa-krocej-niz-piosenka-na-napisach.html",
+   "artykuly/2026-12-16/baskijscy-wielorybnicy-i-indianie-z-kanady-dogadywali-sie-we-wspolnym.html",
+   "artykuly/2026-12-16/w-1943-r-alianci-wyladowali-na-wyspie-z-ktorej-wrog-po-cichu-uciekl.html",
+   "artykuly/2026-12-16/w-belgii-wymyslono-restauracje-w-ktorej-stol-z-goscmi-i-kelnerami.html",
+   "artykuly/2026-12-16/w-1829-r-z-parowozem-scigala-sie-lokomotywa-napedzana-koniem.html",
    "artykuly/2026-12-16/w-2013-r-hakerzy-przejeli-system-alarmowy-w-telewizji-usa-i-ostrzegli.html",
    "artykuly/2026-12-16/kropki-nad-literami-w-nazwach-motorhead-czy-motley-crue-to-metalowy.html",
    "artykuly/2026-12-16/na-wyspie-tanna-w-vanuatu-jest-ruch-religijny-czczacy-johna-fruma.html",

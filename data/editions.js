@@ -5,6 +5,229 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "world",
+        "published": "2026-12-16",
+        "who": "MrBeast",
+        "initials": "MB",
+        "category": "Show",
+        "hype": 4,
+        "title": "MrBeast przekaże 50 tys. dolarów streamerom, którzy na żywo zareagują na nowy sezon Beast Games",
+        "summary": "Trzeci sezon „Beast Games” z dopiskiem World Champions wystartował 16 grudnia na Prime Video. MrBeast obiecał 50 tys. dolarów dla streamerów, którzy obejrzą na żywo pierwsze trzy odcinki.",
+        "body": [
+          "„Beast Games: World Champions”, trzeci sezon programu MrBeasta na Amazon Prime Video, ruszył 16 grudnia od razu trzema odcinkami. Pula nagród w tym sezonie to 5 mln dolarów.",
+          "Dzień wcześniej MrBeast napisał na X, że przekaże 50 tys. dolarów streamerom, którzy zrobią reakcję na pierwsze trzy odcinki. Chodzi wyłącznie o reakcje na żywo: według Benzingi zapowiedział, że wrzucone później nagrania będą blokowane.",
+          "Twórca prosił też, żeby oglądać odcinki na Prime Video, bo od tego zależy czwarty sezon. Nie podał, jak 50 tys. dolarów zostanie podzielone między streamerów.",
+          "Według TalkEsport kolejne odcinki będą wychodzić co tydzień, a finał zaplanowano na 13 stycznia. Na 17 grudnia MrBeast zapowiedział też osobny film na YouTube z grami wideo odtworzonymi w prawdziwym życiu."
+        ],
+        "sources": [
+          {
+            "name": "MrBeast / X",
+            "url": "https://x.com/MrBeast/status/2133022504977621064",
+            "origin": true
+          },
+          {
+            "name": "Benzinga",
+            "url": "https://www.benzinga.com/markets/tech/26/12/64193994/mrbeast-beast-games-prime-video"
+          },
+          {
+            "name": "TalkEsport",
+            "url": "https://www.talkesport.com/streaming/mrbeast-nuketown-rainbow-road-fortnite-real-life-beast-games-react/"
+          }
+        ],
+        "embed": "https://x.com/MrBeast/status/2133022504977621064",
+        "caption": {
+          "credit": "MrBeast / X",
+          "text": "Wpis, w którym MrBeast ogłosił nagrodę dla streamerów. To z niego pochodzą warunki: tylko reakcje na żywo i pierwsze trzy odcinki."
+        },
+        "noImage": "brak filmu YouTube o tym temacie i materiałów prasowych, tylko wpis na X",
+        "ig": [
+          "mrbeast"
+        ],
+        "insta": {
+          "tytul": "MrBeast płaci streamerom za oglądanie jego show na żywo",
+          "opis": "50 tys. dolarów dla tych, którzy zrobią live reakcję na pierwsze trzy odcinki nowego Beast Games. Reuploady mają być blokowane."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-15",
+        "who": "DRWAL Rębajło",
+        "initials": "DR",
+        "category": "Film",
+        "hype": 3,
+        "title": "DRWAL Rębajło obejrzał pierwszy zwiastun „Polowania na Golluma”. Werdykt w tytule: „wygląda… nieźle!”",
+        "summary": "Drwal rozłożył na części teaser nowego filmu ze świata „Władcy Pierścieni”. Reżyseruje go Andy Serkis, a do kin trafi w grudniu 2027 roku.",
+        "body": [
+          "DRWAL Rębajło opublikował 15 grudnia 22-minutowy materiał o pierwszym zwiastunie filmu „The Lord of the Rings: The Hunt for Gollum”. Już w tytule daje znać, że jest pozytywnie zaskoczony: nowy „Władca Pierścieni” według niego wygląda nieźle.",
+          "Teaser pokazały 14 grudnia New Line Cinema i Warner Bros. Film reżyseruje Andy Serkis, który znowu gra Golluma. Wraca Ian McKellen jako Gandalf i Elijah Wood jako Frodo, a Strażnika gra Jamie Dornan. W obsadzie są też Lee Pace, Kate Winslet i Anya Taylor-Joy.",
+          "Premiera kinowa zaplanowana jest na 17 grudnia 2027 roku.",
+          "W komentarzach pod filmem Drwala widzowie najczęściej chwalą powrót McKellena i porównują zwiastun z serialem „Pierścienie Władzy”. Rano 16 grudnia (ok. 6:16) film miał ok. 58 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "DRWAL Rębajło / YouTube",
+            "url": "https://www.youtube.com/watch?v=uPkd7EFzpxM",
+            "origin": true
+          },
+          {
+            "name": "TheWrap",
+            "url": "https://www.thewrap.com/creative-content/movies/the-lord-of-the-rings-the-hunt-for-gollum-first-trailer-andy-serkis/"
+          }
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/uPkd7EFzpxM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/uPkd7EFzpxM/hqdefault.jpg",
+          "credit": "DRWAL Rębajło / YouTube",
+          "href": "https://www.youtube.com/watch?v=uPkd7EFzpxM",
+          "alt": "Miniatura filmu DRWALA Rębajło o zwiastunie Polowania na Golluma",
+          "caption": "Miniatura omawianego filmu Drwala."
+        },
+        "caption": {
+          "credit": "DRWAL Rębajło / YouTube",
+          "text": "Materiał Drwala w całości poświęcony pierwszemu zwiastunowi filmu Andy'ego Serkisa. To jego ocena trafiła do tytułu newsa."
+        },
+        "insta": {
+          "tytul": "Drwal o zwiastunie Polowania na Golluma: wygląda nieźle",
+          "opis": "Serkis reżyseruje i gra Golluma, wraca McKellen jako Gandalf. Do kin film wejdzie w grudniu 2027."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-15",
+        "who": "LootBox",
+        "initials": "LB",
+        "category": "Gry",
+        "hype": 3,
+        "title": "LootBox o nowych szczegółach Wiedźmina 4: Próba Traw, Szkoła Gryfa i duży wzrost akcji CD Projektu",
+        "summary": "W wieczornym odcinku LootBox zebrał to, co CD Projekt Red powiedział o świecie Wiedźmina 4. Omówił też rekomendację „kupuj” dla akcji spółki.",
+        "body": [
+          "LootBox wrzucił 15 grudnia 14-minutowy przegląd newsów, a główny temat to Wiedźmin 4. Według opisu odcinka CD Projekt Red opowiedział więcej o Próbie Traw, świecie gry i Szkole Gryfa.",
+          "Osobny rozdział dotyczy „potężnego wzrostu Redów”, czyli akcji CD Projektu. W źródłach kanał podaje informację, że Noble Securities podniósł rekomendację dla spółki do „kupuj”.",
+          "W tym samym odcinku są też: wypowiedzi szefów Epic Games o tym, czy AI mogłoby zrobić coś takiego jak GTA 6, sukces darmowego dodatku do Hollow Knight: Silksong i zapowiedź ponad godzinnego pokazu rozgrywki Divinity.",
+          "Rano 16 grudnia (ok. 6:16) odcinek miał ok. 51 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "LootBox / YouTube",
+            "url": "https://www.youtube.com/watch?v=tV3f3Ca0yOk",
+            "origin": true
+          }
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/tV3f3Ca0yOk/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/tV3f3Ca0yOk/hqdefault.jpg",
+          "credit": "LootBox / YouTube",
+          "href": "https://www.youtube.com/watch?v=tV3f3Ca0yOk",
+          "alt": "Miniatura odcinka LootBox o Wiedźminie 4",
+          "caption": "Miniatura omawianego odcinka LootBox."
+        },
+        "caption": {
+          "credit": "LootBox / YouTube",
+          "text": "Odcinek, w którym LootBox zebrał nowe informacje o Wiedźminie 4 i notowaniach CD Projektu. News opiera się na jego tytule i opisie."
+        },
+        "ig": [
+          "lootbox_news"
+        ],
+        "insta": {
+          "tytul": "Redzi zdradzili więcej o Wiedźminie 4. Jest Szkoła Gryfa",
+          "opis": "LootBox zebrał nowe szczegóły o świecie gry i Próbie Traw. Do tego akcje CD Projektu dostały rekomendację „kupuj”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-16",
+        "who": "Flamingo",
+        "initials": "FL",
+        "category": "YouTube",
+        "hype": 3,
+        "title": "Fani zrobili o Flamingo symulator randek. Albert w niego zagrał",
+        "summary": "Gra „Jalbert” to symulator randek o Albercie i jego koledze Jake'u, zrobiony przez dwójkę fanów. Flamingo pokazał ją w nowym filmie.",
+        "body": [
+          "Flamingo, czyli Albert, jeden z największych twórców gamingowych na YouTube, wrzucił 16 grudnia film „The Flamingo Dating Simulator”. Gra w nim w „Jalbert”, symulator randek o sobie i Jake'u.",
+          "Gry nie zrobiło żadne studio. W opisie Albert dziękuje dwójce fanów, SallyDrawsAlot i Dotes, i podaje link do ich strony na itch.io, gdzie można w nią zagrać i ich wesprzeć.",
+          "Widzowie w komentarzach chwalą twórców za to, że poświęcili talent na taki żart, i porównują grę do Doki Doki Literature Club.",
+          "O 14:16 film miał ok. 123 tys. wyświetleń i ponad 10 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "Flamingo / YouTube",
+            "url": "https://www.youtube.com/watch?v=q1hrr22ntzA",
+            "origin": true
+          },
+          {
+            "name": "Jalbert / itch.io",
+            "url": "https://dotes-ytbb.itch.io/jalbert"
+          }
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/q1hrr22ntzA/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/q1hrr22ntzA/hqdefault.jpg",
+          "credit": "Flamingo / YouTube",
+          "href": "https://www.youtube.com/watch?v=q1hrr22ntzA",
+          "alt": "Miniatura filmu Flamingo o symulatorze randek",
+          "caption": "Miniatura omawianego filmu Flamingo."
+        },
+        "caption": {
+          "credit": "Flamingo / YouTube",
+          "text": "Film, w którym Albert gra w fanowski symulator randek o sobie. W opisie wskazuje autorów gry."
+        },
+        "insta": {
+          "tytul": "Fani zrobili o Flamingo symulator randek, a on w niego zagrał",
+          "opis": "Gra nazywa się Jalbert i jest o Albercie i Jake'u. Zrobiła ją dwójka fanów, można ją pobrać za darmo na itch.io."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-15",
+        "who": "Bachus",
+        "initials": "BA",
+        "category": "Gry",
+        "hype": 2,
+        "title": "Bachus wrócił z GTA 6 News. Mówi o spadku zainteresowania grą i banach na Xboksie",
+        "summary": "Po przerwie Bachus wznowił serię newsów o GTA 6. W nowym odcinku omawia „ogromny spadek” GTA VI, teledysk z gry i bany na Xboksie.",
+        "body": [
+          "Bachus opublikował 15 grudnia wieczorem nowy odcinek GTA 6 News. Pierwszy rozdział nazywa się po prostu „Wróciłem”, a widzowie w komentarzach cieszą się, że seria nie została zakończona.",
+          "Główny temat to „ogromny spadek GTA VI”. W komentarzach widzowie dyskutują o oglądalności gry i zwracają uwagę, że GTA 6 nie ma jeszcze trybu online.",
+          "Dalej, według rozdziałów w opisie, Bachus mówi o teledysku z GTA VI, postaciach Lucii i Dylana, starym wywiadzie z Karimem, wypowiedzi Mandy o castingu do gry i o tym, że Xbox banuje graczy.",
+          "Rano 16 grudnia (ok. 6:16) odcinek miał ok. 11 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Bachus / YouTube",
+            "url": "https://www.youtube.com/watch?v=yW01QrSnw0s",
+            "origin": true
+          }
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/yW01QrSnw0s/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/yW01QrSnw0s/hqdefault.jpg",
+          "credit": "Bachus / YouTube",
+          "href": "https://www.youtube.com/watch?v=yW01QrSnw0s",
+          "alt": "Miniatura odcinka GTA 6 News Bachusa",
+          "caption": "Miniatura omawianego odcinka Bachusa."
+        },
+        "caption": {
+          "credit": "Bachus / YouTube",
+          "text": "Odcinek, którym Bachus wrócił z serią GTA 6 News. Tematy newsa pochodzą z rozdziałów w opisie filmu."
+        },
+        "ig": [
+          "bachus_to_ja"
+        ],
+        "insta": {
+          "tytul": "Bachus wrócił z newsami o GTA 6 i mówi o spadku zainteresowania grą",
+          "opis": "W odcinku też teledysk z gry, casting Mandy i bany na Xboksie."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "pl",
         "published": "2026-12-15",
         "who": "Książulo",
@@ -255,6 +478,211 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-16",
+        "who": "Gry",
+        "initials": "GR",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Jest gra, w której przejście trwa krócej niż piosenka na napisach końcowych",
+        "summary": "„You Have to Burn the Rope” to gra we Flashu, w której od początku wiesz, że trzeba spalić linę. Zrobienie tego zajmuje mniej więcej połowę czasu, jaki trwa piosenka na końcu.",
+        "body": [
+          "Grę zrobił Szwed Kian Bashiri pod pseudonimem Mazapán. To parodia wielkich gier, które za bardzo prowadzą gracza za rączkę: tytuł mówi wprost, co zrobić, i jedynym sposobem na wygraną jest spalenie liny.",
+          "W 2009 r. gra była finalistką nagrody za innowację na Independent Games Festival, a po premierze krążyła po internecie jako żart."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/You_Have_to_Burn_the_Rope"
+          },
+          {
+            "name": "reachground.se",
+            "url": "http://www.reachground.se/2008/03/31/you-have-to-burn-the-rope/"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/YouHaveToBurnTheRopeTitle.png",
+          "href": "https://commons.wikimedia.org/wiki/File:YouHaveToBurnTheRopeTitle.png",
+          "credit": "Mazapan (Kian Bashiri) / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Ekran tytułowy gry You Have to Burn the Rope",
+          "caption": "Ekran tytułowy gry, który od razu zdradza, co trzeba zrobić."
+        },
+        "caption": {
+          "credit": "Mazapan (Kian Bashiri) / Wikimedia Commons",
+          "text": "Ekran tytułowy gry. Cała instrukcja jest w nazwie."
+        },
+        "insta": {
+          "tytul": "Ta gra jest krótsza niż piosenka na jej napisach końcowych",
+          "opis": "W „You Have to Burn the Rope” trzeba tylko spalić linę. Zajmuje to mniej więcej połowę czasu piosenki z napisów 😅"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-16",
+        "who": "Kanada",
+        "initials": "KA",
+        "category": "Język",
+        "hype": 3,
+        "title": "Baskijscy wielorybnicy i Indianie z Kanady dogadywali się we wspólnym języku mieszanym",
+        "summary": "Nad Zatoką Świętego Wawrzyńca powstał pidżyn oparty na języku baskijskim. Używano go co najmniej od 1580 do 1635 r.",
+        "body": [
+          "Baskijscy wielorybnicy pływali w XVI wieku aż do wybrzeży dzisiejszej Kanady. Żeby handlować z miejscowymi ludami algonkińskimi, obie strony używały uproszczonego języka opartego na baskijskim, nazywanego też souriquois.",
+          "Według językoznawcy Petera Bakkera pidżyn był w użyciu co najmniej od 1580 do 1635 r., a ostatni raz zapisano go w 1711 r."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Algonquian%E2%80%93Basque_pidgin"
+          },
+          {
+            "name": "Algonquian Papers (Carleton University)",
+            "url": "https://ojs.library.carleton.ca/index.php/ALGQP/article/view/967"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Basques_Newfoundland.gif",
+          "href": "https://commons.wikimedia.org/wiki/File:Basques_Newfoundland.gif",
+          "credit": "Zorion / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Mapa obecności Basków na Nowej Fundlandii i nad Zatoką Świętego Wawrzyńca",
+          "caption": "Mapa miejsc, do których docierali baskijscy wielorybnicy w Ameryce Północnej."
+        },
+        "caption": {
+          "credit": "Zorion / Wikimedia Commons",
+          "text": "Mapa pokazuje region, w którym Baskowie spotykali się z ludami algonkińskimi."
+        },
+        "insta": {
+          "tytul": "Baskowie i Indianie z Kanady mieli swój wspólny język",
+          "opis": "Baskijscy wielorybnicy handlowali tam w XVI wieku. Mieszany język oparty na baskijskim przetrwał dziesiątki lat."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-16",
+        "who": "Alaska",
+        "initials": "AL",
+        "category": "Historia",
+        "hype": 3,
+        "title": "W 1943 r. alianci wylądowali na wyspie, z której wróg po cichu uciekł dwa tygodnie wcześniej",
+        "summary": "Amerykanie i Kanadyjczycy zdobywali Kiskę na Aleutach, ale Japończyków już tam nie było. Desant nie napotkał żadnego oporu.",
+        "body": [
+          "Operacja Cottage miała odbić wyspę Kiska na Aleutach, którą Japończycy zajmowali od czerwca 1942 r. Gdy w 1943 r. wojska amerykańskie i kanadyjskie wylądowały, okazało się, że Japończycy potajemnie ewakuowali się dwa tygodnie wcześniej.",
+          "Mimo braku przeciwnika alianci ponieśli straty przez miny, pułapki, wypadki i ostrzał własnych oddziałów."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Operation_Cottage"
+          },
+          {
+            "name": "Canadian Heroes",
+            "url": "https://canadianheroes.org/private-henri-richard/kiska-alaska/article-the-battle-for-kiska/"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/US_landings_on_Kiska.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:US_landings_on_Kiska.jpg",
+          "credit": "US Navy / Wikimedia Commons, domena publiczna",
+          "alt": "Amerykańskie łodzie desantowe przy brzegu wyspy Kiska w 1943 r.",
+          "caption": "Desant na Kiskę w 1943 r."
+        },
+        "caption": {
+          "credit": "US Navy / Wikimedia Commons",
+          "text": "Zdjęcie z lądowania na Kisce. Na wyspie nie było już przeciwnika."
+        },
+        "insta": {
+          "tytul": "Alianci zdobywali wyspę, z której wróg dawno uciekł",
+          "opis": "Kiska, 1943. Japończycy ewakuowali się po cichu dwa tygodnie przed desantem."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-16",
+        "who": "Belgia",
+        "initials": "BE",
+        "category": "Jedzenie",
+        "hype": 3,
+        "title": "W Belgii wymyślono restaurację, w której stół z gośćmi i kelnerami wisi na dźwigu",
+        "summary": "Dinner in the Sky podnosi stół razem z gośćmi i obsługą na kilkadziesiąt metrów. Goście są przypięci do krzeseł.",
+        "body": [
+          "Dinner in the Sky to belgijska firma, która dźwigiem podnosi stół, gości i kelnerów w powietrze. Wikipedia podaje 46 m, Euronews pisze o 50 m nad ziemią. Goście siedzą przypięci do krzeseł i stołu.",
+          "Pierwszą taką kolację zorganizowali w 2007 r. David Ghysels i Stefan Kerkhofs, a potem zaczęli sprzedawać licencje na pomysł w innych krajach."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Dinner_in_the_Sky"
+          },
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/video/2020/09/22/the-world-is-at-your-feet-at-belgium-s-dinner-in-the-sky"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Dinner_in_the_Sky_2012_Vilnius%2C_Lithuania.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Dinner_in_the_Sky_2012_Vilnius,_Lithuania.jpg",
+          "credit": "Nebo.Oly / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Stół Dinner in the Sky zawieszony na dźwigu nad Wilnem",
+          "caption": "Dinner in the Sky w Wilnie w 2012 r."
+        },
+        "caption": {
+          "credit": "Nebo.Oly / Wikimedia Commons",
+          "text": "Stół z gośćmi zawieszony na dźwigu w Wilnie."
+        },
+        "insta": {
+          "tytul": "Jest restauracja, w której jesz zawieszony 50 metrów nad ziemią",
+          "opis": "Dźwig podnosi stół z gośćmi i kelnerami, a wszyscy są przypięci do krzeseł. Pomysł z Belgii."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-16",
+        "who": "Wielka Brytania",
+        "initials": "WB",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "W 1829 r. z parowozem ścigała się lokomotywa napędzana koniem chodzącym po bieżni",
+        "summary": "Cycloped startował w słynnych próbach w Rainhill. Koń szedł po bieżni, a ta przez zębatki kręciła kołami.",
+        "body": [
+          "W październiku 1829 r. w Rainhill wybierano lokomotywę dla nowej kolei Liverpool–Manchester. Jedynym pojazdem bez pary był Cycloped Thomasa Brandretha: koń stał na pojeździe i chodził po bieżni, która napędzała koła.",
+          "Według Country Life ważył z koniem ok. 3 ton i nie przekraczał ok. 5 mil na godzinę. Jego start skończył się, gdy koń przebił podłogę bieżni. Wygrała Rakieta Stephensona."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Cycloped"
+          },
+          {
+            "name": "Country Life",
+            "url": "https://www.countrylife.co.uk/out-and-about/curious-questions-how-a-horse-on-a-treadmill-almost-defeated-a-steam-locomotive-277735"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Cycloped_horse-powered_locomotive.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Cycloped_horse-powered_locomotive.jpg",
+          "credit": "Elijah Galloway / Wikimedia Commons, domena publiczna",
+          "alt": "Rycina przedstawiająca Cycloped, pojazd szynowy z koniem na bieżni",
+          "caption": "Cycloped na dawnej rycinie."
+        },
+        "caption": {
+          "credit": "Elijah Galloway / Wikimedia Commons",
+          "text": "Rycina pokazuje konia na bieżni, który napędzał pojazd."
+        },
+        "insta": {
+          "tytul": "W 1829 r. koń na bieżni ścigał się z parowozem",
+          "opis": "Lokomotywa Cycloped jechała ok. 5 mil na godzinę. Odpadła, gdy koń przebił podłogę bieżni."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-16",
