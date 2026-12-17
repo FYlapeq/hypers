@@ -1,5 +1,24 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-17": {
+  "luz": [
+   "artykuly/2026-12-17/konopskyy-wzial-na-tapet-spor-ksiazula-z-chajzerem-i-wlascicielem.html",
+   "artykuly/2026-12-17/mrbeast-odtworzyl-gry-wideo-w-prawdziwym-zyciu-jest-mario-kart.html",
+   "artykuly/2026-12-17/ishowspeed-przez-szesc-godzin-streamowal-z-chongqing-chinskiego-cyber.html",
+   "artykuly/2026-12-17/rembol-sklocil-chatgpt-z-gemini-widzowie-juz-shipuja-oba-czatboty.html",
+   "artykuly/2026-12-17/quaz-zrecenzowal-phantom-blade-zero-ponad-30-minut-o-chinskim-kung.html",
+   "artykuly/2026-12-17/gameranx-wymienil-10-rzeczy-w-grach-ktore-umarly-w-2026-roku.html",
+   "artykuly/2026-12-17/dudek-p56-wypuscil-sycylie-z-bezsnu-slm.html",
+   "artykuly/2026-12-17/remigiusz-maciaszek-i-umberto-becon-wybrali-najlepsze-filmy-2026-roku.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-17/w-hongkongu-jest-ulica-rednaxela-miala-sie-nazywac-na-czesc-pana.html",
+   "artykuly/2026-12-17/w-xviii-w-biegal-kon-wyscigowy-o-imieniu-potoooooooo-mialo-to-znaczyc.html",
+   "artykuly/2026-12-17/w-nowej-fundlandii-ugly-stick-to-instrument-zrobiony-z-kija-od-mopa.html",
+   "artykuly/2026-12-17/armia-usa-wymyslila-caly-fikcyjny-swiat-z-nieistniejacymi-panstwami.html",
+   "artykuly/2026-12-17/18-letni-marine-namowil-ponad-1300-japonczykow-na-saipanie.html"
+  ]
+ },
  "2026-12-16": {
   "luz": [
    "artykuly/2026-12-16/mrbeast-przekaze-50-tys-dolarow-streamerom-ktorzy-na-zywo-zareaguja.html",

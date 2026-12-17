@@ -1,5 +1,566 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-16",
+        "who": "Konopskyy",
+        "initials": "KO",
+        "category": "Komentarz",
+        "hype": 4,
+        "title": "Konopskyy wziął na tapet spór Książula z Chajzerem i właścicielem knajp z Krupówek",
+        "summary": "W nowym odcinku Konopskyy omawia, jak Filip Chajzer i restaurator Wojciech Krzyściak odpowiedzieli na recenzje Książula w podcaście Chajzera. Padły tam ostre słowa, a Książulo, według dostępnych relacji, jeszcze się do nich nie odniósł.",
+        "body": [
+          "Konopskyy opublikował 16 grudnia odcinek „CHAJZER MASAKRUJE KSIĄŻULA?”. Jeden z rozdziałów nosi tytuł „Książulo kontra skrzywdzeni restauratorzy”. Do 7:15 17 grudnia film miał ok. 828 tys. wyświetleń i prawie tysiąc komentarzy.",
+          "Chodzi o rozmowę, którą Filip Chajzer opublikował w swoim podcaście. Jego gościem był Wojciech Krzyściak, właściciel Księstwa Góralskiego na Krupówkach i hotelu Mountain Diamond Resort w Zakopanem, w którym działa pizzeria Piano Piano prowadzona przez Filipa i Biankę Chajzerów. Książulo w swoich filmach krytykował m.in. ceny w tych miejscach, np. jajecznicę za 67 zł.",
+          "Według Faktu i Jastrząb Post Krzyściak mówił, że po filmie dostał ok. 30 ocen na jedną gwiazdkę od osób, które w restauracji nie były, i nazwał Książula „hieną cmentarną”. Odnosząc się do recenzji hotelu w Pobierowie, mówił o „żerowaniu na tragedii”. Chajzer, jak podaje Fakt, stwierdził, że Książulo „próbował go zniszczyć”.",
+          "To opinie rozmówców podcastu, nie ustalenia. Według relacji obu serwisów Książulo nie odpowiedział publicznie na te słowa. W komentarzach pod filmem Konopskyy'ego widzowie dyskutują głównie o cenach w Zakopanem."
+        ],
+        "sources": [
+          {
+            "name": "Konopskyy / YouTube",
+            "url": "https://www.youtube.com/watch?v=b4LjdQDGvd8",
+            "origin": true
+          },
+          {
+            "name": "Fakt",
+            "url": "https://ludzie.fakt.pl/filip-chajzer-i-wojciech-krzysciak-ostro-o-ksiazulu-poszlo-o-recenzje-pizzerii/ype2y34"
+          },
+          {
+            "name": "Jastrząb Post",
+            "url": "https://jastrzabpost.pl/hiena-cmentarna-wlasciciel-restauracji-na-krupowkach-miazdzy-ksiazula-u-chajzera-to-jest-zerowanie,7361622324541472a"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=b4LjdQDGvd8",
+        "caption": {
+          "credit": "Konopskyy / YouTube",
+          "text": "Miniatura odcinka, w którym Konopskyy omawia spór. Sam podcast Chajzera opisujemy na podstawie relacji Faktu i Jastrząb Post."
+        },
+        "ig": [
+          "konopskyy_"
+        ],
+        "insta": {
+          "tytul": "Chajzer i restaurator z Krupówek ostro o Książulu. Konopskyy to rozłożył",
+          "opis": "W podcaście Chajzera padło m.in. „hiena cmentarna”. Książulo na razie nie odpowiedział."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/b4LjdQDGvd8/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/b4LjdQDGvd8/hqdefault.jpg",
+          "credit": "Konopskyy / YouTube",
+          "href": "https://www.youtube.com/watch?v=b4LjdQDGvd8",
+          "alt": "Miniatura odcinka Konopskyy'ego o sporze Chajzera i Książula",
+          "caption": "Kadr z odcinka Konopskyy'ego z 16 grudnia."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-16",
+        "who": "MrBeast",
+        "initials": "MB",
+        "category": "YouTube",
+        "hype": 4,
+        "title": "MrBeast odtworzył gry wideo w prawdziwym życiu. Jest Mario Kart i Among Us na żywo",
+        "summary": "Nowy film MrBeasta to gry przeniesione do realnego świata. W ciągu kilkunastu godzin miał prawie 17 mln wyświetleń.",
+        "body": [
+          "MrBeast wrzucił 16 grudnia film „I Recreated Video Games in Real Life”, który trwa ok. 23 minuty. Z opisu wynika, że wśród odtworzonych gier był Mario Kart, przygotowany z firmą Blue Shock Race, oraz Among Us w prawdziwym życiu.",
+          "O 7:15 17 grudnia film miał ok. 16,8 mln wyświetleń i ponad 340 tys. polubień. W komentarzach widzowie dyskutują głównie o tym, jak uczestnicy głosowali, kto odpada.",
+          "W opisie i przypiętym komentarzu MrBeast promuje trzeci sezon Beast Games z podtytułem „World Champions”, który jest już dostępny."
+        ],
+        "sources": [
+          {
+            "name": "MrBeast / YouTube",
+            "url": "https://www.youtube.com/watch?v=hUYP14z7zOQ",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=hUYP14z7zOQ",
+        "caption": {
+          "credit": "MrBeast / YouTube",
+          "text": "Miniatura filmu, w którym MrBeast przenosi gry wideo do prawdziwego świata."
+        },
+        "ig": [
+          "mrbeast"
+        ],
+        "insta": {
+          "tytul": "MrBeast zrobił Mario Kart i Among Us w prawdziwym życiu",
+          "opis": "Film ma już prawie 17 mln wyświetleń, a w komentarzach kłótnie o to, kto kogo wywalił z gry."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/hUYP14z7zOQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/hUYP14z7zOQ/hqdefault.jpg",
+          "credit": "MrBeast / YouTube",
+          "href": "https://www.youtube.com/watch?v=hUYP14z7zOQ",
+          "alt": "Miniatura filmu MrBeasta I Recreated Video Games in Real Life",
+          "caption": "Kadr z filmu MrBeasta."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-16",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Stream",
+        "hype": 3,
+        "title": "IShowSpeed przez sześć godzin streamował z Chongqing, chińskiego „cyber miasta”",
+        "summary": "Speed pokazał na żywo Chongqing, miasto zbudowane na wzgórzach i schodach. Zapis streamu ma prawie 6 mln wyświetleń.",
+        "body": [
+          "IShowSpeed opublikował 16 grudnia zapis streamu IRL z Chin zatytułowany „CHONGQING CYBER CITY”, z angielskimi napisami. Transmisja trwała ok. sześć godzin.",
+          "O 7:15 17 grudnia nagranie miało ok. 5,95 mln wyświetleń i prawie 79 tys. polubień. Widzowie w komentarzach chwalą przede wszystkim operatora kamery, który dotrzymywał Speedowi kroku po schodach miasta.",
+          "W komentarzach są też wpisy po chińsku, m.in. o tym, że Speed próbuje uczyć się chińskiego."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube",
+            "url": "https://www.youtube.com/watch?v=xTBW50s9SxM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=xTBW50s9SxM",
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "Miniatura zapisu streamu IShowSpeeda z Chongqing."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "Speed przez 6 godzin biegał na streamie po Chongqing",
+          "opis": "Miasto na schodach i wzgórzach, a widzowie najbardziej chwalą kamerzystę, który za nim nadążył."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/xTBW50s9SxM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/xTBW50s9SxM/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/watch?v=xTBW50s9SxM",
+          "alt": "Miniatura streamu IShowSpeeda z Chongqing",
+          "caption": "Kadr z zapisu streamu IShowSpeeda."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-16",
+        "who": "REMBOL",
+        "initials": "RE",
+        "category": "YouTube",
+        "hype": 3,
+        "title": "REMBOL skłócił ChatGPT z Gemini. Widzowie już shipują oba czatboty",
+        "summary": "W nowym filmie REMBOL zestawił ze sobą dwa czatboty AI. Widzom najbardziej spodobało się to, że zaczęły razem rapować.",
+        "body": [
+          "REMBOL opublikował 16 grudnia film „Skłóciłem ChatGPT z Gemini *tego się nie spodziewałem*”, trwający niecałe 12 minut.",
+          "O 7:15 17 grudnia film miał ok. 66 tys. wyświetleń i ponad 460 komentarzy. Widzowie piszą, że czatboty w pewnym momencie zaczęły nawijać do bitu, a część żartuje o „nowym shipie” Gemini i ChatGPT."
+        ],
+        "sources": [
+          {
+            "name": "REMBOL / YouTube",
+            "url": "https://www.youtube.com/watch?v=1j1uCf-lHnE",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=1j1uCf-lHnE",
+        "caption": {
+          "credit": "REMBOL / YouTube",
+          "text": "Miniatura filmu, w którym REMBOL zestawia ze sobą ChatGPT i Gemini."
+        },
+        "ig": [
+          "rembolek"
+        ],
+        "insta": {
+          "tytul": "REMBOL skłócił ChatGPT z Gemini, a one zaczęły razem rapować",
+          "opis": "Widzowie w komentarzach już je shipują 😅"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/1j1uCf-lHnE/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/1j1uCf-lHnE/hqdefault.jpg",
+          "credit": "REMBOL / YouTube",
+          "href": "https://www.youtube.com/watch?v=1j1uCf-lHnE",
+          "alt": "Miniatura filmu REMBOLA o ChatGPT i Gemini",
+          "caption": "Kadr z filmu REMBOLA."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-16",
+        "who": "quaz9",
+        "initials": "QZ",
+        "category": "Recenzja",
+        "hype": 2,
+        "title": "quaz zrecenzował Phantom Blade Zero. Ponad 30 minut o chińskim „kung fu punku”",
+        "summary": "quaz opublikował długą recenzję Phantom Blade Zero na PC. Zaznacza, że grę do testów kupił sam.",
+        "body": [
+          "quaz9 wrzucił 16 grudnia recenzję gry Phantom Blade Zero studia S-Game w wersji na PC. Gra wyszła też na PlayStation 5.",
+          "Film trwa ok. 31 minut i jest podzielony na rozdziały, m.in. „Souls-kinda-like” i „Kung Fu Punk”. W opisie quaz zaznacza, że grę do testów kupił za własne pieniądze, a muzyka w tle pochodzi z recenzowanej gry.",
+          "O 7:15 17 grudnia recenzja miała ok. 37 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "quaz9 / YouTube",
+            "url": "https://www.youtube.com/watch?v=NA3r17MOH9U",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=NA3r17MOH9U",
+        "caption": {
+          "credit": "quaz9 / YouTube",
+          "text": "Miniatura recenzji Phantom Blade Zero na kanale quaza."
+        },
+        "ig": [
+          "quaz9"
+        ],
+        "insta": {
+          "tytul": "quaz zrecenzował Phantom Blade Zero. Ponad pół godziny materiału",
+          "opis": "Grę do testów kupił sam, a w filmie porównuje ją m.in. do soulsów."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/NA3r17MOH9U/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/NA3r17MOH9U/hqdefault.jpg",
+          "credit": "quaz9 / YouTube",
+          "href": "https://www.youtube.com/watch?v=NA3r17MOH9U",
+          "alt": "Miniatura recenzji Phantom Blade Zero",
+          "caption": "Kadr z recenzji quaza."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-16",
+        "who": "gameranx",
+        "initials": "GR",
+        "category": "Gry",
+        "hype": 2,
+        "title": "gameranx wymienił 10 rzeczy w grach, które „umarły” w 2026 roku",
+        "summary": "Kanał gameranx podsumował rok listą trendów i zjawisk, które w 2026 r. zniknęły z branży gier. Widzowie mają jedną odpowiedź: przystępne ceny.",
+        "body": [
+          "gameranx opublikował 16 grudnia film „10 Video Game Things That DIED in 2026”. W opisie kanał pisze, że rok zakończył wiele trendów i instytucji w świecie gier.",
+          "O 7:15 17 grudnia film miał ok. 222 tys. wyświetleń. Najwyżej oceniony komentarz mówi, że w tym roku naprawdę umarły przystępne ceny gier. Część widzów spiera się z autorami o to, czy na liście słusznie znalazło się Destiny."
+        ],
+        "sources": [
+          {
+            "name": "gameranx / YouTube",
+            "url": "https://www.youtube.com/watch?v=9-_A3-oYIzM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=9-_A3-oYIzM",
+        "caption": {
+          "credit": "gameranx / YouTube",
+          "text": "Miniatura podsumowania roku na kanale gameranx."
+        },
+        "insta": {
+          "tytul": "gameranx wypisał 10 rzeczy w grach, które umarły w 2026",
+          "opis": "Widzowie dorzucają jedną: przystępne ceny gier."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/9-_A3-oYIzM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/9-_A3-oYIzM/hqdefault.jpg",
+          "credit": "gameranx / YouTube",
+          "href": "https://www.youtube.com/watch?v=9-_A3-oYIzM",
+          "alt": "Miniatura filmu gameranx o rzeczach, które umarły w 2026",
+          "caption": "Kadr z filmu gameranx."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-16",
+        "who": "Dudek P56",
+        "initials": "DP",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Dudek P56 wypuścił „Sycylię” z BEZSNU SLM",
+        "summary": "Nowy numer Dudka P56 nagrany z BEZSNU SLM trafił na jego oficjalny kanał. Fani w komentarzach piszą, że „stary Duduś wrócił”.",
+        "body": [
+          "Dudek P56 opublikował 16 grudnia na oficjalnym kanale utwór „SYCYLIA” z gościnnym udziałem BEZSNU SLM. W tytule podano, że to „official sound” z projektu „Philip Ragga 2”.",
+          "O 7:15 17 grudnia nagranie miało ok. 12 tys. wyświetleń. Fani chwalą tempo i piszą, że chcieliby usłyszeć numer na żywo."
+        ],
+        "sources": [
+          {
+            "name": "Dudek P56 / YouTube",
+            "url": "https://www.youtube.com/shorts/vWstaKDlp8Q",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/vWstaKDlp8Q",
+        "caption": {
+          "credit": "Dudek P56 / YouTube",
+          "text": "Miniatura nagrania z nowym numerem Dudka P56."
+        },
+        "insta": {
+          "tytul": "Dudek P56 wrzucił nowy numer „Sycylia” z BEZSNU SLM",
+          "opis": "Fani piszą, że stary Duduś wrócił."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/vWstaKDlp8Q/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/vWstaKDlp8Q/hqdefault.jpg",
+          "credit": "Dudek P56 / YouTube",
+          "href": "https://www.youtube.com/shorts/vWstaKDlp8Q",
+          "alt": "Kadr z nagrania Sycylia Dudka P56",
+          "caption": "Kadr z nagrania „Sycylia”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-17",
+        "who": "Remigiusz Maciaszek",
+        "initials": "RM",
+        "category": "Podcast",
+        "hype": 2,
+        "title": "Remigiusz Maciaszek i Umberto Becon wybrali najlepsze filmy 2026 roku",
+        "summary": "W podcaście Remigiusza Maciaszka gościem był Hubert Haliżak, czyli Umberto Becon. Przez niemal dwie godziny przechodzą przez filmowy rok.",
+        "body": [
+          "Remigiusz Maciaszek opublikował 17 grudnia rano odcinek „Najlepsze Filmy 2026 z Umberto Becon”. Gościem jest Hubert Haliżak, twórca kanału Umberto Becon.",
+          "Odcinek trwa ok. 1 godz. 50 min. Według rozdziałów w opisie rozmowa obejmuje m.in. „Avengers: Doomsday”, „Diunę: Część trzecią”, „Odyseję”, „Projekt Hail Mary” i „Spider-Mana: Całkiem nowy dzień”, a także wybory widzów podcastu."
+        ],
+        "sources": [
+          {
+            "name": "Remigiusz Maciaszek / YouTube",
+            "url": "https://www.youtube.com/watch?v=XcIQ1Not8fk",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=XcIQ1Not8fk",
+        "caption": {
+          "credit": "Remigiusz Maciaszek / YouTube",
+          "text": "Miniatura odcinka podcastu o najlepszych filmach 2026 roku."
+        },
+        "insta": {
+          "tytul": "Maciaszek i Umberto Becon wybrali najlepsze filmy 2026",
+          "opis": "Prawie dwie godziny, od Avengers: Doomsday po Odyseję i Projekt Hail Mary."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/XcIQ1Not8fk/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/XcIQ1Not8fk/hqdefault.jpg",
+          "credit": "Remigiusz Maciaszek / YouTube",
+          "href": "https://www.youtube.com/watch?v=XcIQ1Not8fk",
+          "alt": "Miniatura podcastu Najlepsze Filmy 2026",
+          "caption": "Kadr z odcinka podcastu."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-17",
+        "who": "Hongkong",
+        "initials": "HK",
+        "category": "Miasta",
+        "hype": 3,
+        "title": "W Hongkongu jest ulica Rednaxela. Miała się nazywać na cześć pana Alexandra, ale zapisano ją od tyłu",
+        "summary": "Rednaxela Terrace to „Alexander” czytane wspak. Nie wiadomo, czy pomylił się malarz tablic, czy urzędnik.",
+        "body": [
+          "Rednaxela Terrace to krótka, 63-metrowa uliczka dla pieszych w dzielnicy Mid-Levels w Hongkongu. Według South China Morning Post nazwano ją na cześć niejakiego pana Alexandra, ale nazwisko zapisano od końca.",
+          "Gazeta pisze, że nie da się ustalić, czy błąd popełnił malarz tablic, czy urzędnik rejestrujący nazwę. Nazwa została do dziś."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Rednaxela_Terrace"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/lifestyle/travel-leisure/article/1987092/stories-behind-hong-kong-street-names-rednaxela-terrace-and"
+          }
+        ],
+        "insta": {
+          "tytul": "W Hongkongu jest ulica Rednaxela. To „Alexander” zapisany od tyłu",
+          "opis": "Ktoś przy nazywaniu ulicy pomylił kierunek i tak już zostało."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Rednaxelaterrace.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Rednaxelaterrace.jpg",
+          "credit": "Lancer1210 / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Tabliczka z nazwą ulicy Rednaxela Terrace w Hongkongu",
+          "caption": "Rednaxela Terrace w Hongkongu."
+        },
+        "caption": {
+          "credit": "Lancer1210 / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje tabliczkę z nazwą ulicy, czyli dokładnie ten „odwrócony” zapis."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-17",
+        "who": "Wielka Brytania",
+        "initials": "WB",
+        "category": "Sport",
+        "hype": 3,
+        "title": "W XVIII w. biegał koń wyścigowy o imieniu Potoooooooo. Miało to znaczyć „Potatoes”",
+        "summary": "Według popularnej anegdoty stajenny zamiast „Potatoes” napisał „Pot” i osiem liter „o”. Właścicielowi tak się to spodobało, że zostawił tę pisownię.",
+        "body": [
+          "Potoooooooo, znany też jako Pot-8-Os, był brytyjskim koniem wyścigowym urodzonym w 1773 roku. Wygrał ponad 25 wyścigów, a potem został cenionym ogierem, ojcem m.in. zwycięzców Derby w Epsom.",
+          "Mental Floss opisuje najpopularniejszą wersję historii imienia: koń miał się nazywać „Potatoes”, ale stajenny napisał na skrzyni z paszą „Pot” i osiem „o”. Hrabia Abingdon uznał to za zabawne i zostawił. To anegdota, nie potwierdzony fakt."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Potoooooooo"
+          },
+          {
+            "name": "Mental Floss",
+            "url": "https://www.mentalfloss.com/article/70607/there-was-dominant-18th-century-racehorse-named-pot8os"
+          }
+        ],
+        "insta": {
+          "tytul": "W XVIII wieku wyścigi wygrywał koń o imieniu Potoooooooo",
+          "opis": "Czyta się „Potatoes”. Podobno stajenny zamiast całego słowa napisał „Pot” i osiem „o”."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/%27Pot-8-Os%27%2C_by_John_Nost_Sartorius_%281759%E2%80%931828%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:%27Pot-8-Os%27,_by_John_Nost_Sartorius_(1759%E2%80%931828).jpg",
+          "credit": "John Nost Sartorius / Wikimedia Commons, Public domain",
+          "alt": "Obraz przedstawiający konia wyścigowego Pot-8-Os",
+          "caption": "Pot-8-Os na obrazie Johna Nosta Sartoriusa."
+        },
+        "caption": {
+          "credit": "John Nost Sartorius / Wikimedia Commons",
+          "text": "Obraz z epoki przedstawia samego konia, o którego imieniu jest ta ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-17",
+        "who": "Kanada",
+        "initials": "KA",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "W Nowej Fundlandii „ugly stick” to instrument zrobiony z kija od mopa i kapsli",
+        "summary": "Wszędzie indziej „ugly stick” to obelga. Na Nowej Fundlandii to domowej roboty instrument z kija, kapsli i puszek.",
+        "body": [
+          "Ugly stick to tradycyjny instrument z Nowej Fundlandii w Kanadzie. Robi się go z rzeczy z domu i szopy: zwykle z kija od mopa, do którego przybija się kapsle, puszki i dzwonki.",
+          "Gra się na nim, uderzając pałeczką albo karbowanym kijem. Pojawia się m.in. podczas świątecznych tradycji przebierańców na wyspie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Ugly_stick"
+          },
+          {
+            "name": "Toronto Star",
+            "url": "https://www.thestar.com/life/travel/newfoundland-s-quirky-christmas-mummering-tradition-celebrated-with-festival-and-parade/article_5219c418-d276-5e19-a998-61fddb048931.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Na Nowej Fundlandii grają na kiju od mopa z kapslami",
+          "opis": "Nazywa się to ugly stick i jest tam normalnym instrumentem ludowym."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Anchor_Aweigh_Band_-_Ugly_Stick_Demo_%28cropped%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Anchor_Aweigh_Band_-_Ugly_Stick_Demo_(cropped).jpg",
+          "credit": "Todd Wight / Wikimedia Commons, CC BY 2.0",
+          "alt": "Muzyk prezentuje ugly stick, kij z przymocowanymi kapslami i puszkami",
+          "caption": "Pokaz gry na ugly sticku."
+        },
+        "caption": {
+          "credit": "Todd Wight / Wikimedia Commons",
+          "text": "Na zdjęciu muzyk pokazuje, jak wygląda i jak się trzyma ugly stick."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-17",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 2,
+        "title": "Armia USA wymyśliła cały fikcyjny świat z nieistniejącymi państwami, żeby ćwiczyć na nim wojsko",
+        "summary": "DATE World to alternatywna wersja Ziemi z wymyślonymi krajami. Armia stworzyła ją, bo prawdziwe państwa nie mogą być przeciwnikiem w ćwiczeniach.",
+        "body": [
+          "Decisive Action Training Environment, w skrócie DATE World, to fikcyjny świat stworzony przez armię USA do szkolenia żołnierzy i sojuszników. Część regionów wygląda prawie jak w rzeczywistości, a inne mają zmyślone państwa z własną polityką, gospodarką i wojskiem.",
+          "Jako powód podaje się, że w ćwiczeniach prawdziwe państwa nie mogą występować jako przeciwnik."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/DATE_World"
+          },
+          {
+            "name": "Hypergrid Business",
+            "url": "https://www.hypergridbusiness.com/2013/07/5-lessons-in-virtual-training-from-the-latest-moses-test/"
+          }
+        ],
+        "insta": {
+          "tytul": "Armia USA ma własny zmyślony świat z nieistniejącymi państwami",
+          "opis": "Ćwiczy na nim wojsko, bo prawdziwy kraj nie może oficjalnie grać wroga."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/U.S._Army_logo_of_the_Decisive_Action_Training_Environment.png",
+          "href": "https://commons.wikimedia.org/wiki/File:U.S._Army_logo_of_the_Decisive_Action_Training_Environment.png",
+          "credit": "U.S. Army / Wikimedia Commons, Public domain",
+          "alt": "Logo Decisive Action Training Environment armii USA",
+          "caption": "Logo programu DATE armii USA."
+        },
+        "caption": {
+          "credit": "U.S. Army / Wikimedia Commons",
+          "text": "Oficjalne logo programu DATE, w ramach którego armia USA prowadzi ćwiczenia w fikcyjnym świecie."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-17",
+        "who": "Saipan",
+        "initials": "SA",
+        "category": "Historia",
+        "hype": 2,
+        "title": "18-letni marine namówił ponad 1300 Japończyków na Saipanie do poddania się",
+        "summary": "Guy Gabaldon w 1944 r. przekonał ponad 1300 żołnierzy i cywilów do złożenia broni. Nazywano go „Szczurołapem z Saipanu”.",
+        "body": [
+          "Guy Gabaldon miał 18 lat, gdy w 1944 r. podczas walk o Saipan i Tinian namówił do poddania się ponad 1300 japońskich żołnierzy i cywilów. Przezwano go „The Pied Piper of Saipan”, czyli Szczurołap z Saipanu.",
+          "Był rekomendowany do Medalu Honoru, ale dostał Srebrną Gwiazdę, którą w 1960 r. podniesiono do Krzyża Marynarki Wojennej. Jego historię sfilmowano w Hollywood."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Guy_Gabaldon"
+          },
+          {
+            "name": "WTJ",
+            "url": "https://www.wtj.com/articles/gabaldon/"
+          }
+        ],
+        "insta": {
+          "tytul": "18-latek namówił ponad 1300 Japończyków do poddania się",
+          "opis": "Guy Gabaldon zrobił to na Saipanie w 1944 r. Nazywali go Szczurołapem z Saipanu."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Guy_Gabaldon.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Guy_Gabaldon.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Portret Guya Gabaldona w mundurze",
+          "caption": "Guy Gabaldon."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Portret Guya Gabaldona, bohatera tej historii."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-16": {
     "date": "2026-12-16",
     "ryby": [],
