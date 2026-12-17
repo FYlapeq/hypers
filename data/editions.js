@@ -6,6 +6,173 @@ window.HYPERS_EDITIONS = {
     "luz": [
       {
         "region": "pl",
+        "published": "2026-12-17",
+        "who": "Hinol",
+        "initials": "HP",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Hinol wydał singiel „Podaj mi choć jedną dłoń”. Cały dochód z koszulki idzie do placówek opiekuńczych",
+        "summary": "Hinol Polska Wersja z gościnnym udziałem Kary wypuścił nowy singiel z nadchodzącego albumu „To tylko ja”. Razem z premierą ruszyła sprzedaż koszulki, z której cały przychód trafi do dwóch placówek opiekuńczo-wychowawczych w Lubieniu Kujawskim.",
+        "body": [
+          "Na kanale Polska Wersja 17 grudnia ukazał się teledysk do utworu „Podaj mi choć jedną dłoń” Hinola z gościnnym udziałem Kary. Za produkcję odpowiada PSR, a za mix i mastering Dizzma.",
+          "To singiel promujący nadchodzący album Hinola „To tylko ja”, na który trwa już limitowany preorder.",
+          "Przy premierze Hinol ogłosił akcję charytatywną: przychód ze sprzedaży specjalnej koszulki z tytułem utworu w całości zostanie przekazany placówkom opiekuńczo-wychowawczym „Przystań” i „Ostoja” w Lubieniu Kujawskim. W opisie filmu jest też link do zbiórek dla domów dziecka.",
+          "Pod teledyskiem widzowie piszą, że numer mocno ich poruszył, i chwalą pomysł z koszulką."
+        ],
+        "sources": [
+          {
+            "name": "Polska Wersja / YouTube",
+            "url": "https://www.youtube.com/watch?v=NgeUcYApxHc",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=NgeUcYApxHc",
+        "noImage": "w teledysku występują dzieci, więc bez kadru",
+        "caption": {
+          "credit": "Polska Wersja / YouTube",
+          "text": "Oficjalny teledysk do singla. W opisie filmu Hinol podaje link do koszulki, z której dochód idzie do placówek w Lubieniu Kujawskim."
+        },
+        "ig": [
+          "hinol_polska_wersja"
+        ],
+        "insta": {
+          "tytul": "Hinol wydał nowy numer i oddaje cały dochód z koszulki domom dziecka",
+          "opis": "Singiel „Podaj mi choć jedną dłoń” z Karą zapowiada album „To tylko ja”. Kasa z koszulki idzie do dwóch placówek w Lubieniu Kujawskim."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-17",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Arkadikuss o dwóch nowych grach Crystal Dynamics: Legolas z „Władcy Pierścieni” i nowa przygoda Lary Croft",
+        "summary": "Arkadikuss omówił zapowiedzi Crystal Dynamics z The Game Awards 2026. Studio robi grę akcji o Legolasie i Tomb Raider: Legacy of Atlantis, który ma wyjść 12 lutego 2027 roku.",
+        "body": [
+          "W filmie opublikowanym 17 grudnia Arkadikuss wziął na warsztat dwie zapowiedzi, z którymi Crystal Dynamics przyjechało na The Game Awards 2026.",
+          "Pierwsza to The Lord of the Rings: Legolas, trzecioosobowa gra akcji robiona z Middle-earth Enterprises. Akcja dzieje się przed wyprawą Drużyny Pierścienia. Jak zaznacza twórca w opisie, teaser pokazał akrobacje i walkę ze skrzydlatym potworem, ale bez prawdziwej rozgrywki, platform i daty premiery.",
+          "Druga to Tomb Raider: Legacy of Atlantis. Według opisu filmu to nie zwykły remake: klasyczne wyprawy do Peru, Grecji i Egiptu są wspomnieniami, a pomiędzy nimi gra się starszą Larą w Croft Manor. Gra ma wyjść 12 lutego 2027 roku na PC, PS5, Xbox Series X|S i Switcha 2 i prowadzić do Tomb Raider: Catalyst, planowanego na 2028 rok.",
+          "Sam Arkadikuss podsumowuje, że kibicuje obu projektom, „ale bez szaleństwa”. Film trwa ok. 13,5 minuty."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=ivhpVRjaQ5s",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=ivhpVRjaQ5s",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/ivhpVRjaQ5s/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/ivhpVRjaQ5s/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=ivhpVRjaQ5s",
+          "alt": "Miniatura filmu Arkadikussa o grach Legolas i Tomb Raider",
+          "caption": "Miniatura omawianego filmu Arkadikussa."
+        },
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "W filmie Arkadikuss przechodzi po kolei przez teaser Legolasa i pokaz Legacy of Atlantis. Na końcu zbiera daty premier obu gier i Catalyst."
+        },
+        "ig": [
+          "arkadikuss"
+        ],
+        "insta": {
+          "tytul": "Będzie gra o Legolasie i nowa Lara Croft. Arkadikuss to rozłożył",
+          "opis": "Tomb Raider: Legacy of Atlantis wychodzi 12 lutego 2027. Legolas na razie bez daty i bez gameplayu."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-17",
+        "who": "Major SPZ",
+        "initials": "MS",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Major SPZ wypuścił „Sektę”. To kolejny numer z EP „Nie spać. Zwiedzać. Zapier...”",
+        "summary": "Szczeciński raper pokazał teledysk do „Sekty”, singla z nadchodzącej EP z ośmioma imprezowymi kawałkami. Wcześniej z tego materiału wyszły „Tajlandia” i „Serce na tacy”.",
+        "body": [
+          "Major SPZ opublikował 17 grudnia teledysk do utworu „Sekta”. Za produkcję odpowiadają Ślimak i Wojno, a za wideo Filop.",
+          "To kolejny singiel z nadchodzącej EP „Nie spać. Zwiedzać. Zapier...”, na której ma się znaleźć osiem imprezowych numerów. Wcześniej Major wypuścił z niej „Tajlandię” i „Serce na tacy”.",
+          "Według odczytu z 14:17 klip miał ok. 3,9 tys. wyświetleń i ponad 400 polubień. W komentarzach widzowie chwalą bit i żartują z tytułu."
+        ],
+        "sources": [
+          {
+            "name": "Major SPZ / YouTube",
+            "url": "https://www.youtube.com/watch?v=dL4GQ5MtXfE",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=dL4GQ5MtXfE",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/dL4GQ5MtXfE/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/dL4GQ5MtXfE/hqdefault.jpg",
+          "credit": "Major SPZ / YouTube",
+          "href": "https://www.youtube.com/watch?v=dL4GQ5MtXfE",
+          "alt": "Kadr z teledysku Major SPZ „Sekta”",
+          "caption": "Miniatura teledysku „Sekta”."
+        },
+        "caption": {
+          "credit": "Major SPZ / YouTube",
+          "text": "Oficjalny teledysk do „Sekty”. W opisie Major zapowiada całą EP i wymienia wcześniejsze single."
+        },
+        "insta": {
+          "tytul": "Major SPZ wrzucił „Sektę”, kolejny numer z nowej EP",
+          "opis": "Na EP „Nie spać. Zwiedzać. Zapier...” ma być osiem imprezowych kawałków. Wcześniej wyszły „Tajlandia” i „Serce na tacy”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-17",
+        "who": "JWP/BC",
+        "initials": "JW",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "JWP/BC pokazali „Klik Klik” z albumu „96' TIL INFINITY”. Preordery mają dojść przed świętami",
+        "summary": "Łajzol, Ero, Siwers i Kosi wypuścili klip do numeru „Klik Klik”. Ekipa zbiera zamówienia na nowy album, a te złożone do poniedziałku mają dotrzeć jeszcze przed świętami.",
+        "body": [
+          "JWP/BC opublikowali 17 grudnia klip do utworu „Klik Klik”. Rapują Łajzol, Ero, Siwers i Kosi, bit zrobił Siwers z Szczurem, a skrecze dograł Falcon1.",
+          "Numer promuje nowy album grupy „96' TIL INFINITY”. W opisie ekipa podaje, że wszystkie preordery złożone do poniedziałku zostaną dostarczone przed świętami.",
+          "W komentarzach słuchacze piszą, że słuchają JWP od lat, i chwalą bit Siwersa."
+        ],
+        "sources": [
+          {
+            "name": "JWP CREW / YouTube",
+            "url": "https://www.youtube.com/watch?v=AGMLr29_UQI",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=AGMLr29_UQI",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/AGMLr29_UQI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/AGMLr29_UQI/hqdefault.jpg",
+          "credit": "JWP CREW / YouTube",
+          "href": "https://www.youtube.com/watch?v=AGMLr29_UQI",
+          "alt": "Kadr z klipu JWP/BC „Klik Klik”",
+          "caption": "Miniatura klipu „Klik Klik”."
+        },
+        "caption": {
+          "credit": "JWP CREW / YouTube",
+          "text": "Klip do „Klik Klik” z animacjami 3D. W opisie link do preorderu albumu „96' TIL INFINITY”."
+        },
+        "ig": [
+          "jwpcrew"
+        ],
+        "insta": {
+          "tytul": "JWP/BC wrzucili „Klik Klik” i zbierają zamówienia na nowy album",
+          "opis": "Płyta to „96' TIL INFINITY”. Kto zamówi do poniedziałku, ma ją dostać przed świętami."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
         "published": "2026-12-16",
         "who": "Konopskyy",
         "initials": "KO",
@@ -354,6 +521,211 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-17",
+        "who": "Japonia",
+        "initials": "JP",
+        "category": "Ludzkie ciało",
+        "hype": 4,
+        "title": "W Japonii nagła potrzeba pójścia do toalety w księgarni ma swoją nazwę: zjawisko Mariko Aoki",
+        "summary": "Nazwa pochodzi od kobiety, która w 1985 r. opisała to uczucie w liście do japońskiego magazynu. Do dziś nie wiadomo, co je wywołuje.",
+        "body": [
+          "W lutym 1985 r. japoński „Hon no Zasshi” (Magazyn o książkach) wydrukował krótki list Mariko Aoki. Opisała w nim, że po wejściu do księgarni nagle musi iść do toalety. Okazało się, że wielu czytelników ma tak samo, a zjawisko dostało jej imię i nazwisko.",
+          "Przyczyny nie są znane. Pojawiały się hipotezy o zapachu papieru, odruchu warunkowym czy stresie, ale żadna nie została potwierdzona, a część osób uważa to za miejską legendę."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Mariko_Aoki_phenomenon"
+          },
+          {
+            "name": "McGill Office for Science and Society",
+            "url": "https://www.mcgill.ca/oss/article/general-science/unbearable-poopness-bookstores"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Japan_Bookstore.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Japan_Bookstore.jpg",
+          "credit": "Bobby / Wikimedia Commons, CC BY 2.0",
+          "alt": "Wnętrze księgarni w Japonii z półkami pełnymi książek",
+          "caption": "Księgarnia w Japonii, czyli miejsce, w którym podobno dopada zjawisko Mariko Aoki."
+        },
+        "insta": {
+          "tytul": "Japończycy mają nazwę na nagłą potrzebę kupy w księgarni",
+          "opis": "To „zjawisko Mariko Aoki”, od kobiety, która opisała to w magazynie w 1985 r. Czemu tak się dzieje, do dziś nikt nie wie."
+        },
+        "caption": {
+          "credit": "Bobby / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje wnętrze japońskiej księgarni. Właśnie po wejściu do takich miejsc według listu z 1985 r. pojawia się nagła potrzeba."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-17",
+        "who": "Berlin",
+        "initials": "BE",
+        "category": "Technologia",
+        "hype": 4,
+        "title": "W Berlinie stoi zegar, który pokazuje godzinę świecącymi kolorowymi polami. Trzeba je policzyć",
+        "summary": "Mengenlehreuhr, czyli „zegar teorii zbiorów”, od 1975 r. pokazuje czas rzędami lampek. Był pierwszym publicznym zegarem tego typu i trafił do Księgi rekordów Guinnessa.",
+        "body": [
+          "Zegar zaprojektował Dieter Binninger na zlecenie Senatu Berlina. 17 czerwca 1975 r. stanął na Kurfürstendamm przy Uhlandstraße, a od 1995 r. stoi na Budapester Straße przed Europa-Center.",
+          "Ma 24 lampki w pięciu rzędach. Pojedyncza lampka na górze odmierza sekundy, pola w drugim rzędzie to po 5 godzin, w trzecim po godzinie, w czwartym (11 pól) po 5 minut, a w ostatnim po minucie. Godzinę odczytuje się, sumując zapalone pola."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Mengenlehreuhr"
+          },
+          {
+            "name": "The Vintage News",
+            "url": "https://www.thevintagenews.com/2017/02/08/mengenlehreuhr-the-berlin-clock-that-shows-time-with-the-help-of-light-signals-and-a-mathematical-theory"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Berlin_Kurf%C3%BCrstendamm_113714a.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Berlin_Kurf%C3%BCrstendamm_113714a.jpg",
+          "credit": "Willy Pragher / Wikimedia Commons, CC BY 3.0",
+          "alt": "Zegar Mengenlehreuhr z rzędami kolorowych pól na Kurfürstendamm w Berlinie",
+          "caption": "Mengenlehreuhr na Kurfürstendamm, gdzie stał w latach 1975–1995."
+        },
+        "insta": {
+          "tytul": "W Berlinie jest zegar, na którym godzinę trzeba sobie policzyć",
+          "opis": "Zamiast wskazówek ma rzędy świecących pól: po 5 godzin, po godzinie, po 5 minut i po minucie. Stoi tam od 1975 r."
+        },
+        "caption": {
+          "credit": "Willy Pragher / Wikimedia Commons",
+          "text": "Na zdjęciu widać zegar z rzędami pól na Kurfürstendamm, jego pierwszym miejscu. Godzinę odczytuje się, sumując zapalone pola."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-17",
+        "who": "Anglia",
+        "initials": "AN",
+        "category": "Sport",
+        "hype": 4,
+        "title": "W 2002 r. przerwano mecz w Anglii, bo jednej drużynie zostało na boisku tylko sześciu piłkarzy",
+        "summary": "Sheffield United grało z West Bromwich Albion. Po trzech czerwonych kartkach i dwóch kontuzjach sędzia musiał zakończyć mecz przed czasem.",
+        "body": [
+          "16 marca 2002 r. na Bramall Lane w Sheffield gospodarze przegrywali z West Bromem 0:3. Trzech piłkarzy Sheffield United wyleciało z boiska z czerwonymi kartkami, a dwóch zeszło z urazami. Gdy na murawie zostało sześciu, a przepisy wymagają co najmniej siedmiu, sędzia Eddie Wolstenholme przerwał mecz na osiem minut przed końcem.",
+          "Kilka dni później władze ligi przyznały West Bromowi zwycięstwo 3:0. To jedyny mecz w historii angielskiej zawodowej piłki przerwany z powodu braku zawodników. Prasa nazwała go „bitwą o Bramall Lane”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Bramall_Lane"
+          },
+          {
+            "name": "FourFourTwo",
+            "url": "https://www.fourfourtwo.com/news/day-2002-sheffield-united-v-west-brom-abandoned-referee"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Bramall_lane1.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Bramall_lane1.jpg",
+          "credit": "en:User:Hawksworthm / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Stadion Bramall Lane w Sheffield",
+          "caption": "Bramall Lane, stadion Sheffield United, na którym w 2002 r. przerwano mecz."
+        },
+        "insta": {
+          "tytul": "Mecz w Anglii przerwano, bo jednej drużynie zostało 6 piłkarzy",
+          "opis": "Sheffield United w 2002 r.: trzy czerwone kartki i dwie kontuzje. Sędzia skończył mecz 8 minut przed czasem."
+        },
+        "caption": {
+          "credit": "Hawksworthm / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje Bramall Lane w Sheffield. Na tym stadionie w marcu 2002 r. sędzia przerwał mecz z powodu braku piłkarzy."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-17",
+        "who": "Los Alamos",
+        "initials": "LA",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Chemik z Los Alamos przypadkiem połknął pluton. Ślady wykrywano w jego ciele jeszcze dekady później",
+        "summary": "Donald Mastick pracował przy Projekcie Manhattan. W 1944 r. podczas wypadku w laboratorium połknął niewielką ilość plutonu i dożył 87 lat.",
+        "body": [
+          "Donald Mastick był chemikiem w laboratorium Los Alamos, gdzie w czasie II wojny światowej powstawała bomba atomowa. W 1944 r. w laboratorium doszło do wypadku, w którym połknął niewielką ilość plutonu.",
+          "Ślady plutonu wykrywano w jego organizmie jeszcze dekady później. Mastick dalej pracował m.in. dla Komisji Energii Atomowej USA i zmarł w 2007 r., kilka dni po 87. urodzinach."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Donald_Mastick"
+          },
+          {
+            "name": "Atomic Heritage Foundation",
+            "url": "https://www.atomicheritage.org/profile/donald-f-mastick"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Donald_F._Mastick_Los_Alamos_ID.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Donald_F._Mastick_Los_Alamos_ID.png",
+          "credit": "Federal Government of the United States / Wikimedia Commons, Public domain",
+          "alt": "Zdjęcie Donalda Masticka z identyfikatora w Los Alamos",
+          "caption": "Donald Mastick na zdjęciu z identyfikatora laboratorium Los Alamos."
+        },
+        "insta": {
+          "tytul": "Chemik z Los Alamos przez przypadek połknął pluton",
+          "opis": "Stało się to w 1944 r. przy Projekcie Manhattan. Ślady wykrywano w nim przez dekady, a on dożył 87 lat."
+        },
+        "caption": {
+          "credit": "Federal Government of the United States / Wikimedia Commons",
+          "text": "To zdjęcie Masticka z identyfikatora w Los Alamos, gdzie pracował przy Projekcie Manhattan. Tam w 1944 r. doszło do wypadku z plutonem."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-17",
+        "who": "Literatura",
+        "initials": "LI",
+        "category": "Język",
+        "hype": 3,
+        "title": "James Joyce napisał powieść w wymyślonym języku z gier słownych z ok. 60 języków. Pisał ją 17 lat",
+        "summary": "„Finnegans Wake” ukazał się w 1939 r. Bazą jest angielski, ale Joyce sklejał i przerabiał słowa z wielu języków na własny styl.",
+        "body": [
+          "James Joyce publikował fragmenty powieści od 1924 r. pod roboczym tytułem „Work in Progress”. Prawdziwy tytuł, „Finnegans Wake”, poznano dopiero przy wydaniu książki 4 maja 1939 r.",
+          "Według wydawcy Joyce pracował nad nią 17 lat, a tekst składa się z wielojęzycznych kalamburów i zbitek słów, czerpiąc z ok. sześćdziesięciu języków."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Finnegans_Wake"
+          },
+          {
+            "name": "Penguin Random House",
+            "url": "https://www.penguinrandomhouse.com/books/321920/finnegans-wake-by-james-joyce/"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Joyce_wake.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Joyce_wake.jpg",
+          "credit": "Faber and Faber / Wikimedia Commons, Public domain",
+          "alt": "Okładka pierwszego wydania „Finnegans Wake” Jamesa Joyce'a",
+          "caption": "Okładka „Finnegans Wake” wydanej przez Faber and Faber."
+        },
+        "insta": {
+          "tytul": "Joyce napisał książkę w swoim języku zlepionym z ok. 60 innych",
+          "opis": "„Finnegans Wake” pisał 17 lat. Wyszła w 1939 r. i jest zbudowana z kalamburów i zbitek słów."
+        },
+        "caption": {
+          "credit": "Faber and Faber / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje okładkę „Finnegans Wake” z wydawnictwa Faber and Faber. Książka ukazała się w 1939 r."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-17",

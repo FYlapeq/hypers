@@ -2,6 +2,10 @@
 window.HYPERS_URLS = {
  "2026-12-17": {
   "luz": [
+   "artykuly/2026-12-17/hinol-wydal-singiel-podaj-mi-choc-jedna-dlon-caly-dochod-z-koszulki.html",
+   "artykuly/2026-12-17/arkadikuss-o-dwoch-nowych-grach-crystal-dynamics-legolas-z-wladcy.html",
+   "artykuly/2026-12-17/major-spz-wypuscil-sekte-to-kolejny-numer-z-ep-nie-spac-zwiedzac.html",
+   "artykuly/2026-12-17/jwp-bc-pokazali-klik-klik-z-albumu-96-til-infinity-preordery-maja.html",
    "artykuly/2026-12-17/konopskyy-wzial-na-tapet-spor-ksiazula-z-chajzerem-i-wlascicielem.html",
    "artykuly/2026-12-17/mrbeast-odtworzyl-gry-wideo-w-prawdziwym-zyciu-jest-mario-kart.html",
    "artykuly/2026-12-17/ishowspeed-przez-szesc-godzin-streamowal-z-chongqing-chinskiego-cyber.html",
@@ -12,6 +16,11 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-17/remigiusz-maciaszek-i-umberto-becon-wybrali-najlepsze-filmy-2026-roku.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-17/w-japonii-nagla-potrzeba-pojscia-do-toalety-w-ksiegarni-ma-swoja.html",
+   "artykuly/2026-12-17/w-berlinie-stoi-zegar-ktory-pokazuje-godzine-swiecacymi-kolorowymi.html",
+   "artykuly/2026-12-17/w-2002-r-przerwano-mecz-w-anglii-bo-jednej-druzynie-zostalo-na-boisku.html",
+   "artykuly/2026-12-17/chemik-z-los-alamos-przypadkiem-polknal-pluton-slady-wykrywano-w-jego.html",
+   "artykuly/2026-12-17/james-joyce-napisal-powiesc-w-wymyslonym-jezyku-z-gier-slownych.html",
    "artykuly/2026-12-17/w-hongkongu-jest-ulica-rednaxela-miala-sie-nazywac-na-czesc-pana.html",
    "artykuly/2026-12-17/w-xviii-w-biegal-kon-wyscigowy-o-imieniu-potoooooooo-mialo-to-znaczyc.html",
    "artykuly/2026-12-17/w-nowej-fundlandii-ugly-stick-to-instrument-zrobiony-z-kija-od-mopa.html",
