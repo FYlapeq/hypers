@@ -2,6 +2,11 @@
 window.HYPERS_URLS = {
  "2026-12-18": {
   "luz": [
+   "artykuly/2026-12-18/gta-6-zgarnelo-9-nagrod-w-plebiscycie-gry-roku-playstation-blog.html",
+   "artykuly/2026-12-18/vin-vinci-wydal-album-veni-vidi-vinci-na-start-klip-ambaras-z-wolem.html",
+   "artykuly/2026-12-18/arkadikuss-przejrzal-ksiazke-kucharska-z-baldur-s-gate-3-sa-szaszlyki.html",
+   "artykuly/2026-12-18/arkadikuss-o-dwoch-malych-hitach-steama-drunken-goddess-sprzedalo-sie.html",
+   "artykuly/2026-12-18/prezowski-strescil-calego-spider-mana-z-mcu-w-43-minuty.html",
    "artykuly/2026-12-18/ksiazulo-przetestowal-jarmark-bozonarodzeniowy-w-bialymstoku.html",
    "artykuly/2026-12-18/blowek-na-30-urodziny-szukal-dziewczyny-ktora-urodzila-sie-tego.html",
    "artykuly/2026-12-18/bonus-rpk-i-gandzior-w-czarnej-kawie-album-ambitny-tworca-wychodzi.html",
@@ -12,6 +17,9 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-18/linus-tech-tips-w-koncu-zrobil-setup-za-5-tys-dolarow-dla-reece.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-18/w-seattle-jest-wieczny-kandydat-w-wyborach-ktory-zmienil-nazwisko.html",
+   "artykuly/2026-12-18/starozytni-wierzyli-w-ludzi-bez-glow-ktorzy-mieli-oczy-i-usta.html",
+   "artykuly/2026-12-18/w-szkocji-jest-most-z-ktorego-od-lat-50-regularnie-skacza-psy-nikt.html",
    "artykuly/2026-12-18/w-kostaryce-zyje-mucha-nazwana-na-czesc-billa-gatesa-eristalis-gatesi.html",
    "artykuly/2026-12-18/kyawthuit-to-mineral-znany-z-jednego-jedynego-krysztalu-znalezionego.html",
    "artykuly/2026-12-18/w-xviii-w-w-paryzu-modne-byly-kapelusze-i-parasole-z-piorunochronem.html",

@@ -5,6 +5,217 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "world",
+        "published": "2026-12-18",
+        "who": "GTA 6",
+        "initials": "G6",
+        "category": "Gry",
+        "hype": 4,
+        "title": "GTA 6 zgarnęło 9 nagród w plebiscycie gry roku PlayStation Blog",
+        "summary": "PlayStation pochwaliło się, że Grand Theft Auto VI wygrało dziewięć kategorii w plebiscycie PlayStation Blog na grę roku. Wśród nich są najlepsza nowa postać, najlepsza oprawa graficzna i najlepszy soundtrack.",
+        "body": [
+          "Oficjalny kanał PlayStation na YouTube opublikował 18 grudnia krótki film z gratulacjami dla Grand Theft Auto VI. Gra Rockstara zdobyła dziewięć „platynowych trofeów” w plebiscycie PlayStation Blog na grę roku 2026.",
+          "W opisie filmu PlayStation wymienia cztery z nich: najlepsza nowa postać, najlepsza oprawa graficzna, najlepsze wykorzystanie kontrolera DualSense i najlepsza ścieżka dźwiękowa. Pozostałe kategorie kryją się pod dopiskiem „i nie tylko”.",
+          "Plebiscyt PlayStation Blog co roku podsumowuje gry wydane na konsole PlayStation. To kolejne wyróżnienie dla GTA VI, które zadebiutowało 19 listopada 2026 roku."
+        ],
+        "sources": [
+          {
+            "name": "PlayStation / YouTube",
+            "url": "https://www.youtube.com/watch?v=Q0T8Hj_dNmM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/Q0T8Hj_dNmM",
+        "caption": {
+          "credit": "PlayStation / YouTube",
+          "text": "Krótki film PlayStation z gratulacjami dla GTA VI. W opisie marka wymienia część kategorii, w których gra Rockstara wygrała plebiscyt PlayStation Blog."
+        },
+        "insta": {
+          "tytul": "GTA 6 wygrało aż 9 kategorii w plebiscycie gry roku PlayStation Blog",
+          "opis": "Najlepsza nowa postać, grafika, DualSense i soundtrack to tylko część listy. PlayStation samo się tym pochwaliło 🏆"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Q0T8Hj_dNmM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Q0T8Hj_dNmM/hqdefault.jpg",
+          "credit": "PlayStation / YouTube",
+          "href": "https://www.youtube.com/watch?v=Q0T8Hj_dNmM",
+          "alt": "Miniatura filmu PlayStation o nagrodach dla Grand Theft Auto VI",
+          "caption": "Kadr z filmu PlayStation o wygranych GTA VI w plebiscycie PlayStation Blog."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-18",
+        "who": "Vin Vinci",
+        "initials": "VV",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Vin Vinci wydał album „Veni Vidi Vinci”. Na start klip „Ambaras” z Wołem, Erwuesem i Bergiem",
+        "summary": "Vin Vinci pokazał teledysk do „Ambarasu”, numeru z płyty „Veni Vidi Vinci”. Raper pisze, że album podsumowuje dotychczasową wspólną drogę i jest już dostępny w streamingach.",
+        "body": [
+          "18 grudnia na kanale Vin Vinciego pojawił się klip „Ambaras”. Gościnnie występują Woło, Erwues i Berg, a bit wyprodukował Flame. Za mix i mastering odpowiada Dawid „Twardy” Twardowski, a za wideo Gorgo Video.",
+          "Numer pochodzi z albumu „Veni Vidi Vinci”. W opisie filmu Vin Vinci zaznacza, że to projekt podsumowujący dotychczasową wspólną drogę, i że płyta jest już w sprzedaży na jego stronie oraz w serwisach streamingowych.",
+          "Pod klipem widzowie chwalą głównie przekaz tekstu i skład gości, a część pisze, że utożsamia się z tym, o czym jest piosenka."
+        ],
+        "sources": [
+          {
+            "name": "Vin Vinci / YouTube",
+            "url": "https://www.youtube.com/watch?v=O40awQ3CPXU",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=O40awQ3CPXU",
+        "caption": {
+          "credit": "Vin Vinci / YouTube",
+          "text": "Oficjalny klip do „Ambarasu”, numeru z nowego albumu „Veni Vidi Vinci”. W opisie raper ogłasza, że płyta jest już dostępna."
+        },
+        "ig": [
+          "vin_vinci_official",
+          "wolo_ambitnie",
+          "erwues",
+          "bergesik"
+        ],
+        "insta": {
+          "tytul": "Vin Vinci wypuścił płytę „Veni Vidi Vinci” i klip z Wołem, Erwuesem i Bergiem",
+          "opis": "Numer nazywa się „Ambaras”, a cały album jest już w streamingach. Sam Vinci mówi, że to podsumowanie ich wspólnej drogi."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/O40awQ3CPXU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/O40awQ3CPXU/hqdefault.jpg",
+          "credit": "Vin Vinci / YouTube",
+          "href": "https://www.youtube.com/watch?v=O40awQ3CPXU",
+          "alt": "Miniatura klipu Vin Vinci „Ambaras”",
+          "caption": "Kadr z klipu „Ambaras” Vin Vinciego z Wołem, Erwuesem i Bergiem."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-18",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Książki",
+        "hype": 2,
+        "title": "Arkadikuss przejrzał książkę kucharską z Baldur's Gate 3. Są szaszłyki ze szczura",
+        "summary": "Arkadikuss pokazał oficjalną książkę kucharską z Baldur's Gate 3 wydaną przez Znak Horyzont. Przegląda przepisy z gry i zastanawia się nad kuchennym odcinkiem na kanale.",
+        "body": [
+          "W nowym, kwadransowym filmie Arkadikuss bierze na warsztat „Ucztę na dekadzień”, oficjalną książkę kucharską z Baldur's Gate 3 od wydawnictwa Znak Horyzont. Film jest oznaczony jako reklama, bo egzemplarz trafił do niego w prezencie.",
+          "Według opisu w książce są m.in. szaszłyki ze szczura, suflet z niebieskim serem, panierowane jaja, „odnóża neogi” z krewetek, pizza z żeliwnej patelni i jagnięcina. Arkadikuss czyta w całości przepis na tadżin „ze wszystkim” według niziołkowej tradycji.",
+          "Twórca zastanawia się też, czy nie nagrać odcinka, w którym kilka dań z książki naprawdę trafi na talerz. Widzowie w komentarzach dopytują o podobne książki z innych gier, np. z Fallouta."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=tcgsTBr4rzo",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=tcgsTBr4rzo",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Arkadikuss przegląda książkę kucharską z Baldur's Gate 3 i czyta jeden z przepisów. To materiał, o którym jest ten news."
+        },
+        "insta": {
+          "tytul": "Książka kucharska z Baldur's Gate 3 ma przepis na szaszłyki ze szczura",
+          "opis": "Arkadikuss ją przejrzał i myśli, czy nie ugotować kilku dań na kanale. Jest też suflet i „odnóża neogi” z krewetek."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/tcgsTBr4rzo/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/tcgsTBr4rzo/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=tcgsTBr4rzo",
+          "alt": "Miniatura filmu Arkadikussa o książce kucharskiej z Baldur's Gate 3",
+          "caption": "Kadr z filmu Arkadikussa o książce kucharskiej z Baldur's Gate 3."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-17",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Arkadikuss o dwóch małych hitach Steama. Drunken Goddess sprzedało się w 2 mln kopii w niecały tydzień",
+        "summary": "Arkadikuss opowiada o Drunken Goddess Reflux i Probably Stolen, dwóch tanich grach, które zrobiły na Steamie ogromne wyniki. Pierwsza według niego przekroczyła 2 mln sprzedanych kopii niecały tydzień po premierze.",
+        "body": [
+          "W filmie z 17 grudnia Arkadikuss bierze na tapet dwie małe gry, które po The Game Awards przebiły się na Steamie. Pierwsza to Drunken Goddess Reflux, w Japonii znana jako Pukey Goddess Shot Trick: alkoholowa ruletka z demonicą, w której stawką jest dusza gracza.",
+          "Według opisu filmu gra przekroczyła 2 miliony sprzedanych kopii niecały tydzień po premierze i kosztuje mniej niż kebab. Arkadikuss mówi też o tym, dlaczego twórcy odwołali publiczne demo ze strachu przed kopiowaniem przez AI i o podróbkach, które pojawiły się w Google Play.",
+          "Drugi tytuł to Probably Stolen: Cyberpunk Shopkeeper Sim od Questing Goose Studio i tinyBuild, symulator sklepu na dystopijnej stacji kosmicznej. Według filmu gra miała szczyt ponad 186 tys. graczy jednocześnie i właśnie dostała darmową aktualizację Dunker."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=sjlwxZlTUTQ",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=sjlwxZlTUTQ",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Arkadikuss omawia Drunken Goddess Reflux i Probably Stolen. Liczby sprzedaży i graczy w newsie pochodzą z opisu tego filmu."
+        },
+        "insta": {
+          "tytul": "Gra o piciu z demonicą sprzedała się w 2 mln kopii w niecały tydzień",
+          "opis": "Drunken Goddess kosztuje mniej niż kebab, a twórcy odwołali demo ze strachu przed AI. Arkadikuss rozłożył ten fenomen na części."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/sjlwxZlTUTQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/sjlwxZlTUTQ/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=sjlwxZlTUTQ",
+          "alt": "Miniatura filmu Arkadikussa o grach Drunken Goddess i Probably Stolen",
+          "caption": "Kadr z filmu Arkadikussa o dwóch małych hitach Steama."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-17",
+        "who": "Prezowski",
+        "initials": "PR",
+        "category": "Film",
+        "hype": 2,
+        "title": "Prezowski streścił całego Spider-Mana z MCU w 43 minuty",
+        "summary": "Prezowski wrzucił skrót fabuły wszystkich filmów ze Spider-Manem od Marvela, od „Wojny bohaterów” po „Brand New Day”. Całość zmieścił w 43 minutach.",
+        "body": [
+          "17 grudnia na kanale Prezowskiego pojawił się film „cały Spider-Man od Marvela w 43 minuty”. To skrót fabuły wszystkich występów Petera Parkera granego przez Toma Hollanda w kinowym uniwersum Marvela.",
+          "Według rozdziałów w opisie Prezowski zaczyna od „Kapitana Ameryki: Wojny bohaterów”, przechodzi przez „Homecoming”, oba „Avengers” z wojną o Kamienie Nieskończoności, „Daleko od domu” i „Bez drogi do domu”, a kończy na „Brand New Day”.",
+          "Twórca zaznacza, że fragmenty filmów wykorzystał w ramach prawa cytatu, a materiał jest analizą dzieła. Widzowie w komentarzach żartują już, jak Spider-Man wypadnie w „Avengers: Doomsday”."
+        ],
+        "sources": [
+          {
+            "name": "Prezowski / YouTube",
+            "url": "https://www.youtube.com/watch?v=RybkOktgXhY",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=RybkOktgXhY",
+        "caption": {
+          "credit": "Prezowski / YouTube",
+          "text": "Skrót fabuły wszystkich filmów ze Spider-Manem z MCU. Kolejność filmów w newsie pochodzi z rozdziałów w opisie."
+        },
+        "insta": {
+          "tytul": "Prezowski streścił całego Spider-Mana z MCU w 43 minuty",
+          "opis": "Od „Wojny bohaterów” po „Brand New Day”. Dobra powtórka przed „Avengers: Doomsday”."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/RybkOktgXhY/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/RybkOktgXhY/hqdefault.jpg",
+          "credit": "Prezowski / YouTube",
+          "href": "https://www.youtube.com/watch?v=RybkOktgXhY",
+          "alt": "Miniatura filmu Prezowskiego o Spider-Manie z MCU",
+          "caption": "Kadr z filmu Prezowskiego ze skrótem filmów o Spider-Manie."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "pl",
         "published": "2026-12-17",
         "who": "Książulo",
@@ -346,6 +557,129 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-18",
+        "who": "USA",
+        "initials": "US",
+        "category": "Ludzie",
+        "hype": 3,
+        "title": "W Seattle jest wieczny kandydat w wyborach, który zmienił nazwisko na Goodspaceguy z miłości do kosmosu",
+        "summary": "Michael George Nelson ze stanu Waszyngton oficjalnie dodał sobie nazwisko Goodspaceguy. Startuje w kolejnych wyborach i promuje kolonizację kosmosu.",
+        "body": [
+          "Goodspaceguy urodził się jako Michael George Nelson. Nazwisko zmienił oficjalnie, żeby pasowało do jego największej pasji, czyli kolonizacji kosmosu. Pełne brzmi dziś Michael George Goodspaceguy Nelson.",
+          "Amerykanie nazywają takich ludzi „perennial candidate”, czyli kandydat, który startuje w wyborach raz za razem. Seattle Times pisał o nim już w 2007 roku, gdy rywalizował o miejsce w radzie hrabstwa King."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Goodspaceguy"
+          },
+          {
+            "name": "The Seattle Times",
+            "url": "https://archive.seattletimes.com/archive/20070812/kingcouncileight12m/goodspaceguy-nelson-challenges-constantine-in-race-for-district-8"
+          }
+        ],
+        "insta": {
+          "tytul": "Facet z Seattle zmienił nazwisko na Goodspaceguy, bo kocha kosmos",
+          "opis": "Startuje w wyborach raz za razem i chce kolonizować kosmos. Nazwisko jest w pełni oficjalne."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Goodspaceguy%2C_2021.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Goodspaceguy,_2021.png",
+          "credit": "Erin from Wolf-PAC WA / Wikimedia Commons, CC BY 3.0",
+          "alt": "Portret Goodspaceguya z 2021 roku",
+          "caption": "Goodspaceguy na zdjęciu z 2021 roku."
+        },
+        "caption": {
+          "credit": "Erin from Wolf-PAC WA / Wikimedia Commons",
+          "text": "Zdjęcie przedstawia samego Goodspaceguya, bohatera ciekawostki. Pochodzi z 2021 roku i jest na wolnej licencji."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-18",
+        "who": "Mitologia",
+        "initials": "MI",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Starożytni wierzyli w ludzi bez głów, którzy mieli oczy i usta na piersi",
+        "summary": "Blemmyowie, czyli „bezgłowi ludzie”, mieli według starożytnych autorów żyć w Afryce, a później w Indiach. Trafili nawet na mapy z XVI wieku.",
+        "body": [
+          "Grecy nazywali ich akefaloi, czyli „bezgłowi”, a Rzymianie Blemmyae. Według opowieści nie mieli głowy, a oczy, nos i usta nosili na klatce piersiowej. Pisał o nich m.in. Pliniusz Starszy w „Historii naturalnej”.",
+          "Najpierw umieszczano ich w starożytnej Libii i nad Nilem, a w późniejszych przekazach na wyspie na odległej rzece albo w Indiach. Rysowano ich jeszcze w XVI wieku, m.in. w atlasie francuskiego kartografa Guillaume'a Le Testu."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Headless_men"
+          },
+          {
+            "name": "Pliniusz Starszy, Historia naturalna (Perseus)",
+            "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=5:chapter=8"
+          }
+        ],
+        "insta": {
+          "tytul": "Starożytni wierzyli w ludzi bez głowy, z twarzą na klatce piersiowej",
+          "opis": "Nazywali ich Blemmyami. Pisał o nich Pliniusz, a w XVI wieku jeszcze rysowano ich na mapach."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Blemmyes-gallica-12148-btv1b8447838j-f64.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Blemmyes-gallica-12148-btv1b8447838j-f64.jpg",
+          "credit": "Guillaume Le Testu / Wikimedia Commons, Public domain",
+          "alt": "Rycina z XVI-wiecznego atlasu przedstawiająca ludzi bez głów z twarzami na piersi",
+          "caption": "Blemmyowie w atlasie Guillaume'a Le Testu z XVI wieku."
+        },
+        "caption": {
+          "credit": "Guillaume Le Testu / Wikimedia Commons",
+          "text": "Rycina z XVI-wiecznego atlasu pokazuje, jak wyobrażano sobie Blemmyów: bez głowy, z twarzą na piersi."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-18",
+        "who": "Szkocja",
+        "initials": "SZ",
+        "category": "Zagadki",
+        "hype": 3,
+        "title": "W Szkocji jest most, z którego od lat 50. regularnie skaczą psy. Nikt nie wie na pewno dlaczego",
+        "summary": "Most Overtoun koło Dumbarton ma 50 stóp wysokości. Od lat 50. XX wieku zgłaszano liczne przypadki psów, które z niego spadły albo skoczyły.",
+        "body": [
+          "Most Overtoun stoi na drodze do posiadłości Overtoun House niedaleko Dumbarton w Szkocji. Zbudowano go w 1895 roku według projektu architekta krajobrazu H. E. Milnera, a pod nim biegnie wąwóz Spardie Linn.",
+          "Od lat 50. XX wieku pojawiają się liczne relacje o psach, które spadły albo skoczyły z mostu. Powód do dziś nie jest pewny."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Overtoun_Bridge"
+          },
+          {
+            "name": "All That's Interesting",
+            "url": "https://allthatsinteresting.com/overtoun-bridge"
+          }
+        ],
+        "insta": {
+          "tytul": "Z tego mostu w Szkocji od dekad skaczą psy i nikt nie wie czemu",
+          "opis": "Most Overtoun ma 50 stóp wysokości. Relacje o psach, które z niego skoczyły, ciągną się od lat 50."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Overtoun_Bridge_-_geograph.org.uk_-_4625800.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Overtoun_Bridge_-_geograph.org.uk_-_4625800.jpg",
+          "credit": "Lairich Rig / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Kamienny most Overtoun w Szkocji wśród drzew",
+          "caption": "Most Overtoun koło Dumbarton w Szkocji."
+        },
+        "caption": {
+          "credit": "Lairich Rig / Wikimedia Commons",
+          "text": "Na zdjęciu sam most Overtoun, o którym jest ciekawostka. Widać kamienną konstrukcję nad zalesionym wąwozem."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-18",
