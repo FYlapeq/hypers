@@ -1,0 +1,1852 @@
+{
+ "run": {
+  "date": "2026-12-18",
+  "slot": "popoludnie",
+  "generated_at": "2026-12-18T13:16:46.719Z",
+  "candidates": 93,
+  "with_free_image": 33,
+  "ready": 11
+ },
+ "status": {
+  "wiki-pl:Szablon:Czy wiesz": "ok 3",
+  "wiki-en:Template:Did you know": "ok 9",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 6",
+  "rss:Atlas Obscura": "ok 12",
+  "rss:Mental Floss": "ok 12",
+  "rss:Smithsonian Smart News": "ok 12",
+  "wiki-en:Wikipedia:Recent additions": "ok 206",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4270",
+  "drugie-zrodlo": "ok 11/29"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…dlaczego w czasie reżimu Czerwonych Khmerów noszenie okularów korekcyjnych mogło skutkować wyrokiem śmierci?",
+   "article": {
+    "title": "Antyintelektualizm",
+    "url": "https://pl.wikipedia.org/wiki/Antyintelektualizm",
+    "extract": "Antyintelektualizm – postawa społeczna, kulturowa lub polityczna charakteryzująca się niechęcią, nieufnością lub otwartą wrogością wobec intelektualistów, intelektualizmu oraz instytucji naukowych, edukacyjnych i artystycznych. Przejawia się zazwyczaj w deprecjonowaniu wiedzy teoretycznej, myśli filozoficznej, sztuki, literatury i nauk podstawowych jako dziedzin bezużytecznych praktycznie, oderwanych od realiów życiowych, motywowanych ideologicznie lub wręcz szkodliwych społecznie.\nOsoby i ruchy antyintelektualne nierzadko stylizują się na obrońców „zwykłych ludzi” i zdrowego rozsądku w opozycji do uprzywilejowanych elit akademickich, politycznych i kulturowych. Inteligencja bywa w tej narracji postrzegana jako zamknięta kasta mająca monopol na dyskurs publiczny i instytucje edukacyjne, a przy tym ignorująca rzeczywiste troski większości społeczeństwa."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Nast-intellect.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nast-intellect.png",
+    "file": "File:Nast-intellect.png",
+    "artist": "The original uploader was Ihcoyc at English Wikipedia.",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 460,
+    "height": 469,
+    "ok": true
+   }
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że już od XIX wieku adaptacje znanych powieści często skracano tak, by wyeksponować przede wszystkim wątki przygodowe?",
+   "article": {
+    "title": "Adaptacja (sztuka)",
+    "url": "https://pl.wikipedia.org/wiki/Adaptacja_(sztuka)",
+    "extract": "Adaptacja – przekształcenie dzieła sztuki lub innego wytworu kultury, najczęściej utworu literackiego, w celu dostosowania go do określonej grupy odbiorców albo wymogów innego środka przekazu. Adaptacja może zachowywać charakterystyczne cechy oryginału umożliwiające rozpoznanie pierwowzoru lub stanowić jego swobodną interpretację. Jest zarówno procesem twórczym, jak i jego rezultatem. Może polegać na przystosowaniu dzieła do teatru, filmu, radia, telewizji lub komiksu."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Tadeusz i Zosia - kadr z filmu Pan Tadeusz (1928).jpg)"
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że chociaż niemiecka powieść górska powstała w XIX wieku, polskie przykłady jej kryminalnej odmiany opisywane przez badaczy pochodzą dopiero z XXI wieku?",
+   "article": {
+    "title": "Powieść górska",
+    "url": "https://pl.wikipedia.org/wiki/Powie%C5%9B%C4%87_g%C3%B3rska",
+    "extract": "Powieść górska (niem. Bergroman, fr. roman de montagne) – powieściowa odmiana literatury górskiej (rodzaju literatury popularnej), w której góry odgrywają zasadniczą rolę w świecie przedstawionym, kształtując przebieg wydarzeń i losy bohaterów. Powieść górska wykształciła się w drugiej połowie XIX wieku w niemieckojęzycznej literaturze krajów alpejskich, w związku z rozwojem literatury ojczyźnianej (Heimatliteratur)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Heidi_Titel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Heidi_Titel.jpg",
+    "file": "File:Heidi Titel.jpg",
+    "artist": "Rudolf Münger scan by: Adrian Michael",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1035,
+    "height": 1470,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 1,
+    "closest": "https://www.academie-francaise.fr/les-immortels/henri-troyat"
+   }
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kiedy Henri Matisse stworzył Martwą naturę z pomarańczami?",
+   "article": {
+    "title": "Martwa natura z pomarańczami",
+    "url": "https://pl.wikipedia.org/wiki/Martwa_natura_z_pomara%C5%84czami",
+    "extract": "Martwa natura z pomarańczami (fr. Nature morte aux oranges, także La Corbeille d’oranges) – obraz olejny Henriego Matisse’a z 1912 roku w kolekcji Muzeum Picassa w Paryżu."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Nature morte aux oranges, par Henri Matisse-2.webp)"
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…które państwa zaliczane są do wschodniej flanki NATO?",
+   "article": {
+    "title": "Flanka wschodnia NATO",
+    "url": "https://pl.wikipedia.org/wiki/Flanka_wschodnia_NATO",
+    "extract": "Flanka wschodnia NATO (ang. eastern flank of NATO) – określenie odnoszące się do wschodniej części obszaru obrony Sojuszu Północnoatlantyckiego, zwłaszcza państw położonych w sąsiedztwie Rosji i Białorusi. Pojęcie nie ma ściśle określonego zakresu geograficznego; bywa stosowane jako region geopolityczny, jako zbiór państw goszczących siły wysunięte oraz jako format współpracy politycznej (por. Bukaresztańska Dziewiątka)."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:NATO East Flank.svg)"
+  },
+  {
+   "id": "c6",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…ile tanich publikacji, z których wiele nie przetrwało do naszych czasów wskutek intensywnego czytania, ukazało się w ramach serii Biblioteka Tanich Książeczek dla Ludu i Młodzieży?",
+   "article": {
+    "title": "Biblioteka Tanich Książeczek dla Ludu i Młodzieży",
+    "url": "https://pl.wikipedia.org/wiki/Biblioteka_Tanich_Ksi%C4%85%C5%BCeczek_dla_Ludu_i_M%C5%82odzie%C5%BCy",
+    "extract": "Biblioteka Tanich Książeczek dla Ludu i Młodzieży – polska seria wydawnicza publikowana od 1884 roku w Cieszynie przez oficynę Edwarda Feitzingera (syna). Obejmowała, według numeracji wydawniczej, ponad 300 pozycji i stanowiła zasadniczą część dorobku cieszyńskiego wydawnictwa. Zgodnie z nazwą była przeznaczona przede wszystkim dla mniej doświadczonych czytelników, w tym osób podejmujących samodzielną lekturę (zobacz literatura dla ludu, literatura młodzieżowa). Publikowano w niej głównie literaturę popularną, w tym utwory przygodowe, sensacyjne, historyczne, baśnie oraz książki edukacyjne."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c7",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Shoes on a table: Does it really spell death?",
+   "article": {
+    "title": "Shoes on a table",
+    "url": "https://en.wikipedia.org/wiki/Shoes_on_a_table",
+    "extract": "There is a superstition that bad luck will come to a person who places shoes on a table.\nA belief common in the North of England is that the tradition relates to the coal mining industry. When a worker died in a mining accident, his shoes were placed on the table as a sign of respect. By extension, doing so was seen as tempting fate or simply as bad taste."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c8",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Headless men: The most unknown, yet bizarre and intriguing, humanoid monsters in European mythology. Possibly more famous nowadays for having a cameo in Scooby-Doo! Mystery Incorporated.",
+   "article": {
+    "title": "Headless men",
+    "url": "https://en.wikipedia.org/wiki/Headless_men",
+    "extract": "Various species of mythical headless men were rumoured, in antiquity and later, to inhabit remote parts of the world. They are variously known as akephaloi (Greek ἀκέφαλοι 'headless ones') or Blemmyes (Latin: Blemmyae; Greek: βλέμμυες) and described as lacking a head, with their facial features on their chest. These were at first described as inhabitants of ancient Libya or the Nile system (Aethiopia). Later traditions confined their habitat to a particular island in the Brisone River, or shifted it to India."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Blemmyes-gallica-12148-btv1b8447838j-f64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Blemmyes-gallica-12148-btv1b8447838j-f64.jpg",
+    "file": "File:Blemmyes-gallica-12148-btv1b8447838j-f64.jpg",
+    "artist": "Guillaume Le Testu, Le Havre.",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 916,
+    "height": 1005,
+    "ok": true
+   },
+   "second_source": {
+    "name": "perseus.tufts.edu",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=5:chapter=8",
+    "title": "Pliny the Elder, The Natural History, BOOK V. AN ACCOUNT OF COUNTRIES, NATIONS, SEAS, TOWNS, HAVENS, MOUNTAINS, RIVERS, DISTANCES, AND PEOPL",
+    "matched": [
+     "unknown",
+     "monsters",
+     "european",
+     "mythology",
+     "possibly",
+     "famous",
+     "having"
+    ]
+   }
+  },
+  {
+   "id": "c9",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "On Bullshit: A very serious essay by Harry Frankfurt sketching a philosophical theory of, well, bullshit.",
+   "article": {
+    "title": "On Bullshit",
+    "url": "https://en.wikipedia.org/wiki/On_Bullshit",
+    "extract": "On Bullshit is a 1986 essay, published as a book in 2005, by the American philosopher Harry G. Frankfurt which presents a theory of bullshit that defines the concept and analyzes the applications of bullshit in the context of communication.  Frankfurt determines that bullshit is speech intended to persuade without regard for truth.  The liar cares about the truth and attempts to hide it; the bullshitter doesn't care whether what they say is true or false. Frankfurt's philosophical analysis of bullshit has been analyzed, criticized and adopted by academics since its publication."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/On_Bullshit_cover.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:On_Bullshit_cover.jpeg",
+    "file": "File:On Bullshit cover.jpeg",
+    "artist": "Harry Frankfurt / Princeton University Press",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1240,
+    "height": 1872,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.youtube.com/watch?v=W1RO93OS0Sk"
+   }
+  },
+  {
+   "id": "c10",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Pre-Columbian transoceanic contact theories: Native Americans are among the Ten Lost Tribes? The Zuni are related to Japanese peasants? This and more wild theories are found here.",
+   "article": {
+    "title": "Pre-Columbian transoceanic contact theories",
+    "url": "https://en.wikipedia.org/wiki/Pre-Columbian_transoceanic_contact_theories",
+    "extract": "Pre-Columbian transoceanic contact theories, many of which are speculative, propose that visits to the Americas, interactions with the Indigenous peoples of the Americas, or both, were made by people from elsewhere after the initial peopling of the Americas by migrants from Siberia across Beringia at least 15,000 years ago, but before Christopher Columbus's first voyage to the Caribbean in 1492.\nMaritime explorations by Norse peoples from Scandinavia during the late 10th century led to the brief Norse colonization of Greenland and a base camp L'Anse aux Meadows in Newfoundland, which preceded Columbus's arrival in the Americas by some 500 years.\nRecent genetic studies have also suggested that some eastern Polynesian populations have admixture from coastal western South American peoples, with an estimated date of contact around 1200 CE.\nScientific and scholarly responses to other claims o"
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:Viking landing.jpg)"
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bubbly Creek: The branch of the Chicago River that was so contaminated with blood from the Stock Yards that it gained this appetizing moniker.",
+   "article": {
+    "title": "Bubbly Creek",
+    "url": "https://en.wikipedia.org/wiki/Bubbly_Creek",
+    "extract": "Bubbly Creek is the nickname given to the South Fork of the South Branch of the Chicago River. It runs entirely within the city of Chicago. It marks the boundary between the Bridgeport and McKinley Park community areas of the city. The creek derives its name from the gases bubbling out of the riverbed from the decomposition of blood and entrails dumped into the river in the early 20th century by the local meat-packing businesses surrounding the Union Stock Yards directly south of the creek's endpoint at Pershing Road."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Bubbly Creek headwaters-Racine Avenue Pump Station JPG.jpg)"
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Toronto circus riot: Firefighters fought clowns and set their circus tent on fire.",
+   "article": {
+    "title": "Toronto circus riot",
+    "url": "https://en.wikipedia.org/wiki/Toronto_circus_riot",
+    "extract": "The Toronto circus riot occurred on 13 July 1855 in Fair Green, a few blocks east of the St. Lawrence Market in Toronto, in the British Province of Canada. It began as a brothel fight between American circus clowns traveling with the S. B. Howes' Star Troupe Menagerie & Circus and local firefighters associated with the Hook & Ladder company, and resulted in the firefighters destroying the circus. The Toronto Police Service was present at the riot, but, showing favoritism to members of the Orange Order, refused to identify any of the rioters."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/St._Lawrence_Market_by_Micklethwaite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:St._Lawrence_Market_by_Micklethwaite.jpg",
+    "file": "File:St. Lawrence Market by Micklethwaite.jpg",
+    "artist": "F. W. Micklethwaite",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 919,
+    "height": 651,
+    "ok": true
+   },
+   "second_source": {
+    "name": "spacing.ca",
+    "url": "https://spacing.ca/toronto/2012/10/02/the-toronto-circus-riot-of-1855-the-day-the-clowns-picked-the-wrong-toronto-brothel/",
+    "title": "The Toronto Circus Riot of 1855 — the day the clowns picked the wrong Toronto brothel - Spacing Toronto | Spacing Toronto",
+    "matched": [
+     "toronto",
+     "circus",
+     "firefighters",
+     "clowns"
+    ]
+   }
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that the Korean royal court had a position dedicated to preparing jang (examples pictured)?",
+   "article": {
+    "title": "Jang (food)",
+    "url": "https://en.wikipedia.org/wiki/Jang_(food)",
+    "extract": "Jang is a category of sauce in Korean cuisine, generally fermented and made of soybeans. The three main types are ganjang (soy sauce), doenjang (soy paste), and gochujang (chili paste). Jang is a central element of Korean cuisine, widely used as an ingredient, seasoning, or dipping sauce.\nGanjang, doenjang, and gochujang are often produced in an annual batch."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "KOGL Type 1 (File:Soy Sauce Ganjang, Gochujang, Doenjang.jpg)"
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "MikeRoweSoft.com: When your name is too good not to buy a domain name.",
+   "article": {
+    "title": "MikeRoweSoft.com",
+    "url": "https://en.wikipedia.org/wiki/MikeRoweSoft.com",
+    "extract": "MikeRoweSoft.com was a domain name registered by 17-year-old Canadian Belmont High School student Mike Rowe. The domain was the subject of a 2004 legal dispute between Rowe and Microsoft, who argued that their trademark had been infringed because of the phonetic resemblance between \"Microsoft\" and \"MikeRoweSoft\".\nThe case received international press attention following Microsoft's perceived heavy-handed approach to a 12th grade student's part-time web design business and the subsequent support that Rowe received from the online community. A settlement was eventually reached, with Rowe granting ownership of the domain to Microsoft in exchange for an Xbox; an all-expenses-paid trip to Redmond, Washington with his family; and additional Microsoft products and services."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Capitol Hill mystery soda machine: A machine that offered rare drinks with nobody knowing who operated it. It was in operation from the 1990s to 2018, when it disappeared and a note was left saying: \"Went for a walk\".",
+   "article": {
+    "title": "Capitol Hill mystery soda machine",
+    "url": "https://en.wikipedia.org/wiki/Capitol_Hill_mystery_soda_machine",
+    "extract": "The Capitol Hill mystery soda machine was a vending machine in Capitol Hill, Seattle, notable for its \"mystery\" buttons which dispensed unusual drink flavors. It is unknown who restocked the machine; this originally caused the development of a local legend that the machine was haunted, and later a \"cultural fascination\". The machine reportedly operated from the late 1990s until its unexplained disappearance in 2018."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:Coke machine on E. John St. in Capitol Hill, Seattle (2014).JPG)"
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Rebracketing: How an ickname became a nickname.",
+   "article": {
+    "title": "Rebracketing",
+    "url": "https://en.wikipedia.org/wiki/Rebracketing",
+    "extract": "Rebracketing (also known as resegmentation or metanalysis) is a process in historical linguistics where a word originally derived from one set of morphemes is broken down or bracketed into a different set. For example, hamburger, originally from Hamburg+er, has been rebracketed into ham+burger, and burger was later reused as a productive morpheme in coinages such as cheeseburger. It is usually a form of folk etymology, or may seem to be the result of valid morphological processes.\nRebracketing often focuses on highly probable word boundaries: \"a noodle\" might become \"an oodle\", since \"an oodle\" sounds just as grammatically correct as \"a noodle\", and likewise \"an eagle\" might become \"a neagle\", but \"the bowl\" would not become \"th ebowl\" and \"a kite\" would not become \"ak ite\"."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Buzzword bingo: A synergistic, forward-thinking game where you can leverage your strategy by avoiding… Bingo!",
+   "article": {
+    "title": "Buzzword bingo",
+    "url": "https://en.wikipedia.org/wiki/Buzzword_bingo",
+    "extract": "Buzzword bingo, also known as bullshit bingo, is a bingo-style game where participants prepare bingo cards with buzzwords and tick them off when they are uttered during an event, such as a meeting or speech. The goal of the game is to tick off a predetermined number of words in a row and then signal bingo to other players."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 2.0 (File:Buzzword Bingo 2008 debate (2923590264).jpg)"
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Overtoun Bridge: A 50-foot-high bridge that dogs keep jumping off.",
+   "article": {
+    "title": "Overtoun Bridge",
+    "url": "https://en.wikipedia.org/wiki/Overtoun_Bridge",
+    "extract": "Overtoun Bridge is a category B-listed structure over the Overtoun Burn on the approach road from the west to Overtoun House, near Dumbarton in West Dunbartonshire, Scotland. It was completed in 1895, based on a design by the landscape architect H. E. Milner. It spans a ditch known as Spardie Linn.\nSince the 1950s, numerous accounts of dogs either falling or jumping from the bridge have been reported."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Overtoun_Bridge_-_geograph.org.uk_-_4625800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Overtoun_Bridge_-_geograph.org.uk_-_4625800.jpg",
+    "file": "File:Overtoun Bridge - geograph.org.uk - 4625800.jpg",
+    "artist": "Lairich Rig",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 1168,
+    "height": 1600,
+    "ok": true
+   },
+   "second_source": {
+    "name": "allthatsinteresting.com",
+    "url": "https://allthatsinteresting.com/overtoun-bridge",
+    "title": "Overtoun Bridge: Solving The Mystery Of Scotland's Dog Suicide Hotspot",
+    "matched": [
+     "50",
+     "overtoun",
+     "bridge",
+     "jumping"
+    ]
+   }
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Piganino: Like a harpsichord, but instead of plucking strings, you're poking pigs. May not have existed, but inspired some good music anyway.",
+   "article": {
+    "title": "Piganino",
+    "url": "https://en.wikipedia.org/wiki/Piganino",
+    "extract": "The Piganino is a conjectural musical instrument using a keyboard as to produce sound from pigs by poking them. Satirical use includes further terms as in German: Schweineorgel (pig organ), French: l’orgue à cochons, and \"Hog Harmonium\", \"Swineway\" (a play on \"Steinway\"), or \"Porko Forte\" (a play on \"pianoforte\") in English."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/La_Piganino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:La_Piganino.jpg",
+    "file": "File:La Piganino.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 800,
+    "height": 602,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 5,
+    "closest": "http://www.porkopolis.org/pig_artist/piganino/"
+   }
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of classical music concerts with an unruly audience response: Concerts which didn't work out quite as well as hoped.",
+   "article": {
+    "title": "List of classical music concerts with an unruly audience response",
+    "url": "https://en.wikipedia.org/wiki/List_of_classical_music_concerts_with_an_unruly_audience_response",
+    "extract": "There have been many notable instances of unruly behaviour at classical music concerts, often at the premiere of a new work or production. Audience members displayed unruly behavior for a variety of reasons."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Artaxerxes_riots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Artaxerxes_riots.jpg",
+    "file": "File:Artaxerxes riots.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 955,
+    "height": 602,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.hberlioz.com/Special/cwasselin_1e.htm"
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that the 2012 Crittenden–Piner tornado would be the last EF4 tornado in Kentucky in over nine years?",
+   "article": {
+    "title": "2012 Crittenden–Piner tornado",
+    "url": "https://en.wikipedia.org/wiki/2012_Crittenden%E2%80%93Piner_tornado",
+    "extract": "On March 2, 2012, a violent, short-lived, and deadly tornado impacted the southern Cincinnati metropolitan area, causing devastating damage across the communities of Crittenden, Piner, Fiskburg, and Morning View, in northern Kentucky. This tornado was one of two tornadoes rated EF4 on the Enhanced Fujita scale during a large two-day tornado outbreak across the central and eastern United States, particularly in the Ohio Valley region, from March 2 to 3; it was also responsible for four of the 41 direct fatalities from the outbreak. The Crittenden–Piner tornado, as it is referred to in both official reports and news sources, was part of a cyclic supercell, or tornado family, that had previously dropped a fatal and long-tracked EF4 tornado in southern Indiana, impacting the community of Henryville.\nThe worst damage caused by the tornado was a streak of EF4 damage just to the east of Interst"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/CVG_Piner_Reflectivity.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:CVG_Piner_Reflectivity.png",
+    "file": "File:CVG Piner Reflectivity.png",
+    "artist": "NWS Wilmington, OH",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 964,
+    "height": 910,
+    "ok": true
+   },
+   "second_source": {
+    "name": "weather.gov",
+    "url": "https://www.weather.gov/iln/20120302_crittenden",
+    "title": "March 2, 2012 -- Tornado near Crittenden and Piner",
+    "matched": [
+     "2012",
+     "crittenden",
+     "piner",
+     "tornado",
+     "kentucky"
+    ]
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Takotsubo cardiomyopathy: Yes, you can die from a broken heart.",
+   "article": {
+    "title": "Takotsubo cardiomyopathy",
+    "url": "https://en.wikipedia.org/wiki/Takotsubo_cardiomyopathy",
+    "extract": "Takotsubo cardiomyopathy or takotsubo syndrome (TTS), also known as stress cardiomyopathy, is a type of non-ischemic cardiomyopathy in which there is a sudden temporary weakening of the muscular portion of the heart. It usually appears after a significant stressor, either physical or emotional; when caused by the latter, the condition is sometimes called broken heart syndrome.\nExamples of physical stressors that can cause TTS are sepsis, shock, subarachnoid hemorrhage, and pheochromocytoma. Emotional stressors include bereavement, divorce, or the loss of a job."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/TakoTsubo_scheme.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:TakoTsubo_scheme.png",
+    "file": "File:TakoTsubo scheme.png",
+    "artist": "J. Heuser JHeuser",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 539,
+    "height": 224,
+    "ok": true
+   },
+   "second_source": {
+    "name": "openstax.org",
+    "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-4-cardiac-physiology",
+    "title": "19.4 Cardiac Physiology - Anatomy and Physiology | OpenStax",
+    "matched": [
+     "takotsubo",
+     "cardiomyopathy",
+     "broken",
+     "heart"
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that the Ryukyuan government directed its citizens on how to remove preacher Bernard Jean Bettelheim from their homes?",
+   "article": {
+    "title": "Bernard Jean Bettelheim",
+    "url": "https://en.wikipedia.org/wiki/Bernard_Jean_Bettelheim",
+    "extract": "Bernard Jean Bettelheim (June 1811 – 9 February 1870) was a Hungarian physician who served as the first Anglican missionary to Japan. Born to a Hungarian Jewish family in Pressburg (now known as Bratislava), Bettelheim was educated at a yeshiva in Trebitsch before studying medicine at various universities. He graduated from the University of Padua in 1836 and began to travel across the Mediterranean practicing medicine. While serving as a surgeon to an Ottoman military regiment in Manisa in 1840, he converted to Anglican Christianity."
+   },
+   "related": [
+    "Ryukyu Kingdom"
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Bernard_Jean_Bettelheim_portrait_illustration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bernard_Jean_Bettelheim_portrait_illustration.png",
+    "file": "File:Bernard Jean Bettelheim portrait illustration.png",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 352,
+    "height": 443,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://d-nb.info/gnd/103140689"
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "John Dillermand: A Danish children's series featuring a man who gets into all sorts of (family friendly) trouble with his elongated penis.",
+   "article": {
+    "title": "John Dillermand",
+    "url": "https://en.wikipedia.org/wiki/John_Dillermand",
+    "extract": "John Dillermand (\"John Penisman\", \"John Willieman\" or \"John Dongman\") is a Danish stop motion animated children's television series about a man and his very long penis. It premiered on 3 January 2021 on DR Ramasjang."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/John_Dillermand_cartoon_logo_%282021%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:John_Dillermand_cartoon_logo_(2021).png",
+    "file": "File:John Dillermand cartoon logo (2021).png",
+    "artist": "DR",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 723,
+    "height": 421,
+    "ok": true
+   },
+   "second_source": {
+    "name": "theguardian.com",
+    "url": "http://www.theguardian.com/world/2021/jan/06/john-dillermand-denmark-launches-childrens-tv-show-man-giant-penis",
+    "title": "Denmark launches children's TV show about man with giant penis | Denmark | The Guardian",
+    "matched": [
+     "dillermand",
+     "danish",
+     "children",
+     "series",
+     "penis"
+    ]
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Pope Joan: Medieval documents cite the existence of a female pope – proof of a Vatican cover up or a blasphemous slur?",
+   "article": {
+    "title": "Pope Joan",
+    "url": "https://en.wikipedia.org/wiki/Pope_Joan",
+    "extract": "Pope Joan (Latin: Ioannes Anglicus; 855–857) was a woman who purportedly reigned as popess (female pope) for two years during the Middle Ages. Her story first appeared in chronicles in the 13th century and subsequently spread throughout Europe. The story was widely believed for centuries, but most modern scholars regard it as fictional.\nMost versions of her story describe her as a talented and learned woman who disguised herself as a man, often at the behest of a lover."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Papesse_Jeanne_BnF_Fran%C3%A7ais_599_fol._88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Papesse_Jeanne_BnF_Fran%C3%A7ais_599_fol._88.jpg",
+    "file": "File:Papesse Jeanne BnF Français 599 fol. 88.jpg",
+    "artist": "Robinet Testard",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 305,
+    "height": 306,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://archive.org/stream/lapapessejeanne01brungoog"
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Hairy ball theorem: Mathematicians are terrible at naming things.",
+   "article": {
+    "title": "Hairy ball theorem",
+    "url": "https://en.wikipedia.org/wiki/Hairy_ball_theorem",
+    "extract": "The hairy ball theorem of algebraic topology (formally, the Sphere Vector Field Theory, sometimes called the hedgehog theorem) states that there is no non-vanishing continuous tangent vector field on even-dimensional n-spheres. For the ordinary sphere, or 2‑sphere, if f is a continuous function that assigns a vector in ℝ3 to every point p on a sphere such that f(p) is always tangent to the sphere at p, then there is at least one pole, a point where the field vanishes (a p such that f(p) = 0).\nThe theorem was first proven by Henri Poincaré for the 2-sphere in 1885, and extended to higher even dimensions in 1912 by L. E. J. Brouwer.\nThe theorem has been expressed colloquially as \"you can't comb a hairy ball flat without creating a cowlick\" or \"you can't comb the hair on a coconut\"."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Hairy_ball.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hairy_ball.png",
+    "file": "File:Hairy ball.png",
+    "artist": "The Evil Midnight Uploader what Uploads at Midnight at English Wikipedia",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 291,
+    "height": 243,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://eudml.org/doc/158520"
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that the gravesite of dance caller Dudley Laufman (video shown) was marked by a bouquet of timothy grass?",
+   "article": {
+    "title": "Dudley Laufman",
+    "url": "https://en.wikipedia.org/wiki/Dudley_Laufman",
+    "extract": "William Dudley Laufman (February 7, 1931 – July 13, 2026) was an American contra and barn dance caller and musician widely credited with having helped spur the revival of contra dance in the 20th century.\nLaufman grew up in Massachusetts and first encountered contra dancing at a dairy farm in New Hampshire. He moved to New Hampshire in 1952 and began calling and playing for \"Dudley Dances\", which became popular with hippies in the 1960s and led to him averaging 300 or more engagements per year in the 1970s. He later turned his focus to traditional barn dances, which he taught to children."
+   },
+   "related": [
+    "Timothy (grass)"
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Dudley_Laufman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dudley_Laufman.jpg",
+    "file": "File:Dudley Laufman.jpg",
+    "artist": "Tom Pich",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 250,
+    "height": 322,
+    "ok": true
+   },
+   "second_source": {
+    "name": "concordmonitor.com",
+    "url": "https://www.concordmonitor.com/2026/07/24/obit-w-dudley-laufman-211897408/",
+    "title": "W. Dudley Laufman - Concord Monitor",
+    "matched": [
+     "gravesite",
+     "dance",
+     "caller",
+     "dudley",
+     "laufman",
+     "timothy"
+    ]
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Helikopter-Streichquartett: A string quartet composition by Karlheinz Stockhausen that must be played in four circling helicopters, the sound remixed, chopper sounds and all, for an audience on the ground.",
+   "article": {
+    "title": "Helikopter-Streichquartett",
+    "url": "https://en.wikipedia.org/wiki/Helikopter-Streichquartett",
+    "extract": "The Helikopter-Streichquartett (English: Helicopter String Quartet) is one of Karlheinz Stockhausen's best-known pieces, and one of the most complex to perform. It involves a string quartet, four helicopters with pilots, as well as audio and video equipment and technicians. It was first performed and recorded in 1995. Although performable as a self-sufficient piece, it also forms the third scene of the opera Mittwoch aus Licht (\"Wednesday from Light\"), from the opera cycle Licht."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Alouette_III_Grasshoppers_Ramstein_1984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alouette_III_Grasshoppers_Ramstein_1984.jpg",
+    "file": "File:Alouette III Grasshoppers Ramstein 1984.jpg",
+    "artist": "Cobatfor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 916,
+    "height": 512,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ayds: Ayds was a great way to lose weight, until the mid-1980s…",
+   "article": {
+    "title": "Ayds",
+    "url": "https://en.wikipedia.org/wiki/Ayds",
+    "extract": "Ayds Reducing Plan Candy () was an appetite-suppressant candy introduced around 1940 in the United States."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ayds_1952_advertisement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ayds_1952_advertisement.jpg",
+    "file": "File:Ayds 1952 advertisement.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 455,
+    "height": 600,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.ftc.gov/reports/annual-report-1945"
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Gothabilly: What if Buddy Holly was goth?",
+   "article": {
+    "title": "Gothabilly",
+    "url": "https://en.wikipedia.org/wiki/Gothabilly",
+    "extract": "Gothabilly (sometimes hellbilly) is music genre influenced by rockabilly and the goth subculture. The name is a portmanteau word that combines gothic and rockabilly, first used by the Cramps in the late 1970s to describe their somber blend of rockabilly and punk rock. Since then, the term has come to describe a fashion style influenced by gothic fashion, as seen in its use of black silks, satins, lace and velvet, corsets, top hats, antique jewellery, PVC and leather."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Cramps1982-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cramps1982-07.jpg",
+    "file": "File:Cramps1982-07.jpg",
+    "artist": "Canada Jack aka Jeremy Gilbert",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 790,
+    "height": 1002,
+    "ok": true
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Goodspaceguy: Perennial political candidate in Seattle who legally changed his name to align with his passion for space colonization.",
+   "article": {
+    "title": "Goodspaceguy",
+    "url": "https://en.wikipedia.org/wiki/Goodspaceguy",
+    "extract": "Michael George Goodspaceguy Nelson (born Michael George Nelson), known mononymously as Goodspaceguy, is an American perennial candidate from Washington state."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Goodspaceguy%2C_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Goodspaceguy,_2021.png",
+    "file": "File:Goodspaceguy, 2021.png",
+    "artist": "Erin from Wolf-PAC WA",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 991,
+    "height": 1220,
+    "ok": true
+   },
+   "second_source": {
+    "name": "archive.seattletimes.com",
+    "url": "https://archive.seattletimes.com/archive/20070812/kingcouncileight12m/goodspaceguy-nelson-challenges-constantine-in-race-for-district-8",
+    "title": "Goodspaceguy Nelson challenges Constantine in race for District 8 | The Seattle Times",
+    "matched": [
+     "goodspaceguy",
+     "perennial",
+     "candidate",
+     "seattle",
+     "legally",
+     "space",
+     "colonization"
+    ]
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Andres Serrano: An artist who submerged a crucifix in his own urine and photographed it. Also created album covers for Metallica by mixing his other bodily fluids.",
+   "article": {
+    "title": "Andres Serrano",
+    "url": "https://en.wikipedia.org/wiki/Andres_Serrano",
+    "extract": "Andres Serrano (born August 15, 1950) is an American photographer and artist. His work, often considered transgressive art, includes photos of corpses and uses feces and bodily fluids. His Piss Christ (1987) is an amber-tinged photograph of a crucifix submerged in a glass container of what was purported to be the artist's own urine. He also created the artwork for the albums Load and Reload by Metallica."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Andres_Serrano_%282023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Andres_Serrano_(2023).jpg",
+    "file": "File:Andres Serrano (2023).jpg",
+    "artist": "Jindřich Nosek (NoJin)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1024,
+    "height": 1280,
+    "ok": true
+   },
+   "second_source": {
+    "name": "theartstory.org",
+    "url": "https://www.theartstory.org/artist/serrano-andres/",
+    "title": "Andres Serrano Photography, Bio, Ideas | TheArtStory",
+    "matched": [
+     "andres",
+     "serrano",
+     "artist",
+     "submerged",
+     "crucifix",
+     "urine",
+     "photographed",
+     "created",
+     "album",
+     "metallica",
+     "mixing"
+    ]
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tin foil hat: The conspiracy theorist's headgear, perfect for avoiding mind control or \"5G death shockwaves\".",
+   "article": {
+    "title": "Tin foil hat",
+    "url": "https://en.wikipedia.org/wiki/Tin_foil_hat",
+    "extract": "A tin foil hat is a hat made from one or more sheets of tin foil or aluminium foil, or a piece of conventional headgear lined with foil, often worn in the belief or hope that it shields the brain from threats such as electromagnetic fields, mind control, and mind reading. The notion of wearing homemade headgear for such protection has become a popular stereotype and byword for paranoia, persecutory delusions, and belief in pseudoscience and conspiracy theories.\n\"Tin foil\" is a common misnomer for aluminium foil in English-speaking countries; packaging metal foil was formerly made out of tin before it was replaced with aluminium."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/30C3_TinFoil-Hat_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:30C3_TinFoil-Hat_(cropped).jpg",
+    "file": "File:30C3 TinFoil-Hat (cropped).jpg",
+    "artist": "Ordercrazy (photo)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 1276,
+    "height": 1344,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.vice.com/en/article/a-brief-cultural-history-of-the-tin-foil-hat/"
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "L'Art de péter: A pioneering treatise on farts.",
+   "article": {
+    "title": "L'Art de péter",
+    "url": "https://en.wikipedia.org/wiki/L%27Art_de_p%C3%A9ter",
+    "extract": "L'Art de péter (\"The Art of Farting\") is a humorous pseudo-medical essay by Pierre-Thomas-Nicolas Hurtaut, published anonymously in 1751. The book is subtitled: L’Art de péter, Essai théori-physique et méthodique à l’usage des personnes constipées, des personnes graves et austères, des dames mélancoliques et de tous ceux qui restent esclaves du préjugé."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Art-de-peter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Art-de-peter.jpg",
+    "file": "File:Art-de-peter.jpg",
+    "artist": "Pierre-Thomas-Nicolas Hurtaut",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1000,
+    "height": 809,
+    "ok": true
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that several nuclear startups are suing the US Nuclear Regulatory Commission, alleging their reactors are too safe for the agency to regulate?",
+   "article": {
+    "title": "Texas v. NRC",
+    "url": "https://en.wikipedia.org/wiki/Texas_v._NRC",
+    "extract": "State of Texas v. Nuclear Regulatory Commission (Docket No. 6:24-cv-00507) is a pending case in the United States District Court for the Eastern District of Texas, challenging the authority of the US Nuclear Regulatory Commission to regulate small modular reactors. The lawsuit was filed by the states of Texas, Utah, and Louisiana, as well as reactor developers Last Energy, Valar Atomics, and Deep Fission."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Texas-eastern.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Texas-eastern.gif",
+    "file": "File:Texas-eastern.gif",
+    "artist": "Federal government of the United States",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 144,
+    "height": 144,
+    "ok": true
+   },
+   "second_source": {
+    "name": "nrc.gov",
+    "url": "https://www.nrc.gov/regulations-legislation/nureg-series-publications/brochures-prepared-by-nrc-staff/br0175",
+    "title": "A Short History of Nuclear Regulation, 1946–2024 (NUREG/BR-0175, Revision 3) | Nuclear Regulatory Commission",
+    "matched": [
+     "several",
+     "nuclear",
+     "regulatory",
+     "commission",
+     "reactors",
+     "agency",
+     "regulate"
+    ]
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Yukio Mishima: The only Literature Nobel nominee to attempt a bloody coup of his government (with only four supporters). It's still unclear exactly why.",
+   "article": {
+    "title": "Yukio Mishima",
+    "url": "https://en.wikipedia.org/wiki/Yukio_Mishima",
+    "extract": "Kimitake Hiraoka (平岡 公威, Hiraoka Kimitake; 14 January 1925 – 25 November 1970), known by his pen name Yukio Mishima (三島 由紀夫, Mishima Yukio), was a Japanese novelist, playwright, critic, and political activist. He is considered one of the most important postwar stylists of the Japanese language.\nMishima was nominated for the Nobel Prize in Literature five times, in 1963, 1964, 1965, 1967 and 1968; the 1968 award went to his countryman and benefactor Yasunari Kawabata. Mishima's works include the novels Confessions of a Mask and The Temple of the Golden Pavilion, and the autobiographical essay Sun and Steel."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Yukio_Mishima%2C_1955_%28cropped_850%C3%97950_px%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Yukio_Mishima,_1955_(cropped_850%C3%97950_px).jpg",
+    "file": "File:Yukio Mishima, 1955 (cropped 850×950 px).jpg",
+    "artist": "Ken Domon",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 850,
+    "height": 950,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.lexico.com/en/definition/mishima,_yukio"
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Finger of God Globule: A molecular cloud known for resembling the middle finger, a hand pointing at other stars, and worst of all, …a penis?",
+   "article": {
+    "title": "Finger of God Globule",
+    "url": "https://en.wikipedia.org/wiki/Finger_of_God_Globule",
+    "extract": "The \"Finger of God\" globule is a Bok globule and dark nebula located around 7,300 light-years away from Earth, within the Carina Nebula. It is ~2 light years across, and got its name due to the finger-like shape located directly on top of the main nebula."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/%22Finger_of_God%22_Bok_globule_in_the_Carina_Nebula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%22Finger_of_God%22_Bok_globule_in_the_Carina_Nebula.jpg",
+    "file": "File:\"Finger of God\" Bok globule in the Carina Nebula.jpg",
+    "artist": "NASA, ESA, N. Smith (University of California, Berkeley), and The Hubble Heritage Team (STScI/AURA); credit for CTIO Ima",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1280,
+    "height": 1024,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://arxiv.org/abs/1502.03798"
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Love Land (South Korea): An erotic-themed sculpture park on Jeju Island in South Korea.",
+   "article": {
+    "title": "Love Land (South Korea)",
+    "url": "https://en.wikipedia.org/wiki/Love_Land_(South_Korea)",
+    "extract": "Jeju Loveland (Korean: 제주러브랜드; also \"Love Land\") is an outdoor sculpture park which opened in 2004 in Jeju Province, South Korea. The park is themed around sex. It plays sex education films and has 140 sculptures of humans in various sex positions. It also has other elements such as large phallus statues, stone labia, and hands-on exhibits such as a \"masturbation-cycle\"."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Love_Land_interactive_articulated_puppet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Love_Land_interactive_articulated_puppet.jpg",
+    "file": "File:Love Land interactive articulated puppet.jpg",
+    "artist": "gdimension",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "width": 500,
+    "height": 375,
+    "ok": true
+   },
+   "second_source": {
+    "name": "spiegel.de",
+    "url": "https://www.spiegel.de/international/spiegel/sex-education-in-korea-a-phallus-garden-in-love-land-a-431224.html",
+    "title": "Sex Education in Korea: A Phallus Garden in \"Love Land\" - DER SPIEGEL",
+    "matched": [
+     "sculpture",
+     "island",
+     "south",
+     "korea"
+    ]
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Robot fetishism: \"Are you attracted to humanoid robots?\"",
+   "article": {
+    "title": "Robot fetishism",
+    "url": "https://en.wikipedia.org/wiki/Robot_fetishism",
+    "extract": "Robot fetishism (also ASFR, robosexuality, and robophilia) is a fetishistic attraction to humanoid robots; also to people acting like robots or people dressed in robot costumes. A less common fantasy involves transformation into a robot. In these ways, it is similar to agalmatophilia, which involves attraction to or transformation into statues or mannequins.\nRobot fetishism can be viewed as a form of erotic anthropomorphism."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Actroid-DER_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Actroid-DER_01.jpg",
+    "file": "File:Actroid-DER 01.jpg",
+    "artist": "Photo by Gnsin",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 1200,
+    "height": 1600,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.youtube.com/watch?v=hfHs1xQTZ2E"
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Millwall brick: An improvised weapon constructed from a newspaper.",
+   "article": {
+    "title": "Millwall brick",
+    "url": "https://en.wikipedia.org/wiki/Millwall_brick",
+    "extract": "A Millwall brick or bat is an improvised weapon made of a manipulated newspaper, used as a small club. It was named after supporters of Millwall F.C., who have a reputation for football hooliganism. The Millwall brick was allegedly used as a stealth weapon at football matches in England during the 1960s and 1970s. The weapon's popularity appears to have been due to the wide availability of newspapers, the difficulty in restricting newspapers being brought into football grounds, and the ease of its construction."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Millwall_brick_held.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Millwall_brick_held.jpg",
+    "file": "File:Millwall brick held.jpg",
+    "artist": "en:User:Majorly",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "width": 624,
+    "height": 475,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.nysportsexpress.com/2/15/departments/hooligan.cfm"
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Architecture terrible: An architectural style advocated by French architect Jacques-François Blondel.",
+   "article": {
+    "title": "Architecture terrible",
+    "url": "https://en.wikipedia.org/wiki/Architecture_terrible",
+    "extract": "Architecture terrible ([aʁ.ʃi.tɛk.tyʁ tɛ.ʁibl], lit. 'architecture which evokes terror') was an architectural style advocated by French architect Jacques-François Blondel in his nine-volume treatise Cours d'architecture (1771–77). Blondel promoted the style for the exterior design of prisons: the form of the building itself would proclaim its function and serve as a deterrent, and so achieve a \"repulsive style\" of heaviness that would \"declare to the spectators outside the confused lives of those detained inside, along with the force required for those in charge to hold them confined\". Blondel further described it as \"...a style where the principles of art seem to be crushed under the weight of the Artist's ignorance\".\nLondon's second Newgate Prison, built between 1768 and 1775, is an example of this style of architecture: reinforced walls almost without windows, a deliberate inelegance,"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/West_View_of_Newgate_by_George_Shepherd_%281784-1862%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:West_View_of_Newgate_by_George_Shepherd_(1784-1862)_(cropped).jpg",
+    "file": "File:West View of Newgate by George Shepherd (1784-1862) (cropped).jpg",
+    "artist": "George Shepherd",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 573,
+    "height": 376,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 2,
+    "closest": "https://www.cambridge.org/core/journals/architectural-history/article/abs/newgate-prison/AD6033D58F752DD8F5472DA86B6A508A"
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Pope Donus II: Turns out that maintaining a two millennium old list of popes leads to some confusion and the creation of a new, official, pope.",
+   "article": {
+    "title": "Pope Donus II",
+    "url": "https://en.wikipedia.org/wiki/Pope_Donus_II",
+    "extract": "Pope Donus II is an apocryphal pope who allegedly held the title briefly between Benedict VI and Benedict VII sometime during the 970s. The creation is likely due to papal catalogues accidentally confusing the title domnus for a proper name caused by the later addition of some antipopes into papal listings. His existence had been documented since at least the 15th century, and he was considered a pope by the Vatican for more than 200 years until the timeline was corrected in 1947. Despite his fictitious record, the nonexistent pope had been praised for honorable conduct."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Donus_II_Royal_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Donus_II_Royal_Museum.jpg",
+    "file": "File:Donus II Royal Museum.jpg",
+    "artist": "Giovanni Giacomo de Rossi",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1189,
+    "height": 1508,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 3
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "New Swabia: The Nazi territory in Antarctica.",
+   "article": {
+    "title": "New Swabia",
+    "url": "https://en.wikipedia.org/wiki/New_Swabia",
+    "extract": "New Swabia (Norwegian and German: Neuschwabenland) was an area of Antarctica explored, with the intention to claim it, by Nazi Germany between 1938 and 1939, within the Norwegian territorial claim of Queen Maud Land. The region was named after the expedition's ship, Schwabenland, itself named after the German region of Swabia. Although the name \"New Swabia\" is occasionally mentioned in historical contexts, it is not an officially recognized cartographic name in modern use. The area is now part of Queen Maud Land, governed under the Antarctic Treaty System."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/NewSwabiaMap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:NewSwabiaMap.jpg",
+    "file": "File:NewSwabiaMap.jpg",
+    "artist": "Thomas Blomberg",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "width": 714,
+    "height": 714,
+    "ok": true
+   }
+  },
+  {
+   "id": "c44",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Unabomber for President: 1996 saw a presidential campaign for an infamous domestic terrorist serving eight life sentences in a supermax prison.",
+   "article": {
+    "title": "Unabomber for President",
+    "url": "https://en.wikipedia.org/wiki/Unabomber_for_President",
+    "extract": "Unabomber for President was a political campaign with the aim of electing mathematician and domestic terrorist Ted Kaczynski (known as the \"Unabomber\") as a write-in candidate in the 1996 presidential election. The campaign's slogan was the Shermanesque statement \"if elected, he will not serve.\"\nThe campaign was launched in Boston in September 1995 by Lydia Eccles – a Boston artist who had long harbored concerns about \"totalitarian tendencies in technology\" – and antinatalist Chris Korda. It took the overt form of a political action committee, Unabomber Political Action Committee (UNAPACK). Influenced initially by ideas of the Situationist International, the group included anarchists, hardcore punks, 1960s counter-culturalists, eco-socialists, pacifists, militants and primitivists."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/Unabomberforpresident.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Unabomberforpresident.jpg",
+    "file": "File:Unabomberforpresident.jpg",
+    "artist": "Frankpeterson999",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 290,
+    "height": 453,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.notbored.org/manley.html"
+   }
+  },
+  {
+   "id": "c45",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Testicle festival: \"Would you like to supersize those?\"",
+   "article": {
+    "title": "Testicle festival",
+    "url": "https://en.wikipedia.org/wiki/Testicle_festival",
+    "extract": "A testicle festival is an event where the featured activity is the consumption of animal testicles, usually battered and fried.\nThe oldest of such festivals takes place in Byron, Illinois, and features turkey testicles. Similar festivals in the US are held in Deerfield, Michigan; Olean, Missouri; Tiro, Ohio; Oakdale, California; Ashland, Nebraska; Huntley, Illinois; Stillwater, Oklahoma; Salmon, Idaho; Clinton, Montana; Suring, Wisconsin, Dundas, Wisconsin, LaValle, Wisconsin, Severance, Colorado, and Bentonville, Arkansas, some of which feature Rocky mountain oysters (cattle testicles). \nThe Montana State Society has held an annual Rocky Mountain Oyster Festival in Clinton, Montana, since 2005."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Tiro_Testicle_Festival_-veal_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tiro_Testicle_Festival_-veal_2.jpg",
+    "file": "File:Tiro Testicle Festival -veal 2.jpg",
+    "artist": "(WT-en) 2old at English Wikivoyage",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 478,
+    "height": 443,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.nbcnews.com/id/wbna29923711"
+   }
+  },
+  {
+   "id": "c46",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Pearl S. Buck National Historic Landmark in Perkasie, Pennsylvania",
+   "article": {
+    "title": "Pearl S. Buck National Historic Landmark in Perkasie, Pennsylvania",
+    "url": "https://www.atlasobscura.com/places/pearl-s-buck-national-historic-landmark",
+    "extract": "Purchased by Pearl S. Buck in 1934, this 1825 stone farmhouse became a radical experiment in cultural synthesis, serving as a sanctuary where she brought her deep love for China to the rolling hills of Bucks County. Inside its walls, she famously wrote The Good Earth and housed a sprawling collection of Asian art alongside traditional American antiques, reflecting the duality of her identity. More"
+   },
+   "published": "Thu, 17 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c47",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Typewriter Muse in Riverside, California",
+   "article": {
+    "title": "Typewriter Muse in Riverside, California",
+    "url": "https://www.atlasobscura.com/places/typewriter-muse",
+    "extract": "Typewriter Muse is a place with a single devotion: reconditioning manual typewriters. Visitors are greeted by the smell of fresh coffee, the symphony of tinkering from the line of workbenches in the back, and a showroom featuring row upon row of fully functional, ready to take home, vintage writing machines. Muse was founded by Bob Marshall after the death of his father. The last words his father "
+   },
+   "published": "Thu, 17 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c48",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Model of the Grand Hotel in Scarborough, England",
+   "article": {
+    "title": "Model of the Grand Hotel in Scarborough, England",
+    "url": "https://www.atlasobscura.com/places/model-of-the-grand-hotel",
+    "extract": "There’s a grand hotel in Scarborough, and inside that grand hotel is another one—only this version is small enough to fit beside the reception desk. The miniature Grand Hotel offers a curious introduction to one of Yorkshire’s most celebrated seaside landmarks, but it also provides a reminder of Scarborough’s long love affair with the British seaside. Perched on the North Sea coast, the town has b"
+   },
+   "published": "Thu, 17 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c49",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "A Holiday Guest’s Guide to Vancouver: What to Do and What to Bring",
+   "article": {
+    "title": "A Holiday Guest’s Guide to Vancouver: What to Do and What to Bring",
+    "url": "https://www.atlasobscura.com/articles/vancouver-holiday-guest-guide",
+    "extract": "There’s plenty to love about spending the holidays in Vancouver, where you can wake up in a bustling metropolis and, within a matter of hours, be traipsing through an illuminated coastal rainforest or sipping hot chocolate atop a snow-covered mountain. If you’re heading to the city to spend the holidays with friends or family, why not surprise your hosts with an adventure? Whether you bring them o"
+   },
+   "published": "Thu, 17 Dec 2026 10:43:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c50",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "A Holiday Guest’s Guide to Montréal: What to Do and What to Bring",
+   "article": {
+    "title": "A Holiday Guest’s Guide to Montréal: What to Do and What to Bring",
+    "url": "https://www.atlasobscura.com/articles/montreal-holiday-guest-guide",
+    "extract": "In Montréal, the holidays offer a wonderful opportunity to get acquainted with the city’s history, architecture, and creative spirit. Some of its most charming seasonal traditions have been delighting generations of Montrealers, while others harness new tech to transform historic buildings and public spaces. If you’re spending the holidays with friends or family in the city, bring along a few good"
+   },
+   "published": "Thu, 17 Dec 2026 10:40:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c51",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "A Holiday Guest’s Guide to Calgary: What to Do and What to Bring",
+   "article": {
+    "title": "A Holiday Guest’s Guide to Calgary: What to Do and What to Bring",
+    "url": "https://www.atlasobscura.com/articles/calgary-holiday-guest-guide",
+    "extract": "Calgarians know a thing or two about making the most of winter. As temperatures dip, some of the city’s most beloved attractions take on entirely new personalities: An equestrian complex becomes an illuminated Christmas village, a living-history museum resurrects historic holiday traditions, and the grounds of a former Olympic venue become a playground for winter sports enthusiasts. If you’re visi"
+   },
+   "published": "Thu, 17 Dec 2026 10:40:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c52",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "A Holiday Guest’s Guide to Toronto: What to Do and What to Bring",
+   "article": {
+    "title": "A Holiday Guest’s Guide to Toronto: What to Do and What to Bring",
+    "url": "https://www.atlasobscura.com/articles/toronto-holiday-guest-guide",
+    "extract": "There’s an art to being a good holiday houseguest. In addition to arriving with something delicious to share, it helps to come armed with a few ideas for adventures outside the house. Fortunately, in Toronto, there’s no shortage of great ways to spend a winter afternoon or evening. You can go hunting for miniature movie scenes, glide through an enormous work of public art, or transport yourself to"
+   },
+   "published": "Thu, 17 Dec 2026 10:38:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c53",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Frog Painted Rock in Columbia, Maine",
+   "article": {
+    "title": "Frog Painted Rock in Columbia, Maine",
+    "url": "https://www.atlasobscura.com/places/frog-painted-rock",
+    "extract": "In Downeast Maine of Washington County, the forests give way to low, hummocky barrens of over 60,000 acres of wild lowbush blueberries. These fields were created by outwash plains formed by the Laurentide Ice Sheet that covered Maine during the latest ice age, around 25,000-20,000 years ago. The glacier also brought with it large boulders and deposited them across the landscape as erratics which s"
+   },
+   "published": "Thu, 17 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c54",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Atlas Obscura’s Destination of the Year Is Antarctica",
+   "article": {
+    "title": "Atlas Obscura’s Destination of the Year Is Antarctica",
+    "url": "https://www.atlasobscura.com/articles/atlas-obscura-s-destination-of-the-year-is-antarctica",
+    "extract": "Every place page on Atlas Obscura has two buttons: Been There and Want to Go. If you divide the second one by the first, you get what we call the Desire Ratio, a measure of strong interest (and, sometimes, inaccessibility). In 2025, Japan reigned as the country with the highest score. This year, Japan remained extremely popular with our community, but it was dethroned at the top by Antarctica, one"
+   },
+   "published": "Thu, 17 Dec 2026 06:52:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c55",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Grange Starbucks in Tumwater, Washington",
+   "article": {
+    "title": "The Grange Starbucks in Tumwater, Washington",
+    "url": "https://www.atlasobscura.com/places/the-grange-house-starbucks",
+    "extract": "The Chambers Prairie Grange Hall was built in 1908 and served as a community center for agricultural, social, and political activities for decades. As membership of the Grange organization fell, the building became less used throughout the years. In the late 1980s and early 1990s however, the place gained some notoriety as a venue for bands part of the Seattle \"grunge\" sound. Bands such as Mud Hon"
+   },
+   "published": "Wed, 16 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c56",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Riverfront in Kota, India",
+   "article": {
+    "title": "Riverfront in Kota, India",
+    "url": "https://www.atlasobscura.com/places/riverfront",
+    "extract": "It is a prime example of Urban riverfront revitalisation. This innovative project has transmuted a neglected stretch of the Chambal river into a delightful and beguiling tourist attraction which will encompass admirers and recreation seekers in the educational hub of India - Kota. The educational hub will now also be known to dispense cultural endeavors. Inaugurated by the Rajasthan assembly speak"
+   },
+   "published": "Wed, 16 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Shackleford Banks in North Carolina",
+   "article": {
+    "title": "Shackleford Banks in North Carolina",
+    "url": "https://www.atlasobscura.com/places/shackleford-banks",
+    "extract": "Shackleford Banks lies just a few miles away from some of North Carolina’s most popular beach towns, but it might as well be on another planet. Its pristine beaches and sand dunes form the most remote part of the Cape Lookout National Seashore, and the island’s 9-mile-long coastline has zero roads, ranger stations, or facilities of any kind. It’s this remote nature that makes it one of the most un"
+   },
+   "published": "Wed, 16 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "8 'Dune' Filming Locations That Look Like Another Planet",
+   "article": {
+    "title": "8 'Dune' Filming Locations That Look Like Another Planet",
+    "url": "https://www.mentalfloss.com/entertainment/movies/dune-filming-locations?utm_source=RSS",
+    "extract": "From blazing deserts to moody coastlines, these breathtaking 'Dune' filming locations ultimately are a testament to our own planet's beauty."
+   },
+   "published": "Thu, 17 Dec 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The 10 U.S. Cities With the Highest Odds of a White Christmas, Ranked",
+   "article": {
+    "title": "The 10 U.S. Cities With the Highest Odds of a White Christmas, Ranked",
+    "url": "https://www.mentalfloss.com/geography/cities/10-u-s-cities-highest-odds-white-christmas-ranked?utm_source=RSS",
+    "extract": "Tell us if you're dreaming of, or dreading the possibility of a white Christmas."
+   },
+   "published": "Thu, 17 Dec 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Real Meaning of the Old English Slang Term \"Werwulf\"",
+   "article": {
+    "title": "The Real Meaning of the Old English Slang Term \"Werwulf\"",
+    "url": "https://www.mentalfloss.com/language/words/werwulf-old-english-meaning?utm_source=RSS",
+    "extract": "Calling someone a werwulf in 14th-century England had nothing to do with full moons. Uncover the dark, real-world slang behind the Middle English word."
+   },
+   "published": "Thu, 17 Dec 2026 20:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "8 Non-English Words That Inspired Key Names in 'Dune'",
+   "article": {
+    "title": "8 Non-English Words That Inspired Key Names in 'Dune'",
+    "url": "https://www.mentalfloss.com/language/words/non-english-words-inspired-dune-names?utm_source=RSS",
+    "extract": "Learn the real-world non-English words behind iconic Dune names like Atreides, Bene Gesserit, and Kwisatz Haderach, from Greek to Sanskrit."
+   },
+   "published": "Thu, 17 Dec 2026 19:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "10 MCU Characters With Roots in Real-World Mythology",
+   "article": {
+    "title": "10 MCU Characters With Roots in Real-World Mythology",
+    "url": "https://www.mentalfloss.com/culture/folklore-mythology/mcu-characters-real-world-mythology?utm_source=RSS",
+    "extract": "Marvel didn’t totally invent these gods and monsters. Learn more about which MCU characters are based on real-world mythology and lore."
+   },
+   "published": "Thu, 17 Dec 2026 17:00:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "‘A Charlie Brown Christmas’ Had One Particularly Harsh Critic—Its Own Director",
+   "article": {
+    "title": "‘A Charlie Brown Christmas’ Had One Particularly Harsh Critic—Its Own Director",
+    "url": "https://www.mentalfloss.com/entertainment/tv/a-charlie-brown-christmas-harsh-critic-director?utm_source=RSS",
+    "extract": "Why ‘Peanuts’ animator Bill Melendez thought he did a “terrible job” on this now-classic TV special ‘A Charlie Brown Christmas.’"
+   },
+   "published": "Thu, 17 Dec 2026 15:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "10 Classic Christmas Songs That Are Surprisingly Dark",
+   "article": {
+    "title": "10 Classic Christmas Songs That Are Surprisingly Dark",
+    "url": "https://www.mentalfloss.com/holidays/christmas/surprisingly-dark-christmas-songs?utm_source=RSS",
+    "extract": "From 'Do They Know It's Christmas?' to 'Santa Baby,' these popular Christmas songs reference surprisingly dark subject matter that made them highly controversial."
+   },
+   "published": "Thu, 17 Dec 2026 01:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Every ‘Dune’ Screen Adaptation, Ranked by Rotten Tomatoes",
+   "article": {
+    "title": "Every ‘Dune’ Screen Adaptation, Ranked by Rotten Tomatoes",
+    "url": "https://www.mentalfloss.com/entertainment/movies/dune-screen-adaptations-ranked-rotten-tomatoes?utm_source=RSS",
+    "extract": "From Denis Villeneuve's 'Dune Part Three' to David Lynch's troubled 1984 adaptation, these are all the 'Dune' movies and TV shows, ranked by Rotten Tomatoes' Tomatometer."
+   },
+   "published": "Wed, 16 Dec 2026 23:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Word Added to the Dictionary the Year You Were Born",
+   "article": {
+    "title": "The Word Added to the Dictionary the Year You Were Born",
+    "url": "https://www.mentalfloss.com/language/words/word-added-dictionary-year-born?utm_source=RSS",
+    "extract": "Curious which word entered the dictionary the year you were born? Discover your linguistic twin from the 1950s to the 2010s—plus the stories behind them."
+   },
+   "published": "Wed, 16 Dec 2026 21:00:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Why Do We Burn Yule Logs at Christmas?",
+   "article": {
+    "title": "Why Do We Burn Yule Logs at Christmas?",
+    "url": "https://www.mentalfloss.com/holidays/christmas/why-we-burn-yule-logs-christmas?utm_source=RSS",
+    "extract": "What are Yule logs and why are we supposed to burn them at Christmas time? Learn more about this ancient tradition!"
+   },
+   "published": "Wed, 16 Dec 2026 19:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Cursed Christmas Eve Cocktails That Sobered New York in 1926",
+   "article": {
+    "title": "The Cursed Christmas Eve Cocktails That Sobered New York in 1926",
+    "url": "https://www.mentalfloss.com/holidays/christmas/christmas-eve-poisonings-new-york-1926?utm_source=RSS",
+    "extract": "How government-spiked industrial alcohol turned 1926 Christmas Eve drinks lethal across NYC—and fueled public backlash against Prohibition."
+   },
+   "published": "Mon, 14 Dec 2026 22:26:29 +0000",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Mick Jagger Almost Starred in ‘Dune,’ and He Wasn’t the Only Rock Legend Involved",
+   "article": {
+    "title": "Mick Jagger Almost Starred in ‘Dune,’ and He Wasn’t the Only Rock Legend Involved",
+    "url": "https://www.mentalfloss.com/entertainment/movies/mick-jagger-rock-stars-involved-dune?utm_source=RSS",
+    "extract": "Denis Villeneuve’s trilogy features some of the biggest movie stars in the world, but the first two tries at Frank Herbert’s novel were powered by rock stars."
+   },
+   "published": "Wed, 16 Dec 2026 17:00:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "For Decades, Modern Wars Prevented Researchers From Learning More About This Bloody, 3,000-Year-Old Babylonian Epic Poem. They’ve Now Recovered 120 Lost Lines and a Plot Twist for the Ages",
+   "article": {
+    "title": "For Decades, Modern Wars Prevented Researchers From Learning More About This Bloody, 3,000-Year-Old Babylonian Epic Poem. They’ve Now Recovered 120 Lost Lines and a Plot Twist for the Ages",
+    "url": "https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/",
+    "extract": "Drawing largely from four clay tablets excavated decades ago in Iraq, researchers used a vast A.I.-assisted database of Babylonian tablets to help piece together missing fragments of the \"Erra Epic.\" About 90 percent of the poem is now legible"
+   },
+   "published": "Thu, 17 Dec 2026 22:51:51 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Two Supermassive Black Holes From the Early Cosmos Are Just 570 Light-Years Apart, Making Them the Closest Known Duo of Their Time",
+   "article": {
+    "title": "Two Supermassive Black Holes From the Early Cosmos Are Just 570 Light-Years Apart, Making Them the Closest Known Duo of Their Time",
+    "url": "https://www.smithsonianmag.com/smart-news/two-supermassive-black-holes-from-the-early-cosmos-are-just-570-light-years-apart-making-them-the-closest-known-duo-of-their-time-180990073/",
+    "extract": "Described as a \"gift from the universe,\" the black hole pair—which existed merely two billion years after the Big Bang—can help researchers better understand how these mysterious objects grow"
+   },
+   "published": "Thu, 17 Dec 2026 19:51:32 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "At the American Revolution's 'Darkest Hour,' George Washington Wrote a Letter Revealing His Fears That the Army Was About to Unravel",
+   "article": {
+    "title": "At the American Revolution's 'Darkest Hour,' George Washington Wrote a Letter Revealing His Fears That the Army Was About to Unravel",
+    "url": "https://www.smithsonianmag.com/smart-news/at-the-american-revolutions-darkest-hour-george-washington-wrote-a-letter-revealing-his-fears-that-the-army-was-about-to-unravel-180990069/",
+    "extract": "The general scribbled the note in mid-December 1776, just weeks before he crossed the Delaware River and turned the tide of the war. The rarely seen document is now on display in Philadelphia"
+   },
+   "published": "Thu, 17 Dec 2026 19:38:41 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "The Euro Is Getting a Makeover. Soaring Birds and Winding Waterways Will Grace Europe's Redesigned Banknotes After a Years-Long Contest",
+   "article": {
+    "title": "The Euro Is Getting a Makeover. Soaring Birds and Winding Waterways Will Grace Europe's Redesigned Banknotes After a Years-Long Contest",
+    "url": "https://www.smithsonianmag.com/smart-news/the-euro-is-getting-a-makeover-soaring-birds-and-winding-waterways-will-grace-europes-redesigned-banknotes-after-a-years-long-contest-180990071/",
+    "extract": "The new designs, which also highlight the buildings of six key European institutions on the reverse, were overwhelming favorites in public votes. They will enter circulation in the early 2030s"
+   },
+   "published": "Thu, 17 Dec 2026 18:13:38 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "The FDA Approved a Controversial Blood Test Said to Detect More Than 50 Types of Cancer. Is It Actually Beneficial?",
+   "article": {
+    "title": "The FDA Approved a Controversial Blood Test Said to Detect More Than 50 Types of Cancer. Is It Actually Beneficial?",
+    "url": "https://www.smithsonianmag.com/smart-news/the-fda-approved-a-controversial-blood-test-said-to-detect-more-than-50-types-of-cancer-is-it-actually-beneficial-180990065/",
+    "extract": "While proponents of the analysis say it can improve diagnosis of cancers that aren't regularly screened for, others worry that negative results could give patients a false sense of security, and positive results could lead to unnecessary additional testing and stress"
+   },
+   "published": "Thu, 17 Dec 2026 17:27:45 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Teensy, Furry Shrew That Weighs Less Than a Dime Is the United States' First Brand-New Land Mammal Species in 88 Years",
+   "article": {
+    "title": "A Teensy, Furry Shrew That Weighs Less Than a Dime Is the United States' First Brand-New Land Mammal Species in 88 Years",
+    "url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/",
+    "extract": "The fuzzy creatures were discovered living high in the San Juan Mountains of Colorado. Their name means \"tiny\" in the language spoken by the Ute, an Indigenous people in the state"
+   },
+   "published": "Thu, 17 Dec 2026 16:23:21 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A 1,000-Year-Old Sword With a Typo Was Probably a Cheap Knockoff of a Prized Viking Age Blade",
+   "article": {
+    "title": "A 1,000-Year-Old Sword With a Typo Was Probably a Cheap Knockoff of a Prized Viking Age Blade",
+    "url": "https://www.smithsonianmag.com/smart-news/a-1000-year-old-sword-with-a-typo-was-probably-a-cheap-knockoff-of-a-prize-viking-age-blade-180990067/",
+    "extract": "A misspelling on a sword discovered in Finland tipped off archaeologists to a possible ancient forgery. An analysis of the weapon's metal composition bolstered that hypothesis"
+   },
+   "published": "Thu, 17 Dec 2026 13:20:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "These Five British Museums Saved 90 Rare Jurassic Fossils From Being Sold Overseas, Including Specimens Possibly Discovered by Pioneering Paleontologist Mary Anning",
+   "article": {
+    "title": "These Five British Museums Saved 90 Rare Jurassic Fossils From Being Sold Overseas, Including Specimens Possibly Discovered by Pioneering Paleontologist Mary Anning",
+    "url": "https://www.smithsonianmag.com/smart-news/five-british-museums-saved-90-rare-jurassic-fossils-from-being-sold-overseas-including-specemins-possibly-discovered-by-pioneering-paleontologist-mary-anning-180990066/",
+    "extract": "The trove was acquired by the Lyme Regis Museum and four partner institutions. It includes a partial skeleton of an ichthyosaur with a pterosaur inside its stomach, the skull of a juvenile plesiosaur and other rare finds from 200 million years ago"
+   },
+   "published": "Wed, 16 Dec 2026 22:01:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Startup Founder Used A.I. to Identify 500 Scientific Papers That May Have Relied on Made-Up Data—Including One by a Nobel Laureate",
+   "article": {
+    "title": "A Startup Founder Used A.I. to Identify 500 Scientific Papers That May Have Relied on Made-Up Data—Including One by a Nobel Laureate",
+    "url": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/",
+    "extract": "As the scientific community argues over the ethics of this whistleblowing approach, a researcher who shared the 2024 Nobel Prize in Chemistry is now scrambling to understand how randomly generated measurements ended up in his recent paper"
+   },
+   "published": "Wed, 16 Dec 2026 20:39:12 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "For Centuries, a 'Ghost Inscription' at the Roman Colosseum Has Puzzled Historians. New Research Is Shedding Light on Its Lost Message",
+   "article": {
+    "title": "For Centuries, a 'Ghost Inscription' at the Roman Colosseum Has Puzzled Historians. New Research Is Shedding Light on Its Lost Message",
+    "url": "https://www.smithsonianmag.com/smart-news/for-centuries-a-lost-ghost-inscription-at-the-roman-colosseum-has-puzzled-historians-new-research-is-shedding-light-on-its-lost-message-180990062/",
+    "extract": "Using laser technology, researchers hypothesize that the message honored Domitian, an emperor whose reign of terror culminated in his assassination in 96 C.E. and erasure from public monuments"
+   },
+   "published": "Wed, 16 Dec 2026 20:05:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Watch a Black Seadevil Slurp Prey Into its Toothy Mouth in the First Known Footage of a Deep-Sea Anglerfish Feeding",
+   "article": {
+    "title": "Watch a Black Seadevil Slurp Prey Into its Toothy Mouth in the First Known Footage of a Deep-Sea Anglerfish Feeding",
+    "url": "https://www.smithsonianmag.com/smart-news/watch-a-black-seadevil-slurp-prey-into-its-toothy-mouth-in-the-first-known-footage-of-a-deep-sea-anglerfish-feeding-180990060/",
+    "extract": "The video of a female humpback anglerfish, also called a black seadevil, demonstrates that the predators use a technique known as \"gape-and-suck,\" in which they open their mouths wide to create negative pressure that pulls prey in"
+   },
+   "published": "Wed, 16 Dec 2026 19:15:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Here's How This 'Immortal' Jellyfish Can Revert to a Younger Form, Theoretically Allowing It to Live Forever",
+   "article": {
+    "title": "Here's How This 'Immortal' Jellyfish Can Revert to a Younger Form, Theoretically Allowing It to Live Forever",
+    "url": "https://www.smithsonianmag.com/smart-news/heres-how-this-immortal-jellyfish-can-revert-to-a-younger-form-theoretically-allowing-it-to-live-forever-180990059/",
+    "extract": "Turritopsis dohrnii is smaller than your pinky fingernail, but it might hold the secrets to longevity. New research suggests the unusual creature can start its life over thanks to a few genetic quirks"
+   },
+   "published": "Wed, 16 Dec 2026 18:05:47 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Jak naziści używali kina, by uzasadnić przymusową sterylizację",
+   "article": {
+    "title": "Jak naziści używali kina, by uzasadnić przymusową sterylizację",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/17/obled-w-breslau-zbrodnia-w-imie-czystosci-rasy/",
+    "extract": "W niemieckich kinach lat 30. widzowie oglądali twarze pacjentów szpitali psychiatrycznych, a zaraz po nich plansze z kosztami ich utrzymania. Tak nazistowska propaganda przedstawiała przymusową sterylizację jako przejaw troski o społeczeństwo. W reportażu „Obłęd w Breslau” Tomasz Bonek pokazuje, jak ten przekaz docierał również do mieszkańców dzisiejszego Wrocławia. Pacjent i rachunek Kamera wchod"
+   },
+   "published": "Thu, 17 Dec 2026 15:02:20 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+   "article": {
+    "title": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/06/krol-leopold-ii-jak-belgijski-monarcha-zdobyl-prywatna-kolonie-w-afryce/",
+    "extract": "Pod płaszczykiem niesienia pomocy humanitarnej i cywilizowania Afryki Leopold II stworzył własne kolonialne imperium. W realizacji jego ambicji ważną rolę odegrali Brytyjczycy. Dlaczego Londyn przez lata przymykał oko na zbrodnie popełniane w Kongu? The post Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce? first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 06 Dec 2026 11:38:16 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+   "article": {
+    "title": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/mroczne-poczatki-ameryki-co-zastali-pasazerowie-mayflower/",
+    "extract": "W listopadzie 1620 roku do wybrzeży Ameryki dotarł słynny statek Mayflower. Zamiast tętniących życiem indiańskich osad angielscy pielgrzymi zastali opuszczone domy, puste pola i ludzkie szczątki. Zaledwie kilka lat wcześniej Europejczycy opisywali tę krainę jako raj na ziemi. Co się wydarzyło? The post Mroczne początki Ameryki. Co zastali pasażerowie Mayflower? first appeared on CiekawostkiHistory"
+   },
+   "published": "Sat, 05 Dec 2026 17:19:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+   "article": {
+    "title": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/seks-zakazany-przez-kosciol-kiedy-malzonkowie-musieli-zachowac-wstrzemiezliwosc/",
+    "extract": "W średniowieczu nawet małżonkowie nie mogli cieszyć się pełną swobodą w sypialni. Kościół określał, kiedy, w jaki sposób i w jakim celu wolno było współżyć. Lista zakazów i zaleceń była tak długa, że według niektórych historyków okresy wstrzemięźliwości mogły obejmować nawet osiem miesięcy w roku. The post Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość? first appe"
+   },
+   "published": "Sat, 05 Dec 2026 10:43:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+   "article": {
+    "title": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/cia-pomogla-zestrzelic-samolot-z-misjonarzami-potem-probowala-ukryc-prawde/",
+    "extract": "W kwietniu 2001 roku nad amazońską dżunglą doszło do tragedii. W ramach walki z przemytem narkotyków zestrzelono samolot, którym podróżowała rodzina amerykańskich misjonarzy. Początkowo CIA przedstawiała zdarzenie jako nieszczęśliwy wyjątek w doskonale prowadzonej operacji. W rzeczywistości za tragedią kryła się znacznie mroczniejsza historia. The post CIA pomogła zestrzelić samolot z misjonarzami"
+   },
+   "published": "Fri, 04 Dec 2026 17:19:37 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+   "article": {
+    "title": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/sowieckie-wyzwolenie-kulisy-agresji-na-polske-w-1939-roku/",
+    "extract": "17 września 1939 roku Armia Czerwona wkroczyła na terytorium Polski bez wypowiedzenia wojny. Sowiecka propaganda przedstawiała agresję jako misję wyzwoleńczą, która miała przynieść ludności pokój i bezpieczeństwo. Jednak już na kilka dni przed przekroczeniem polskiej granicy Stalin dysponował potężnymi siłami przygotowanymi do inwazji. Jak wyglądały kulisy tej rzekomo pokojowej operacji? The post "
+   },
+   "published": "Fri, 04 Dec 2026 16:40:05 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+   "article": {
+    "title": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/29/krwawa-sched%d0%b0-po-karolu-wielkim-bratobojcza-bitwa-pod-fontenoy/",
+    "extract": "„Ludwik Pobożny zmarł 20 czerwca 840 roku. Niemal dokładnie rok później jego synowie próbowali wzajemnie się pozabijać. Wszystko, co próbował zbudować, zostało zniweczone, a kruki i wilki ucztowały na ciałach Franków”. Ten cytat idealnie oddaje kontekst bitwy pod Fontenoy. The post Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 29 Nov 2026 14:54:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c92",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c93",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  }
+ ]
+}
