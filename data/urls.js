@@ -1,5 +1,23 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-18": {
+  "luz": [
+   "artykuly/2026-12-18/ksiazulo-przetestowal-jarmark-bozonarodzeniowy-w-bialymstoku.html",
+   "artykuly/2026-12-18/blowek-na-30-urodziny-szukal-dziewczyny-ktora-urodzila-sie-tego.html",
+   "artykuly/2026-12-18/bonus-rpk-i-gandzior-w-czarnej-kawie-album-ambitny-tworca-wychodzi.html",
+   "artykuly/2026-12-18/ekipa-od-bailando-wraca-bajorson-dasha-dj-killer-i-david-tango.html",
+   "artykuly/2026-12-18/drwal-rebajlo-przeanalizowal-role-lukasza-simlata-w-wsrod-nocnej-ciszy.html",
+   "artykuly/2026-12-18/lootbox-nie-zagramy-geraltem-w-wiedzminie-4-a-nowe-gwiezdne-wojny.html",
+   "artykuly/2026-12-18/gameranx-cyberpunk-2077-w-2026-roku-to-zupelnie-inna-gra-niz.html",
+   "artykuly/2026-12-18/linus-tech-tips-w-koncu-zrobil-setup-za-5-tys-dolarow-dla-reece.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-18/w-kostaryce-zyje-mucha-nazwana-na-czesc-billa-gatesa-eristalis-gatesi.html",
+   "artykuly/2026-12-18/kyawthuit-to-mineral-znany-z-jednego-jedynego-krysztalu-znalezionego.html",
+   "artykuly/2026-12-18/w-xviii-w-w-paryzu-modne-byly-kapelusze-i-parasole-z-piorunochronem.html",
+   "artykuly/2026-12-18/w-australii-jest-gora-wysoka-na-42-metry-mount-wycheproof-bywa.html"
+  ]
+ },
  "2026-12-17": {
   "luz": [
    "artykuly/2026-12-17/hinol-wydal-singiel-podaj-mi-choc-jedna-dlon-caly-dochod-z-koszulki.html",

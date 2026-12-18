@@ -1,5 +1,517 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-18": {
+    "date": "2026-12-18",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-17",
+        "who": "Książulo",
+        "initials": "KS",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "Książulo przetestował jarmark bożonarodzeniowy w Białymstoku",
+        "summary": "Nowy odcinek Książula to test świątecznego jarmarku w Białymstoku. Film trwa ok. 37 minut i w kilkanaście godzin zebrał ponad 700 tys. wyświetleń.",
+        "body": [
+          "Książulo wrzucił 17 grudnia wieczorem odcinek „TEST JARMARKU W BIAŁYMSTOKU”. Jak pisze w opisie, tym razem sprawdza jarmark bożonarodzeniowy w stolicy Podlasia, a partnerem odcinka jest wyszukiwarka Google.",
+          "Materiał trwa ok. 37 minut. Według odczytu z 18 grudnia o 6:16 miał ok. 730 tys. wyświetleń, 13,5 tys. polubień i ponad 900 komentarzy.",
+          "Widzowie w komentarzach chwalą zwłaszcza chleb na zakwasie od jednej ze sprzedawczyń i podsuwają podlaskie specjały, których ich zdaniem zabrakło, m.in. sękacz, kartacze i kiszkę. Kilka osób pisze, że jarmark wydaje się tańszy niż te w większych miastach.",
+          "Na kanale Książula ukazał się też krótki film „Książulo w szoku na jarmarku”, wycięty z tego samego wyjazdu."
+        ],
+        "sources": [
+          {
+            "name": "Książulo / YouTube",
+            "url": "https://www.youtube.com/watch?v=VkP06gOAjkU",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=VkP06gOAjkU",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/VkP06gOAjkU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/VkP06gOAjkU/hqdefault.jpg",
+          "credit": "Książulo / YouTube",
+          "href": "https://www.youtube.com/watch?v=VkP06gOAjkU",
+          "alt": "Miniatura odcinka Książula z jarmarku w Białymstoku",
+          "caption": "Miniatura odcinka „TEST JARMARKU W BIAŁYMSTOKU”."
+        },
+        "caption": {
+          "credit": "Książulo / YouTube",
+          "text": "Osadzamy odcinek, o którym piszemy: test świątecznego jarmarku w Białymstoku. Opis tematu i reakcje widzów pochodzą z tego filmu i komentarzy pod nim."
+        },
+        "insta": {
+          "tytul": "Książulo pojechał na jarmark świąteczny do Białegostoku",
+          "opis": "Prawie 40 minut testowania podlaskiego jarmarku. Widzowie najbardziej zachwyceni chlebem na zakwasie od jednej pani 🍞"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-17",
+        "who": "Blowek",
+        "initials": "BL",
+        "category": "Życie",
+        "hype": 4,
+        "title": "Blowek na 30. urodziny szukał dziewczyny, która urodziła się tego samego dnia i w tym samym miejscu co on",
+        "summary": "Blowek przez rok szukał osoby urodzonej w ten sam dzień i w tym samym miejscu co on, żeby razem zdmuchnąć świeczki na 30. urodzinach. Efekty pokazał w nowym filmie.",
+        "body": [
+          "Blowek opublikował 17 grudnia film „Szukałem Dziewczyny, z Którą Przyszedłem na Świat”. W opisie zaczyna od „30 lat... kiedy to minęło?!”, a pod koniec żartuje, że ma „jeszcze 29 lat”.",
+          "Jak tłumaczy, przez ostatni rok szukał osoby, która urodziła się tego samego dnia i w tym samym miejscu co on. Cel: wspólnie zdmuchnąć świeczki na torcie z okazji 30. urodzin. Pomysł wziął się z filmu brytyjskiego youtubera Maxa Fosha.",
+          "W opisie Blowek nie zdradza, czy poszukiwania się udały. Z najwyżej ocenianych komentarzy wynika, że zakończenie nie jest takie, na jakie liczyli widzowie: część z nich składa mu życzenia i podsuwa pomysły, jak jeszcze dotrzeć do tej osoby.",
+          "Film trwa niecałe 25 minut. Według odczytu z 18 grudnia o 6:16 miał ok. 215 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Blowek / YouTube",
+            "url": "https://www.youtube.com/watch?v=X4nrW09tUHI",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=X4nrW09tUHI",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/X4nrW09tUHI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/X4nrW09tUHI/hqdefault.jpg",
+          "credit": "Blowek / YouTube",
+          "href": "https://www.youtube.com/watch?v=X4nrW09tUHI",
+          "alt": "Miniatura filmu Blowka o szukaniu osoby urodzonej tego samego dnia",
+          "caption": "Miniatura filmu „Szukałem Dziewczyny, z Którą Przyszedłem na Świat”."
+        },
+        "caption": {
+          "credit": "Blowek / YouTube",
+          "text": "To film, w którym Blowek opowiada o rocznych poszukiwaniach na swoje 30. urodziny. Informacje o pomyśle i celu bierzemy z opisu filmu."
+        },
+        "insta": {
+          "tytul": "Blowek przez rok szukał dziewczyny urodzonej tego samego dnia i w tym samym miejscu",
+          "opis": "Chciał razem z nią zdmuchnąć świeczki na swoje 30. urodziny. Czy się udało, pokazuje w nowym filmie 🎂"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-17",
+        "who": "Bonus RPK",
+        "initials": "BR",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Bonus RPK i Gandzior w „Czarnej kawie”. Album „Ambitny Twórca” wychodzi dziś",
+        "summary": "Dzień przed premierą płyty „Ambitny Twórca” Bonus RPK wypuścił klip do singla „Czarna kawa” z gościnną zwrotką Gandziora. Album ukazuje się 18 grudnia.",
+        "body": [
+          "17 grudnia na kanale Bonusa RPK pojawił się teledysk do numeru „Czarna kawa”. Gościnnie zwrotkę dograł Gandzior, za bit odpowiadają Czaha i Wowo, a skrecze dołożył DJ Gondek.",
+          "To kolejny singiel z płyty „Ambitny Twórca”, wydawanej przez Ciemną Strefę. Według opisu premiera albumu wypada 18 grudnia 2026.",
+          "Klip wyreżyserowało Digital Damage. Według odczytu z 18 grudnia o 6:16 miał ok. 21,5 tys. wyświetleń. W komentarzach część widzów żartuje z tematu utworu, porównując go do innych numerów o codziennych czynnościach."
+        ],
+        "sources": [
+          {
+            "name": "Bonus RPK / YouTube",
+            "url": "https://www.youtube.com/watch?v=OeDmuqtLcOM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=OeDmuqtLcOM",
+        "ig": [
+          "bonusrpk_official"
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/OeDmuqtLcOM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/OeDmuqtLcOM/hqdefault.jpg",
+          "credit": "Bonus RPK / YouTube",
+          "href": "https://www.youtube.com/watch?v=OeDmuqtLcOM",
+          "alt": "Miniatura teledysku Bonus RPK „Czarna kawa”",
+          "caption": "Miniatura klipu „Czarna kawa” ft. Gandzior, DJ Gondek."
+        },
+        "caption": {
+          "credit": "Bonus RPK / YouTube",
+          "text": "Osadzamy oficjalny klip „Czarnej kawy”. Skład, producentów i datę premiery albumu podajemy za opisem filmu."
+        },
+        "insta": {
+          "tytul": "Bonus RPK z Gandziorem w „Czarnej kawie”, a dziś cała płyta",
+          "opis": "Album „Ambitny Twórca” wychodzi 18 grudnia. Singiel z klipem wjechał dzień wcześniej ☕"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-17",
+        "who": "Bajorson",
+        "initials": "BJ",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Ekipa od „Bailando” wraca. Bajorson, Dasha, DJ Killer i David Tango zrobili remiks „Skręcam i zwijam”",
+        "summary": "Bajorson, DJ Killer i David Tango, którzy stoją za viralowym „Bailando”, wzięli na warsztat „Skręcam i zwijam” Ajmana i Dashy. Wyszedł imprezowy remiks.",
+        "body": [
+          "Na kanale Siemano Soprano 17 grudnia pojawił się remiks „Skręcam i zwijam”. Wykonują go Bajorson i Dasha, a produkcją zajęli się DJ Killer i David Tango.",
+          "Według opisu to ta sama ekipa, która odpowiada za viralowe „Bailando”. Oryginał „Skręcam i zwijam” nagrali Ajman i Dasha, a w remiksie Bajorson dorzucił własną zwrotkę.",
+          "Numer jest już w serwisach streamingowych. W komentarzach widzowie zapowiadają, że puszczą go na sylwestra."
+        ],
+        "sources": [
+          {
+            "name": "Siemano Soprano / YouTube",
+            "url": "https://www.youtube.com/watch?v=fZHPne9ZYGQ",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=fZHPne9ZYGQ",
+        "ig": [
+          "bajorson_oficjalnie"
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/fZHPne9ZYGQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/fZHPne9ZYGQ/hqdefault.jpg",
+          "credit": "Siemano Soprano / YouTube",
+          "href": "https://www.youtube.com/watch?v=fZHPne9ZYGQ",
+          "alt": "Miniatura remiksu „Skręcam i zwijam”",
+          "caption": "Miniatura remiksu „Skręcam i zwijam”."
+        },
+        "caption": {
+          "credit": "Siemano Soprano / YouTube",
+          "text": "To oficjalny materiał z remiksem. Skład i informację o „Bailando” podajemy za opisem filmu."
+        },
+        "insta": {
+          "tytul": "Ekipa od „Bailando” zrobiła remiks „Skręcam i zwijam”",
+          "opis": "Bajorson, Dasha, DJ Killer i David Tango znowu razem. Brzmi jak kandydat na sylwestrowe hity 🎉"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-17",
+        "who": "DRWAL Rębajło",
+        "initials": "DR",
+        "category": "Film i seriale",
+        "hype": 3,
+        "title": "DRWAL Rębajło przeanalizował rolę Łukasza Simlata w „Wśród nocnej ciszy”",
+        "summary": "DRWAL Rębajło poświęcił cały film jednej roli: Łukaszowi Simlatowi jako Lechowi Wojdzie z serialu HBO Max „Wśród nocnej ciszy”.",
+        "body": [
+          "Na kanale DRWAL Rębajło 17 grudnia pojawił się film „WCIELENIE ZŁA. Analiza TEJ roli z serialu »Wśród Nocnej Ciszy«”. Jak wynika z opisu, to analiza roli Łukasza Simlata, który gra Lecha Wojdę w serialu HBO Max.",
+          "Materiał trwa ok. 21 minut. Według odczytu z 18 grudnia o 6:16 miał ponad 22 tys. wyświetleń.",
+          "W komentarzach widzowie wracają zwłaszcza do sceny przesłuchania i piszą, że liczą na nagrody dla Simlata za tę rolę."
+        ],
+        "sources": [
+          {
+            "name": "DRWAL Rębajło / YouTube",
+            "url": "https://www.youtube.com/watch?v=tffZfkC_8kM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=tffZfkC_8kM",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/tffZfkC_8kM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/tffZfkC_8kM/hqdefault.jpg",
+          "credit": "DRWAL Rębajło / YouTube",
+          "href": "https://www.youtube.com/watch?v=tffZfkC_8kM",
+          "alt": "Miniatura analizy roli z serialu „Wśród nocnej ciszy”",
+          "caption": "Miniatura filmu „WCIELENIE ZŁA”."
+        },
+        "caption": {
+          "credit": "DRWAL Rębajło / YouTube",
+          "text": "Osadzamy analizę, o której piszemy. Temat filmu podajemy za jego tytułem i opisem."
+        },
+        "insta": {
+          "tytul": "DRWAL rozebrał na części rolę Simlata z „Wśród nocnej ciszy”",
+          "opis": "Cały film o jednej postaci: Lechu Wojdzie z serialu HBO Max. Widzowie najczęściej wracają do sceny przesłuchania."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-17",
+        "who": "LootBox",
+        "initials": "LB",
+        "category": "Gry",
+        "hype": 3,
+        "title": "LootBox: nie zagramy Geraltem w Wiedźminie 4, a nowe Gwiezdne wojny prawie wyleciały z The Game Awards",
+        "summary": "W nowym odcinku LootBox zebrał doniesienia o Wiedźminie 4, o zamieszaniu wokół gry ze świata Star Wars na The Game Awards i o tajemniczych zapowiedziach twórców Clair Obscur.",
+        "body": [
+          "LootBox opublikował 17 grudnia odcinek o kilku tematach z branży gier. Pierwszy to zamieszanie wokół The Game Awards: w opisie kanał powołuje się na tekst Bloomberga, według którego nowa gra ze świata Gwiezdnych wojen omal nie została wycofana z gali po przecieku.",
+          "Drugi wątek to Wiedźmin 4. Według materiałów, na które powołuje się LootBox (m.in. Eurogamer.pl i Gry-Online), nie zagramy w nim Geraltem, a kanał omawia też, czy gra uwzględni decyzje z „Wiedźmina 3”.",
+          "Na koniec odcinek dotyczy tajemniczych zapowiedzi, które fani łączą z kolejną grą twórców Clair Obscur. Kanał przedstawia je jako spekulacje, w tytule ze znakiem zapytania.",
+          "Odcinek trwa ok. 10 minut. Według odczytu z 18 grudnia o 6:16 miał ok. 47 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "LootBox / YouTube",
+            "url": "https://www.youtube.com/watch?v=WoCD4wBlct0",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=WoCD4wBlct0",
+        "ig": [
+          "lootbox_news"
+        ],
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/WoCD4wBlct0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/WoCD4wBlct0/hqdefault.jpg",
+          "credit": "LootBox / YouTube",
+          "href": "https://www.youtube.com/watch?v=WoCD4wBlct0",
+          "alt": "Miniatura odcinka LootBox o Clair Obscur 2, The Game Awards i Wiedźminie 4",
+          "caption": "Miniatura odcinka LootBox z 17 grudnia."
+        },
+        "caption": {
+          "credit": "LootBox / YouTube",
+          "text": "To odcinek, który omawiamy. Tematy i źródła, na które powołuje się kanał, podajemy za opisem filmu."
+        },
+        "insta": {
+          "tytul": "W Wiedźminie 4 nie zagramy Geraltem. LootBox zebrał nowe info",
+          "opis": "Do tego zamieszanie z grą Star Wars na The Game Awards i zagadkowe zapowiedzi od twórców Clair Obscur."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-17",
+        "who": "gameranx",
+        "initials": "GX",
+        "category": "Gry",
+        "hype": 3,
+        "title": "gameranx: Cyberpunk 2077 w 2026 roku to zupełnie inna gra niż na premierze",
+        "summary": "Amerykański kanał gameranx wrócił do Cyberpunka 2077 od CD Projekt Red i pokazuje, jak gra zmieniła się dzięki poprawkom studia i pracy modderów.",
+        "body": [
+          "gameranx opublikował 17 grudnia film „Cyberpunk 2077 is a COMPLETELY DIFFERENT GAME in 2026”. Jak piszą autorzy, gra od CD Projekt Red przez lata mocno się zmieniła: najpierw dzięki naprawom studia, potem dzięki modderom.",
+          "Kanał przekonuje, że to dobry moment, żeby do niej wrócić. Film trwa ok. 17 minut i według odczytu z 18 grudnia o 6:16 miał ok. 285 tys. wyświetleń.",
+          "W najwyżej ocenianych komentarzach widzowie wspominają premierę z 2020 roku i chwalą dodatek Phantom Liberty, który dla części z nich jest powodem, by uznać grę za jedną z ulubionych."
+        ],
+        "sources": [
+          {
+            "name": "gameranx / YouTube",
+            "url": "https://www.youtube.com/watch?v=gfhjFdF7fMI",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=gfhjFdF7fMI",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/gfhjFdF7fMI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/gfhjFdF7fMI/hqdefault.jpg",
+          "credit": "gameranx / YouTube",
+          "href": "https://www.youtube.com/watch?v=gfhjFdF7fMI",
+          "alt": "Miniatura filmu gameranx o Cyberpunku 2077",
+          "caption": "Miniatura filmu gameranx o Cyberpunku 2077 w 2026 roku."
+        },
+        "caption": {
+          "credit": "gameranx / YouTube",
+          "text": "Osadzamy film gameranx, o którym piszemy. Teza i zakres materiału pochodzą z jego opisu."
+        },
+        "insta": {
+          "tytul": "Amerykanie z gameranx: Cyberpunk w 2026 to zupełnie inna gra",
+          "opis": "Poprawki CD Projekt Red i mody tak go zmieniły, że według nich warto wrócić. W komentarzach dużo miłości do Phantom Liberty."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-17",
+        "who": "Linus Tech Tips",
+        "initials": "LT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips w końcu zrobił setup za 5 tys. dolarów dla Reece'a, który od lat budował je innym",
+        "summary": "W serii z AMD tym razem upgrade dostał Reece Murray z ekipy LTT: nowy PC, serwer NAS, sprzęt do streamowania i drukarka 3D z kilkoma głowicami.",
+        "body": [
+          "Linus Tech Tips opublikował 17 grudnia odcinek „The Most Anticipated Upgrade of ALL Time”. To część sponsorowanej przez AMD serii, w której ktoś dostaje sprzęt za 5 tys. dolarów.",
+          "Jak piszą autorzy, Reece Murray od lat budował takie zestawy innym, a teraz sam dostał swój: nowy komputer z procesorem Ryzen, pojemny NAS, sprzęt do streamowania i drukarkę 3D z wieloma głowicami.",
+          "Odcinek trwa ok. 33 minut. Według odczytu z 18 grudnia o 6:16 miał ponad 920 tys. wyświetleń. Widzowie w komentarzach żartują, że Reece powinien był zamówić meble z IKEA, żeby to inni musieli je składać."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=DV5aTW8ExF4",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=DV5aTW8ExF4",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/DV5aTW8ExF4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/DV5aTW8ExF4/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=DV5aTW8ExF4",
+          "alt": "Miniatura odcinka Linus Tech Tips z upgradem za 5000 dolarów",
+          "caption": "Miniatura odcinka z serii AMD $5000 Ultimate Tech Upgrade."
+        },
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "To odcinek, o którym piszemy. Listę sprzętu i założenia serii podajemy za opisem filmu."
+        },
+        "insta": {
+          "tytul": "Reece z Linus Tech Tips latami składał setupy innym. Teraz dostał swój",
+          "opis": "Sprzęt za 5 tys. dolarów: nowy PC, NAS, rzeczy do streamowania i drukarka 3D z kilkoma głowicami."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-18",
+        "who": "Kostaryka",
+        "initials": "KR",
+        "category": "Przyroda",
+        "hype": 3,
+        "title": "W Kostaryce żyje mucha nazwana na cześć Billa Gatesa: Eristalis gatesi",
+        "summary": "Bzyg Eristalis gatesi występuje tylko w Kostaryce. Podobna mucha z tych samych okolic dostała imię Paula Allena, współzałożyciela Microsoftu.",
+        "body": [
+          "Eristalis gatesi to gatunek bzyga, czyli muchy z rodziny bzygowatych, endemiczny dla Kostaryki. Opisujący go entomolog Chris Thompson nazwał go na cześć Billa Gatesa.",
+          "Inny gatunek z podobnych siedlisk dostał nazwę Eristalis alleni, od Paula Allena. Thompson tłumaczył, że obie nazwy to uznanie dla ich wkładu w rewolucję komputerów osobistych."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Bill_Gates%27_flower_fly"
+          },
+          {
+            "name": "biolib.cz",
+            "url": "https://www.biolib.cz/en/taxon/id1380407"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Eristalis_gatesi_-_Carrie_Seltzer_-_262147968.jpeg",
+          "href": "https://commons.wikimedia.org/wiki/File:Eristalis_gatesi_-_Carrie_Seltzer_-_262147968.jpeg",
+          "credit": "Carrie Seltzer / Wikimedia Commons, CC BY 4.0",
+          "alt": "Mucha Eristalis gatesi siedząca na roślinie",
+          "caption": "Bzyg Eristalis gatesi, nazwany na cześć Billa Gatesa."
+        },
+        "caption": {
+          "credit": "Carrie Seltzer / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje właśnie Eristalis gatesi, muchę z ciekawostki. Gatunek występuje tylko w Kostaryce."
+        },
+        "insta": {
+          "tytul": "Bill Gates ma swoją muchę. Serio, nazywa się Eristalis gatesi",
+          "opis": "Żyje tylko w Kostaryce. Paul Allen, drugi założyciel Microsoftu, też dostał swoją: Eristalis alleni."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-18",
+        "who": "Mjanma",
+        "initials": "MJ",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "Kyawthuit to minerał znany z jednego jedynego kryształu, znalezionego w Mjanmie",
+        "summary": "Cały światowy zasób kyawthuitu to jeden wypolerowany przez wodę kryształ z okolic Mogok w Mjanmie. Nazwano go na cześć gemmologa, który zauważył, że kamień jest nietypowy.",
+        "body": [
+          "Kyawthuit to bardzo rzadki minerał o wzorze BiSbO4, naturalny antymonian bizmutu. Znany jest tylko z jednego kryształu, wyrzeźbionego przez wodę, który znaleziono w osadach rzecznych koło miasta Mogok w Mjanmie.",
+          "Nazwa pochodzi od birmańskiego gemmologa Kyaw Thu, który rozpoznał, że kamień jest niezwykły. To jedyny tlenek bizmutu i antymonu uznany oficjalnie za minerał."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Kyawthuite"
+          },
+          {
+            "name": "Earthdate",
+            "url": "https://www.earthdate.org/episodes/earths-rarest-mineral"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Kyawthuite.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Kyawthuite.jpg",
+          "credit": "Hotdogsyrup / Wikimedia Commons, CC0",
+          "alt": "Pomarańczowy kryształ kyawthuitu",
+          "caption": "Kyawthuit, minerał znany z jednego kryształu."
+        },
+        "caption": {
+          "credit": "Hotdogsyrup / Wikimedia Commons",
+          "text": "Na zdjęciu kryształ kyawthuitu. To jedyny znany okaz tego minerału."
+        },
+        "insta": {
+          "tytul": "Jest minerał, który znaleziono tylko raz. Jeden kryształ na całą planetę",
+          "opis": "Kyawthuit wyłowiono z osadów rzecznych w Mjanmie. Innego okazu nikt nie zna 💎"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-18",
+        "who": "Francja",
+        "initials": "FR",
+        "category": "Historia",
+        "hype": 3,
+        "title": "W XVIII w. w Paryżu modne były kapelusze i parasole z piorunochronem",
+        "summary": "Po wynalezieniu piorunochronu przez Benjamina Franklina w Europie przyszła moda na kapelusze i parasole z małym odgromnikiem i łańcuszkiem ciągnącym się po ziemi.",
+        "body": [
+          "Pod koniec XVIII wieku, gdy piorunochron Benjamina Franklina zaczął chronić budynki, część mody przeniosła ten pomysł na ubiór. Najpopularniejsze były we Francji, zwłaszcza w Paryżu: damskie kapelusze z piorunochronem i parasole z odgromnikiem dla panów.",
+          "Zasada była prosta: piorun miał uderzyć w metalowy pręt, a nie w człowieka, a ładunek spłynąć metalowym łańcuszkiem ciągnącym się po ziemi. Pomysł parasola przypisuje się Jacques'owi Barbeu-Dubourgowi, francuskiemu współpracownikowi Franklina."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Lightning_rod_fashion"
+          },
+          {
+            "name": "Messy Nessy Chic",
+            "url": "https://messynessychic.com/2023/09/22/struck-with-style-lightning-rod-fashion-of-the-18th-century"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Umbrella_fitted_with_lightning_conductor.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Umbrella_fitted_with_lightning_conductor.jpg",
+          "credit": "L. Guiguet / Wikimedia Commons, Public domain",
+          "alt": "Dawna rycina parasola z piorunochronem i łańcuchem do ziemi",
+          "caption": "Parasol z piorunochronem na dawnej rycinie."
+        },
+        "caption": {
+          "credit": "L. Guiguet / Wikimedia Commons",
+          "text": "Rycina pokazuje parasol z odgromnikiem i łańcuchem, czyli dokładnie ten modowy wynalazek. Ładunek miał spływać łańcuchem do ziemi."
+        },
+        "insta": {
+          "tytul": "W XVIII w. w Paryżu nosiło się kapelusze z piorunochronem",
+          "opis": "Do tego parasole z odgromnikiem i łańcuszkiem ciągniętym po ziemi. Piorun miał trafić w pręt, a nie w ciebie ⚡"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-18",
+        "who": "Australia",
+        "initials": "AU",
+        "category": "Geografia",
+        "hype": 3,
+        "title": "W Australii jest „góra” wysoka na 42 metry. Mount Wycheproof bywa nazywana najmniejszą górą świata",
+        "summary": "Mount Wycheproof w stanie Wiktoria wznosi się tylko ok. 42 m nad okolicą i 147 m nad poziomem morza. Lokalnie reklamuje się ją jako najmniejszą górę świata.",
+        "body": [
+          "Mount Wycheproof leży w miasteczku Wycheproof w australijskim stanie Wiktoria. Ma ok. 147 m n.p.m., ale nad otaczającą równiną wznosi się zaledwie o ok. 42 metry. Miasteczko zbudowano na jej zboczu.",
+          "Turystyczny portal regionu Grampians zachęca do „wejścia na szczyt najmniejszej góry świata”. Wikipedia zwraca uwagę, że niektóre części Sydney leżą wyżej, a nikt nie nazywa ich górami."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Mount_Wycheproof"
+          },
+          {
+            "name": "Visit Grampians",
+            "url": "https://www.visitgrampians.com.au/products/mount-wycheproof"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Mt._Wycheproof_Lookout.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Mt._Wycheproof_Lookout.jpg",
+          "credit": "Prince Roy / Wikimedia Commons, CC BY 2.0",
+          "alt": "Punkt widokowy na szczycie Mount Wycheproof",
+          "caption": "Punkt widokowy na szczycie Mount Wycheproof."
+        },
+        "caption": {
+          "credit": "Prince Roy / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje szczyt Mount Wycheproof z punktem widokowym. To cała „góra”, która wznosi się ok. 42 m nad okolicą."
+        },
+        "insta": {
+          "tytul": "Najmniejsza góra świata ma ok. 42 metry i stoi w Australii",
+          "opis": "Mount Wycheproof w Wiktorii. Miasteczko jest zbudowane na jej zboczu, a na szczyt da się wejść na spacerze 😅"
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-17": {
     "date": "2026-12-17",
     "ryby": [],
