@@ -1,5 +1,478 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-19": {
+    "date": "2026-12-19",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "world",
+        "published": "2026-12-18",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Biznes",
+        "hype": 4,
+        "title": "IShowSpeed: jego buty Balun Speedy 01 są już w sprzedaży w USA",
+        "summary": "IShowSpeed ogłosił krótkim filmem, że buty Speedy 01 z jego marki Balun są już dostępne w Stanach. Marka wystartowała na początku grudnia.",
+        "body": [
+          "IShowSpeed wrzucił 18 grudnia wieczorem krótki film „NOW LIVE IN THE USA! SHOP NOW!!”. W opisie dał link do sklepu z modelem Balun Speedy 01.",
+          "Balun to jego własna marka obuwnicza, o której starcie pod koniec 2026 roku pisały serwisy sneakerowe, m.in. Hypebeast i Sole Retriever. Speedy 01 to pierwszy model marki.",
+          "W komentarzach widzowie wracają do początków Speeda i piszą, że od streamów, za które dostawał burę w domu, doszedł do własnej marki butów. Film miał ok. 338 tys. wyświetleń (odczyt 19.12, 6:16)."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube",
+            "url": "https://www.youtube.com/shorts/_nGT4KSa1sQ",
+            "origin": true
+          },
+          {
+            "name": "Hypebeast",
+            "url": "https://hypebeast.com/?post=6825833"
+          },
+          {
+            "name": "Sole Retriever",
+            "url": "https://www.soleretriever.com/news/articles/ishowspeed-balun-spd-01-us-release-info"
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/_nGT4KSa1sQ",
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "Krótki film, w którym Speed ogłasza start sprzedaży w USA. Link do sklepu z modelem Speedy 01 jest w opisie."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "IShowSpeed ma własne buty i właśnie weszły do sprzedaży w USA",
+          "opis": "Marka nazywa się Balun, a pierwszy model to Speedy 01. Od streamów do własnej marki butów 👟"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/_nGT4KSa1sQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/_nGT4KSa1sQ/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/shorts/_nGT4KSa1sQ",
+          "alt": "Kadr z filmu IShowSpeeda o butach Speedy 01",
+          "caption": "Kadr z filmu, w którym IShowSpeed ogłasza sprzedaż butów w USA."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-18",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Media",
+        "hype": 3,
+        "title": "Arkadikuss rozebrał artykuł o tym, że gry cyfrowe „szybko stanieją”",
+        "summary": "Arkadikuss wziął na warsztat tekst PPE o tańszych grach cyfrowych opisany jako „twarde dane”. Sprawdził, skąd wzięły się liczby i co z nich naprawdę wynika.",
+        "body": [
+          "Arkadikuss opublikował 18 grudnia ponad 8-minutowy film „Jeden z NAJGŁUPSZYCH artykułów, jakie czytałem…”. Omawia w nim tekst PPE „Gry w wersji cyfrowej będą szybko tanieć przez brak pudełek. Są twarde dane”, który ukazał się w dziale plotek.",
+          "Jak wynika z opisu filmu, źródłem artykułu był wpis hiszpańskiego analityka Andrésa Pitarcha (Corpe) o sprzedaży pudełek w Hiszpanii. Arkadikuss tłumaczy, dlaczego dane liczone od premiery nie mówią, jak ludzie kupują gry teraz, i zwraca uwagę na zdanie, w którym analityk sam pisze, że „ma nadzieję” na tańszą cyfrę.",
+          "W filmie porównuje też ceny Marvel's Wolverine w sklepach i w PlayStation Store. Jego wniosek: ceny spadają tam, gdzie sklepy konkurują o klienta, a pudełko można odsprzedać, cyfrowej kopii już nie.",
+          "Widzowie w komentarzach żartują, że najlepszym dowodem na tańszą cyfrę jest GTA 6."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=78Yhi79dK4c",
+            "origin": true
+          }
+        ],
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu, w którym Arkadikuss sprawdza dane z artykułu PPE. Odcinek ma timestampy od „twardych danych” po przykład Wolverine'a."
+        },
+        "insta": {
+          "tytul": "Arkadikuss sprawdził „twarde dane” o tańszych grach cyfrowych",
+          "opis": "Wyszło, że za artykułem stoi wpis analityka o sprzedaży pudełek w Hiszpanii i jego nadzieja na tańszą cyfrę."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/78Yhi79dK4c/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/78Yhi79dK4c/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=78Yhi79dK4c",
+          "alt": "Miniatura filmu Arkadikussa o artykule o cenach gier cyfrowych",
+          "caption": "Miniatura filmu Arkadikussa o artykule PPE."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-18",
+        "who": "LootBox",
+        "initials": "LB",
+        "category": "Gry",
+        "hype": 3,
+        "title": "LootBox: mapa GTA 6 miała być większa, a The Game Awards 2026 pobiło rekord",
+        "summary": "W piątkowym odcinku LootBox opowiada, co według doniesień wycięto z mapy GTA 6, o rekordowych wynikach The Game Awards i o tym, czym twórcy Wiedźmina 4 inspirują się w RDR2.",
+        "body": [
+          "LootBox wypuścił 18 grudnia prawie 13-minutowy odcinek „Wiedźmin 4 z Elementami RDR2? — GTA 6 Miało Być WIĘKSZE — TGA 2026 Rozbiło Bank”.",
+          "Według timestampów pierwsze pięć minut dotyczy tego, co miało zostać wycięte z mapy GTA 6. Potem kanał omawia rekordowe wyniki The Game Awards 2026, nowe informacje o Wiedźminie 4 (inspiracje RDR2 i nowy zespół) oraz projekt OD Hideo Kojimy.",
+          "Wśród źródeł w opisie kanał podaje m.in. artykuł Bloomberga z 17 grudnia o tym, co twórcy Wiedźmina 4 myślą o GTA VI."
+        ],
+        "sources": [
+          {
+            "name": "LootBox / YouTube",
+            "url": "https://www.youtube.com/watch?v=ookFCgsaqcU",
+            "origin": true
+          }
+        ],
+        "caption": {
+          "credit": "LootBox / YouTube",
+          "text": "Miniatura odcinka LootBoxa z 18 grudnia. Materiał zbiera trzy tematy: mapę GTA 6, TGA 2026 i Wiedźmina 4."
+        },
+        "ig": [
+          "lootbox_news"
+        ],
+        "insta": {
+          "tytul": "Mapa GTA 6 podobno miała być większa. LootBox mówi, co wycięto",
+          "opis": "Do tego rekord The Game Awards i nowe info o Wiedźminie 4, który ma czerpać z RDR2."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/ookFCgsaqcU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/ookFCgsaqcU/hqdefault.jpg",
+          "credit": "LootBox / YouTube",
+          "href": "https://www.youtube.com/watch?v=ookFCgsaqcU",
+          "alt": "Miniatura odcinka LootBoxa o GTA 6 i Wiedźminie 4",
+          "caption": "Miniatura odcinka LootBoxa z 18 grudnia."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-18",
+        "who": "Werka Aferka",
+        "initials": "WA",
+        "category": "Jedzenie",
+        "hype": 2,
+        "title": "Werka Aferka zrobiła ranking potraw wigilijnych. Pierogi mają mocną pozycję w komentarzach",
+        "summary": "Werka Aferka wrzuciła krótki film z rankingiem potraw wigilijnych w formie tier listy. Widzowie dopisują swoje typy.",
+        "body": [
+          "Werka Aferka opublikowała 18 grudnia 36-sekundowy short „RANKING POTRAW WIGILIJNYCH” z tagami tier list i ranking.",
+          "Pod filmem zapytała widzów, co by zmienili. W komentarzach najczęściej przewijają się pierogi, ktoś poleca też barszcz z torebki. Film miał ok. 30 tys. wyświetleń (odczyt 19.12, 6:16)."
+        ],
+        "sources": [
+          {
+            "name": "Werka Aferka / YouTube",
+            "url": "https://www.youtube.com/shorts/FlEDFf7-L1A",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/FlEDFf7-L1A",
+        "caption": {
+          "credit": "Werka Aferka / YouTube",
+          "text": "Krótki film z tier listą wigilijnych potraw. Pod nim widzowie układają swoje rankingi."
+        },
+        "insta": {
+          "tytul": "Werka Aferka ułożyła ranking potraw wigilijnych",
+          "opis": "W komentarzach pierogi bronią się najlepiej. A jak u was? 🥟"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/FlEDFf7-L1A/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/FlEDFf7-L1A/hqdefault.jpg",
+          "credit": "Werka Aferka / YouTube",
+          "href": "https://www.youtube.com/shorts/FlEDFf7-L1A",
+          "alt": "Kadr z filmu Werki Aferki z rankingiem potraw wigilijnych",
+          "caption": "Kadr z shorta z rankingiem potraw wigilijnych."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-18",
+        "who": "Dr. SWAG",
+        "initials": "DS",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Dr. SWAG wypuścił teledysk „Tańczę z nią”. Klip nagrano w gdyńskim klubie",
+        "summary": "Dr. SWAG pokazał oficjalny klip do numeru „Tańczę z nią”, podpisanego jako utwór na 2027 rok. Teledysk powstał w lokalu Strefa 81 w Gdyni.",
+        "body": [
+          "Dr. SWAG opublikował 18 grudnia oficjalny teledysk „TAŃCZĘ Z NIĄ (2027)”. Utwór trwa ok. 2,5 minuty, a w opisie zespół podaje fragment refrenu i to, że klip nagrano w lokalu Strefa 81 w Gdyni.",
+          "Fani w komentarzach piszą, że to powrót do brzmienia „jak dawniej”. Rano 19 grudnia klip miał ok. 13 tys. wyświetleń i ponad 100 komentarzy (odczyt 6:16)."
+        ],
+        "sources": [
+          {
+            "name": "Dr. SWAG / YouTube",
+            "url": "https://www.youtube.com/watch?v=4QSEEUhznRs",
+            "origin": true
+          }
+        ],
+        "caption": {
+          "credit": "Dr. SWAG / YouTube",
+          "text": "Kadr z teledysku „Tańczę z nią”. Klip kręcono w klubie w Gdyni."
+        },
+        "ig": [
+          "dr.swagofficial"
+        ],
+        "insta": {
+          "tytul": "Dr. SWAG ma nowy klip „Tańczę z nią”, nagrany w klubie w Gdyni",
+          "opis": "Fani piszą, że to brzmienie jak za dawnych lat."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/4QSEEUhznRs/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/4QSEEUhznRs/hqdefault.jpg",
+          "credit": "Dr. SWAG / YouTube",
+          "href": "https://www.youtube.com/watch?v=4QSEEUhznRs",
+          "alt": "Kadr z teledysku Dr. SWAG „Tańczę z nią”",
+          "caption": "Kadr z teledysku „Tańczę z nią”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-18",
+        "who": "CaseOh",
+        "initials": "CO",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "CaseOh wydał świąteczną piosenkę",
+        "summary": "Amerykański streamer CaseOh wrzucił krótki film ze swoją nową świąteczną piosenką. W godzinę od publikacji widzowie dopytywali, czy trafi na Spotify.",
+        "body": [
+          "CaseOh opublikował 18 grudnia wieczorem 87-sekundowy film „CaseOh Released A New Christmas Song!”.",
+          "Widzowie w komentarzach pytają, czy utwór będzie na Spotify, i żartują, że powiadomienie o filmie przyszło w trakcie oglądania innego materiału CaseOha. Rano 19 grudnia film miał ok. 35 tys. wyświetleń i 4,6 tys. polubień (odczyt 6:16)."
+        ],
+        "sources": [
+          {
+            "name": "CaseOh / YouTube",
+            "url": "https://www.youtube.com/watch?v=eGBCX-wz8PI",
+            "origin": true
+          }
+        ],
+        "caption": {
+          "credit": "CaseOh / YouTube",
+          "text": "Miniatura filmu z nową świąteczną piosenką CaseOha. Cały materiał trwa niecałe półtorej minuty."
+        },
+        "ig": [
+          "caseoh_games"
+        ],
+        "insta": {
+          "tytul": "CaseOh nagrał świąteczną piosenkę",
+          "opis": "Fani już pytają, kiedy wyląduje na Spotify 🎄"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/eGBCX-wz8PI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/eGBCX-wz8PI/hqdefault.jpg",
+          "credit": "CaseOh / YouTube",
+          "href": "https://www.youtube.com/watch?v=eGBCX-wz8PI",
+          "alt": "Miniatura filmu CaseOha ze świąteczną piosenką",
+          "caption": "Miniatura filmu ze świąteczną piosenką CaseOha."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-19",
+        "who": "Rzym",
+        "initials": "RZ",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Jeden z najstarszych wizerunków ukrzyżowania to rzymskie graffiti, które kpiło z chrześcijanina",
+        "summary": "Na ścianie przy Palatynie ktoś wydrapał postać czczącą ukrzyżowanego z głową osła. Napis wyśmiewa niejakiego Alexamenosa.",
+        "body": [
+          "Graffiti Alexamenosa wydrapano w tynku pomieszczenia niedaleko Palatynu w Rzymie. Datuje się je na ok. 200 r. n.e. i często określa jako najwcześniejsze przedstawienie Jezusa.",
+          "Rysunek pokazuje młodego mężczyznę oddającego cześć ukrzyżowanej postaci z oślą głową. Grecki napis znaczy mniej więcej „Alexamenos czci [swego] boga”. Dziś fragment ściany jest w Muzeum Palatyńskim."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Alexamenos_graffito"
+          },
+          {
+            "name": "Encyclopaedia Romana (University of Chicago)",
+            "url": "http://penelope.uchicago.edu/~grout/encyclopaedia_romana/gladiators/graffito.html"
+          }
+        ],
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "text": "Rysunek graffiti Alexamenosa: postać z uniesioną ręką przed ukrzyżowanym z głową osła i grecki napis."
+        },
+        "insta": {
+          "tytul": "Jeden z najstarszych obrazów ukrzyżowania to… rzymski mem",
+          "opis": "Ktoś wydrapał ukrzyżowanego z głową osła i podpisał „Alexamenos czci swego boga”. Ok. 200 r. n.e."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Christparody.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Christparody.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Rysunek rzymskiego graffiti z ukrzyżowaną postacią z głową osła i stojącym obok mężczyzną",
+          "caption": "Odrys graffiti Alexamenosa z Palatynu."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-19",
+        "who": "Starożytna Grecja",
+        "initials": "SG",
+        "category": "Teatr",
+        "hype": 3,
+        "title": "Grecki aktor Hegelochus przeszedł do historii przez jedno źle wymówione słowo",
+        "summary": "Na premierze „Orestesa” Eurypidesa w 408 r. p.n.e. pomylił akcent. Wpadka stała się powiedzonkiem, które cytowali potem poeci.",
+        "body": [
+          "Hegelochus był aktorem tragicznym w Atenach w V w. p.n.e. Zapamiętano go niemal wyłącznie z jednego błędu w wymowie podczas premiery tragedii Eurypidesa „Orestes” w 408 r. p.n.e.",
+          "Pomyłka stała się popularnym komicznym hasłem, do którego nawiązywano później w greckiej i łacińskiej poezji. Do dziś przywołuje się ją przy nauce akcentów greckich."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Hegelochus_(actor)"
+          },
+          {
+            "name": "Antigone Journal",
+            "url": "https://antigonejournal.com/2021/06/greek-accents-ten-rules/"
+          }
+        ],
+        "caption": {
+          "credit": "Wikimedia Commons, Public domain",
+          "text": "Strona rękopisu „Orestesa” Eurypidesa, czyli sztuki, na której premierze Hegelochus pomylił wymowę."
+        },
+        "insta": {
+          "tytul": "Ten aktor jest znany od 2400 lat tylko przez to, że źle wymówił jedno słowo",
+          "opis": "Wpadka na premierze „Orestesa” w 408 r. p.n.e. tak rozbawiła Ateny, że cytowali ją poeci."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Orestes_338-44_WDL4309.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Orestes_338-44_WDL4309.png",
+          "credit": "Euripides (Circa 480-406 BC) / Wikimedia Commons, Public domain",
+          "alt": "Strona starego rękopisu z greckim tekstem tragedii Orestes",
+          "caption": "Rękopis z tekstem „Orestesa” Eurypidesa."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-19",
+        "who": "USA",
+        "initials": "US",
+        "category": "Sztuka",
+        "hype": 3,
+        "title": "Ktoś przerobił Dance Dance Revolution tak, że za złe kroki strzela w gracza ogniem",
+        "summary": "Dance Dance Immolation to instalacja grupy Interpretive Arson z Oakland. Kto myli kroki, dostaje płomieniem, ale w ognioodpornym kombinezonie.",
+        "body": [
+          "Dance Dance Immolation to interaktywny performance grupy Interpretive Arson z East Oakland. To przerobiona wersja Dance Dance Revolution, w której za słabą grę gracz zostaje ostrzelany ogniem.",
+          "Uczestnicy noszą kombinezony ognioodporne z respiratorami, a system ma wiele zabezpieczeń, żeby płomień ani gorące powietrze nie dosięgły ich bezpośrednio."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Dance_Dance_Immolation"
+          },
+          {
+            "name": "Interpretive Arson",
+            "url": "http://www.interpretivearson.com/"
+          }
+        ],
+        "caption": {
+          "credit": "Edward Hunsinger / Wikimedia Commons, CC BY-SA 2.0",
+          "text": "Dance Dance Immolation w akcji: gracze w kombinezonach i płomienie wokół platformy."
+        },
+        "insta": {
+          "tytul": "Ktoś zrobił Dance Dance Revolution, w którym za błędy dostajesz ogniem",
+          "opis": "Gracze tańczą w ognioodpornych kombinezonach z respiratorem. To instalacja artystów z Oakland 🔥"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Dance_Dance_Immolation.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Dance_Dance_Immolation.jpg",
+          "credit": "Edward Hunsinger / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Gracze w srebrnych kombinezonach na platformie tanecznej otoczonej płomieniami",
+          "caption": "Dance Dance Immolation grupy Interpretive Arson."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-19",
+        "who": "Kosmos",
+        "initials": "KO",
+        "category": "Kosmos",
+        "hype": 3,
+        "title": "W prawie USA jest definicja „natrętnej reklamy w kosmosie”, czyli widocznej z Ziemi gołym okiem",
+        "summary": "Reklama w kosmosie to nie fantazja: były pomysły na gigantyczne billboardy na orbicie, a amerykańskie prawo ma na nią osobną kategorię.",
+        "body": [
+          "Reklamę w kosmosie dzieli się na nienatrętną, czyli głównie lokowanie produktów podczas misji z ludźmi, i natrętną, którą ludzie na Ziemi widzieliby bez teleskopu.",
+          "Ta druga kategoria ma swoją definicję w amerykańskim kodeksie (51 U.S. Code, przepisy o komercyjnych startach). Na zdjęciu astronauta NASA pije z puszki coli zaprojektowanej specjalnie do lotu w kosmos."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Space_advertising"
+          },
+          {
+            "name": "Cornell Law (51 U.S. Code § 50902)",
+            "url": "https://www.law.cornell.edu/uscode/text/51/50902"
+          }
+        ],
+        "caption": {
+          "credit": "NASA / Wikimedia Commons, Public domain",
+          "text": "Astronauta wahadłowca pije z puszki coli przygotowanej do lotu w kosmos, przykład lokowania produktu na orbicie."
+        },
+        "insta": {
+          "tytul": "USA mają w prawie osobną kategorię na reklamy w kosmosie widoczne z Ziemi",
+          "opis": "Bo pomysły na billboardy na orbicie naprawdę były. Na razie kończy się na puszce coli w wahadłowcu."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/NASA_shuttle_astronaut_drinks_from_a_specially_designed_Coke_beverage_can.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:NASA_shuttle_astronaut_drinks_from_a_specially_designed_Coke_beverage_can.jpg",
+          "credit": "NASA / Wikimedia Commons, Public domain",
+          "alt": "Astronauta w wahadłowcu pije ze specjalnej puszki coli",
+          "caption": "Astronauta NASA ze specjalnie zaprojektowaną puszką coli."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-19",
+        "who": "Francja",
+        "initials": "FR",
+        "category": "Książki",
+        "hype": 3,
+        "title": "W 1565 r. wydano książkę z samymi obrazkami „snów” olbrzyma Pantagruela. Pełno w niej dziwacznych stworów",
+        "summary": "„Les Songes drolatiques de Pantagruel” to album drzeworytów z groteskowymi postaciami. Do dziś nie wiadomo na pewno, kto je wyrył.",
+        "body": [
+          "„Les Songes drolatiques de Pantagruel” („Zabawne sny Pantagruela”) to książka z drzeworytami wydana w 1565 r. przez francuskiego wydawcę Richarda Bretona. Nawiązuje do Pantagruela, łakomego olbrzyma z powieści Rabelais'go.",
+          "Breton książkę wydał, ale jej nie ilustrował. Autor rycin jest nieznany, najczęściej wskazuje się rytownika François Despreza."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Les_Songes_drolatiques_de_Pantagruel"
+          },
+          {
+            "name": "The Public Domain Review",
+            "url": "https://publicdomainreview.org/collection/the-drolatic-dreams-of-pantagruel-1565"
+          }
+        ],
+        "caption": {
+          "credit": "Wikimedia Commons, Public domain",
+          "text": "Strona tytułowa „Les Songes drolatiques de Pantagruel” z 1565 roku."
+        },
+        "insta": {
+          "tytul": "W 1565 r. ktoś wydał książkę z „snami” olbrzyma. Same dziwne potwory",
+          "opis": "To album drzeworytów nawiązujący do Pantagruela Rabelais'go. Kto je wyrył, nie wiadomo do dziś."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Page_de_titre_des_Songes_pantagru%C3%A9liques-restaured.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Page_de_titre_des_Songes_pantagru%C3%A9liques-restaured.png",
+          "credit": "attribué à François Rabelais / Wikimedia Commons, Public domain",
+          "alt": "Strona tytułowa XVI-wiecznej książki Les Songes drolatiques de Pantagruel",
+          "caption": "Strona tytułowa „Les Songes drolatiques de Pantagruel”."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-18": {
     "date": "2026-12-18",
     "ryby": [],

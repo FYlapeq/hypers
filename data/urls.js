@@ -1,5 +1,22 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-19": {
+  "luz": [
+   "artykuly/2026-12-19/ishowspeed-jego-buty-balun-speedy-01-sa-juz-w-sprzedazy-w-usa.html",
+   "artykuly/2026-12-19/arkadikuss-rozebral-artykul-o-tym-ze-gry-cyfrowe-szybko-stanieja.html",
+   "artykuly/2026-12-19/lootbox-mapa-gta-6-miala-byc-wieksza-a-the-game-awards-2026-pobilo.html",
+   "artykuly/2026-12-19/werka-aferka-zrobila-ranking-potraw-wigilijnych-pierogi-maja-mocna.html",
+   "artykuly/2026-12-19/dr-swag-wypuscil-teledysk-tancze-z-nia-klip-nagrano-w-gdynskim-klubie.html",
+   "artykuly/2026-12-19/caseoh-wydal-swiateczna-piosenke.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-19/jeden-z-najstarszych-wizerunkow-ukrzyzowania-to-rzymskie-graffiti.html",
+   "artykuly/2026-12-19/grecki-aktor-hegelochus-przeszedl-do-historii-przez-jedno-zle.html",
+   "artykuly/2026-12-19/ktos-przerobil-dance-dance-revolution-tak-ze-za-zle-kroki-strzela.html",
+   "artykuly/2026-12-19/w-prawie-usa-jest-definicja-natretnej-reklamy-w-kosmosie-czyli.html",
+   "artykuly/2026-12-19/w-1565-r-wydano-ksiazke-z-samymi-obrazkami-snow-olbrzyma-pantagruela.html"
+  ]
+ },
  "2026-12-18": {
   "luz": [
    "artykuly/2026-12-18/gta-6-zgarnelo-9-nagrod-w-plebiscycie-gry-roku-playstation-blog.html",
