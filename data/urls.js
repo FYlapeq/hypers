@@ -2,6 +2,9 @@
 window.HYPERS_URLS = {
  "2026-12-19": {
   "luz": [
+   "artykuly/2026-12-19/arkadikuss-path-of-exile-2-przyciagnal-prawie-milion-graczy-naraz.html",
+   "artykuly/2026-12-19/jynxzi-mial-wielkie-ogloszenie-chodzilo-o-koszulke-jego-druzyny.html",
+   "artykuly/2026-12-19/major-spz-wypuscil-kolejny-numer-ja-pawel.html",
    "artykuly/2026-12-19/ishowspeed-jego-buty-balun-speedy-01-sa-juz-w-sprzedazy-w-usa.html",
    "artykuly/2026-12-19/arkadikuss-rozebral-artykul-o-tym-ze-gry-cyfrowe-szybko-stanieja.html",
    "artykuly/2026-12-19/lootbox-mapa-gta-6-miala-byc-wieksza-a-the-game-awards-2026-pobilo.html",
@@ -10,6 +13,11 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-19/caseoh-wydal-swiateczna-piosenke.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-19/w-szwedzkim-gavle-co-roku-stawiaja-ogromnego-kozla-ze-slomy-prawie.html",
+   "artykuly/2026-12-19/w-xix-w-popularne-bylo-wino-z-liscmi-koki-pili-je-thomas-edison.html",
+   "artykuly/2026-12-19/ormianski-plywak-uratowal-20-osob-z-tonacego-trolejbusu-a-potem-i-tak.html",
+   "artykuly/2026-12-19/dziwne-kiepskie-zdjecia-ktore-budza-niepokoj-maja-w-internecie-nazwe.html",
+   "artykuly/2026-12-19/w-perth-byl-niski-most-w-ktory-ciezarowki-wjezdzaly-tak-czesto.html",
    "artykuly/2026-12-19/jeden-z-najstarszych-wizerunkow-ukrzyzowania-to-rzymskie-graffiti.html",
    "artykuly/2026-12-19/grecki-aktor-hegelochus-przeszedl-do-historii-przez-jedno-zle.html",
    "artykuly/2026-12-19/ktos-przerobil-dance-dance-revolution-tak-ze-za-zle-kroki-strzela.html",

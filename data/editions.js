@@ -5,6 +5,132 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "pl",
+        "published": "2026-12-19",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Arkadikuss: Path of Exile 2 przyciągnął prawie milion graczy naraz, więc „gracze nie chcą prostych gier”",
+        "summary": "Arkadikuss nagrał materiał o premierze wersji 1.0 Path of Exile 2. Według jego opisu gra miała jednocześnie 958 tys. graczy na wszystkich platformach, w tym ponad 682 tys. na Steamie.",
+        "body": [
+          "Arkadikuss opublikował film „Path of Exile 2 udowadnia, że gracze NIE CHCĄ prostych gier”. Punktem wyjścia jest premiera wersji 1.0 gry, po której według opisu filmu Path of Exile 2 miał jednocześnie 958 tys. graczy na wszystkich platformach, z czego ponad 682 tys. na samym Steamie.",
+          "Twórca polemizuje z popularną tezą, że gracze chcą już tylko prostych gier. W opisie wymienia rzeczy, które w Path of Exile 2 odstraszają nowicjuszy: ogromne drzewko umiejętności pasywnych, rozbudowany handel i endgame, który gracze rozpisują w tabelkach.",
+          "Odpowiada też na argument, że sukces to zasługa darmowości. Jak przypomina, płatny i niedokończony wczesny dostęp miał na Steamie prawie 580 tys. graczy naraz. W filmie jest też wątek The Game Awards: według Arkadikussa gra mogłaby walczyć o nagrodę za najlepsze RPG, gdyby wersja 1.0 wyszła miesiąc wcześniej."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=l72kyUT1OZ4",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=l72kyUT1OZ4",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu, w którym Arkadikuss omawia rekordy Path of Exile 2 po premierze wersji 1.0. Liczby graczy pochodzą z opisu tego materiału."
+        },
+        "insta": {
+          "tytul": "Path of Exile 2 miało prawie milion graczy naraz. Arkadikuss: prostota nie jest potrzebna",
+          "opis": "Po premierze wersji 1.0 grało jednocześnie 958 tys. osób, z czego ponad 682 tys. na Steamie. A to gra z drzewkiem umiejętności jak mapa metra."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/l72kyUT1OZ4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/l72kyUT1OZ4/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=l72kyUT1OZ4",
+          "alt": "Miniatura filmu Arkadikussa o Path of Exile 2",
+          "caption": "Kadr z filmu Arkadikussa o Path of Exile 2."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-19",
+        "who": "Jynxzi",
+        "initials": "JY",
+        "category": "Biznes",
+        "hype": 3,
+        "title": "Jynxzi miał „wielkie ogłoszenie”. Chodziło o koszulkę jego drużyny Jynxzi Esports",
+        "summary": "Streamer Jynxzi wrzucił na YouTube zapis streama zatytułowany „I Have Big News”. Ogłoszeniem okazała się koszulka jego drużyny Jynxzi Esports, którą fani mogą kupić na jego stronie.",
+        "body": [
+          "Jynxzi, jeden z największych streamerów Rainbow Six Siege, opublikował na YouTube ponad czterogodzinny zapis streama „I Have Big News”. Według spisu rozdziałów ogłoszenie zajmuje pierwsze kilkanaście minut, a reszta to m.in. GeoGuessr, oglądanie szachów i partia szachów z Ludwigiem.",
+          "W komentarzu z rozdziałami filmu pojawił się link do zakupu koszulki Jynxzi Esports na stronie jynxzi.gg. To drużyna, którą Jynxzi założył w listopadzie, przejmując skład Rainbow Six Siege z organizacji FYR Strays, o czym informował Ubisoft.",
+          "Widzowie w komentarzach podzielili się na tych, którzy żartują, że „wielkie ogłoszenie” to tylko merch, i tych, którzy chwalą sam stream, zwłaszcza długie granie w szachy. Film miał rano ok. 760 tys. wyświetleń (odczyt 19.12, ok. 6:16)."
+        ],
+        "sources": [
+          {
+            "name": "Jynxzi / YouTube",
+            "url": "https://www.youtube.com/watch?v=a3lXvIakqsQ",
+            "origin": true
+          },
+          {
+            "name": "Ubisoft News",
+            "url": "https://news.ubisoft.com/en-us/article/26J2zgzWLCbLImq1mT8Gjc/jynxzi-acquires-rainbow-six-siege-esports-team-fyr-strays"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=a3lXvIakqsQ",
+        "caption": {
+          "credit": "Jynxzi / YouTube",
+          "text": "Miniatura zapisu streama, na którym Jynxzi ogłosił koszulkę Jynxzi Esports. Link do koszulki jest w komentarzu z rozdziałami pod filmem."
+        },
+        "insta": {
+          "tytul": "Jynxzi zapowiadał wielkie newsy. Wyszła z tego koszulka jego drużyny",
+          "opis": "Na streamie pokazał koszulkę Jynxzi Esports, drużyny R6, którą założył w listopadzie. Część widzów się śmieje, część już zamawia 😅"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/a3lXvIakqsQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/a3lXvIakqsQ/hqdefault.jpg",
+          "credit": "Jynxzi / YouTube",
+          "href": "https://www.youtube.com/watch?v=a3lXvIakqsQ",
+          "alt": "Miniatura streama Jynxziego „I Have Big News”",
+          "caption": "Kadr z zapisu streama Jynxziego."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-18",
+        "who": "Major SPZ",
+        "initials": "MS",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Major SPZ wypuścił kolejny numer: „Ja Paweł”",
+        "summary": "Dwa dni po „Sekcie” Major SPZ wrzucił na YouTube kolejny krótki numer, „Ja Paweł”. W komentarzach fani proszą o płytę z ostatnimi utworami.",
+        "body": [
+          "Major SPZ opublikował na YouTube utwór „Ja Paweł”. Materiał trwa nieco ponad dwie minuty i nie ma opisu.",
+          "To kolejna nowość rapera w ostatnich dniach, po numerze „Sekta” z EP „Nie spać. Zwiedzać. Zapier...”. Widzowie w komentarzach chwalą numer, a część pyta o płytę, która zebrałaby ostatnio wydane utwory. Pojawiają się też głosy tęskniące za dawnym stylem Majora."
+        ],
+        "sources": [
+          {
+            "name": "Major SPZ / YouTube",
+            "url": "https://www.youtube.com/watch?v=yb7vrXS4f-k",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=yb7vrXS4f-k",
+        "caption": {
+          "credit": "Major SPZ / YouTube",
+          "text": "Miniatura numeru „Ja Paweł”, który Major SPZ opublikował 18 grudnia."
+        },
+        "insta": {
+          "tytul": "Major SPZ znowu coś wrzucił. Tym razem „Ja Paweł”",
+          "opis": "Dwa dni po „Sekcie” kolejny numer. Fani w komentarzach już proszą o całą płytę."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/yb7vrXS4f-k/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/yb7vrXS4f-k/hqdefault.jpg",
+          "credit": "Major SPZ / YouTube",
+          "href": "https://www.youtube.com/watch?v=yb7vrXS4f-k",
+          "alt": "Miniatura utworu Major SPZ „Ja Paweł”",
+          "caption": "Kadr z klipu „Ja Paweł”."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "world",
         "published": "2026-12-18",
         "who": "IShowSpeed",
@@ -266,6 +392,215 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-19",
+        "who": "Szwecja",
+        "initials": "SE",
+        "category": "Tradycje",
+        "hype": 4,
+        "title": "W szwedzkim Gävle co roku stawiają ogromnego kozła ze słomy. Prawie co roku ktoś go podpala",
+        "summary": "Kozioł z Gävle to wielka słomiana figura świąteczna stawiana od 1966 r. Mimo ochrony i pobliskiej straży pożarnej spłonął w większość lat.",
+        "body": [
+          "Na początku adwentu na placu Slottstorget w Gävle lokalne grupy w dwa dni budują olbrzymią wersję tradycyjnego szwedzkiego kozła bożonarodzeniowego ze słomy.",
+          "Od pierwszego razu w 1966 r. kozioł regularnie pada ofiarą podpaleń i wandalizmu. Mimo zabezpieczeń i straży pożarnej tuż obok spłonął w większość lat, a kolejne „przeżycia” do świąt są w Szwecji odnotowywane jak sukces."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/G%C3%A4vle_goat"
+          },
+          {
+            "name": "gavlegoat.com",
+            "url": "https://gavlegoat.com/history"
+          }
+        ],
+        "insta": {
+          "tytul": "W Szwecji stawiają wielkiego słomianego kozła, a ludzie co roku próbują go spalić",
+          "opis": "Kozioł z Gävle stoi od 1966 r. Obok jest straż pożarna, a i tak spłonął w większość lat."
+        },
+        "caption": {
+          "credit": "Tony Nordin / Wikimedia Commons",
+          "text": "Słomiany kozioł na placu w Gävle w 2009 r. Tak wygląda figura, którą miasto stawia co roku na adwent."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Yule_goat_Gefle_Sweden_2009_crop.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Yule_goat_Gefle_Sweden_2009_crop.jpg",
+          "credit": "Tony Nordin; cropped by Beyond My Ken / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Ogromny kozioł ze słomy na placu w Gävle",
+          "caption": "Kozioł z Gävle w 2009 roku."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-19",
+        "who": "Francja",
+        "initials": "FR",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W XIX w. popularne było wino z liśćmi koki. Pili je Thomas Edison i papież Leon XIII",
+        "summary": "Vin Mariani to wino z dodatkiem liści koki, sprzedawane od lat 60. XIX w. jako tonik. Wśród jego miłośników byli Edison, papież Leon XIII i prezydent USA Ulysses Grant.",
+        "body": [
+          "Vin Mariani wymyślił w latach 60. XIX w. Angelo Mariani, chemik z Korsyki. Napój powstawał z wina z Bordeaux i liści koki, a alkohol wyciągał z liści kokainę.",
+          "Wino reklamowano jako tonik i lek. Pili je m.in. Thomas Edison, papież Leon XIII, Ulysses S. Grant i francuski premier Jules Méline."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Vin_Mariani"
+          },
+          {
+            "name": "euvs.org",
+            "url": "http://www.euvs.org/en/discover/man-behind-the-bottle/mariani"
+          }
+        ],
+        "insta": {
+          "tytul": "Edison i papież pili wino z liśćmi koki. Serio",
+          "opis": "Vin Mariani z XIX w. robiono z wina i liści koki, a sprzedawano jako tonik. Wśród fanów był też prezydent USA Ulysses Grant."
+        },
+        "caption": {
+          "credit": "Jules Chéret / Wikimedia Commons",
+          "text": "Dawna reklama Vin Mariani autorstwa Julesa Chéreta. Plakaty tego typu promowały wino jako modny tonik."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Vin_mariani_publicite156.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Vin_mariani_publicite156.jpg",
+          "credit": "Jules Chéret / Wikimedia Commons, domena publiczna",
+          "alt": "Plakat reklamowy wina Vin Mariani",
+          "caption": "Reklama Vin Mariani autorstwa Julesa Chéreta."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-19",
+        "who": "Armenia",
+        "initials": "AM",
+        "category": "Sport",
+        "hype": 4,
+        "title": "Ormiański pływak uratował 20 osób z tonącego trolejbusu, a potem i tak pobił rekord świata",
+        "summary": "W 1976 r. w Erywaniu Szawarsz Karapetian wyciągnął z wody 20 pasażerów trolejbusu. Odniesione obrażenia zakończyły jego karierę, ale zdążył jeszcze ustanowić rekord świata w pływaniu w płetwach.",
+        "body": [
+          "Szawarsz Karapetian był radzieckim zawodnikiem pływania w płetwach z Armenii. W 1976 r. w Erywaniu trolejbus z pasażerami wpadł do wody, a on nurkował po kolei po ludzi i uratował 20 z nich.",
+          "Akcja przypłaciła mu zdrowiem i przekreśliła karierę, ale po powrocie ustanowił jeszcze nowy rekord świata w swojej dyscyplinie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Shavarsh_Karapetyan"
+          },
+          {
+            "name": "Aurora Prize",
+            "url": "https://auroraprize.com/en/twenty-five-seconds-life"
+          }
+        ],
+        "insta": {
+          "tytul": "Ten pływak wyciągnął 20 osób z trolejbusu, który wpadł do wody",
+          "opis": "Szawarsz Karapetian zrobił to w 1976 r. w Erywaniu. Obrażenia zakończyły mu karierę, a i tak pobił jeszcze rekord świata."
+        },
+        "caption": {
+          "credit": "Канал Люди / Wikimedia Commons",
+          "text": "Szawarsz Karapetian na zdjęciu z 2014 r. To on uratował pasażerów trolejbusu w Erywaniu."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Shavarsh_Karapetyan_2014.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Shavarsh_Karapetyan_2014.jpg",
+          "credit": "Канал Люди / Wikimedia Commons, CC BY 3.0",
+          "alt": "Szawarsz Karapetian w 2014 roku",
+          "caption": "Szawarsz Karapetian w 2014 roku."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-19",
+        "who": "Internet",
+        "initials": "IN",
+        "category": "Internet",
+        "hype": 3,
+        "title": "Dziwne, kiepskie zdjęcia, które budzą niepokój, mają w internecie nazwę: „cursed images”",
+        "summary": "„Przeklęte zdjęcie” to fotka tajemnicza albo niepokojąca przez treść, słabą jakość lub jedno i drugie. Termin powstał w mediach społecznościowych w 2015 r.",
+        "body": [
+          "Cursed image to zdjęcie, przy którym od razu pojawia się pytanie, po co ktoś je w ogóle zrobił. Działa przez dziwną treść, kiepską jakość albo połączenie obu, często z komicznym efektem.",
+          "Określenie pojawiło się w mediach społecznościowych w 2015 r., a popularne zrobiło się rok później, gdy powstały konta wrzucające wyłącznie takie zdjęcia."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Cursed_image"
+          },
+          {
+            "name": "Mashable",
+            "url": "https://mashable.com/article/cursed-images-twitter-accounts-toilets-dark-stock-photos"
+          }
+        ],
+        "insta": {
+          "tytul": "Te dziwne, rozmazane fotki, od których robi się nieswojo, to „cursed images”",
+          "opis": "Nazwa wzięła się z mediów społecznościowych w 2015 r. Chodzi o zdjęcia, przy których pytasz, po co ktoś je zrobił."
+        },
+        "caption": {
+          "credit": "Deb / Wikimedia Commons",
+          "text": "Zdjęcie użyte jako ilustracja w artykule o cursed images. Pokazuje typ dziwnej, amatorskiej fotki, o którym jest ta ciekawostka."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Mychtar_and_his_Snowdog.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Mychtar_and_his_Snowdog.jpg",
+          "credit": "Deb / Wikimedia Commons, CC BY 2.0",
+          "alt": "Amatorskie zdjęcie „Mychtar and his Snowdog” ilustrujące cursed images",
+          "caption": "Przykładowe zdjęcie z artykułu o cursed images."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-19",
+        "who": "Australia",
+        "initials": "AU",
+        "category": "Miasta",
+        "hype": 4,
+        "title": "W Perth był niski most, w który ciężarówki wjeżdżały tak często, że przed rozbiórką urządzono mu pożegnanie",
+        "summary": "Wiadukt kolejowy w Bayswater latami blokował zbyt wysokie pojazdy. Gdy w kwietniu 2023 r. go rozebrano, władze zaprosiły mieszkańców na pożegnanie mostu.",
+        "body": [
+          "Bayswater Subway w Perth to przejazd pod linią kolejową z bardzo niskim prześwitem. Według Wikipedii w latach 2014–2020 ciężarówki uderzyły w niego ok. 50 razy, a sam most dorobił się sławy wroga kierowców.",
+          "Most rozebrano w kwietniu 2023 r. przy przebudowie stacji Bayswater. Rząd Australii Zachodniej ogłosił przy tej okazji pożegnalne wydarzenie w pobliskim parku, a wcześniej Metronet pytał mieszkańców, jak upamiętnić most."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Bayswater_Subway"
+          },
+          {
+            "name": "Rząd Australii Zachodniej",
+            "url": "https://www.wa.gov.au/government/media-statements/McGowan-Labor-Government/End-of-the-road-for-the-old-Bayswater-Bridge-20230415"
+          },
+          {
+            "name": "Metronet",
+            "url": "https://metronet.wa.gov.au/news/latest-news/the-art-of-truck-vs-bridge"
+          }
+        ],
+        "insta": {
+          "tytul": "W Perth był most, w który ciężarówki wjeżdżały non stop",
+          "opis": "Ok. 50 uderzeń w 6 lat. Gdy w 2023 r. go rozbierali, miasto zrobiło mu pożegnanie w parku 🚚"
+        },
+        "caption": {
+          "credit": "JarrahTree / Wikimedia Commons",
+          "text": "Most w Bayswater w sierpniu 2020 r., jeszcze przed rozbiórką. To ten niski przejazd był regularnie taranowany przez ciężarówki."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Bayswater_Bridge_August_2020.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Bayswater_Bridge_August_2020.jpg",
+          "credit": "JarrahTree / Wikimedia Commons, CC BY 2.5 AU",
+          "alt": "Niski wiadukt kolejowy nad ulicą w Bayswater w Perth",
+          "caption": "Most w Bayswater w 2020 roku."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-19",
