@@ -2,6 +2,9 @@
 window.HYPERS_URLS = {
  "2026-12-20": {
   "luz": [
+   "artykuly/2026-12-20/ekipa-wk-zrobila-teleturniej-czterech-par-wrocil-klamer-wpadla-ekipa.html",
+   "artykuly/2026-12-20/n3jxiom-pokazal-wlasna-gre-pilkarska.html",
+   "artykuly/2026-12-20/kacper-rietz-otwieral-paczki-od-widzow-trafily-sie-nawet-uzywane.html",
    "artykuly/2026-12-20/jake-paul-wraca-na-ring-w-wigilie-zmierzy-sie-z-cedricem-doumbe.html",
    "artykuly/2026-12-20/blowek-i-medusa-sprawdzili-jedzenie-z-jarmarku-ktore-sprzedawcy.html",
    "artykuly/2026-12-20/arkadikuss-o-przedsprzedazy-lords-of-the-fallen-ii-same-mnozniki-zero.html",
@@ -9,6 +12,8 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-20/gameranx-wybral-20-najwiekszych-rozczarowan-2026-roku-na-liscie-god.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-20/w-czasie-ii-wojny-amerykanie-zrobili-spray-o-zapachu-kupy-zeby.html",
+   "artykuly/2026-12-20/wieczny-kandydat-na-burmistrza-memphis-twierdzil-ze-urodzil-sie-333.html",
    "artykuly/2026-12-20/w-1982-r-amerykanin-polecial-na-krzesle-ogrodowym-z-balonami.html",
    "artykuly/2026-12-20/wykladzina-z-lotniska-w-portland-ma-swoich-fanow-jej-wzor-to-pasy.html",
    "artykuly/2026-12-20/pies-hachiko-czekal-na-swojego-zmarlego-pana-na-stacji-w-tokio-prawie.html"

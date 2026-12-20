@@ -5,6 +5,139 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "pl",
+        "published": "2026-12-20",
+        "who": "EKIPA WK",
+        "initials": "WK",
+        "category": "YouTube",
+        "hype": 3,
+        "title": "EKIPA WK zrobiła teleturniej czterech par. Wrócił Klamer, wpadła ekipa z Ekipy Fantasy",
+        "summary": "Warszawski Koks i spółka wrzucili w niedzielę „PARA vs PARA vs PARA vs PARA”, ponad półgodzinny odcinek rywalizacji w duetach. Wśród gości jest Klamer, który pod filmem sam podziękował za zaproszenie.",
+        "body": [
+          "EKIPA WK opublikowała w niedzielę rano film „PARA vs PARA vs PARA vs PARA”. To ponad 31 minut rywalizacji czterech dwuosobowych drużyn, w formacie teleturniejów, które ekipa coraz częściej nagrywa obok treści o siłowni.",
+          "Jednym z gości jest Klamer. W najwyżej ocenianym komentarzu pod filmem podziękował za kolejne zaproszenie i zażartował, że czuje się jak stary policjant z amerykańskich filmów, którego wzywają z emerytury.",
+          "Widzowie w komentarzach chwalą też gościnny udział twórców kojarzonych z Ekipą Fantasy i dopytują o kolejne odcinki w tym składzie.",
+          "Według odczytu z 20 grudnia o 14:16 film miał ok. 20,5 tys. wyświetleń i ponad 6,4 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "EKIPA WK / YouTube",
+            "url": "https://www.youtube.com/watch?v=DBHz2KwS8nI",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=DBHz2KwS8nI",
+        "caption": {
+          "credit": "EKIPA WK / YouTube",
+          "text": "Miniatura odcinka „PARA vs PARA vs PARA vs PARA”. To ten film omawiamy: teleturniej czterech duetów z gośćmi, w tym z Klamerem."
+        },
+        "ig": [
+          "wkdzik"
+        ],
+        "insta": {
+          "tytul": "EKIPA WK zrobiła teleturniej par i znowu ściągnęła Klamera",
+          "opis": "Cztery duety, ponad pół godziny grania. Klamer sam napisał pod filmem, że czuje się jak gliniarz wezwany z emerytury 😄"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/DBHz2KwS8nI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/DBHz2KwS8nI/hqdefault.jpg",
+          "credit": "EKIPA WK / YouTube",
+          "href": "https://www.youtube.com/watch?v=DBHz2KwS8nI",
+          "alt": "Miniatura filmu EKIPY WK „PARA vs PARA vs PARA vs PARA”",
+          "caption": "Kadr z filmu EKIPY WK z teleturniejem czterech par."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-20",
+        "who": "N3jxiom",
+        "initials": "N3",
+        "category": "Gry",
+        "hype": 3,
+        "title": "N3jxiom pokazał własną grę piłkarską",
+        "summary": "Twórca znany z filmów o FIFIE i EA FC opublikował film „Stworzyłem swoją grę piłkarską...”. To nowy projekt, a nie kolejny odcinek kariery w cudzej grze.",
+        "body": [
+          "N3jxiom, youtuber od lat kojarzony z karierami w FIFIE i EA Sports FC oraz z Ekipą Fantasy, wrzucił w niedzielę film „Stworzyłem swoją grę piłkarską...”. Materiał trwa niecałe 19 minut.",
+          "Opis filmu nie podaje nazwy gry ani daty jej udostępnienia. Widzowie w komentarzach właśnie o to dopytują, a część przypomina drogę twórcy od nagrań z gry po pracę w telewizji i akcje charytatywne.",
+          "Według odczytu z 20 grudnia o 14:16 film miał ok. 1,7 tys. wyświetleń, bo był w sieci od niespełna trzech godzin."
+        ],
+        "sources": [
+          {
+            "name": "N3jxiom / YouTube",
+            "url": "https://www.youtube.com/watch?v=nI7d35LTnTE",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=nI7d35LTnTE",
+        "caption": {
+          "credit": "N3jxiom / YouTube",
+          "text": "Miniatura filmu, w którym N3jxiom pokazuje swoją grę piłkarską. Nazwy gry ani terminu premiery w opisie nie ma."
+        },
+        "ig": [
+          "n3jxiom"
+        ],
+        "insta": {
+          "tytul": "N3jxiom zrobił własną grę piłkarską",
+          "opis": "Po latach kariery w FIFIE i EA FC pokazał coś swojego. Nazwy gry na razie nie podał, a widzowie już dopytują."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/nI7d35LTnTE/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/nI7d35LTnTE/hqdefault.jpg",
+          "credit": "N3jxiom / YouTube",
+          "href": "https://www.youtube.com/watch?v=nI7d35LTnTE",
+          "alt": "Miniatura filmu N3jxioma „Stworzyłem swoją grę piłkarską...”",
+          "caption": "Kadr z filmu N3jxioma o jego grze piłkarskiej."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-19",
+        "who": "Kacper Rietz",
+        "initials": "KR",
+        "category": "YouTube",
+        "hype": 2,
+        "title": "Kacper Rietz otwierał paczki od widzów. Trafiły się nawet używane akcesoria do fursuitów",
+        "summary": "W prawie 45-minutowym filmie Kacper Rietz rozpakowuje paczki od widzów. W tytule chwali się, że dostał używane akcesoria dla furrasów, a widzowie piszą w komentarzach, co sami wysłali.",
+        "body": [
+          "Kacper Rietz opublikował w sobotę film „Dostaliśmy UŻYWANE AKCESORIA DLA FURRASÓW XD *Błagam przyślijcie pomoc*”. To kolejny odcinek z rozpakowywaniem paczek od widzów, nagrany przed świętami.",
+          "W komentarzach odzywają się autorzy przesyłek: jedna z widzek napisała, że jej obraz z diamentowego haftu zajął jej ponad tydzień pracy. Inni radzą, żeby przed podaniem psom jedzenia z paczek sprawdzać datę ważności.",
+          "Według odczytu z 20 grudnia o 6:16 film miał ponad 80 tys. wyświetleń i ok. 4,9 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "Kacper Rietz / YouTube",
+            "url": "https://www.youtube.com/watch?v=TtjlwKu3LgA",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=TtjlwKu3LgA",
+        "caption": {
+          "credit": "Kacper Rietz / YouTube",
+          "text": "Miniatura odcinka z paczkami od widzów. W filmie Kacper Rietz otwiera m.in. przesyłkę z akcesoriami do fursuitów, o której mówi tytuł."
+        },
+        "ig": [
+          "kacper.rietz"
+        ],
+        "insta": {
+          "tytul": "Kacper Rietz dostał od widzów używane akcesoria do fursuitów",
+          "opis": "Przedświąteczne otwieranie paczek. Obok tego były też obrazy robione ręcznie i smakołyki dla psów."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/TtjlwKu3LgA/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/TtjlwKu3LgA/hqdefault.jpg",
+          "credit": "Kacper Rietz / YouTube",
+          "href": "https://www.youtube.com/watch?v=TtjlwKu3LgA",
+          "alt": "Miniatura filmu Kacpra Rietza z paczkami od widzów",
+          "caption": "Kadr z filmu Kacpra Rietza z rozpakowywaniem paczek."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "world",
         "published": "2026-12-19",
         "who": "Jake Paul",
@@ -220,6 +353,88 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-20",
+        "who": "Francja",
+        "initials": "FR",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W czasie II wojny Amerykanie zrobili spray o zapachu kupy, żeby ośmieszać niemieckich oficerów",
+        "summary": "Środek nazywał się „Who, Me?” (czyli „Kto, ja?”). Francuski ruch oporu miał nim dyskretnie psikać na okupantów.",
+        "body": [
+          "„Who, Me?” opracował chemik Ernest Crocker, absolwent MIT, w dziale badań amerykańskiego wywiadu OSS. Siarkowy środek pachniał jak odchody i był rozprowadzany w małych kieszonkowych rozpylaczach.",
+          "Plan zakładał, że członkowie francuskiego ruchu oporu będą nim niepostrzeżenie spryskiwać niemieckich oficerów, żeby ich upokorzyć i obniżyć morale okupantów. Eksperyment szybko się jednak skończył."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Who,_Me%3F"
+          },
+          {
+            "name": "MIT Technology Review",
+            "url": "https://www.technologyreview.com/2018/06/27/141948/the-stench-of-war/"
+          }
+        ],
+        "caption": {
+          "credit": "Office of Strategic Services / Wikimedia Commons, Public domain",
+          "text": "Materiał OSS dotyczący środka „Who, Me?”, ilustrujący hasło w Wikipedii. Plik pochodzi od agencji, która ten środek stworzyła."
+        },
+        "insta": {
+          "tytul": "W czasie II wojny Amerykanie zrobili spray, który śmierdział jak kupa",
+          "opis": "Nazywał się „Who, Me?”. Francuski ruch oporu miał nim po cichu psikać na niemieckich oficerów, żeby ich ośmieszyć."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Who%2C_Me.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Who,_Me.jpg",
+          "credit": "Office of Strategic Services / Wikimedia Commons, Public domain",
+          "alt": "Materiał amerykańskiej agencji OSS o środku zapachowym Who, Me?",
+          "caption": "Materiał OSS o środku „Who, Me?”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-20",
+        "who": "USA",
+        "initials": "US",
+        "category": "Ludzie",
+        "hype": 3,
+        "title": "Wieczny kandydat na burmistrza Memphis twierdził, że urodził się 333 lata temu na planecie Zambodia",
+        "summary": "Robert Hodges, znany jako Prince Mongo, od lat 70. startował w wyborach na burmistrza Memphis. Słynął z ekscentrycznych wystąpień.",
+        "body": [
+          "Robert Hodges, który kazał nazywać się Prince Mongo, był biznesmenem z Memphis w stanie Tennessee. Od lat 70. raz po raz kandydował na burmistrza miasta, a czasem także hrabstwa Shelby.",
+          "O jego życiu wiadomo niewiele, za to sam utrzymywał, że przybył z planety Zambodia i ma ok. 333 lat. Zmarł w sierpniu 2026 roku."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Prince_Mongo"
+          },
+          {
+            "name": "WMC Action News 5",
+            "url": "https://www.wmcactionnews5.com/story/10782215/prince-mongo-joins-memphis-mayors-race/"
+          }
+        ],
+        "caption": {
+          "credit": "Ed Uthman / Wikimedia Commons, CC BY 2.0",
+          "text": "Plakat wyborczy Prince'a Mongo z lat 70. To jedna z jego wielu kampanii na burmistrza Memphis."
+        },
+        "insta": {
+          "tytul": "Kandydat na burmistrza Memphis mówił, że ma 333 lata i jest z planety Zambodia",
+          "opis": "Prince Mongo startował w wyborach od lat 70., raz po raz. Słynął z ekscentrycznych wystąpień."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Prince_Mongo_Campaign_Poster%2C_1970%27s_%28cropped%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Prince_Mongo_Campaign_Poster,_1970%27s_(cropped).jpg",
+          "credit": "Ed Uthman / Wikimedia Commons, CC BY 2.0",
+          "alt": "Plakat wyborczy Prince'a Mongo z lat 70.",
+          "caption": "Plakat z kampanii Prince'a Mongo na burmistrza Memphis."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-20",
