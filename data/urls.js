@@ -1,5 +1,19 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-20": {
+  "luz": [
+   "artykuly/2026-12-20/jake-paul-wraca-na-ring-w-wigilie-zmierzy-sie-z-cedricem-doumbe.html",
+   "artykuly/2026-12-20/blowek-i-medusa-sprawdzili-jedzenie-z-jarmarku-ktore-sprzedawcy.html",
+   "artykuly/2026-12-20/arkadikuss-o-przedsprzedazy-lords-of-the-fallen-ii-same-mnozniki-zero.html",
+   "artykuly/2026-12-20/linus-tech-tips-z-frameworkiem-zaprojektowali-pancernego-laptopa.html",
+   "artykuly/2026-12-20/gameranx-wybral-20-najwiekszych-rozczarowan-2026-roku-na-liscie-god.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-20/w-1982-r-amerykanin-polecial-na-krzesle-ogrodowym-z-balonami.html",
+   "artykuly/2026-12-20/wykladzina-z-lotniska-w-portland-ma-swoich-fanow-jej-wzor-to-pasy.html",
+   "artykuly/2026-12-20/pies-hachiko-czekal-na-swojego-zmarlego-pana-na-stacji-w-tokio-prawie.html"
+  ]
+ },
  "2026-12-19": {
   "luz": [
    "artykuly/2026-12-19/arkadikuss-path-of-exile-2-przyciagnal-prawie-milion-graczy-naraz.html",

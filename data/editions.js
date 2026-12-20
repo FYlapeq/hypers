@@ -1,5 +1,350 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-20": {
+    "date": "2026-12-20",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "world",
+        "published": "2026-12-19",
+        "who": "Jake Paul",
+        "initials": "JP",
+        "category": "Boks",
+        "hype": 4,
+        "title": "Jake Paul wraca na ring w Wigilię. Zmierzy się z Cédricem Doumbé w Dubaju",
+        "summary": "Jake Paul ogłosił walkę z Cédricem Doumbé. Gala odbędzie się 24 grudnia w Coca-Cola Arena w Dubaju, a film zapowiadający nazwał „If I Lose, I Retire.”",
+        "body": [
+          "Jake Paul opublikował na YouTube film „If I Lose, I Retire.”, w którym zapowiada powrót na ring. Jego rywalem będzie Cédric Doumbé, a walka odbędzie się w czwartek 24 grudnia, w Wigilię, w Coca-Cola Arena w Dubaju.",
+          "Według opisu filmu galę pokażą Amazon Prime Video i DAZN. W opisie jest też link do sprzedaży biletów na stronie areny.",
+          "Paul wraca w nim do porażki sprzed roku. Pisze, że Anthony Joshua złamał mu wtedy szczękę w dwóch miejscach, a powrót do zdrowia wymagał dwóch operacji i tytanowych płytek. Dodaje, że myślał wtedy o rzuceniu boksu.",
+          "Tytuł filmu sugeruje, że porażka z Doumbé może oznaczać koniec jego kariery bokserskiej. Film miał ok. 257 tys. wyświetleń w niedzielę o 6:16."
+        ],
+        "sources": [
+          {
+            "name": "Jake Paul / YouTube",
+            "url": "https://www.youtube.com/watch?v=NeEBzB0RWOU",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=NeEBzB0RWOU",
+        "caption": {
+          "credit": "Jake Paul / YouTube",
+          "text": "Miniatura filmu, w którym Jake Paul zapowiada walkę z Cédricem Doumbé. To w opisie tego materiału podał datę, miejsce gali i stacje, które ją pokażą."
+        },
+        "ig": [
+          "jakepaul"
+        ],
+        "insta": {
+          "tytul": "Jake Paul wraca na ring w Wigilię. Rywal: Cédric Doumbé",
+          "opis": "Walka 24 grudnia w Dubaju. Rok po tym, jak Joshua złamał mu szczękę, Paul tytułuje film „Jak przegram, kończę”."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/NeEBzB0RWOU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/NeEBzB0RWOU/hqdefault.jpg",
+          "credit": "Jake Paul / YouTube",
+          "href": "https://www.youtube.com/watch?v=NeEBzB0RWOU",
+          "alt": "Miniatura filmu Jake'a Paula zapowiadającego walkę",
+          "caption": "Kadr z filmu „If I Lose, I Retire.” Jake'a Paula."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-19",
+        "who": "Blowek",
+        "initials": "BL",
+        "category": "Lifestyle",
+        "hype": 3,
+        "title": "Blowek i Medusa sprawdzili jedzenie z jarmarku, które sprzedawcy reklamowali zdjęciami z AI",
+        "summary": "Blowek z Adrianem „Medusą” Salamonem poszli na jarmark bożonarodzeniowy w Warszawie. Kupowali dania, które na szyldach pokazano na obrazkach wygenerowanych przez AI, i porównywali je z tym, co dostali.",
+        "body": [
+          "Blowek wrzucił film „Jadłem JEDZENIE WYGENEROWANE PRZEZ AI!”. Razem z Adrianem „Medusą” Salamonem odwiedził jarmark bożonarodzeniowy w Warszawie.",
+          "Jak pisze w opisie, część sprzedawców reklamuje swoje jedzenie obrazkami wygenerowanymi przez AI. Duet kupował te dania, porównywał je z grafikami i liczył, ile to wszystko kosztowało.",
+          "W komentarzach widzowie chwalą duet i proszą o więcej wspólnych odcinków, a Blowek sam zachęca w opisie, żeby dać znać łapką w górę. Film miał ok. 81 tys. wyświetleń w niedzielę o 6:16."
+        ],
+        "sources": [
+          {
+            "name": "Blowek / YouTube",
+            "url": "https://www.youtube.com/watch?v=LnxjBjkvTzE",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=LnxjBjkvTzE",
+        "caption": {
+          "credit": "Blowek / YouTube",
+          "text": "Miniatura filmu Blowka z jarmarku w Warszawie. Materiał porównuje grafiki AI z szyldów stoisk z prawdziwym jedzeniem."
+        },
+        "insta": {
+          "tytul": "Blowek i Medusa kupili na jarmarku jedzenie reklamowane obrazkami z AI",
+          "opis": "Sprawdzili, jak dania z wygenerowanych grafik wyglądają w rzeczywistości i ile za to zapłacili."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/LnxjBjkvTzE/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/LnxjBjkvTzE/hqdefault.jpg",
+          "credit": "Blowek / YouTube",
+          "href": "https://www.youtube.com/watch?v=LnxjBjkvTzE",
+          "alt": "Miniatura filmu Blowka o jedzeniu z AI na jarmarku",
+          "caption": "Kadr z filmu „Jadłem JEDZENIE WYGENEROWANE PRZEZ AI!” Blowka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-19",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Arkadikuss o przedsprzedaży Lords of the Fallen II: same mnożniki, zero liczb",
+        "summary": "Prezes CI Games Marek Tymiński pochwalił się, że w dwa dni zamówień na Lords of the Fallen II jest dwa razy więcej niż przy jedynce. Arkadikuss zwraca uwagę, że nie podano ani jednej liczby egzemplarzy.",
+        "body": [
+          "Arkadikuss opublikował film „Lords of the fallen 2… to SUKCES???”. Omawia w nim wpis Marka Tymińskiego, prezesa CI Games, o przedsprzedaży gry.",
+          "Według opisu filmu w pierwszych dwóch dniach zamówień było dwa razy więcej niż przy poprzedniej części, w Niemczech 2,3 raza więcej, a w Chinach sześć razy więcej. Arkadikuss podkreśla, że podano same mnożniki, bez liczby sprzedanych kopii, a portale różnie przepisywały ten jeden wpis.",
+          "Twórca zwraca też uwagę, że 82% zamawiających wybiera edycję Ultimate z pierwszym rozszerzeniem planowanym na 2028 rok. Według prezesa jego produkcja ma ruszyć ok. marca 2027. Sama gra wychodzi 29 kwietnia 2027 roku.",
+          "W komentarzach widzowie spierają się, czy jedynka po łatkach jest już dobrą grą i czy preorder edycji z dodatkiem ma sens."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=eVDswYAE4BY",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=eVDswYAE4BY",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu Arkadikussa o przedsprzedaży Lords of the Fallen II. W materiale rozbiera dane podane przez prezesa CI Games."
+        },
+        "insta": {
+          "tytul": "Lords of the Fallen II sprzedaje się 2x lepiej. Tylko nikt nie podał liczb",
+          "opis": "Arkadikuss rozebrał wpis prezesa CI Games: są same mnożniki, a 82% zamawia edycję z dodatkiem, który powstanie dopiero w 2027."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/eVDswYAE4BY/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/eVDswYAE4BY/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=eVDswYAE4BY",
+          "alt": "Miniatura filmu Arkadikussa o Lords of the Fallen II",
+          "caption": "Kadr z filmu Arkadikussa o Lords of the Fallen II."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-19",
+        "who": "Linus Tech Tips",
+        "initials": "LT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips z Frameworkiem zaprojektowali pancernego laptopa z rączką",
+        "summary": "Ekipa Linus Tech Tips wspólnie z firmą Framework przerobiła laptopa Framework 16 na wytrzymałą wersję z rączką dla pracownika Dana. Pliki CAD obudowy udostępnili za darmo.",
+        "body": [
+          "Linus Tech Tips opublikował film „Every Other Laptop is WEAK”. Jak piszą w opisie, wytrzymałych laptopów prawie już nie ma, a te dostępne są słabe, a Dan z ich ekipy potrzebował właśnie takiego.",
+          "Dlatego razem z firmą Framework, znaną z modułowych laptopów do samodzielnej rozbudowy, zaprojektowali wytrzymałą wersję Framework 16 z rączką do noszenia.",
+          "Pliki CAD obudowy wrzucili na Printables, więc każdy może je pobrać. W komentarzach widzowie chwalą format odcinka i zauważają, że szef Frameworka Nirav czuje się przed kamerą coraz swobodniej. Film miał ok. 605 tys. wyświetleń w niedzielę o 6:16."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=EfQBoVmV-Xw",
+            "origin": true
+          },
+          {
+            "name": "Printables: The Rugged Framework 16 with handle",
+            "url": "https://www.printables.com/model/1963605-the-rugged-framework-16-with-handle"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=EfQBoVmV-Xw",
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "Miniatura filmu o wytrzymałym Framework 16. W materiale ekipa LTT pokazuje laptopa zaprojektowanego z Frameworkiem."
+        },
+        "insta": {
+          "tytul": "Linus Tech Tips i Framework zrobili pancernego laptopa z rączką",
+          "opis": "Przerobili Framework 16 dla Dana z ekipy, a pliki obudowy do druku 3D dali za darmo."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/EfQBoVmV-Xw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/EfQBoVmV-Xw/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=EfQBoVmV-Xw",
+          "alt": "Miniatura filmu Linus Tech Tips o wytrzymałym laptopie",
+          "caption": "Kadr z filmu „Every Other Laptop is WEAK”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-19",
+        "who": "gameranx",
+        "initials": "GR",
+        "category": "Gry",
+        "hype": 2,
+        "title": "gameranx wybrał 20 największych rozczarowań 2026 roku. Na liście God of War i Wolverine",
+        "summary": "Kanał gameranx podsumował rok listą 20 gier, które najbardziej zawiodły. Są na niej m.in. God of War: Sons of Sparta, Marvel's Wolverine i Highguard.",
+        "body": [
+          "gameranx opublikował film „20 MOST Disappointing Games of 2026” z listą gier, które w tym roku zawiodły najbardziej.",
+          "Według spisu rozdziałów w opisie na liście są m.in. God of War: Sons of Sparta, Marvel's Wolverine, Beast of Reincarnation, Highguard, Directive 8020, The Walking Dead: Streets of Survival, Serious Sam: Shatterverse, 1666: Amsterdam i Legacy of Kain – Ascendance.",
+          "W komentarzach widzowie proszą o kolejną listę: gier przeoczonych w 2026 roku, które zginęły w cieniu wielkich premier. Film miał ok. 221 tys. wyświetleń w niedzielę o 6:16."
+        ],
+        "sources": [
+          {
+            "name": "gameranx / YouTube",
+            "url": "https://www.youtube.com/watch?v=iArDzz2IujQ",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=iArDzz2IujQ",
+        "caption": {
+          "credit": "gameranx / YouTube",
+          "text": "Miniatura podsumowania rozczarowań 2026 roku od gameranx. Pełna lista gier jest w rozdziałach filmu."
+        },
+        "insta": {
+          "tytul": "gameranx wymienił największe growe rozczarowania 2026. Jest Wolverine",
+          "opis": "Na liście 20 gier są też God of War: Sons of Sparta, Highguard i Serious Sam: Shatterverse."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/iArDzz2IujQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/iArDzz2IujQ/hqdefault.jpg",
+          "credit": "gameranx / YouTube",
+          "href": "https://www.youtube.com/watch?v=iArDzz2IujQ",
+          "alt": "Miniatura filmu gameranx o rozczarowaniach 2026",
+          "caption": "Kadr z filmu „20 MOST Disappointing Games of 2026”."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-20",
+        "who": "USA",
+        "initials": "US",
+        "category": "Lotnictwo",
+        "hype": 4,
+        "title": "W 1982 r. Amerykanin poleciał na krześle ogrodowym z balonami na wysokość ok. 4900 m",
+        "summary": "Larry Walters przywiązał do zwykłego krzesła ogrodowego 42 balony meteorologiczne z helem. Wzniósł się nad Los Angeles na ok. 16 tys. stóp i wleciał w kontrolowaną przestrzeń lotniska.",
+        "body": [
+          "2 lipca 1982 r. Larry Walters wystartował z dzielnicy San Pedro w Los Angeles w domowej konstrukcji: krześle ogrodowym z 42 balonami meteorologicznymi wypełnionymi helem. Lot trwał ok. 45 minut, a krzesło wzniosło się na ok. 4900 m i wleciało w przestrzeń kontrolowaną w pobliżu lotniska Long Beach.",
+          "Przy lądowaniu krzesło zaplątało się w linie energetyczne, ale Walters zszedł bezpiecznie. Lot obiegł media na całym świecie, zainspirował film „Danny Deckchair” i musical, a samo krzesło trafiło do zbiorów Narodowego Muzeum Lotnictwa i Kosmonautyki."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Lawnchair_Larry_flight"
+          },
+          {
+            "name": "National Air and Space Museum",
+            "url": "https://airandspace.si.edu/collection-objects/chair-lawn-larry-walters/nasm_A20181388000#"
+          }
+        ],
+        "caption": {
+          "credit": "omnibus (Flickr) / Wikimedia Commons, CC BY-SA 2.0",
+          "text": "Zdjęcie pokazuje lot na wiązce balonów z helem, czyli ten sam sposób latania, którego użył Walters. To nie jest fotografia z jego lotu z 1982 roku."
+        },
+        "insta": {
+          "tytul": "Facet przywiązał 42 balony do krzesła ogrodowego i poleciał na 4900 m",
+          "opis": "Los Angeles, 1982. Larry Walters wleciał w przestrzeń lotniska, a wylądował na liniach energetycznych. Przeżył bez szwanku."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Cluster_Ballooning.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Cluster_Ballooning.jpg",
+          "credit": "omnibus (Flickr) / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Człowiek unoszący się w powietrzu na wiązce kolorowych balonów",
+          "caption": "Lot na wiązce balonów z helem, taki jak lot Larry'ego Waltersa."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-20",
+        "who": "Portland",
+        "initials": "PD",
+        "category": "Design",
+        "hype": 3,
+        "title": "Wykładzina z lotniska w Portland ma swoich fanów. Jej wzór to pasy startowe widziane nocą z wieży",
+        "summary": "Turkusowa wykładzina z geometrycznym wzorem na lotnisku PDX stała się kultowa. Wzór przedstawia skrzyżowanie pasów startowych widziane nocą przez kontrolerów z wieży.",
+        "body": [
+          "Wykładzinę zaprojektowała w 1987 r. pracownia SRG Partnership, a na lotnisku w Portland (Oregon) położono ją na początku lat 90. Geometryczne kształty na turkusowym tle pokazują skrzyżowanie północnego i południowego pasa startowego tak, jak nocą widzą je kontrolerzy z wieży.",
+          "Wzór zyskał kultową popularność. Gdy w 2013 r. port ogłosił wymianę wykładziny na nowy projekt pracowni ZGF Architects, stara stała się jeszcze bardziej znana."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Portland_International_Airport_carpet"
+          },
+          {
+            "name": "OPB",
+            "url": "https://www.opb.org/article/2024/08/17/think-out-loud-portland-international-airport-new-main-terminal-opened-flyers-expect-changes/"
+          }
+        ],
+        "caption": {
+          "credit": "Travis.Thurston / Wikimedia Commons, CC BY-SA 4.0",
+          "text": "Zdjęcie pokazuje słynną wykładzinę z lotniska PDX: geometryczny wzór na turkusowym tle, oparty na widoku pasów startowych z wieży."
+        },
+        "insta": {
+          "tytul": "Lotnisko w Portland ma wykładzinę, która dorobiła się fanów",
+          "opis": "Wzór to pasy startowe widziane nocą z wieży kontroli lotów. Ludzie robili sobie z nią zdjęcia."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/PDX_Carpet.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:PDX_Carpet.jpg",
+          "credit": "Travis.Thurston / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Turkusowa wykładzina z geometrycznym wzorem z lotniska w Portland",
+          "caption": "Kultowa wykładzina z lotniska PDX w Portland."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-20",
+        "who": "Japonia",
+        "initials": "JP",
+        "category": "Zwierzęta",
+        "hype": 3,
+        "title": "Pies Hachikō czekał na swojego zmarłego pana na stacji w Tokio prawie 10 lat",
+        "summary": "Akita Hachikō codziennie witał profesora Hidesaburō Ueno na stacji Shibuya. Po śmierci profesora w 1925 r. pies przychodził tam przez niemal dekadę.",
+        "body": [
+          "Hachikō urodził się w 1923 r. na farmie w prefekturze Akita. Rok później zabrał go do Tokio profesor Cesarskiego Uniwersytetu Tokijskiego Hidesaburō Ueno. Pies codziennie czekał na niego na stacji Shibuya, gdy ten wracał z pracy.",
+          "Profesor zmarł w 1925 r., ale Hachikō dalej przychodził na stację i czekał na niego przez prawie dziesięć lat, aż do swojej śmierci w marcu 1935 r."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Hachik%C5%8D"
+          },
+          {
+            "name": "Akita Club of America",
+            "url": "https://www.akitaclub.org/hachiko/"
+          }
+        ],
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "text": "Archiwalne zdjęcie Hachikō, psa rasy akita. To on przez lata czekał na swojego pana na stacji Shibuya."
+        },
+        "insta": {
+          "tytul": "Ten pies czekał na swojego zmarłego pana na stacji prawie 10 lat",
+          "opis": "Hachikō codziennie witał profesora na stacji Shibuya. Po jego śmierci w 1925 r. dalej tam przychodził."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Hachiko.JPG",
+          "href": "https://commons.wikimedia.org/wiki/File:Hachiko.JPG",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Archiwalne czarno-białe zdjęcie psa rasy akita Hachikō",
+          "caption": "Hachikō na archiwalnym zdjęciu."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-19": {
     "date": "2026-12-19",
     "ryby": [],
