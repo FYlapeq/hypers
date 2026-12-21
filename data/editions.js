@@ -1,5 +1,628 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-20",
+        "who": "Friz",
+        "initials": "FR",
+        "category": "Podcast",
+        "hype": 4,
+        "title": "Friz przyznał Hani z Genzie, że ją faworyzował. Rozmawiali prawie półtorej godziny",
+        "summary": "Friz zaprosił Hanię Puchalską na długą rozmowę o pięciu latach Genzie. Już w tytule przyznaje, że ją faworyzował. Jest też o tym, co Hania planuje po końcu projektu.",
+        "body": [
+          "Friz wrzucił 20 grudnia rozmowę z Hanią Puchalską z Genzie. Film trwa ponad 83 minuty i nosi tytuł „Zdradzam Hani, że ją faworyzowałem”.",
+          "Z listy rozdziałów wynika, że zaczynają od pytania, co dalej po końcu Genzie. Potem wracają do początków Hani w „Twoich 5 minutach”, wyboru do składu, pierwszych miesięcy codziennego nagrywania i wyjazdu do Afryki, który był finałem projektu. Temat faworyzowania pojawia się przy pierwszej trasie, w okolicach 44. minuty.",
+          "Osobny fragment dotyczy solowej kariery muzycznej Hani. Przez film przewija się też otwieranie kart Pokémon, a na koniec sprawdzają, ile były warte.",
+          "Genzie działało od 2021 roku, a jesienią ogłoszono, że piąty sezon będzie ostatnim. Na 2027 rok zapowiedziano jeszcze pełnometrażowy film w kinach.",
+          "21 grudnia około 6:15 rozmowa miała ponad 308 tys. wyświetleń. Najwyżej oceniany komentarz z tych, które widzieliśmy, to prośba o podobny podcast z każdym z dawnych członków Ekipy."
+        ],
+        "sources": [
+          {
+            "name": "Friz (YouTube)",
+            "url": "https://www.youtube.com/watch?v=c6maZ8TKfSs",
+            "origin": true
+          },
+          {
+            "name": "4FUN.TV",
+            "url": "https://4fun.tv/news/genzie-final-podsumowanie-album-koncerty-film-kino-premiera-data-wideo"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=c6maZ8TKfSs",
+        "caption": {
+          "credit": "Friz / YouTube",
+          "text": "Film to rozmowa Friza z Hanią o całej historii Genzie, od wyboru do składu po finał. Pokazuje, jak założyciel projektu podsumowuje go razem z jedną z jego twarzy."
+        },
+        "insta": {
+          "tytul": "Friz przyznał się Hani, że ją faworyzował",
+          "opis": "Usiedli we dwoje i przez prawie półtorej godziny wspominali Genzie. Jest też o tym, co Hania będzie robić teraz, m.in. o jej solowej muzyce."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/c6maZ8TKfSs/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/c6maZ8TKfSs/hqdefault.jpg",
+          "credit": "Friz / YouTube",
+          "href": "https://www.youtube.com/watch?v=c6maZ8TKfSs",
+          "alt": "Miniatura filmu „Zdradzam Hani, że ją faworyzowałem” na kanale Friz",
+          "caption": "Miniatura omawianego filmu z kanału Friz."
+        },
+        "ig": [
+          "frizoluszek"
+        ],
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-20",
+        "who": "Książulo",
+        "initials": "KS",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "Książulo znowu na jarmarku. Tym razem pyta, czy takie rzeczy w ogóle powinno się tam sprzedawać",
+        "summary": "Nowy film Książula z jarmarku ma już ponad 800 tys. wyświetleń po kilkunastu godzinach. Widzowie najchętniej komentują czapki z wulgarnym napisem i sprzedawców, którzy nie chcieli być nagrywani.",
+        "body": [
+          "Książulo opublikował 20 grudnia prawie 44-minutowy film „Czy takie rzeczy powinno się sprzedawać na jarmarku?”. To kolejny jarmark w jego tegorocznej serii, kilka dni temu pokazywał ten w Białymstoku.",
+          "Najpopularniejszy komentarz, z ponad 1,5 tys. polubień, dotyczy stoiska z czapkami z wulgarnym hasłem o konfidentach. Widz śmieje się, że ci sami sprzedawcy prosili potem, żeby ich nie nagrywać, bo ktoś doniesie szefowi.",
+          "Sporo osób chwali też luźną atmosferę i to, że ekipa była w większym składzie. Inny widz pisze, że przez takie filmy sprzedawcy na jarmarkach boją się przesadzać z cenami.",
+          "21 grudnia około 6:15 film miał ponad 805 tys. wyświetleń, prawie 16 tys. polubień i około 1,2 tys. komentarzy."
+        ],
+        "sources": [
+          {
+            "name": "Książulo (YouTube)",
+            "url": "https://www.youtube.com/watch?v=X9jXjZtGXW0",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=X9jXjZtGXW0",
+        "caption": {
+          "credit": "Książulo / YouTube",
+          "text": "Film to wizyta Książula i jego ekipy na jarmarku, a tytułowe pytanie dotyczy tego, co leży na straganach. Pod spodem widzowie sami wskazują stoiska, które ich najbardziej rozbawiły."
+        },
+        "insta": {
+          "tytul": "Książulo znowu na jarmarku i znowu jest co oglądać",
+          "opis": "Widzów najbardziej rozbawiły czapki z hasłem o konfidentach. Podobno ci sami sprzedawcy prosili potem, żeby ich nie nagrywać 😅"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/X9jXjZtGXW0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/X9jXjZtGXW0/hqdefault.jpg",
+          "credit": "Książulo / YouTube",
+          "href": "https://www.youtube.com/watch?v=X9jXjZtGXW0",
+          "alt": "Miniatura filmu „Czy takie rzeczy powinno się sprzedawać na jarmarku?” na kanale Książulo",
+          "caption": "Miniatura omawianego filmu z kanału Książulo."
+        },
+        "ig": [
+          "ksiazulo"
+        ],
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-20",
+        "who": "Książulo",
+        "initials": "KS",
+        "category": "Spór",
+        "hype": 4,
+        "title": "Książulo zastanawia się nad krokami prawnymi wobec Filipa Chajzera. Spór o restaurację trwa",
+        "summary": "Książulo opublikował na Instagramie długie oświadczenie po słowach Filipa Chajzera o „jedynkach” w opiniach restauracji. Pisze, że poważnie myśli o krokach prawnych. Sprawę omówił w niedzielę także Gimper.",
+        "body": [
+          "Zaczęło się od filmu, w którym Książulo odwiedził restaurację w Zakopanem reklamowaną przez Filipa Chajzera i jego partnerkę Biankę. Chajzer mówił potem Plejadzie, że fani youtubera rzucili się masowo wystawiać lokalowi jedynki i że to „zabija biznes”.",
+          "Książulo odpowiedział 18 grudnia na Instagramie. Twierdzi, że negatywne były tylko trzy opinie, a około 220 piątek wystawionych w kilka godzin zniknęło jako spam. Podkreśla, że nigdy nie namawia widzów do działań, które mają komuś zaszkodzić.",
+          "Według Książula restauracja nie należy do Chajzerów, bo nie ma ich w KRS, a oni sami „dali tylko twarze”. Pyta też, czy w takim razie ich posty nie powinny być oznaczane jako reklama. To jego wersja, której nie weryfikowaliśmy.",
+          "Na koniec napisał, że „poważnie zastanawia się nad krokami prawnymi za zniesławienie i pomówienia”. W artykułach, do których dotarliśmy, nie ma informacji, żeby jakikolwiek pozew został złożony.",
+          "20 grudnia sporem zajął się też Gimper, który poświęcił mu osobny rozdział w nowym odcinku."
+        ],
+        "sources": [
+          {
+            "name": "Plejada / Onet",
+            "url": "https://www.onet.pl/styl-zycia/plejada/ksiazulo-rozwaza-pozwanie-chajzera-niszcze-cie-czy-pomagam/8zh5jfl,0898b825"
+          },
+          {
+            "name": "4FUN.TV",
+            "url": "https://4fun.tv/news/filip-chajzer-bianka-ksiazulo-kebab-pizza-zakopane"
+          },
+          {
+            "name": "Jastrząb Post",
+            "url": "https://jastrzabpost.pl/ksiazulo-chce-pozwac-chajzerow-dal-oswiadczenie,7363062790916512a"
+          },
+          {
+            "name": "Do Rzeczy",
+            "url": "https://dorzeczy.pl/kraj/989655/ksiazulo-nie-wytrzymal-rozwaza-kroki-prawne-wobec-filipa-chajzera.html"
+          },
+          {
+            "name": "Gimper (YouTube)",
+            "url": "https://www.youtube.com/watch?v=OFaIsaKT-bo"
+          }
+        ],
+        "caption": {
+          "credit": "Książulo / YouTube",
+          "text": "Kadr pochodzi z filmu Książula o restauracji w Zakopanem. To od tej wizyty zaczęła się obecna wymiana zdań z Filipem Chajzerem."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/26O_vivBK_8/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/26O_vivBK_8/hqdefault.jpg",
+          "credit": "Książulo / YouTube",
+          "href": "https://www.youtube.com/watch?v=26O_vivBK_8",
+          "alt": "Miniatura filmu Książula z wizyty w restauracji reklamowanej przez Chajzerów",
+          "caption": "Miniatura filmu, od którego zaczął się obecny spór."
+        },
+        "ig": [
+          "ksiazulo"
+        ],
+        "insta": {
+          "tytul": "Książulo myśli o pozwie przeciwko Filipowi Chajzerowi",
+          "opis": "Chajzer mówił o fali jedynek od fanów Książula. Książulo twierdzi, że były trzy, i pisze, że poważnie zastanawia się nad krokami prawnymi. Pozwu na razie nie ma."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-20",
+        "who": "DRWAL Rębajło",
+        "initials": "DR",
+        "category": "Film",
+        "hype": 3,
+        "title": "DRWAL Rębajło nie oszczędził trzeciej „Diuny”. Nazwał ją „bezczelnym fanfikiem”",
+        "summary": "DRWAL Rębajło zrecenzował „Diunę: Część trzecią” Denisa Villeneuve'a. Porównał ją do tego, czym dla „Władcy Pierścieni” są „Pierścienie Władzy”. Część widzów też wyszła z kina bez zachwytu.",
+        "body": [
+          "DRWAL Rębajło opublikował 20 grudnia 34-minutową recenzję filmu „Diuna: Część trzecia”. W tytule nazywa go „bezczelnym fanfikiem” i zaznacza, że spojlerów prawie nie ma.",
+          "W opisie pisze, że trzecia część to niemal to samo, czym serial „Pierścienie Władzy” jest dla „Władcy Pierścieni”.",
+          "Film Denisa Villeneuve'a powstał na podstawie „Mesjasza Diuny” Franka Herberta i wszedł do polskich kin 16 grudnia. Przed premierą miał 76% pozytywnych recenzji na Rotten Tomatoes i 65 punktów na 100 w Metacritic. Pierwsza część miała 83%, a druga 92%.",
+          "W komentarzach pod recenzją jeden z widzów pisze, że właśnie wrócił z kina i było „tak średnio”. Inny radzi po prostu wrócić do książki. 21 grudnia około 6:15 materiał miał prawie 77 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "DRWAL Rębajło (YouTube)",
+            "url": "https://www.youtube.com/watch?v=-gdhNy1FFO4",
+            "origin": true
+          },
+          {
+            "name": "GRYOnline.pl",
+            "url": "https://www.gry-online.pl/newsroom/za-6-dni-premiera-jednego-z-najwazniejszych-filmow-sci-fi-roku-di/z33264d"
+          },
+          {
+            "name": "Rankino",
+            "url": "https://www.rankino.pl/premiery/diuna-czesc-trzecia"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=-gdhNy1FFO4",
+        "caption": {
+          "credit": "DRWAL Rębajło / YouTube",
+          "text": "Materiał to recenzja „Diuny: Części trzeciej”, a ocenę autora widać już w tytule. Dobrze wpisuje się w chłodniejsze przyjęcie filmu niż przy dwóch poprzednich częściach."
+        },
+        "insta": {
+          "tytul": "DRWAL o trzeciej „Diunie”: „bezczelny fanfik”",
+          "opis": "Porównał ją do „Pierścieni Władzy”, więc wiadomo, że nie jest dobrze. Recenzenci też oceniają ją słabiej niż dwie poprzednie części."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/-gdhNy1FFO4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/-gdhNy1FFO4/hqdefault.jpg",
+          "credit": "DRWAL Rębajło / YouTube",
+          "href": "https://www.youtube.com/watch?v=-gdhNy1FFO4",
+          "alt": "Miniatura filmu „Diuna 3 to bezczelny fanfik” na kanale DRWAL Rębajło",
+          "caption": "Miniatura omawianego filmu z kanału DRWAL Rębajło."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-20",
+        "who": "Sidemen",
+        "initials": "SI",
+        "category": "Święta",
+        "hype": 3,
+        "title": "Sidemen wydali 100 tys. dolarów na prezenty dla youtuberów. A jeden gość sam przyszedł z prezentami",
+        "summary": "Świąteczny odcinek Sidemen trwa ponad półtorej godziny i w kilkanaście godzin przebił 2 mln wyświetleń. Widzom najbardziej spodobał się Gib, który przyniósł prezenty dla całej ekipy.",
+        "body": [
+          "Sidemen opublikowali 20 grudnia odcinek „Sidemen spend $100,000 on YouTubers: Christmas Edition”. Trwa 95 minut, a brytyjska ekipa obdarowuje w nim zaproszonych twórców.",
+          "W komentarzach króluje moment, w którym role się odwróciły. Gość odcinka, Gib, przyszedł z prezentami dla członków Sidemen. Widzowie piszą, że to było zabawniejsze niż samo obdarowywanie gości, i żartują, że powinno być obowiązkowe.",
+          "Dużo ciepłych słów zebrała też Dani. Jeden z najpopularniejszych komentarzy, z ponad 2,7 tys. polubień, dotyczy sceny, w której się przewróciła.",
+          "21 grudnia około 6:15 film miał ponad 2 mln wyświetleń i 47 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "Sidemen (YouTube)",
+            "url": "https://www.youtube.com/watch?v=ghNHKG0wYZ4",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=ghNHKG0wYZ4",
+        "caption": {
+          "credit": "Sidemen / YouTube",
+          "text": "Film to świąteczny odcinek Sidemen, w którym ekipa rozdaje prezenty innym youtuberom. Komentarze pokazują, że najlepiej wypadły sceny, w których to goście przejmowali inicjatywę."
+        },
+        "insta": {
+          "tytul": "Sidemen rozdali youtuberom prezenty za 100 tys. dolarów",
+          "opis": "A i tak wygrał gość, który sam przyszedł z prezentami dla całej ekipy 🎄 Widzowie piszą, że to powinno być obowiązkowe."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/ghNHKG0wYZ4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/ghNHKG0wYZ4/hqdefault.jpg",
+          "credit": "Sidemen / YouTube",
+          "href": "https://www.youtube.com/watch?v=ghNHKG0wYZ4",
+          "alt": "Miniatura filmu „Sidemen spend $100,000 on YouTubers: Christmas Edition” na kanale Sidemen",
+          "caption": "Miniatura omawianego filmu z kanału Sidemen."
+        },
+        "ig": [
+          "sidemen"
+        ],
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-20",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "IShowSpeed zmierzył się z najbardziej wysportowanymi robotami świata. Jeden miał jego twarz",
+        "summary": "IShowSpeed wrzucił krótki film ze starcia z robotami. Część widzów się śmieje, a część pisze, że tempo rozwoju tych maszyn zaczyna ich trochę przerażać.",
+        "body": [
+          "Film „iShowSpeed vs World's Most Athletic Robots” trafił na YouTube 20 grudnia i trwa nieco ponad osiem minut. Speed zestawia w nim swoją sprawność z maszynami.",
+          "Widzowie zwrócili uwagę na robota z twarzą samego Speeda i na skok jednej z maszyn. Najpopularniejsze reakcje mówią, że roboty rozwijają się przerażająco szybko.",
+          "Kilka dni wcześniej Speed streamował przez sześć godzin z chińskiego Chongqing.",
+          "21 grudnia około 6:15 film miał ponad 478 tys. wyświetleń i 8,4 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed (YouTube)",
+            "url": "https://www.youtube.com/watch?v=HvfY1vjP0EQ",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=HvfY1vjP0EQ",
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "Film to pojedynek streamera, znanego z salt i skoków, z robotami. Dobrze widać po komentarzach, że dla widzów to pół zabawa, pół pokaz możliwości takich maszyn."
+        },
+        "insta": {
+          "tytul": "Speed kontra roboty. Jeden z nich miał jego twarz",
+          "opis": "Osiem minut rywalizacji z maszynami, które skaczą lepiej niż większość z nas. Ludzie w komentarzach są trochę przerażeni 🤖"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/HvfY1vjP0EQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/HvfY1vjP0EQ/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/watch?v=HvfY1vjP0EQ",
+          "alt": "Miniatura filmu „iShowSpeed vs World's Most Athletic Robots” na kanale IShowSpeed",
+          "caption": "Miniatura omawianego filmu z kanału IShowSpeed."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-20",
+        "who": "LootBox",
+        "initials": "LB",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Wiedźmin 4 będzie miał ukryte wskazówki do kolejnych części. LootBox zebrał, co wiadomo o nowej trylogii",
+        "summary": "LootBox omówił w nowym odcinku słowa CD Projekt Red o nowej trylogii Wiedźmina. Twórcy gry chcą zostawić w czwórce tropy, których znaczenie gracze zrozumieją dopiero później.",
+        "body": [
+          "LootBox w odcinku z 20 grudnia poświęcił osobny fragment nowej trylogii Wiedźmina. Oprócz tego mówi m.in. o sprzedaży Pragmaty, kolejnej grze o Bondzie i najlepiej sprzedających się grach roku.",
+          "Chodzi o wywiad, którego twórcy Wiedźmina 4 udzielili agencji Bloomberg. Philipp Weber, odpowiadający za narrację, powiedział, że studio planuje długoterminowo i chce zasiać w czwórce „ziarna” pod następne części. Przykładów nie podał.",
+          "Wiedźmin 4 otwiera trylogię z Ciri w roli głównej. Według serwisów opisujących wywiad gra jest planowana na 2028 rok, a cała trylogia ma się zamknąć w około sześć lat od jej premiery.",
+          "Pod filmem więcej niż o Wiedźminie pisze się jednak o montażu. Widzowie narzekają na animacje, które ich zdaniem zrobiła sztuczna inteligencja, i proszą, żeby do tego nie wracać. 21 grudnia około 6:15 odcinek miał 35 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "LootBox (YouTube)",
+            "url": "https://www.youtube.com/watch?v=_5UAcGiAjgQ",
+            "origin": true
+          },
+          {
+            "name": "Witcher Saga",
+            "url": "https://witchersaga.com/witcher-4-teases-sequels-rdr2-side-content-bloomberg/"
+          },
+          {
+            "name": "3DMGame",
+            "url": "https://en.3dmgame.com/news/14067"
+          },
+          {
+            "name": "FandomWire",
+            "url": "https://fandomwire.com/the-witcher-4-cd-projekt-red-hidden-teases-trilogy-sequels/"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=_5UAcGiAjgQ",
+        "caption": {
+          "credit": "LootBox / YouTube",
+          "text": "Odcinek to przegląd wiadomości o grach, a fragment o Wiedźminie zaczyna się w dwunastej minucie. LootBox odwołuje się w nim do doniesień o wywiadzie twórców gry."
+        },
+        "insta": {
+          "tytul": "W Wiedźminie 4 będą ukryte tropy do następnych części",
+          "opis": "Twórcy mówią, że niektórych rzeczy nawet nie zauważymy, a potem okażą się ważne. LootBox zebrał, co wiadomo o nowej trylogii z Ciri."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/_5UAcGiAjgQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/_5UAcGiAjgQ/hqdefault.jpg",
+          "credit": "LootBox / YouTube",
+          "href": "https://www.youtube.com/watch?v=_5UAcGiAjgQ",
+          "alt": "Miniatura filmu „Tak wygląda przyszłość tworzenia gier” na kanale LootBox",
+          "caption": "Miniatura omawianego filmu z kanału LootBox."
+        },
+        "ig": [
+          "lootbox_news"
+        ],
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-21",
+        "who": "Remigiusz Maciaszek",
+        "initials": "RM",
+        "category": "Podcast",
+        "hype": 2,
+        "title": "Remigiusz Maciaszek i Ryszard Chojnowski podsumowali gry 2026 roku. Najpierw pogadali o tłumaczeniach i AI",
+        "summary": "Gościem nowego odcinka jest Ryszard „Rysław” Chojnowski, znany z tłumaczenia gier. Zanim doszli do najlepszych gier roku, przez ponad 40 minut rozmawiali o jego pracy i o sztucznej inteligencji.",
+        "body": [
+          "Na kanale Remigiusza Maciaszka pojawiła się 21 grudnia rano rozmowa z Ryszardem Chojnowskim. Trwa ponad dwie i pół godziny.",
+          "Według rozdziałów pierwszych 41 minut dotyczy świata tłumaczeń i AI. Dopiero potem rozmówcy przechodzą do poleceń z 2026 roku.",
+          "Na liście są m.in. Resident Evil Requiem, Control Resonant, polskie Blood of Dawnwalker, Gothic Remake, Cairn i nowa Zelda: Ocarina of Time. Na koniec zostawili Grand Theft Auto VI.",
+          "Widzowie pod filmem cieszą się głównie z długości i gościa. Jeden z nich pisze, że siada do pracy i ma idealny materiał w tle."
+        ],
+        "sources": [
+          {
+            "name": "Remigiusz Maciaszek (YouTube)",
+            "url": "https://www.youtube.com/watch?v=oq18qjN8XTM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=oq18qjN8XTM",
+        "caption": {
+          "credit": "Remigiusz Maciaszek / YouTube",
+          "text": "Film to rozmowa z tłumaczem gier, połączona z podsumowaniem roku. Dzięki rozdziałom można przeskoczyć od razu do części o konkretnych tytułach."
+        },
+        "insta": {
+          "tytul": "Rysław wpadł do Maciaszka pogadać o grach roku i o AI w tłumaczeniach",
+          "opis": "Dwie i pół godziny, w sam raz do pracy w tle. Zaczynają od tłumaczeń i sztucznej inteligencji, kończą na GTA VI."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/oq18qjN8XTM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/oq18qjN8XTM/hqdefault.jpg",
+          "credit": "Remigiusz Maciaszek / YouTube",
+          "href": "https://www.youtube.com/watch?v=oq18qjN8XTM",
+          "alt": "Miniatura filmu „Najlepsze Gry 2026 z Ryszardem Chojnowskim” na kanale Remigiusz Maciaszek",
+          "caption": "Miniatura omawianego filmu z kanału Remigiusz Maciaszek."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-21",
+        "who": "Katalonia",
+        "initials": "KA",
+        "category": "Święta",
+        "hype": 4,
+        "title": "W Katalonii dzieci biją kijami drewnianą kłodę, żeby „zrobiła kupę” z prezentów",
+        "summary": "Kłoda nazywa się Tió de Nadal i często ma namalowaną twarz, nóżki i czerwoną czapkę. Od 8 grudnia dzieci ją „karmią”, a w święta okładają kijami i śpiewają, żeby wydaliła słodycze.",
+        "body": [
+          "Od 8 grudnia dzieci co wieczór dają kłodzie jedzenie i przykrywają ją kocem, żeby nie zmarzła. W Wigilię albo Boże Narodzenie biją ją kijami, śpiewając piosenkę z wezwaniem „caga, tió”, czyli mniej więcej „kłodo, zrób kupę”.",
+          "Potem ktoś sięga pod koc i wyciąga drobiazgi: cukierki, orzechy i turrón, czyli nugat z migdałami. Dużych prezentów kłoda nie daje, bo te przynoszą Trzej Królowie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Ti%C3%B3_de_Nadal"
+          },
+          {
+            "name": "Smithsonian Magazine",
+            "url": "https://www.smithsonianmag.com/smart-news/catalonia-christmas-log-delivers-presents-unusual-way-180953736/"
+          },
+          {
+            "name": "Mental Floss",
+            "url": "https://www.mentalfloss.com/holidays/christmas/tio-de-nadal-poop-tradition"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/38/Cagatio.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Cagatio.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Tió de Nadal, katalońska kłoda bożonarodzeniowa",
+          "caption": "Tió de Nadal, czyli kłoda, która w święta „wydala” słodycze."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Na zdjęciu jest tió, bohater katalońskiego zwyczaju. To właśnie taką kłodę dzieci karmią od 8 grudnia, a potem okładają kijami."
+        },
+        "insta": {
+          "tytul": "W Katalonii na święta biją kłodę, aż „zrobi kupę” z cukierków",
+          "opis": "Najpierw karmią ją od 8 grudnia i przykrywają kocem, żeby nie zmarzła. A potem kije w ruch i spod koca wypadają słodycze 🎄"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-21",
+        "who": "Meksyk",
+        "initials": "MX",
+        "category": "Ludzie",
+        "hype": 4,
+        "title": "Meksyk miał własnego superbohatera: człowiek w masce zapaśnika bronił biednych lokatorów",
+        "summary": "Superbarrio Gómez pojawił się w Meksyku po trzęsieniu ziemi z 1985 roku. Nosił czerwone rajstopy i maskę zapaśnika, a zaczął od powstrzymywania eksmisji rodzin.",
+        "body": [
+          "Postać powstała w 1987 roku w organizacji Asamblea de Barrios, która po trzęsieniu ziemi walczyła o dostępne mieszkania. Superbarrio przychodził w stroju na wiece i spotkania z urzędnikami, a jego prawdziwa tożsamość była trzymana w tajemnicy.",
+          "Bywał też na ringu, gdzie walczył z symbolicznymi złoczyńcami, np. „Senatorem Nie”. W 1996 roku ogłosił nawet, że startuje na prezydenta USA, i organizował udawane wiece wyborcze."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Superbarrio_G%C3%B3mez"
+          },
+          {
+            "name": "JSTOR Daily",
+            "url": "https://daily.jstor.org/superbarrio-the-peoples-superhero"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Super_Barrio_290706.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Super_Barrio_290706.jpg",
+          "credit": "Bernardo Bolaños / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Superbarrio w masce i stroju zapaśnika",
+          "caption": "Superbarrio, meksykański „superbohater z prawdziwego życia”."
+        },
+        "caption": {
+          "credit": "Bernardo Bolaños / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Zdjęcie pokazuje samego Superbarrio. Strój wzięty prosto z meksykańskich zapasów sprawiał, że trudno było go przeoczyć na żadnym wiecu."
+        },
+        "insta": {
+          "tytul": "W Meksyku facet w masce zapaśnika bronił ludzi przed eksmisją",
+          "opis": "Czerwone rajstopy, maska i walka o mieszkania dla biednych. Nazywał się Superbarrio, a kiedyś nawet „startował” na prezydenta USA."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-21",
+        "who": "Hipisi",
+        "initials": "HI",
+        "category": "Historia",
+        "hype": 3,
+        "title": "W 1967 r. Amerykanie palili skórki od bananów, bo gazeta podała fałszywy przepis na „narkotyk”",
+        "summary": "Przepis na „bananadynę” wydrukowała gazeta Berkeley Barb. Plotka rozeszła się tak szeroko, że sprawą zajęła się amerykańska agencja FDA. Taka substancja nie istnieje.",
+        "body": [
+          "W marcu 1967 roku Berkeley Barb opisała, jak rzekomo uzyskać ze skórek bananów substancję o działaniu psychodelicznym. O bananowej modzie pisały potem nawet New York Times i Wall Street Journal.",
+          "FDA zbudowała test z maszyną, która przez trzy tygodnie „paliła” bananowe skręty, i nic nie znalazła. Do tego samego wniosku doszli jesienią badacze z Uniwersytetu Nowojorskiego."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Bananadine"
+          },
+          {
+            "name": "Atlas Obscura",
+            "url": "https://www.atlasobscura.com/articles/smoking-banana-peels-1960s-donovan-mellow-yellow-hoax"
+          },
+          {
+            "name": "The Straight Dope",
+            "url": "https://www.straightdope.com/21343525/will-smoking-banana-peels-get-you-high"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Smoke-in_was_a_Success_%28Berkeley_Barb%29.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Smoke-in_was_a_Success_(Berkeley_Barb).png",
+          "credit": "The Berkeley Barb / Wikimedia Commons, Public domain",
+          "alt": "Wycinek z gazety Berkeley Barb",
+          "caption": "Wycinek z Berkeley Barb, gazety, która puściła w świat bananowy żart."
+        },
+        "caption": {
+          "credit": "The Berkeley Barb / Wikimedia Commons, Public domain",
+          "text": "To fragment gazety Berkeley Barb, w której ukazał się fałszywy przepis. Jedna publikacja wystarczyła, żeby plotką zajęły się duże dzienniki i urząd."
+        },
+        "insta": {
+          "tytul": "W latach 60. ludzie palili skórki od bananów, bo gazeta zrobiła ich w konia",
+          "opis": "Przepis był zmyślony, ale urząd i tak to sprawdził: maszyna przez trzy tygodnie paliła bananowe skręty. Wynik? Zero 🍌"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-21",
+        "who": "Walia",
+        "initials": "WA",
+        "category": "Język",
+        "hype": 3,
+        "title": "Walijska wioska ma nazwę z 58 znaków. Najdłuższą wersję wymyślono dla żartu i turystów",
+        "summary": "Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch leży na wyspie Anglesey i mieszka tam ok. 3 tys. osób. Długą nazwę zwykle datuje się na 1869 rok.",
+        "body": [
+          "Chodziło o to, żeby miejscowa stacja kolejowa miała najdłuższą nazwę w Wielkiej Brytanii. Pomysł przypisuje się nieznanemu z nazwiska krawcowi, choć Wikipedia zaznacza, że autor i dokładna data nie są pewne.",
+          "Nazwa opisuje kościół Najświętszej Marii w dolinie białej leszczyny, w pobliżu gwałtownego wiru, i kościół św. Tysilia przy czerwonej jaskini. Sztuczka zadziałała: według History Hit przyjeżdża tu ok. 200 tys. osób rocznie. Mieszkańcy mówią krócej, np. Llanfairpwll."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Llanfairpwllgwyngyll"
+          },
+          {
+            "name": "History Hit",
+            "url": "https://www.historyhit.com/locations/llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch/"
+          },
+          {
+            "name": "Amusing Planet",
+            "url": "https://www.amusingplanet.com/2022/05/the-longest-place-name-in-europe.html?hl=en_US"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Llanfair_Pwllgwyngyll_roofscape_%281%29_-_geograph.org.uk_-_1058331.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Llanfair_Pwllgwyngyll_roofscape_(1)_-_geograph.org.uk_-_1058331.jpg",
+          "credit": "Robin Drayton / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Dachy domów w wiosce Llanfairpwllgwyngyll w Walii",
+          "caption": "Widok na dachy wioski o najdłuższej nazwie w Europie."
+        },
+        "caption": {
+          "credit": "Robin Drayton / Wikimedia Commons, CC BY-SA 2.0",
+          "text": "Na zdjęciu jest sama wioska, widziana ponad dachami. Wygląda zwyczajnie, a turystów przyciąga głównie nazwa."
+        },
+        "insta": {
+          "tytul": "Ta wioska w Walii ma nazwę z 58 znaków",
+          "opis": "Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch. Wymyślili to dla żartu, żeby stacja miała najdłuższą nazwę w kraju. I turyści przyjechali."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-21",
+        "who": "Muzyka",
+        "initials": "MU",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Na zwykłej pile da się grać jak na instrumencie. Marlene Dietrich robiła to dla żołnierzy na froncie",
+        "summary": "Śpiewająca piła to ręczna piła używana jako instrument. Ma eteryczne, płynne brzmienie, podobne do thereminu. W czasie II wojny światowej popisywała się nią gwiazda kina Marlene Dietrich.",
+        "body": [
+          "Dźwięk piły może płynnie przechodzić z jednej wysokości w drugą, bez wyraźnych nut pośrodku. Dlatego porównuje się ją do thereminu, elektronicznego instrumentu znanego ze starych filmów.",
+          "Dietrich jeździła z występami do alianckich żołnierzy w latach 1944–1945. Według organizacji USO w programie były śpiew, taniec i komediowy numer z piłą. O jej grze dla wojsk na froncie wspomina też CIA."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Musical_saw"
+          },
+          {
+            "name": "USO",
+            "url": "https://www.uso.org/stories/2414-marlene-dietrich-most-patriotic-women-in-world-war-ii"
+          },
+          {
+            "name": "CIA",
+            "url": "https://www.cia.gov/stories/story/marlene-dietrich-singing-for-a-cause"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pascal-Ayerbe-scie-musicale.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Pascal-Ayerbe-scie-musicale.jpg",
+          "credit": "Maron Bouillie / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Pascal Ayerbe ze śpiewającą piłą",
+          "caption": "Pascal Ayerbe gra na śpiewającej pile."
+        },
+        "caption": {
+          "credit": "Maron Bouillie / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Zdjęcie pokazuje współczesnego muzyka z piłą w roli instrumentu. Na tym samym pomyśle opierał się wojenny numer Marlene Dietrich."
+        },
+        "insta": {
+          "tytul": "Marlene Dietrich grała żołnierzom na… pile",
+          "opis": "Takiej zwykłej, do drewna. Piła potrafi brzmieć jak duch ze starego filmu, a gwiazda kina zrobiła z tego numer na wojennych występach."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-20": {
     "date": "2026-12-20",
     "ryby": [],

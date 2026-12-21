@@ -1,5 +1,24 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-21": {
+  "luz": [
+   "artykuly/2026-12-21/friz-przyznal-hani-z-genzie-ze-ja-faworyzowal-rozmawiali-prawie.html",
+   "artykuly/2026-12-21/ksiazulo-znowu-na-jarmarku-tym-razem-pyta-czy-takie-rzeczy-w-ogole.html",
+   "artykuly/2026-12-21/ksiazulo-zastanawia-sie-nad-krokami-prawnymi-wobec-filipa-chajzera.html",
+   "artykuly/2026-12-21/drwal-rebajlo-nie-oszczedzil-trzeciej-diuny-nazwal-ja-bezczelnym.html",
+   "artykuly/2026-12-21/sidemen-wydali-100-tys-dolarow-na-prezenty-dla-youtuberow-a-jeden.html",
+   "artykuly/2026-12-21/ishowspeed-zmierzyl-sie-z-najbardziej-wysportowanymi-robotami-swiata.html",
+   "artykuly/2026-12-21/wiedzmin-4-bedzie-mial-ukryte-wskazowki-do-kolejnych-czesci-lootbox.html",
+   "artykuly/2026-12-21/remigiusz-maciaszek-i-ryszard-chojnowski-podsumowali-gry-2026-roku.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-21/w-katalonii-dzieci-bija-kijami-drewniana-klode-zeby-zrobila-kupe.html",
+   "artykuly/2026-12-21/meksyk-mial-wlasnego-superbohatera-czlowiek-w-masce-zapasnika-bronil.html",
+   "artykuly/2026-12-21/w-1967-r-amerykanie-palili-skorki-od-bananow-bo-gazeta-podala.html",
+   "artykuly/2026-12-21/walijska-wioska-ma-nazwe-z-58-znakow-najdluzsza-wersje-wymyslono-dla.html",
+   "artykuly/2026-12-21/na-zwyklej-pile-da-sie-grac-jak-na-instrumencie-marlene-dietrich.html"
+  ]
+ },
  "2026-12-20": {
   "luz": [
    "artykuly/2026-12-20/ekipa-wk-zrobila-teleturniej-czterech-par-wrocil-klamer-wpadla-ekipa.html",
