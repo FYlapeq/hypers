@@ -7,6 +7,210 @@ window.HYPERS_EDITIONS = {
       {
         "region": "pl",
         "published": "2026-12-20",
+        "who": "Sylwia Lipka",
+        "initials": "SL",
+        "category": "Życie twórców",
+        "hype": 4,
+        "title": "Sylwia Lipka się zaręczyła. Powiedziała „tak” w Nowym Jorku",
+        "summary": "Sylwia Lipka pokazała na Instagramie zdjęcia z zaręczyn w Nowym Jorku i podpisała je „yes to forever”. Kilka dni wcześniej skończyła 30 lat. Kim jest narzeczony, nie zdradziła.",
+        "body": [
+          "Wokalistka i youtuberka Sylwia Lipka ogłosiła zaręczyny w niedzielę 20 grudnia. Na Instagramie wrzuciła dwa zdjęcia: na pierwszym partner klęczy przed nią na schodkach nad wodą, a na drugim widać pierścionek z dużym kamieniem.",
+          "Podpis jest krótki: „yes to forever”. Świąteczny Nowy Jork Lipka pokazywała już kilka dni wcześniej, 14 i 16 grudnia.",
+          "Twarzy ani imienia narzeczonego nie ujawniła. 12 grudnia skończyła 30 lat, więc zaręczyny wypadły tuż po okrągłych urodzinach.",
+          "Lipkę wielu widzów pamięta z programu „I Love Violetta” w Disney Channel i singla „Masz to coś” z 2015 r. W 2020 r. wystąpiła w „Tańcu z gwiazdami”. Na Instagramie obserwuje ją ponad milion osób."
+        ],
+        "sources": [
+          {
+            "name": "Sylwia Lipka / Instagram",
+            "url": "https://www.instagram.com/p/DhKyeLtlDCX/",
+            "origin": true
+          },
+          {
+            "name": "Kozaczek",
+            "url": "https://www.kozaczek.pl/sylwia-lipka-zareczyny-nowy-jork-pierscionek/"
+          },
+          {
+            "name": "ESKA.pl",
+            "url": "https://www.eska.pl/rozrywka/gwiazdy/sylwia-lipka-zareczona-gwiazda-pochwalila-sie-pierscionkiem-z-wielkim-kamieniem-aa-w4cT-EcZE-RtDe.html"
+          },
+          {
+            "name": "4FUN.TV",
+            "url": "https://4fun.tv/news/sylwia-lipka-zareczyny-nowy-jork"
+          }
+        ],
+        "embed": "https://www.instagram.com/p/DhKyeLtlDCX/",
+        "caption": {
+          "credit": "Sylwia Lipka / Instagram",
+          "text": "Post, w którym Sylwia Lipka sama ogłosiła zaręczyny. Na zdjęciach są oświadczyny nad wodą i pierścionek, a partner pozostaje anonimowy."
+        },
+        "ig": [
+          "sylwialipka_music"
+        ],
+        "noImage": "Zdjęcia z zaręczyn są tylko na Instagramie twórczyni, brak filmu na YouTube ani materiałów prasowych.",
+        "insta": {
+          "tytul": "Sylwia Lipka się zaręczyła",
+          "opis": "Powiedziała „tak” w Nowym Jorku, kilka dni po trzydziestce. Kim jest narzeczony, nie zdradza 💍"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-20",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Internet i kontrowersje",
+        "hype": 3,
+        "title": "Arkadikuss o bojkocie Xboxa z gali The Game Awards: sprawdza, kiedy sprzeciw zaczyna kosztować",
+        "summary": "Twórca gry Big Walk wezwał ze sceny The Game Awards do bojkotu Xboxa. Arkadikuss poświęcił temu 26-minutowy film i stawia tezę, że wiele takich bojkotów kończy się tam, gdzie trzeba by coś stracić. Microsoft odpowiedział, że szanuje prawo twórców do wyrażania poglądów.",
+        "body": [
+          "Big Walk studia House House wygrało na The Game Awards w kategorii Games for Impact. Odbierając nagrodę, Jake Strasser wezwał do rezygnacji z Game Passa i bojkotu gier Xboxa oraz powiedział „Free Palestine”. Apel nawiązuje do ruchu BDS, który zarzuca Microsoftowi, że jego technologie służą izraelskiemu wojsku.",
+          "Arkadikuss w filmie „Bojkoty, wymówki i podwójne standardy” zaznacza, że nie zajmuje stanowiska w sprawie samego konfliktu na Bliskim Wschodzie. Interesuje go zjawisko: według opisu filmu bojkot, który „kończy się dokładnie tam, gdzie zaczyna kosztować”. Przypomina, że Untitled Goose Game tego samego studia od 2019 r. zarabiało na Xboxie i w Game Passie, i pyta, czemu tak niewielu bojkotuje też Windowsa.",
+          "Studio ma na to swoją odpowiedź. Jak podaje PC Gamer, House House usunęło Untitled Goose Game ze sklepu Xboxa i przekazało przychody na ruch BDS, a Big Walk w ogóle nie wydało na tę konsolę. Według Game Informera gra ma tam trafić dopiero wtedy, gdy Microsoft przestanie być celem bojkotu.",
+          "Microsoft oświadczył, że szanuje prawo twórców i graczy do wyrażania poglądów. Dodał, że po własnym dochodzeniu zakończył część usług chmurowych i AI dla izraelskiego ministerstwa obrony.",
+          "W filmie jest też o bojkocie Atomic Heart z 2023 r. i o tym, co badania mówią o bojkotach robionych na pokaz. 21 grudnia rano materiał miał ok. 12,9 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=K-WWfGS0Kyg",
+            "origin": true
+          },
+          {
+            "name": "Game Informer",
+            "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/house-house-co-founder-says-to-cancel-game-pass-subscription"
+          },
+          {
+            "name": "PC Gamer",
+            "url": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/"
+          },
+          {
+            "name": "Forbes",
+            "url": "https://www.forbes.com/sites/laurasirikul/2026/12/11/big-walk-dev-mentions-palestine-and-boycott-xbox-during-game-awards-win/"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=K-WWfGS0Kyg",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Film Arkadikussa o bojkocie ogłoszonym na The Game Awards. Twórca zestawia w nim daty i decyzje studia House House z samym apelem ze sceny."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/K-WWfGS0Kyg/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/K-WWfGS0Kyg/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=K-WWfGS0Kyg",
+          "alt": "Miniatura filmu Arkadikussa „Bojkoty, wymówki i podwójne standardy”",
+          "caption": "Kadr z omawianego filmu Arkadikussa o bojkocie Xboxa."
+        },
+        "insta": {
+          "tytul": "Arkadikuss o bojkocie Xboxa: łatwo bojkotować, dopóki nic to nie kosztuje",
+          "opis": "Twórca Big Walk wezwał z gali do bojkotu Xboxa. Arkadikuss sprawdził daty i ma wątpliwości, a studio mówi, że wycofało stamtąd swoją grę."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-21",
+        "who": "Dudek P56",
+        "initials": "DP",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Dudek P56 wypuścił „2Pac”, kolejny numer z ery albumu „Philip Ragga 2”",
+        "summary": "Na oficjalnym kanale Dudka P56 pojawił się dziś numer „2Pac”. To materiał podpisany jako „Philip Ragga 2”, czyli album, który wyszedł 4 grudnia i jest jego 19. solową płytą.",
+        "body": [
+          "Dudek P56 wrzucił 21 grudnia na YouTube utwór „2Pac”. Za produkcję odpowiadają DDK i Matt Tosi, a numer trwa niecałe trzy minuty.",
+          "W tytule filmu jest dopisek „Philip Ragga 2”. Tak nazywa się płyta, która miała premierę 4 grudnia. Popkiller podaje, że to 19. solowy album rapera, a razem z płytami nagranymi z innymi artystami ma ich już 27.",
+          "Matt Tosi to francuski producent, który zajął się na płycie bitami, produkcją i masteringiem. Współpracował z Dudkiem także przy poprzednim albumie.",
+          "Po niespełna pięciu godzinach (odczyt o 14:16) numer miał ok. 2,5 tys. wyświetleń. W komentarzach słuchacze piszą, że czekają na koncerty."
+        ],
+        "sources": [
+          {
+            "name": "Dudek P56 / YouTube",
+            "url": "https://www.youtube.com/watch?v=yeHDEObaWeQ",
+            "origin": true
+          },
+          {
+            "name": "Popkiller",
+            "url": "https://popkiller.pl/2026-12-04,dudek-p56-philip-ragga-2"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=yeHDEObaWeQ",
+        "caption": {
+          "credit": "Dudek P56 / YouTube",
+          "text": "Oficjalna publikacja numeru „2Pac” na kanale rapera. Tytuł filmu wprost łączy go z albumem „Philip Ragga 2”."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/yeHDEObaWeQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/yeHDEObaWeQ/hqdefault.jpg",
+          "credit": "Dudek P56 / YouTube",
+          "href": "https://www.youtube.com/watch?v=yeHDEObaWeQ",
+          "alt": "Miniatura utworu „2Pac” na kanale Dudka P56",
+          "caption": "Kadr z publikacji utworu „2Pac” na kanale rapera."
+        },
+        "insta": {
+          "tytul": "Dudek P56 wrzucił nowy numer: „2Pac”",
+          "opis": "To materiał z „Philip Ragga 2”, jego 19. solowej płyty. Ludzie w komentarzach już pytają o koncerty 🔥"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-20",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Podróże",
+        "hype": 4,
+        "title": "IShowSpeed pojechał do japońskiej Morioki. Widzowie: to był najspokojniejszy stream całej trasy",
+        "summary": "IShowSpeed przez prawie sześć godzin nadawał na żywo z Morioki na północy Japonii. Był trening z samurajskim mieczem, jazda konna i mnóstwo jedzenia. Widzowie żartowali, że zamiast streama wyszła wycieczka kulinarna.",
+        "body": [
+          "IShowSpeed trafił 20 grudnia do Morioki, miasta w prefekturze Iwate. W komentarzach powtarza się, że to najcichszy stream trasy, a ochroniarze wreszcie mogli odpocząć.",
+          "Japoński blog Dochaku, który opisał wizytę, wymienia spacer po mieście, spotkania z fanami, naukę władania mieczem, zakupy w sklepie całodobowym, jazdę konną i mecz sześciu na sześciu.",
+          "Dużą część transmisji zajęło jedzenie. Widzowie żartują, że to było „70 procent jedzenia i 30 procent reszty”. Osobno Speed wrzucił krótki film, w którym Jamal mierzy się z zawodowym zjadaczem makaronu soba.",
+          "Pod filmem pisali też mieszkańcy Morioki. Dziękowali za odwiedziny i nie mogli uwierzyć, że Speed trafił właśnie do nich. 20 grudnia po godz. 14 transmisja miała już ok. 6,6 mln wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube",
+            "url": "https://www.youtube.com/watch?v=ol9DSmr-ipU",
+            "origin": true
+          },
+          {
+            "name": "IShowSpeed / YouTube Shorts",
+            "url": "https://www.youtube.com/shorts/g5UAPrHQ3hg",
+            "origin": true
+          },
+          {
+            "name": "Dochaku",
+            "url": "https://dochaku.com/morioka20261221"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=ol9DSmr-ipU",
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "Zapis całej transmisji z Morioki z angielskimi napisami. To ten stream widzowie nazwali najspokojniejszym w trasie."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/ol9DSmr-ipU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/ol9DSmr-ipU/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/watch?v=ol9DSmr-ipU",
+          "alt": "Miniatura transmisji IShowSpeeda z Morioki w Japonii",
+          "caption": "Kadr z omawianej transmisji IShowSpeeda z Morioki."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "IShowSpeed w Japonii: zero chaosu, za to jadł prawie cały stream",
+          "opis": "Pojechał do Morioki, pomachał samurajskim mieczem i pojeździł konno. Widzowie mówią, że tak spokojnie jeszcze nie było 🍜"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-20",
         "who": "Friz",
         "initials": "FR",
         "category": "Podcast",
@@ -400,6 +604,252 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-21",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W 1930 r. Amerykanin przesiedział na maszcie 49 dni. Oglądało go nawet 20 tysięcy ludzi",
+        "summary": "Alvin „Shipwreck” Kelly zarabiał na siedzeniu na masztach. W Atlantic City spędził na górze 49 dni i godzinę, prawie 70 metrów nad ziemią.",
+        "body": [
+          "W latach 20. w USA zapanowała moda na siedzenie na masztach, a Kelly był jej największą gwiazdą. W 1930 r. na molo Steel Pier w Atlantic City pobił swój rekord: 49 dni i godzina na wysokości 225 stóp, czyli ok. 69 metrów.",
+          "Spał na siedząco. Kciuki wkładał w otwory, żeby ból obudził go, gdy zacznie się chwiać. Golił się i mył zęby na górze, a płynne posiłki i papierosy wciągano mu w wiadrze."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Alvin_%22Shipwreck%22_Kelly"
+          },
+          {
+            "name": "Mental Floss",
+            "url": "https://www.mentalfloss.com/article/542170/top-world-remembering-lost-trend-flagpole-sitting"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Shipwreck_kelly_baltimore_sun.JPG",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "href": "https://commons.wikimedia.org/wiki/File:Shipwreck_kelly_baltimore_sun.JPG",
+          "alt": "Archiwalne zdjęcie prasowe Alvina „Shipwrecka” Kelly'ego",
+          "caption": "Alvin „Shipwreck” Kelly, najsłynniejszy „siedzący na maszcie”, na archiwalnym zdjęciu prasowym."
+        },
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "text": "Alvin „Shipwreck” Kelly, najsłynniejszy „siedzący na maszcie”, na archiwalnym zdjęciu prasowym."
+        },
+        "insta": {
+          "tytul": "Gość przesiedział na maszcie 49 dni i stał się przez to sławny",
+          "opis": "Rok 1930, prawie 70 metrów nad ziemią. Spał na siedząco, a jedzenie wciągali mu w wiadrze."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-21",
+        "who": "USA",
+        "initials": "US",
+        "category": "Rekordy",
+        "hype": 4,
+        "title": "Kobieta ważąca ok. 45 kg zjadła 183 skrzydełka w 12 minut i pokonała Joeya Chestnuta",
+        "summary": "Sonya Thomas, znana jako „Czarna Wdowa”, wygrała w 2011 r. mistrzostwa w jedzeniu skrzydełek w Buffalo. Drugi był najsłynniejszy zawodowy zjadacz świata.",
+        "body": [
+          "Thomas ważyła wtedy ok. 100 funtów, czyli mniej więcej 45 kg. Joey Chestnut, gwiazda konkursów jedzenia hot dogów, skończył z wynikiem 174 skrzydełek, o dziewięć gorszym.",
+          "Przydomek „Czarna Wdowa” wziął się stąd, że regularnie ogrywała mężczyzn cztery czy pięć razy większych od siebie. Według Wikipedii szczupła sylwetka mogła jej wręcz pomagać, bo żołądka nie ściska wtedy tkanka tłuszczowa."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Sonya_Thomas"
+          },
+          {
+            "name": "CBS News",
+            "url": "https://www.cbsnews.com/news/black-widow-of-eating-183-wings-in-12-mins/"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Sonya_Thomas.jpg",
+          "credit": "Brian Chu / Wikimedia Commons, CC BY 2.5",
+          "href": "https://commons.wikimedia.org/wiki/File:Sonya_Thomas.jpg",
+          "alt": "Sonya Thomas, zawodowa zawodniczka konkursów jedzenia na czas",
+          "caption": "Sonya „Czarna Wdowa” Thomas, rekordzistka konkursów jedzenia na czas."
+        },
+        "caption": {
+          "credit": "Brian Chu / Wikimedia Commons, CC BY 2.5",
+          "text": "Sonya „Czarna Wdowa” Thomas, rekordzistka konkursów jedzenia na czas."
+        },
+        "insta": {
+          "tytul": "Ważyła 45 kg i zjadła 183 skrzydełka w 12 minut",
+          "opis": "Sonya Thomas pokonała w ten sposób Joeya Chestnuta. Nazywają ją Czarną Wdową, bo ogrywa facetów kilka razy większych 🍗"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-21",
+        "who": "Medycyna",
+        "initials": "MD",
+        "category": "Nauka",
+        "hype": 4,
+        "title": "Botoks wstrzykiwany w zmarszczki to najbardziej śmiercionośna znana substancja naturalna",
+        "summary": "Toksyna botulinowa, którą wytwarzają bakterie, uchodzi za najgroźniejszą naturalną truciznę. W maleńkich, ściśle odmierzonych dawkach wygładza zmarszczki.",
+        "body": [
+          "Toksynę produkuje bakteria Clostridium botulinum. Blokuje ona sygnał z nerwów do mięśni, przez co mięsień przestaje się kurczyć.",
+          "Na tym samym działaniu opiera się medycyna estetyczna: rozluźniony mięsień nie marszczy skóry. Leki z tą toksyną są zarejestrowane i podaje je lekarz, a ich ulotki ostrzegają przed działaniem poza miejscem wstrzyknięcia."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Botulinum_toxin"
+          },
+          {
+            "name": "DailyMed (ulotka leku Letybo)",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=910e5d0e-4d0b-4de8-8e2d-97879a044181"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Botulinum_toxin_3BTA.png",
+          "credit": "praca własna autora pliku / Wikimedia Commons, domena publiczna",
+          "href": "https://commons.wikimedia.org/wiki/File:Botulinum_toxin_3BTA.png",
+          "alt": "Model trójwymiarowej budowy cząsteczki toksyny botulinowej",
+          "caption": "Tak wygląda model cząsteczki toksyny botulinowej, czyli składnika botoksu."
+        },
+        "caption": {
+          "credit": "praca własna autora pliku / Wikimedia Commons, domena publiczna",
+          "text": "Tak wygląda model cząsteczki toksyny botulinowej, czyli składnika botoksu."
+        },
+        "insta": {
+          "tytul": "Botoks to najbardziej zabójcza naturalna substancja, jaką znamy",
+          "opis": "Robią go bakterie. W mikroskopijnej dawce rozluźnia mięsień i dlatego wygładza zmarszczki."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-21",
+        "who": "Korea Północna",
+        "initials": "KP",
+        "category": "Kino",
+        "hype": 4,
+        "title": "Kim Dzong Il napisał podręcznik o robieniu filmów. W Korei Północnej to filmowa biblia",
+        "summary": "Zanim Kim Dzong Il został przywódcą Korei Północnej, wydał w 1973 r. traktat „O sztuce filmowej”. Uchodzi za najważniejszą książkę o tamtejszym kinie.",
+        "body": [
+          "Książka zawiera własne teorie autora. Miały się przydać przy kręceniu filmów, ale też w innych dziedzinach sztuki i poza nią.",
+          "Władzę w kraju Kim Dzong Il przejął dopiero w 1994 r., po śmierci ojca."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/On_the_Art_of_the_Cinema"
+          },
+          {
+            "name": "Hazlitt",
+            "url": "http://hazlitt.net/blog/hollywood-north-korea-how-make-movies-kim-jong-il-way"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/On_the_Art_of_the_Cinema_cover.png",
+          "credit": "Kim Jong-il / Wikimedia Commons, domena publiczna",
+          "href": "https://commons.wikimedia.org/wiki/File:On_the_Art_of_the_Cinema_cover.png",
+          "alt": "Okładka książki Kim Dzong Ila o sztuce filmowej",
+          "caption": "Okładka książki Kim Dzong Ila „O sztuce filmowej”."
+        },
+        "caption": {
+          "credit": "Kim Jong-il / Wikimedia Commons, domena publiczna",
+          "text": "Okładka książki Kim Dzong Ila „O sztuce filmowej”."
+        },
+        "insta": {
+          "tytul": "Dyktator Korei Północnej napisał poradnik, jak kręcić filmy",
+          "opis": "Kim Dzong Il wydał go w 1973 roku. W tamtejszym kinie to do dziś najważniejsza książka 🎬"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-21",
+        "who": "Papua Zachodnia",
+        "initials": "PZ",
+        "category": "Kultura",
+        "hype": 3,
+        "title": "W Papui Zachodniej rzeźbiono figurki, w których miał mieszkać duch zmarłego krewnego",
+        "summary": "Korwary to drewniane figury przodków. Rodzina pytała je o radę, prosiła o dobrą pogodę i udane polowanie. Niektóre zawierały prawdziwą czaszkę zmarłego.",
+        "body": [
+          "Korwar był pośrednikiem między światem żywych i duchów. Radzono się go w codziennych sprawach, przy chorobie w rodzinie, przed polowaniem albo gdy potrzebna była dobra pogoda.",
+          "Jeśli uznano, że dusza opuściła figurę, przestawała być potrzebna. Wynoszono ją wtedy w miejsce, gdzie drewno mogło po prostu zbutwieć."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Korwar"
+          },
+          {
+            "name": "Bowers Museum",
+            "url": "https://bowers.org/index.php/collection/collections-blog/korwar-figure-from-cenderawasih-bay"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Korwar_figures%2C_northwest_New_Guinea.jpg",
+          "credit": "autor nieznany, prawdopodobnie karta Wereldmuseum w Rotterdamie / Wikimedia Commons, domena publiczna",
+          "href": "https://commons.wikimedia.org/wiki/File:Korwar_figures,_northwest_New_Guinea.jpg",
+          "alt": "Drewniane figury korwar z północno-zachodniej Nowej Gwinei",
+          "caption": "Figury korwar z północno-zachodniej Nowej Gwinei na starej fotografii."
+        },
+        "caption": {
+          "credit": "autor nieznany, prawdopodobnie karta Wereldmuseum w Rotterdamie / Wikimedia Commons, domena publiczna",
+          "text": "Figury korwar z północno-zachodniej Nowej Gwinei na starej fotografii."
+        },
+        "insta": {
+          "tytul": "Mieli w domu figurkę z duchem dziadka i pytali ją o radę",
+          "opis": "To korwary z Papui Zachodniej. W niektórych była nawet prawdziwa czaszka przodka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-21",
+        "who": "Japonia",
+        "initials": "JP",
+        "category": "Popkultura",
+        "hype": 3,
+        "title": "Japońska manga wymyśliła chorobę, w której z nieszczęśliwej miłości wymiotuje się kwiatami",
+        "summary": "Hanahaki to fikcyjna choroba: w ciele nieszczęśliwie zakochanej osoby rosną kwiaty. Motyw wyszedł z mang i stał się hitem fanfików na całym świecie.",
+        "body": [
+          "Nazwa oznacza dosłownie „chorobę wymiotowania kwiatami”. Pomysł narodził się w shōjo mandze, czyli komiksach kierowanych głównie do dziewczyn.",
+          "Fani szybko go przejęli. Dziś hanahaki pojawia się w opowiadaniach, rysunkach, wierszach i cosplayu, a w prawdziwym świecie taka choroba nie istnieje."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Hanahaki_disease"
+          },
+          {
+            "name": "The Mary Sue",
+            "url": "https://www.themarysue.com/what-is-hanahaki-disease/"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Hanahaki_Disease_by_G-_Raccoon.png",
+          "credit": "G- Raccoon / Wikimedia Commons, CC BY 3.0",
+          "href": "https://commons.wikimedia.org/wiki/File:Hanahaki_Disease_by_G-_Raccoon.png",
+          "alt": "Rysunek przedstawiający fikcyjną chorobę hanahaki",
+          "caption": "Ilustracja fikcyjnej choroby hanahaki, autorstwa G- Raccoon."
+        },
+        "caption": {
+          "credit": "G- Raccoon / Wikimedia Commons, CC BY 3.0",
+          "text": "Ilustracja fikcyjnej choroby hanahaki, autorstwa G- Raccoon."
+        },
+        "insta": {
+          "tytul": "W mangach można tak źle znieść odrzucenie, że… wymiotuje się kwiatami",
+          "opis": "Nazywa się to hanahaki i na szczęście nie istnieje. Fani na całym świecie piszą o tym opowiadania 🌸"
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-21",

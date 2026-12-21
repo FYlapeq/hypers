@@ -2,6 +2,10 @@
 window.HYPERS_URLS = {
  "2026-12-21": {
   "luz": [
+   "artykuly/2026-12-21/sylwia-lipka-sie-zareczyla-powiedziala-tak-w-nowym-jorku.html",
+   "artykuly/2026-12-21/arkadikuss-o-bojkocie-xboxa-z-gali-the-game-awards-sprawdza-kiedy.html",
+   "artykuly/2026-12-21/dudek-p56-wypuscil-2pac-kolejny-numer-z-ery-albumu-philip-ragga-2.html",
+   "artykuly/2026-12-21/ishowspeed-pojechal-do-japonskiej-morioki-widzowie-to-byl.html",
    "artykuly/2026-12-21/friz-przyznal-hani-z-genzie-ze-ja-faworyzowal-rozmawiali-prawie.html",
    "artykuly/2026-12-21/ksiazulo-znowu-na-jarmarku-tym-razem-pyta-czy-takie-rzeczy-w-ogole.html",
    "artykuly/2026-12-21/ksiazulo-zastanawia-sie-nad-krokami-prawnymi-wobec-filipa-chajzera.html",
@@ -12,6 +16,12 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-21/remigiusz-maciaszek-i-ryszard-chojnowski-podsumowali-gry-2026-roku.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-21/w-1930-r-amerykanin-przesiedzial-na-maszcie-49-dni-ogladalo-go-nawet.html",
+   "artykuly/2026-12-21/kobieta-wazaca-ok-45-kg-zjadla-183-skrzydelka-w-12-minut-i-pokonala.html",
+   "artykuly/2026-12-21/botoks-wstrzykiwany-w-zmarszczki-to-najbardziej-smiercionosna-znana.html",
+   "artykuly/2026-12-21/kim-dzong-il-napisal-podrecznik-o-robieniu-filmow-w-korei-polnocnej.html",
+   "artykuly/2026-12-21/w-papui-zachodniej-rzezbiono-figurki-w-ktorych-mial-mieszkac-duch.html",
+   "artykuly/2026-12-21/japonska-manga-wymyslila-chorobe-w-ktorej-z-nieszczesliwej-milosci.html",
    "artykuly/2026-12-21/w-katalonii-dzieci-bija-kijami-drewniana-klode-zeby-zrobila-kupe.html",
    "artykuly/2026-12-21/meksyk-mial-wlasnego-superbohatera-czlowiek-w-masce-zapasnika-bronil.html",
    "artykuly/2026-12-21/w-1967-r-amerykanie-palili-skorki-od-bananow-bo-gazeta-podala.html",
