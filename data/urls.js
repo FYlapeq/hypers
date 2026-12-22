@@ -2,6 +2,11 @@
 window.HYPERS_URLS = {
  "2026-12-22": {
   "luz": [
+   "artykuly/2026-12-22/wersow-zrobila-mukbang-z-julita-rozmawialy-o-jej-nowym-kanale-i-o-tym.html",
+   "artykuly/2026-12-22/jake-paul-i-cedric-doumbe-usiedli-twarza-w-twarz-przed-walka.html",
+   "artykuly/2026-12-22/kaluch-sprawdzil-swiateczne-mity-w-gta-6-widzowie-od-razu-podsuneli.html",
+   "artykuly/2026-12-22/arek-kopaczewski-zamknal-swiateczne-granie-pokazal-ostatni-koncert.html",
+   "artykuly/2026-12-22/drwal-rebajlo-pokazal-komputer-w-stylu-warhammera-40k-w-srodku-rtx.html",
    "artykuly/2026-12-22/dizowskyy-wyszedl-zza-biurka-i-uczyl-sie-prowadzic-prawdziwe-czolgi.html",
    "artykuly/2026-12-22/ewa-farna-szykuje-sie-do-najwiekszej-trasy-w-polsce-o-rety-areny.html",
    "artykuly/2026-12-22/prezowski-strescil-calego-dragon-balla-super-w-210-minut.html",
@@ -10,6 +15,12 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-22/fortnite-zapowiedzial-swiateczny-program-z-kim-kardashian.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-22/tworca-gry-bob-s-game-protestowal-30-dni-bo-nintendo-nie-dalo.html",
+   "artykuly/2026-12-22/w-wyborach-w-zsrr-glosowalo-ponad-100-mln-ludzi-ale-do-wyboru-byla.html",
+   "artykuly/2026-12-22/nakretka-ktora-trzyma-wirnik-helikoptera-nazywa-sie-potocznie.html",
+   "artykuly/2026-12-22/szkot-william-mcgonagall-uchodzi-za-jednego-z-najgorszych-poetow.html",
+   "artykuly/2026-12-22/w-usa-istnieje-indyczy-bowling-zamiast-kuli-toczy-sie-zamrozonego.html",
+   "artykuly/2026-12-22/piotr-wielki-zalozyl-klub-ktory-parodiowal-cerkiew-i-mial-wlasnego.html",
    "artykuly/2026-12-22/mark-twain-napisal-sprosny-tekst-o-puszczaniu-bakow-przy-krolowej.html",
    "artykuly/2026-12-22/telewizja-wenezuelskiego-wojska-puszczala-anime-bez-licencji.html",
    "artykuly/2026-12-22/nazisci-zrobili-wystawe-zdegenerowanej-sztuki-zeby-ludzie-ja-wysmiali.html",

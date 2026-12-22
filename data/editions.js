@@ -6,6 +6,230 @@ window.HYPERS_EDITIONS = {
     "luz": [
       {
         "region": "pl",
+        "published": "2026-12-22",
+        "who": "Wersow",
+        "initials": "WE",
+        "category": "Vlog",
+        "hype": 3,
+        "title": "Wersow zrobiła mukbang z Julitą. Rozmawiały o jej nowym kanale i o tym, czemu nie było jej na weselu",
+        "summary": "W siódmym odcinku vlogmasa Wersow usiadła do jedzenia z Julitą. Według opisu filmu rozmawiały o nowym kanale Julity, jej planach i o tym, dlaczego nie pojawiła się na weselu Wersow.",
+        "body": [
+          "Wersow opublikowała 22 grudnia siódmy odcinek swojego świątecznego vlogmasa. Tym razem to mukbang z Julitą, czyli rozmowa przy jedzeniu.",
+          "W opisie filmu Wersow zapowiada, że rozmawiały o nowym kanale Julity, jej planach na przyszłość i życiu, a także o tym, dlaczego Julity nie było na weselu Wersow. Tytuł podkręca to hasłem „Julita nie zaproszona na ślub do Grecji!”.",
+          "Widzowie w komentarzach chwalą przede wszystkim luźny charakter rozmowy: piszą, że dziewczyny mówią do siebie, a nie do kamery, i że obywa się bez dramy. Najpopularniejszy komentarz żartobliwie cytuje tytuł.",
+          "Około 14:15 film miał ok. 13,4 tys. wyświetleń i ponad tysiąc polubień po nieco ponad dwóch godzinach od publikacji."
+        ],
+        "sources": [
+          {
+            "name": "Wersow / YouTube",
+            "url": "https://www.youtube.com/watch?v=_CRes15LR60",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=_CRes15LR60",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/_CRes15LR60/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/_CRes15LR60/hqdefault.jpg",
+          "credit": "Wersow / YouTube",
+          "href": "https://www.youtube.com/watch?v=_CRes15LR60",
+          "alt": "Miniatura odcinka vlogmasa Wersow z Julitą",
+          "caption": "Miniatura siódmego odcinka vlogmasa Wersow, w którym rozmawia z Julitą przy jedzeniu."
+        },
+        "caption": {
+          "credit": "Wersow / YouTube",
+          "text": "To odcinek, o którym jest ten news: mukbang Wersow z Julitą z jej vlogmasa. Według opisu padają w nim pytania o nowy kanał Julity i o wesele Wersow."
+        },
+        "ig": [
+          "wersow"
+        ],
+        "insta": {
+          "tytul": "Wersow i Julita przy jedzeniu: nowy kanał i to, czemu Julity nie było na weselu",
+          "opis": "Siódmy odcinek vlogmasa Wersow to mukbang z Julitą. Widzowie chwalą, że gadają ze sobą, a nie do kamery."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-21",
+        "who": "Jake Paul",
+        "initials": "JP",
+        "category": "Boks",
+        "hype": 3,
+        "title": "Jake Paul i Cédric Doumbé usiedli twarzą w twarz przed walką w Wigilię. Widzowie: najzabawniejsze face to face",
+        "summary": "Na kanale Jake'a Paula wyszła ponad półgodzinna rozmowa z Cédrikiem Doumbé przed ich walką 24 grudnia w Dubaju. W komentarzach dominuje śmiech, a nie napięcie.",
+        "body": [
+          "Jake Paul opublikował 21 grudnia materiał „MVP Face 2 Face”, w którym siedzi naprzeciwko Cédrika Doumbé, swojego najbliższego rywala. Film trwa ok. 34 minut.",
+          "Walka odbędzie się w czwartek 24 grudnia w Coca-Cola Arena w Dubaju, a według opisu pokażą ją Amazon Prime Video i DAZN. W Dubaju trwa już tydzień walki: dzień wcześniej Paul transmitował otwarty trening.",
+          "Komentujący piszą, że to jedno z najzabawniejszych face to face, jakie widzieli, i żartują, że obaj nadawaliby się do komedii o dwóch policjantach. Część widzów wprost przyznaje, że nie wie, co właśnie obejrzała.",
+          "Około 6:15 22 grudnia materiał miał ok. 147 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Jake Paul / YouTube",
+            "url": "https://www.youtube.com/watch?v=xaSGSgH-gxo",
+            "origin": true
+          },
+          {
+            "name": "Jake Paul / YouTube (otwarty trening)",
+            "url": "https://www.youtube.com/watch?v=GDa7iE0tSq0"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=xaSGSgH-gxo",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/xaSGSgH-gxo/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/xaSGSgH-gxo/hqdefault.jpg",
+          "credit": "Jake Paul / YouTube",
+          "href": "https://www.youtube.com/watch?v=xaSGSgH-gxo",
+          "alt": "Miniatura materiału Face 2 Face Jake'a Paula i Cédrika Doumbé",
+          "caption": "Miniatura rozmowy Jake'a Paula z Cédrikiem Doumbé przed walką w Dubaju."
+        },
+        "caption": {
+          "credit": "Jake Paul / YouTube",
+          "text": "Omawiany materiał face to face z kanału Jake'a Paula. Pokazuje obu zawodników na kilka dni przed walką w Coca-Cola Arena."
+        },
+        "ig": [
+          "jakepaul"
+        ],
+        "insta": {
+          "tytul": "Jake Paul i Doumbé twarzą w twarz przed Wigilią. Ludzie zamiast napięcia mają bekę",
+          "opis": "Walka w czwartek w Dubaju. Pod rozmową widzowie piszą, że to najzabawniejsze face to face, jakie widzieli 😂"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-21",
+        "who": "Kaluch",
+        "initials": "KA",
+        "category": "Gaming",
+        "hype": 2,
+        "title": "Kaluch sprawdził świąteczne mity w GTA 6. Widzowie od razu podsunęli kolejne",
+        "summary": "W dziewiątym odcinku serii „GTA 6 Pogromcy mitów” Kaluch wziął na warsztat świąteczne mity. Pod filmem widzowie wrzucają własne pomysły do sprawdzenia.",
+        "body": [
+          "Kaluch opublikował 21 grudnia dziewiąty odcinek swojej serii „GTA 6 Pogromcy mitów”, tym razem w świątecznym wydaniu.",
+          "W komentarzach widzowie oznaczają swoje propozycje hasztagiem #mit: od tego, czy policja wstrzymuje wejście do budynku, gdy przetrzymujemy zakładników, po statek w porcie, który ma nawiązywać do GTA 4.",
+          "Około 6:15 22 grudnia film miał ok. 119 tys. wyświetleń i ponad 4,3 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "Kaluch / YouTube",
+            "url": "https://www.youtube.com/watch?v=X24qfxuoZig",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=X24qfxuoZig",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/X24qfxuoZig/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/X24qfxuoZig/hqdefault.jpg",
+          "credit": "Kaluch / YouTube",
+          "href": "https://www.youtube.com/watch?v=X24qfxuoZig",
+          "alt": "Miniatura odcinka GTA 6 Pogromcy mitów ze świątecznymi mitami",
+          "caption": "Miniatura świątecznego odcinka serii Kalucha o mitach w GTA 6."
+        },
+        "caption": {
+          "credit": "Kaluch / YouTube",
+          "text": "Omawiany odcinek serii „GTA 6 Pogromcy mitów”. To jego tematy i propozycje widzów opisujemy wyżej."
+        },
+        "ig": [
+          "kaluch_"
+        ],
+        "insta": {
+          "tytul": "Kaluch obalał świąteczne mity w GTA 6",
+          "opis": "To już 9. odcinek serii. Widzowie w komentarzach od razu podrzucili kolejne mity do sprawdzenia."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-22",
+        "who": "Arek Kopaczewski",
+        "initials": "AK",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Arek Kopaczewski zamknął świąteczne granie. Pokazał ostatni koncert z zespołem w tym roku",
+        "summary": "Arek Kopaczewski wrzucił nagranie z ostatniego grudniowego koncertu świątecznego ze swoim zespołem. Zamiast kolęd gra znane polskie i zagraniczne piosenki świąteczne.",
+        "body": [
+          "Arek Kopaczewski opublikował 22 grudnia film z ostatniego koncertu świątecznego z zespołem w grudniu 2026 roku.",
+          "W opisie wyjaśnia, że program „Na Święta” to ok. 45 minut na żywo w czteroosobowym składzie. Zamiast tradycyjnych kolęd są m.in. „Kolęda dwóch serc”, „Święty czas” i „Driving Home for Christmas”, a koncert przygotowano z myślą o jarmarkach bożonarodzeniowych i dużych scenach plenerowych.",
+          "Wokalista przypomina też, że jego piosenki i covery mają na YouTube ponad 200 mln wyświetleń, a z Rafałem Brzozowskim koncertował w USA z recitalem piosenek Zbigniewa Wodeckiego."
+        ],
+        "sources": [
+          {
+            "name": "Arek Kopaczewski / YouTube",
+            "url": "https://www.youtube.com/watch?v=3HgZa2QI508",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=3HgZa2QI508",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/3HgZa2QI508/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/3HgZa2QI508/hqdefault.jpg",
+          "credit": "Arek Kopaczewski / YouTube",
+          "href": "https://www.youtube.com/watch?v=3HgZa2QI508",
+          "alt": "Miniatura nagrania świątecznego koncertu Arka Kopaczewskiego",
+          "caption": "Miniatura filmu z ostatniego grudniowego koncertu świątecznego Arka Kopaczewskiego."
+        },
+        "caption": {
+          "credit": "Arek Kopaczewski / YouTube",
+          "text": "Omawiane nagranie z ostatniego w tym roku koncertu „Na Święta”. Opis filmu podaje program i skład zespołu."
+        },
+        "insta": {
+          "tytul": "Arek Kopaczewski zagrał ostatni świąteczny koncert w tym roku",
+          "opis": "45 minut na żywo z zespołem, zamiast kolęd świąteczne hity. Nagranie już jest na YouTube."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-21",
+        "who": "DRWAL Rębajło",
+        "initials": "DR",
+        "category": "Technologia",
+        "hype": 2,
+        "title": "DRWAL Rębajło pokazał komputer w stylu Warhammera 40k. W środku RTX 5090",
+        "summary": "DRWAL Rębajło pochwalił się PC „Ultramarine” inspirowanym Warhammerem 40k, zbudowanym przez Extreme Hardware. Pełna specyfikacja jest w opisie shorta.",
+        "body": [
+          "DRWAL Rębajło opublikował 21 grudnia shorta z komputerem „Ultramarine” inspirowanym uniwersum Warhammer 40,000. Według opisu zbudował go kanał Extreme Hardware, a pełny materiał z budowy jest u nich.",
+          "W środku pracują m.in. karta MSI GeForce RTX 5090, procesor Intel Core Ultra 9 285K, 48 GB RAM Lexar i chłodzenie wodne Alphacool. Okablowanie zrobiono na zamówienie.",
+          "Widzowie w komentarzach chwalą przede wszystkim detale obudowy."
+        ],
+        "sources": [
+          {
+            "name": "DRWAL Rębajło / YouTube",
+            "url": "https://www.youtube.com/shorts/khGxmBT2C7c",
+            "origin": true
+          },
+          {
+            "name": "Extreme Hardware / YouTube",
+            "url": "https://youtu.be/PVLUZAjIFoU"
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/khGxmBT2C7c",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/khGxmBT2C7c/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/khGxmBT2C7c/hqdefault.jpg",
+          "credit": "DRWAL Rębajło / YouTube",
+          "href": "https://www.youtube.com/shorts/khGxmBT2C7c",
+          "alt": "Kadr z shorta o komputerze Ultramarine inspirowanym Warhammerem 40k",
+          "caption": "Kadr z shorta DRWALA Rębajły o komputerze „Ultramarine”."
+        },
+        "caption": {
+          "credit": "DRWAL Rębajło / YouTube",
+          "text": "Omawiany short z komputerem w stylu Warhammera 40k. Specyfikację podajemy za opisem filmu."
+        },
+        "insta": {
+          "tytul": "DRWAL pokazał komputer zrobiony pod Warhammera 40k",
+          "opis": "Nazywa się Ultramarine, a w środku siedzi RTX 5090. Zbudowało go Extreme Hardware."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
         "published": "2026-12-21",
         "who": "Dizowskyy",
         "initials": "DZ",
@@ -261,6 +485,252 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-22",
+        "who": "Gry",
+        "initials": "BG",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Twórca gry „Bob's Game” protestował 30 dni, bo Nintendo nie dało mu narzędzi do DS-a",
+        "summary": "Robert Pelloni od 2003 lub 2004 r. robi grę, która wciąż nie wyszła. Najbardziej znany jest z 30-dniowego protestu przeciw Nintendo, które nazywał „Gantendo”.",
+        "body": [
+          "„Bob's Game” to gra RPG, nad którą niezależny twórca Robert Pelloni pracuje od 2003 lub 2004 roku. Rozgłos dało jej nie samo granie, tylko zachowanie autora.",
+          "Pelloni chciał oficjalnego zestawu narzędzi do tworzenia gier na Nintendo DS. Gdy go nie dostał, ogłosił 30-dniowy protest, potem zapowiedział własną konkurencyjną konsolę i kilka zbiórek. Według Wikipedii w tej historii był też wandalizm w sklepie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Bob%27s_Game"
+          },
+          {
+            "name": "Kotaku",
+            "url": "https://kotaku.com/updated-bobs-protest-and-bobs-game-is-over-5128206"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Bobsgame_nice_logo.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Bobsgame_nice_logo.png",
+          "credit": "Robert Pelloni / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Logo gry Bob's Game",
+          "caption": "Logo „Bob's Game”, gry Roberta Pelloniego."
+        },
+        "insta": {
+          "tytul": "Gość robi swoją grę od ponad 20 lat. Zasłynął protestem przeciw Nintendo",
+          "opis": "Robert Pelloni przez 30 dni protestował, bo Nintendo nie dało mu narzędzi do DS-a. Wołał na nich „Gantendo”."
+        },
+        "caption": {
+          "credit": "Robert Pelloni / Wikimedia Commons",
+          "text": "Logo gry, o której jest ta ciekawostka. Projekt Pelloniego jest znany bardziej z protestów niż z rozgrywki."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-22",
+        "who": "ZSRR",
+        "initials": "ZS",
+        "category": "Historia",
+        "hype": 2,
+        "title": "W wyborach w ZSRR głosowało ponad 100 mln ludzi, ale do wyboru była tylko jedna partia",
+        "summary": "Od 1936 do 1989 r. kandydatów w wyborach w Związku Radzieckim z góry wskazywała partia komunistyczna. Wyborca mógł co najwyżej zagłosować przeciw.",
+        "body": [
+          "Konstytucja ZSRR z 1936 r. obiecywała tajne, bezpośrednie i powszechne wybory. W praktyce od 1936 do 1989 r. kandydatów wcześniej wybierała partia komunistyczna.",
+          "Wyborcy mogli najwyżej głosować przeciw tym kandydatom. Głosów oddawano ponad 100 mln, ale partia do wyboru była jedna."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Elections_in_the_Soviet_Union"
+          },
+          {
+            "name": "Konstytucja ZSRR 1936 (marxists.org)",
+            "url": "https://www.marxists.org/reference/archive/stalin/works/1936/12/05.htm"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Stamp_of_USSR_1499.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Stamp_of_USSR_1499.jpg",
+          "credit": "Poczta ZSRR / Wikimedia Commons, domena publiczna",
+          "alt": "Radziecki znaczek pocztowy związany z wyborami",
+          "caption": "Znaczek poczty ZSRR wydany z okazji wyborów."
+        },
+        "insta": {
+          "tytul": "W ZSRR na wybory szło ponad 100 mln ludzi. Partia do wyboru? Jedna",
+          "opis": "Przez ponad 50 lat kandydatów z góry wskazywała partia. Można było najwyżej zagłosować przeciw."
+        },
+        "caption": {
+          "credit": "Poczta ZSRR / Wikimedia Commons",
+          "text": "Radziecki znaczek poświęcony wyborom. Pokazuje, jak państwo promowało głosowanie, w którym wynik był z góry znany."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-22",
+        "who": "Helikoptery",
+        "initials": "HE",
+        "category": "Technika",
+        "hype": 3,
+        "title": "Nakrętka, która trzyma wirnik helikoptera, nazywa się potocznie „nakrętką Jezusa”",
+        "summary": "Główna nakrętka mocująca wirnik do wału ma w lotnictwie przydomek „Jesus nut”. Żart jest prosty: jak puści, za chwilę spotkasz Jezusa.",
+        "body": [
+          "„Jesus nut” to potoczna nazwa nakrętki, która mocuje główny wirnik do wału w części helikopterów. Bez niej łopaty mogłyby po prostu zsunąć się z maszyny.",
+          "Nazwa wzięła się z czarnego humoru: jeśli ta nakrętka zawiedzie, osoby na pokładzie „wkrótce spotkają Jezusa”. Nie wiadomo, kto ją wymyślił, ale była w użyciu już w czasie wojny w Wietnamie. Awarie samej nakrętki są przy tym rzadkie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Jesus_nut"
+          },
+          {
+            "name": "SlashGear",
+            "url": "https://www.slashgear.com/1881282/jesus-nut-helicopter-explained-why-called-what-does"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Jesus_nut.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Jesus_nut.jpg",
+          "credit": "Alan Radecki Akradecki / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Nakrętka na szczycie wału wirnika helikoptera",
+          "caption": "Tak zwana „nakrętka Jezusa” na szczycie głównego wirnika helikoptera."
+        },
+        "insta": {
+          "tytul": "Ta nakrętka w helikopterze ma przydomek „nakrętka Jezusa”",
+          "opis": "Trzyma główny wirnik na wale. Piloci żartują, że jak puści, to zaraz spotkasz Jezusa."
+        },
+        "caption": {
+          "credit": "Alan Radecki Akradecki / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje dokładnie tę nakrętkę na szczycie wału wirnika. To od niej zależy, czy łopaty zostaną na miejscu."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-22",
+        "who": "Szkocja",
+        "initials": "WM",
+        "category": "Literatura",
+        "hype": 3,
+        "title": "Szkot William McGonagall uchodzi za jednego z najgorszych poetów. Widzowie rzucali w niego jajkami",
+        "summary": "McGonagall napisał ok. 200 wierszy, uznawanych za jedne z najgorszych w języku angielskim. Mimo to ludzie zapraszali go na recytacje.",
+        "body": [
+          "William McGonagall (1825–1902) z Dundee napisał ok. 200 wierszy. Wiele z nich uważa się za jedne z najgorszych w literaturze angielskiej, a on sam zupełnie nie przejmował się opiniami innych.",
+          "Mimo to zapraszano go na recytacje w całej Szkocji. Publiczność bywała złośliwa i rzucała w niego jajkami i warzywami. Rada miasta Dundee nazwała go „najlepszym złym poetą świata”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/William_McGonagall"
+          },
+          {
+            "name": "Historic UK",
+            "url": "https://www.historic-uk.com/HistoryUK/HistoryofScotland/William-McGonagall-The-bard-of-Dundee/"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/William_McGonagall.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:William_McGonagall.jpg",
+          "credit": "Parisian Photo Co, Edinburgh / Wikimedia Commons, domena publiczna",
+          "alt": "Portretowe zdjęcie Williama McGonagalla",
+          "caption": "William McGonagall, poeta z Dundee."
+        },
+        "insta": {
+          "tytul": "Ten Szkot uchodzi za jednego z najgorszych poetów w historii",
+          "opis": "Napisał ok. 200 wierszy, a publiczność rzucała w niego jajkami. Miasto i tak nazwało go najlepszym złym poetą świata."
+        },
+        "caption": {
+          "credit": "Parisian Photo Co, Edinburgh / Wikimedia Commons",
+          "text": "Portret poety, o którym jest ta ciekawostka. McGonagall występował z recytacjami w całej Szkocji."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-22",
+        "who": "USA",
+        "initials": "TB",
+        "category": "Sport",
+        "hype": 3,
+        "title": "W USA istnieje „indyczy bowling”: zamiast kuli toczy się zamrożonego indyka",
+        "summary": "Zamrożony indyk zbija butelki ustawione jak kręgle. Zabawa kojarzy się z Świętem Dziękczynienia i podobno zaczęła się w sklepowej alejce.",
+        "body": [
+          "W turkey bowlingu zamiast kuli toczy się zamrożonego indyka po śliskiej powierzchni, np. lodzie, a kręgle zastępuje 10 plastikowych butelek z płynem.",
+          "Według legendy zaczął pracownik supermarketu w Newport Beach w latach 80., który toczył indyki w alejce sklepu, a za kręgle służyły mu dwulitrowe butelki po napojach. Dziś bywa atrakcją szkolnych zbiórek jedzenia."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Turkey_bowling"
+          },
+          {
+            "name": "The Takeout",
+            "url": "https://thetakeout.com/what-is-turkey-bowling-a-thanksgiving-food-drive-sport-1848061717"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Turkey-bowl-Willowick-Ohio-2006.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Turkey-bowl-Willowick-Ohio-2006.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, CC BY 2.0",
+          "alt": "Zamrożony indyk toczony w stronę butelek ustawionych jak kręgle",
+          "caption": "Turkey bowling w Willowick w Ohio w 2006 roku."
+        },
+        "insta": {
+          "tytul": "W USA grają w kręgle… zamrożonym indykiem",
+          "opis": "Indyk zamiast kuli, butelki zamiast kręgli. Podobno zaczął to gość ze sklepu, toczący indyki po alejce."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Zdjęcie z rozgrywki turkey bowlingu w Ohio. Widać zamrożonego indyka toczonego w stronę butelek."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-22",
+        "who": "Rosja",
+        "initials": "PW",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Piotr Wielki założył klub, który parodiował Cerkiew i miał własnego „księcia-papieża”",
+        "summary": "„Wszechżartobliwy, Wszechpijany Sobór Błaznów i Trefnisiów” działał od 1692 do 1725 r. Głównie pito i balowano.",
+        "body": [
+          "Car Piotr I założył w 1692 r. klub dla najbliższych przyjaciół, nazwany „Wszechżartobliwym, Wszechpijanym Soborem Błaznów i Trefnisiów”. Działał do 1725 r., a członków było nawet ok. 200.",
+          "Klub wybierał własnego „księcia-papieża” i parodiował obrzędy prawosławne, co oczywiście kończyło się ogromnymi ilościami wódki. Kpiny z Cerkwi budziły ostrą krytykę."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/The_All-Joking,_All-Drunken_Synod_of_Fools_and_Jesters"
+          },
+          {
+            "name": "Generalist Academy",
+            "url": "https://generalist.academy/2019/08/29/all-joking-all-drunken-synod-of-fools-and-jesters/"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Lefort.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Lefort.jpg",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Portret Franza Leforta, przyjaciela Piotra Wielkiego",
+          "caption": "Franz Lefort, bliski przyjaciel Piotra Wielkiego."
+        },
+        "insta": {
+          "tytul": "Piotr Wielki miał klub do picia, który parodiował Cerkiew",
+          "opis": "Miał nawet własnego „księcia-papieża”. Działał ponad 30 lat i głównie chodziło w nim o wódkę."
+        },
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons",
+          "text": "Portret Franza Leforta, bliskiego przyjaciela Piotra Wielkiego. Ilustracja pochodzi z artykułu Wikipedii o klubie cara."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-22",
