@@ -1,5 +1,473 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-22": {
+    "date": "2026-12-22",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-21",
+        "who": "Dizowskyy",
+        "initials": "DZ",
+        "category": "Vlog",
+        "hype": 3,
+        "title": "Dizowskyy wyszedł zza biurka i uczył się prowadzić prawdziwe czołgi w Zabrzu",
+        "summary": "Dizowskyy pojechał do Muzeum Techniki Wojskowej w Zabrzu, gdzie mógł przejechać się czołgami T-34, T-55 i Leopard. Widzowie w komentarzach żartują, że pierwszy raz widzą go poza domem.",
+        "body": [
+          "Dizowskyy, znany głównie z filmów z gier, opublikował 21 grudnia materiał „Uczę się prowadzić prawdziwy czołg!”. Jak pisze w opisie, nagrał go w Muzeum Techniki Wojskowej w Zabrzu, które użyczyło maszyn. Wśród czołgów wymienia T-34, T-55 i Leoparda.",
+          "Według opisu dwie z tych maszyn prowadził po raz pierwszy i porównywał je z odpowiednikami z gry War Thunder. Film powstał we współpracy reklamowej z NVIDIA, co twórca oznaczył w opisie.",
+          "W przypiętym komentarzu Dizowskyy dziękuje muzeum za możliwość „wyjścia ze strefy komfortu sprzed biurka” i pisze, że czasu na nagranie było mało, więc nie wszystko zmieściło się w filmie. Zapowiada, że po opiniach widzów chce wyciągnąć wnioski na kolejne podobne produkcje.",
+          "Najpopularniejsze komentarze dotyczą właśnie tego, że twórcę rzadko widać poza pokojem. Część widzów prosi o więcej takich materiałów. Około 6:15 22 grudnia film miał ok. 42 tys. wyświetleń i 2,2 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "Dizowskyy / YouTube",
+            "url": "https://www.youtube.com/watch?v=T5MuMlS2_xo",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=T5MuMlS2_xo",
+        "caption": {
+          "credit": "Dizowskyy / YouTube",
+          "text": "Miniatura filmu, w którym Dizowskyy jeździ czołgami z kolekcji muzeum w Zabrzu. To nietypowy format jak na twórcę kojarzonego z grami, co widać po reakcjach widzów."
+        },
+        "insta": {
+          "tytul": "Dizowskyy wyszedł z pokoju i od razu wsiadł do czołgu",
+          "opis": "W muzeum w Zabrzu prowadził T-34, T-55 i Leoparda, a potem porównywał je z War Thunder. Widzowie: „pierwszy raz widzę go na zewnątrz” 😅"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/T5MuMlS2_xo/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/T5MuMlS2_xo/hqdefault.jpg",
+          "credit": "Dizowskyy / YouTube",
+          "href": "https://www.youtube.com/watch?v=T5MuMlS2_xo",
+          "alt": "Miniatura filmu Dizowskyy'ego o prowadzeniu czołgu",
+          "caption": "Kadr z filmu „Uczę się prowadzić prawdziwy czołg!”"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-21",
+        "who": "Ewa Farna",
+        "initials": "EF",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Ewa Farna szykuje się do największej trasy w Polsce. „O rety! Areny!” rusza w kwietniu",
+        "summary": "Ewa Farna pokazała, jak z zespołem przygotowuje się do swojej największej polskiej trasy. „O rety! Areny!” to jej pierwsza trasa halowa w Polsce, z okazji 20 lat na scenie.",
+        "body": [
+          "Ewa Farna wrzuciła 21 grudnia krótki film „O rety! Areny!”, w którym, jak pisze w opisie, przygotowuje się w biurze do swojej największej polskiej trasy. Przy okazji poleca bilety jako prezent na święta.",
+          "Według eBilet trasa „O rety! Areny!” to pierwsza halowa trasa wokalistki w Polsce i część obchodów 20-lecia jej kariery. Zaczyna się dwoma koncertami na warszawskim Torwarze 28 i 29 kwietnia 2027 r., które są już wyprzedane.",
+          "Jesienią 2027 r. Farna zagra jeszcze w Ergo Arenie (22 października), Hali Stulecia we Wrocławiu (29 października), PreZero Arenie w Gliwicach (6 listopada) i Atlas Arenie w Łodzi (26 listopada)."
+        ],
+        "sources": [
+          {
+            "name": "Ewa Farna / YouTube",
+            "url": "https://www.youtube.com/shorts/E_FjerusCqg",
+            "origin": true
+          },
+          {
+            "name": "eBilet",
+            "url": "https://www.ebilet.pl/now/ewa-farna-wyrusza-w-trase-halowa-po-polsce-gdzie-odbeda-sie-koncerty/"
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/E_FjerusCqg",
+        "caption": {
+          "credit": "Ewa Farna / YouTube",
+          "text": "Kadr z krótkiego filmu, w którym Farna zapowiada przygotowania do trasy po polskich arenach. Pierwsze dwa koncerty w Warszawie są już wyprzedane."
+        },
+        "insta": {
+          "tytul": "Ewa Farna rusza w trasę po arenach, Torwar już wyprzedany",
+          "opis": "Na 20 lat na scenie pierwsza halowa trasa w Polsce: Warszawa w kwietniu, jesienią Gdańsk, Wrocław, Gliwice i Łódź."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/E_FjerusCqg/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/E_FjerusCqg/hqdefault.jpg",
+          "credit": "Ewa Farna / YouTube",
+          "href": "https://www.youtube.com/shorts/E_FjerusCqg",
+          "alt": "Kadr z filmu Ewy Farnej o przygotowaniach do trasy",
+          "caption": "Kadr z filmu „O rety! Areny!”"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-21",
+        "who": "Prezowski",
+        "initials": "PR",
+        "category": "Anime",
+        "hype": 2,
+        "title": "Prezowski streścił całego „Dragon Balla Super” w 210 minut",
+        "summary": "Prezowski wrzucił ponad trzyipółgodzinny skrót całej fabuły „Dragon Balla Super”, łącznie z filmami o Brolym i „Super Hero”. To kolejna część jego serii streszczeń całej sagi.",
+        "body": [
+          "Prezowski opublikował 21 grudnia film „cały Dragon Ball Super w 210 minut”. W opisie zapowiada kompletny skrót serii z uwzględnieniem m.in. Broly'ego, pomarańczowego Piccolo i Gohana Beast.",
+          "W przypiętym komentarzu twórca dodaje, że to zestawienie wszystkich części „Dragon Balla Super”, łącznie z filmem „Super Hero”. Materiał trafił do jego playlisty z chronologicznym skrótem całej sagi.",
+          "Widzowie w komentarzach witają powrót twórcy i chwalą nakład pracy. Około 6:15 22 grudnia film miał ok. 12,7 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Prezowski / YouTube",
+            "url": "https://www.youtube.com/watch?v=dFKz5aQtlhU",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=dFKz5aQtlhU",
+        "caption": {
+          "credit": "Prezowski / YouTube",
+          "text": "Miniatura skrótu „Dragon Balla Super”, który trwa ok. 3,5 godziny. To najdłuższy z jego filmów streszczających sagę."
+        },
+        "insta": {
+          "tytul": "Prezowski streścił całego Dragon Balla Super w 3,5 godziny",
+          "opis": "Z Brolym, pomarańczowym Piccolo i Gohanem Beast. Idealne na święta, jak ktoś nie zna końcówki."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/dFKz5aQtlhU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/dFKz5aQtlhU/hqdefault.jpg",
+          "credit": "Prezowski / YouTube",
+          "href": "https://www.youtube.com/watch?v=dFKz5aQtlhU",
+          "alt": "Miniatura filmu Prezowskiego o Dragon Ballu Super",
+          "caption": "Kadr z filmu „cały Dragon Ball Super w 210 minut”"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-21",
+        "who": "Kałach",
+        "initials": "KA",
+        "category": "Gaming",
+        "hype": 2,
+        "title": "Kałach wylosował państwom nowe miejsca na mapie. Polska trafiła do Afryki",
+        "summary": "Kałach odpalił w Hearts of Iron 4 moda, który losowo przestawia państwa na mapie świata. Polska wylądowała w Afryce, a jej miejsce w Europie zajęły Hawaje.",
+        "body": [
+          "Kałach wrzucił 21 grudnia film „Co gdyby każde państwo trafiło w losowe miejsce?!”. Jak pisze w opisie, użył w Hearts of Iron 4 moda Randomizer, który losuje położenie państw na mapie.",
+          "W tym przebiegu Polska wylądowała w Afryce, a Hawaje zajęły jej miejsce w Europie. Twórca sprawdza, jak w takim układzie potoczy się II wojna światowa.",
+          "Widzowie w komentarzach składają mu życzenia świąteczne i podsuwają kolejne scenariusze do rozegrania. Około 6:15 22 grudnia film miał ok. 20 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Kałach / YouTube",
+            "url": "https://www.youtube.com/watch?v=Ctp2PWTMfGs",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Ctp2PWTMfGs",
+        "caption": {
+          "credit": "Kałach / YouTube",
+          "text": "Miniatura filmu z losowo przestawioną mapą świata w Hearts of Iron 4. Pokazuje główny pomysł odcinka: znane państwa w zupełnie nowych miejscach."
+        },
+        "insta": {
+          "tytul": "Kałach przestawił państwa na mapie. Polska wylądowała w Afryce",
+          "opis": "Mod w Hearts of Iron 4 losuje, gdzie kto jest, więc w Europie zamiast Polski są… Hawaje. A potem rusza II wojna światowa."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Ctp2PWTMfGs/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Ctp2PWTMfGs/hqdefault.jpg",
+          "credit": "Kałach / YouTube",
+          "href": "https://www.youtube.com/watch?v=Ctp2PWTMfGs",
+          "alt": "Miniatura filmu Kałacha z mapą Hearts of Iron 4",
+          "caption": "Kadr z filmu o losowej mapie w Hearts of Iron 4"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-21",
+        "who": "Linus Tech Tips",
+        "initials": "LT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips: Microsoft utrudnił kopie zapasowe w Windowsie, żeby sprzedać rozwiązanie",
+        "summary": "Linus Tech Tips twierdzi, że robienie kopii zapasowej PC z Windowsem kiedyś było proste, a Microsoft to utrudnił, by zarabiać. W filmie pokazuje darmowe i płatne alternatywy.",
+        "body": [
+          "Kanał Linus Tech Tips opublikował 21 grudnia film „Microsoft Broke PC Backup So They Could Sell you the Solution”. W opisie twórcy piszą, że kopia zapasowa Windowsa kiedyś była prosta, a Microsoft utrudnił ją, bo chce więcej zarabiać.",
+          "Pod filmem wymieniono omawiane programy: lokalne (m.in. Macrium Reflect Free, Veeam, Paragon, RescueZilla), chmurowe (Backblaze, Carbonite, iDrive) i hybrydowe (Acronis True Image, EaseUS Todo Backup, HexOS). Sponsorem materiału jest Meter.",
+          "Widzowie w komentarzach porównują sytuację z Time Machine na Macu, polecają własne narzędzia i narzekają na wysokie ceny dysków do domowego NAS. Około 6:15 22 grudnia film miał ok. 485 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=Jhg45kqunuE",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Jhg45kqunuE",
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "Miniatura filmu o kopiach zapasowych w Windowsie. Teza o intencjach Microsoftu to opinia twórców, a materiał przegląda programy, które mają ją zastąpić."
+        },
+        "insta": {
+          "tytul": "Linus: Microsoft zepsuł backup w Windowsie, żeby sprzedać ci rozwiązanie",
+          "opis": "Kiedyś kopia zapasowa PC była prosta. Linus Tech Tips pokazuje, czym ją teraz zastąpić, także za darmo."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Jhg45kqunuE/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Jhg45kqunuE/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=Jhg45kqunuE",
+          "alt": "Miniatura filmu Linus Tech Tips o kopiach zapasowych",
+          "caption": "Kadr z filmu o kopiach zapasowych w Windowsie"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-21",
+        "who": "Fortnite",
+        "initials": "FN",
+        "category": "Gaming",
+        "hype": 3,
+        "title": "Fortnite zapowiedział świąteczny program z Kim Kardashian",
+        "summary": "Oficjalny kanał Fortnite pokazał zapowiedź „holiday special” z Kim Kardashian w roli głównej. Krótki teaser w kilkanaście godzin przekroczył 150 tys. wyświetleń.",
+        "body": [
+          "21 grudnia oficjalny kanał Fortnite na YouTube opublikował krótki film „A holiday special. Starring Kim Kardashian. Tonight in Fortnite”. Zapowiada w nim świąteczny program w grze z Kim Kardashian w roli głównej.",
+          "Kim Kardashian ma w Fortnite własne stroje z serii Icon Series od grudnia 2025 r. Nowa zapowiedź to kolejny projekt z jej udziałem w grze.",
+          "Około 6:15 22 grudnia teaser miał ok. 158 tys. wyświetleń i 7,6 tys. polubień. Widzowie w komentarzach żartują z jej obecności w grze i porównują ją z innymi gwiazdami Fortnite."
+        ],
+        "sources": [
+          {
+            "name": "Fortnite / YouTube",
+            "url": "https://www.youtube.com/shorts/7Gtidy3FaBc",
+            "origin": true
+          },
+          {
+            "name": "Hypebeast",
+            "url": "https://hypebeast.com/2025/12/kim-kardashian-fortnite-collaboration-skims-skins-release-info"
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/7Gtidy3FaBc",
+        "caption": {
+          "credit": "Fortnite / YouTube",
+          "text": "Kadr z oficjalnego teasera świątecznego programu w Fortnite. Kim Kardashian jest w nim główną gwiazdą."
+        },
+        "insta": {
+          "tytul": "Kim Kardashian gwiazdą świątecznego programu w Fortnite",
+          "opis": "Epic wrzucił teaser „holiday special” z Kim w roli głównej. Rok temu dostała w grze własne skiny."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/7Gtidy3FaBc/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/7Gtidy3FaBc/hqdefault.jpg",
+          "credit": "Fortnite / YouTube",
+          "href": "https://www.youtube.com/shorts/7Gtidy3FaBc",
+          "alt": "Kadr z teasera Fortnite z Kim Kardashian",
+          "caption": "Kadr z teasera świątecznego programu w Fortnite"
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-22",
+        "who": "Mark Twain",
+        "initials": "MT",
+        "category": "Literatura",
+        "hype": 3,
+        "title": "Mark Twain napisał sprośny tekst o puszczaniu bąków przy królowej Elżbiecie I",
+        "summary": "„1601” to krótki tekst Twaina o rozmowie Elżbiety I z pisarzami jej epoki. Tematy: bąki i seks. Twain przyznał się do autorstwa dopiero po 26 latach.",
+        "body": [
+          "„1601” udaje fragment dziennika starego podczaszego królowej Elżbiety I. Opisuje rozmowę królowej ze sławnymi pisarzami tamtych czasów, a tematy są wyłącznie sprośne, głównie bąki i seks.",
+          "Tekst wyszedł anonimowo w 1880 r. Mark Twain oficjalnie przyznał się do niego dopiero w 1906 r. Dziś jest dostępny w domenie publicznej, m.in. w Projekcie Gutenberg."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/1601_(Mark_Twain)"
+          },
+          {
+            "name": "Project Gutenberg",
+            "url": "https://gutenberg.org/ebooks/3190"
+          }
+        ],
+        "caption": {
+          "credit": "Mark Twain / Wikimedia Commons, Public domain",
+          "text": "Strona tytułowa „1601”. Ten tekst Twain przez lata publikował bez nazwiska."
+        },
+        "insta": {
+          "tytul": "Mark Twain napisał tekst o bąkach przy królowej Elżbiecie I",
+          "opis": "Wydał go anonimowo w 1880 r., a przyznał się do niego dopiero 26 lat później."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/1601_%28Mark_Twain%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:1601_(Mark_Twain).jpg",
+          "credit": "Mark Twain / Wikimedia Commons, Public domain",
+          "alt": "Strona tytułowa tekstu 1601 Marka Twaina",
+          "caption": "Strona tytułowa „1601” Marka Twaina"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-22",
+        "who": "Wenezuela",
+        "initials": "WE",
+        "category": "Telewizja",
+        "hype": 3,
+        "title": "Telewizja wenezuelskiego wojska puszczała anime bez licencji",
+        "summary": "TVFANB to kanał należący do sił zbrojnych Wenezueli, z programami głównie o armii. Według Wikipedii nadawał też anime, do którego nie miał praw.",
+        "body": [
+          "Televisora de la Fuerza Armada Nacional Bolivariana (TVFANB) nadaje od 28 grudnia 2013 r. Należy do państwa i jest prowadzona przez firmę medialną sił zbrojnych Wenezueli, a większość programów dotyczy armii.",
+          "Między programami wojskowymi stacja emitowała jednak japońskie anime, i według Wikipedii robiła to nielegalnie, bez licencji."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Televisora_de_la_Fuerza_Armada_Nacional_Bolivariana"
+          },
+          {
+            "name": "PRODU",
+            "url": "https://www.produ.com/tecnologia/noticias/con-incorporacion-de-tecnologia-digital-se-lanzo-en-venezuela-el-canal-estatal-tv-fanb/"
+          }
+        ],
+        "caption": {
+          "credit": "Televisora de la Fuerza Armada Nacional Bolivariana / Wikimedia Commons, Public domain",
+          "text": "Logo TVFANB, wojskowej telewizji Wenezueli. To ta stacja nadawała anime bez praw."
+        },
+        "insta": {
+          "tytul": "Wojskowa telewizja w Wenezueli puszczała anime. Bez licencji",
+          "opis": "Kanał armii nadaje od 2013 r. i ma głównie programy o wojsku, ale między nimi leciało japońskie anime."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/TVFANB_Logo_2021.png",
+          "href": "https://commons.wikimedia.org/wiki/File:TVFANB_Logo_2021.png",
+          "credit": "Televisora de la Fuerza Armada Nacional Bolivariana / Wikimedia Commons, Public domain",
+          "alt": "Logo stacji TVFANB",
+          "caption": "Logo wenezuelskiej telewizji wojskowej TVFANB"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-22",
+        "who": "Niemcy",
+        "initials": "NI",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Naziści zrobili wystawę „zdegenerowanej” sztuki, żeby ludzie ją wyśmiali. Przyszły tłumy",
+        "summary": "W 1937 r. w Monachium pokazano 650 dzieł zabranych z niemieckich muzeów jako przykład sztuki „nieniemieckiej”. Wystawę obejrzało więcej osób, niż zwykłe galerie mogły marzyć.",
+        "body": [
+          "Wystawa „Entartete Kunst” trwała w Monachium od 19 lipca do 30 listopada 1937 r. Zorganizowali ją Adolf Ziegler i partia nazistowska. Pokazano 650 dzieł skonfiskowanych z niemieckich muzeów, głównie sztuki nowoczesnej.",
+          "Miała ośmieszyć te prace i stała obok oficjalnej Wielkiej Wystawy Sztuki Niemieckiej. Przyciągnęła jednak takie tłumy, o jakich zwykłe galerie w kraju mogły tylko marzyć."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Degenerate_Art_exhibition"
+          },
+          {
+            "name": "UC Santa Barbara, Dept. of History",
+            "url": "https://www.history.ucsb.edu/faculty/marcuse/classes/133c/133cproj/04proj/GinderNaziArt047.htm"
+          }
+        ],
+        "caption": {
+          "credit": "Front cover of the guide for the \"Degenerate Art Exhibition\" / Wikimedia Commons, CC BY-SA 4.0",
+          "text": "Okładka przewodnika po wystawie z 1937 r. z rzeźbą „Nowy człowiek” Otto Freundlicha, jednego z wyszydzanych artystów."
+        },
+        "insta": {
+          "tytul": "Naziści zrobili wystawę sztuki do wyśmiania. Przyszły tłumy",
+          "opis": "W 1937 r. w Monachium pokazali 650 dzieł zabranych z muzeów jako „zdegenerowane”. Frekwencja? Zwykłe galerie mogły tylko pomarzyć."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Entartete_Kunst._Ausstellungsf%C3%BChrer._Reichspropagandaleitung%2C_Amtsleitung_Kultur_1937._Heft._Degenerate_art._Exhibition_guide_cover._%22Der_neue_Mensch%22_by_Otto_Freundlich._df_dat_0005888.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Entartete_Kunst._Ausstellungsf%C3%BChrer._Reichspropagandaleitung,_Amtsleitung_Kultur_1937._Heft._Degenerate_art._Exhibition_guide_cover._%22Der_neue_Mensch%22_by_Otto_Freundlich._df_dat_0005888.jpg",
+          "credit": "Front cover of the guide for the \"Degenerate Art Exhibition\" / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Okładka przewodnika po wystawie Entartete Kunst z 1937 roku",
+          "caption": "Okładka przewodnika po wystawie „Entartete Kunst”, 1937"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-22",
+        "who": "Niemcy",
+        "initials": "NI",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "W Niemczech działa grupa, która protestuje, grając muzykę klasyczną w nieoczekiwanych miejscach",
+        "summary": "Grupa Lebenslaute łączy koncerty muzyki klasycznej z obywatelskim nieposłuszeństwem. Gra pod gołym niebem tam, gdzie nikt się tego nie spodziewa.",
+        "body": [
+          "Lebenslaute działa w Niemczech pod hasłem „muzyka klasyczna – akcja polityczna”. Kilka razy w roku urządza pokojowe koncerty-protesty, najczęściej na świeżym powietrzu w nieoczekiwanych miejscach.",
+          "W 2014 r. grupa dostała Nagrodę Pokojową Akwizgranu, razem z amerykańską organizacją Code Pink."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Lebenslaute"
+          },
+          {
+            "name": "Lebenslaute",
+            "url": "http://www.lebenslaute.net?page_id=17"
+          }
+        ],
+        "caption": {
+          "credit": "Yann Forget / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Zdjęcie grupy Lebenslaute, która łączy koncerty muzyki klasycznej z pokojowym protestem."
+        },
+        "insta": {
+          "tytul": "Ci muzycy protestują, grając klasykę tam, gdzie nikt się nie spodziewa",
+          "opis": "Niemiecka grupa Lebenslaute robi koncerty muzyki klasycznej jako pokojowe protesty. W 2014 r. dostała za to nagrodę pokojową."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/LebenLaute.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:LebenLaute.jpg",
+          "credit": "Yann Forget / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Zdjęcie grupy Lebenslaute",
+          "caption": "Grupa Lebenslaute"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-22",
+        "who": "Michael Tilson Thomas",
+        "initials": "MT",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Słynny dyrygent pomagał budować salę koncertową, którą zaprojektował jego dawny opiekun z dzieciństwa",
+        "summary": "Michael Tilson Thomas, były dyrektor San Francisco Symphony, odegrał kluczową rolę w powstaniu sali koncertowej. Zaprojektował ją człowiek, który w dzieciństwie go pilnował.",
+        "body": [
+          "Michael Tilson Thomas (1944–2026) był amerykańskim dyrygentem i kompozytorem. Kierował m.in. London Symphony Orchestra i San Francisco Symphony, a w 1987 r. założył w Miami Beach akademię orkiestrową New World Symphony.",
+          "Jak podaje Wikipedia, odegrał kluczową rolę w powstaniu sali koncertowej zaprojektowanej przez jego dawnego opiekuna z dzieciństwa."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Michael_Tilson_Thomas"
+          },
+          {
+            "name": "Encyclopedia.com",
+            "url": "http://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/michael-tilson-thomas"
+          }
+        ],
+        "caption": {
+          "credit": "Jbitman / Wikimedia Commons, Public domain",
+          "text": "Michael Tilson Thomas, dyrygent, któremu salę koncertową zaprojektował jego dawny opiekun."
+        },
+        "insta": {
+          "tytul": "Dyrygentowi salę koncertową zaprojektował jego dawny opiekun z dzieciństwa",
+          "opis": "Michael Tilson Thomas jako dziecko miał opiekuna, który został architektem. Lata później dyrygent pomagał w powstaniu sali, którą tamten zaprojektował."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/MTTKeepingScore.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:MTTKeepingScore.jpg",
+          "credit": "Jbitman / Wikimedia Commons, Public domain",
+          "alt": "Michael Tilson Thomas",
+          "caption": "Michael Tilson Thomas"
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-21": {
     "date": "2026-12-21",
     "ryby": [],

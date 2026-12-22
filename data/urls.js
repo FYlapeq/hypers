@@ -1,5 +1,22 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-22": {
+  "luz": [
+   "artykuly/2026-12-22/dizowskyy-wyszedl-zza-biurka-i-uczyl-sie-prowadzic-prawdziwe-czolgi.html",
+   "artykuly/2026-12-22/ewa-farna-szykuje-sie-do-najwiekszej-trasy-w-polsce-o-rety-areny.html",
+   "artykuly/2026-12-22/prezowski-strescil-calego-dragon-balla-super-w-210-minut.html",
+   "artykuly/2026-12-22/kalach-wylosowal-panstwom-nowe-miejsca-na-mapie-polska-trafila.html",
+   "artykuly/2026-12-22/linus-tech-tips-microsoft-utrudnil-kopie-zapasowe-w-windowsie-zeby.html",
+   "artykuly/2026-12-22/fortnite-zapowiedzial-swiateczny-program-z-kim-kardashian.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-22/mark-twain-napisal-sprosny-tekst-o-puszczaniu-bakow-przy-krolowej.html",
+   "artykuly/2026-12-22/telewizja-wenezuelskiego-wojska-puszczala-anime-bez-licencji.html",
+   "artykuly/2026-12-22/nazisci-zrobili-wystawe-zdegenerowanej-sztuki-zeby-ludzie-ja-wysmiali.html",
+   "artykuly/2026-12-22/w-niemczech-dziala-grupa-ktora-protestuje-grajac-muzyke-klasyczna.html",
+   "artykuly/2026-12-22/slynny-dyrygent-pomagal-budowac-sale-koncertowa-ktora-zaprojektowal.html"
+  ]
+ },
  "2026-12-21": {
   "luz": [
    "artykuly/2026-12-21/sylwia-lipka-sie-zareczyla-powiedziala-tak-w-nowym-jorku.html",
