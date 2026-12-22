@@ -1,0 +1,2132 @@
+{
+ "run": {
+  "date": "2026-12-22",
+  "slot": "popoludnie",
+  "generated_at": "2026-12-22T13:16:43.621Z",
+  "candidates": 104,
+  "with_free_image": 43,
+  "ready": 12
+ },
+ "status": {
+  "wiki-en:Template:Did you know": "ok 9",
+  "wiki-pl:Szablon:Czy wiesz": "ok 4",
+  "rss:Atlas Obscura": "ok 12",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 10",
+  "wiki-en:Wikipedia:Recent additions": "ok 241",
+  "rss:Mental Floss": "ok 12",
+  "rss:Smithsonian Smart News": "ok 12",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4273",
+  "drugie-zrodlo": "ok 12/35"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że mech irlandzki wcale nie jest mchem?",
+   "article": {
+    "title": "Chrząstnica kędzierzawa",
+    "url": "https://pl.wikipedia.org/wiki/Chrz%C4%85stnica_k%C4%99dzierzawa",
+    "extract": "Chrząstnica kędzierzawa, chrzęścica kędzierzawa, potocznie mech irlandzki (Chondrus crispus) – gatunek morskiego krasnorostu z rodziny Gigartinaceae."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Chondrus_crispus_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-034.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Chondrus_crispus_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-034.jpg",
+    "file": "File:Chondrus crispus - Köhler–s Medizinal-Pflanzen-034.jpg",
+    "artist": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 500,
+    "height": 595,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.ncbi.nlm.nih.gov/pubmed/23503846"
+   }
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto był założycielem ultraortodoksyjnej partii Szas?",
+   "article": {
+    "title": "Elazar Szach",
+    "url": "https://pl.wikipedia.org/wiki/Elazar_Szach",
+    "extract": "Elazar Menachem Man Szach (hebr. ‏אלעזר מנחם מן שך‎, ur. 1 stycznia 1899 w Wobolnikach, zm. 2 listopada 2001 w Tel Awiwie) – izraelski rabin ultraortodoksyjny, założyciel i duchowy przywódca partii politycznych Szas (wraz z Owadią Josefem) i Sztandar Tory."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 4.0 (File:Rabbi shah.jpg)"
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak program Sputnik wpłynął na rozwój wyścigu kosmicznego?",
+   "article": {
+    "title": "Sputnik",
+    "url": "https://pl.wikipedia.org/wiki/Sputnik",
+    "extract": "Sputnik (ros. Спутник) – seria pierwszych sztucznych satelitów Ziemi wystrzelonych przez Związek Radziecki w latach 1957-1961. Oficjalnie nazwą tą określano jedynie trzy pierwsze obiekty: PS-1, PS-2 i Obiekt D, natomiast kolejne numery (od 4 do 25) zostały przypisane przez zachodnią prasę zarówno statkom serii Korabl-Sputnik, jak i nieudanym sondom, których pierwotnego przeznaczenia ZSRR nie ujawniał.\nWyniesienie Sputnika 1 na orbitę okołoziemską 4 października 1957 roku, co zapoczątkowało wyścig kosmiczny, a także wywołało w krajach zachodnich Kryzys Sputnikowy wywołany postrzeganą przepaścią technologiczną między Stanami Zjednoczonymi a Związkiem Radzieckim."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sputnik_asm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg",
+    "file": "File:Sputnik asm.jpg",
+    "artist": "NSSDC, NASA[1]",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1094,
+    "height": 896,
+    "ok": true
+   }
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…co może być zarówno tradycyjnym podaniem ludowym, jak i współczesną legendą miejską?",
+   "article": {
+    "title": "Klechda",
+    "url": "https://pl.wikipedia.org/wiki/Klechda",
+    "extract": "Klechda – tradycyjne, niejednoznaczne określenie opowieści wywodzącej się z folkloru, stosowane przede wszystkim w odniesieniu do podań, legend i baśni. W węższym znaczeniu oznacza podanie ludowe związane z wierzeniami, obyczajami i tradycjami określonego regionu, opowiadające o jego legendarnej przeszłości, niezwykłych wydarzeniach i postaciach. Nazwa ta bywa również używana w odniesieniu do literackich opracowań tradycyjnych opowieści oraz utworów autorskich nawiązujących do ich tematyki i konwencji, a także do legend miejskich."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…gdzie Acropteryx nosi zbiorniki obronne?",
+   "article": {
+    "title": "Acropteryx",
+    "url": "https://pl.wikipedia.org/wiki/Acropteryx",
+    "extract": "Acropteryx – rodzaj chrząszczy z rodziny czarnuchowatych i podrodziny mącznikowatych, jedyny z monotypowego plemienia Acropteronini. Obejmuje 15 opisanych gatunków."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Acropteryx_-_Parque_Estadual_da_Serra_do_Mar_-_iNaturalist_99633865_%282%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Acropteryx_-_Parque_Estadual_da_Serra_do_Mar_-_iNaturalist_99633865_(2).jpeg",
+    "file": "File:Acropteryx - Parque Estadual da Serra do Mar - iNaturalist 99633865 (2).jpeg",
+    "artist": "Gilmar R. Ferreira",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1277,
+    "height": 2048,
+    "ok": true
+   }
+  },
+  {
+   "id": "c6",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kiedy po raz pierwszy użyto terminu „cyberprzestrzeń”?",
+   "article": {
+    "title": "Cyberprzestrzeń",
+    "url": "https://pl.wikipedia.org/wiki/Cyberprzestrze%C5%84",
+    "extract": "Cyberprzestrzeń (ang. cyberspace) – pojęcie odnoszące się do przestrzeni wymiany informacji i komunikacji związanej z technologiami komputerowymi, a w szerszych ujęciach do różnych doświadczeń przestrzeni powstających podczas korzystania z tych technologii. Termin stosowany jest m.in. w odniesieniu do funkcjonowania internetu oraz w fantastyce naukowej do opisu zaawansowanych środowisk cyfrowych, często związanych z pojęciem rzeczywistości wirtualnej."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c7",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kiedy zakończono wydobycie w Kopalni Węgla Kamiennego Paweł?",
+   "article": {
+    "title": "Kopalnia Węgla Kamiennego Paweł",
+    "url": "https://pl.wikipedia.org/wiki/Kopalnia_W%C4%99gla_Kamiennego_Pawe%C5%82",
+    "extract": "Kopalnia Węgla Kamiennego Paweł (do 1925 roku Godula, niem. Paulusgrube) – zlikwidowana kopalnia węgla kamiennego, która znajdowała się na terenie dzisiejszej Rudy Śląskiej w Chebziu, działała od 1847 do 1882 roku jako samodzielny zakład wydobywczy, od 1882 do 1922 roku stanowiła rejon eksploatacyjny Godula kopalni Paulus-Hohenzollern, ponownie działała samodzielnie od 1922 do 1970 roku; 1 stycznia 1971 roku została połączona z Kopalnią Węgla Kamiennego Walenty-Wawel i stanowiła Ruch II utworzonej wówczas Kopalni Węgla Kamiennego Wawel. Wydobycie węgla w rejonie dawnej kopalni Paweł zakończono w latach 90. XX wieku."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Kopalnia Pawel Chebzie Ruda Slaska.jpg)"
+  },
+  {
+   "id": "c8",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że wycieki danych mają swój „cykl życia”?",
+   "article": {
+    "title": "Wyciek danych",
+    "url": "https://pl.wikipedia.org/wiki/Wyciek_danych",
+    "extract": "Wyciek danych (ang. data breach lub data leak) – nieautoryzowane ujawnienie, rozpowszechnienie lub utrata danych osobowych. Motywacje sprawców sięgają od zysku finansowego po aktywizm polityczny, represje polityczne i szpiegostwo. Wycieki wynikają m.in."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c9",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…ile autorskich rozwiązań konstrukcyjnych Zygmunt Puławski zastosował w samolocie myśliwskim PZL P.1?",
+   "article": {
+    "title": "PZL P.1",
+    "url": "https://pl.wikipedia.org/wiki/PZL_P.1",
+    "extract": "PZL P.1 (PZL P-1) – polski prototypowy samolot myśliwski z okresu międzywojennego, zaprojektowany przez Zygmunta Puławskiego i zbudowany w Państwowych Zakładach Lotniczych w Warszawie. Był pierwszym polskim samolotem o całkowicie metalowej konstrukcji oraz pierwszą konstrukcją z rodziny myśliwców Puławskiego. Samolot wyróżniał się zastosowaniem charakterystycznego skrzydła o układzie mewim, znanego później jako „płat Puławskiego”, oraz podwozia nożycowego z amortyzatorami umieszczonymi wewnątrz kadłuba. Pierwszy prototyp oblatano w 1929 roku, a drugi w 1930 roku."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/PZL_P1_II_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:PZL_P1_II_1.jpg",
+    "file": "File:PZL P1 II 1.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 700,
+    "height": 405,
+    "ok": true
+   }
+  },
+  {
+   "id": "c10",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…które dzieło uznaje się za pierwszą polską powieść w odcinkach?",
+   "article": {
+    "title": "Powieść w odcinkach",
+    "url": "https://pl.wikipedia.org/wiki/Powie%C5%9B%C4%87_w_odcinkach",
+    "extract": "Powieść w odcinkach (także powieść serializowana) – powieść publikowana fragmentami (odcinkami) w kolejnych numerach dziennika lub czasopisma, a współcześnie również w internecie. Może być także odczytywana w odcinkach w radiu. Poszczególne części ukazują się zazwyczaj w regularnych odstępach czasu. Publikacja odcinkowa może stanowić pierwodruk utworu, poprzedzający jego wydanie książkowe, ale w tej formie udostępnia się również powieści wcześniej wydane."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Publicit%C3%A9_pour_Great_Expectations_dans_All_the_Year_Round.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Publicit%C3%A9_pour_Great_Expectations_dans_All_the_Year_Round.jpeg",
+    "file": "File:Publicité pour Great Expectations dans All the Year Round.jpeg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 896,
+    "height": 525,
+    "ok": true
+   }
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Shaggy defense: Caught committing a crime, but don't know what to do? Say it wasn't you.",
+   "article": {
+    "title": "Shaggy defense",
+    "url": "https://en.wikipedia.org/wiki/Shaggy_defense",
+    "extract": "A Shaggy defense is an informal phrase used to describe a legal defense strategy in which the defendant categorically denies any accusations with the simple defense of \"it wasn't me\", despite overwhelming evidence to the contrary. The phrase is derived from reggae musician Shaggy's 2000 single \"It Wasn't Me\", and was coined by Slate writer Josh Levin in 2008 to describe the defense tactics used by singer R. Kelly while on trial for child pornography charges."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Shaggy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Shaggy.jpg",
+    "file": "File:Shaggy.jpg",
+    "artist": "https://www.flickr.com/people/adamj4282/",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 454,
+    "height": 561,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://news.bbc.co.uk/2/hi/entertainment/1730365.stm"
+   }
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Battle for Dream Island: A web series about sentient objects competing for a grand prize. It has garnered a gigantic online following, and for 15 years, it didn't have a Wikipedia article. (See also Why was BFDI not on Wikipedia?)",
+   "article": {
+    "title": "Battle for Dream Island",
+    "url": "https://en.wikipedia.org/wiki/Battle_for_Dream_Island",
+    "extract": "Battle for Dream Island (BFDI) is an American animated web series created by twin brothers Cary and Michael Huang. A parody of the game show genre, it consists of competitions between anthropomorphic objects, with viewers voting for a character's elimination.\nThe show was first conceived in 2009, when Cary was assigned to create a fake catalogue for an algebra class, drawing a comic featuring an \"improved\" version of rock paper scissors. The twins shared the desire to adapt Cary's comics into cartoon form, which Michael attributed to his interest in digital animation."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:BFDI print.svg)"
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "The Simpsons future predictions: Everything from Trump's 2016 presidential victory 16 years before it happened to Disney's acquisition of Fox a further 19-21 years.",
+   "article": {
+    "title": "The Simpsons future predictions",
+    "url": "https://en.wikipedia.org/wiki/The_Simpsons_future_predictions",
+    "extract": "Since debuting in 1989, The Simpsons has aired over 800 episodes. Numerous episodes have received news coverage for jokes or storylines that mirrored real-world events years later. Writers and commentators attribute these occurrences to coincidence, noting that a long-running satirical show covering current events will naturally hit on future events.\nWriter Stephanie Gillis noted that because the writing staff discusses world news during pitch sessions, occasional overlaps with future headlines are bound to happen."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Rough and Ready, California: This mining town seceded from the Union in 1850, but came back three months later because they realised they couldn't celebrate Independence Day.",
+   "article": {
+    "title": "Rough and Ready, California",
+    "url": "https://en.wikipedia.org/wiki/Rough_and_Ready,_California",
+    "extract": "Rough and Ready is a census-designated place in Nevada County, California, United States. It is located west of Grass Valley, California, approximately 62 miles (100 km) from Sacramento. The population was 905 at the 2020 census. It has frequently been noted on lists of unusual place names."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Rough and Ready, California.jpg)"
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Scientific wild-ass guess: Please excuse my SWAG.",
+   "article": {
+    "title": "Scientific wild-ass guess",
+    "url": "https://en.wikipedia.org/wiki/Scientific_wild-ass_guess",
+    "extract": "Scientific wild-ass guess (SWAG) is an American English slang term meaning a rough estimate made by an expert in the field, based on experience and intuition. It is similar to the slang word guesstimate, a portmanteau of guess and estimate."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Cocksucker Blues: A Rolling Stones documentary which was banned from being shown unless the director was physically present.",
+   "article": {
+    "title": "Cocksucker Blues",
+    "url": "https://en.wikipedia.org/wiki/Cocksucker_Blues",
+    "extract": "Cocksucker Blues is an unreleased documentary film directed by the still photographer Robert Frank chronicling The Rolling Stones American Tour 1972 in support of their album Exile on Main St."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Jesús Malverde: A popular saint among drug dealers in Mexico.",
+   "article": {
+    "title": "Jesús Malverde",
+    "url": "https://en.wikipedia.org/wiki/Jes%C3%BAs_Malverde",
+    "extract": "Jesús Malverde (pronounced [xeˈsus malˈbeɾde]) born Jesús Juárez Matzo Campos, 24 December 1870 – 3 May 1909), commonly referred to as the \"generous bandit\", \"angel of the poor\", or the \"narco-saint\", was a Mexican bandit and folklore hero in the Mexican state of Sinaloa.\nHe was of Yoreme and Spanish heritage. He is a \"Robin Hood\" figure who was supposed to have stolen from the rich to give to the poor. He would steal gold coins from the wealthy residents of Culiacán, throwing his earnings into the doorways belonging to impoverished citizens which eventually earned him his name."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Effigy of Jesus Malverde.jpg)"
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Neutral Moresnet: A tiny European region – approximately 1.4 square miles (3.6 km) – that existed for a century as neutral territory between Germany and Belgium and was supposed to use Esperanto as its official language.",
+   "article": {
+    "title": "Neutral Moresnet",
+    "url": "https://en.wikipedia.org/wiki/Neutral_Moresnet",
+    "extract": "Neutral Moresnet (French pronunciation: [mɔʁɛsnɛt], [mɔʁɛsnɛ], German pronunciation: [ˈmɔʁəsnɛt], [ˌmɔʁəsˈnɛt]) was a small Belgian–Prussian condominium in western Europe that existed from 1816 to 1920 and was administered jointly by the Kingdom of the Netherlands, Belgium (after its independence in 1830) and the Kingdom of Prussia. It was 1.5km wide and 2.5km long, with an area of 3.5 square kilometres. After 1830, the territory's northernmost border point at Vaalserberg connected it to a quadripoint shared additionally with the Dutch Province of Limburg, the Prussian Rhine Province, and the Belgian Liège Province. That border point's position is currently represented by the Three-Country Point, the meeting place of the borders of Belgium, Germany, and the Netherlands."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Flag of Moresnet.svg)"
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Cardrona Bra Fence: An eccentric tourist attraction in New Zealand.",
+   "article": {
+    "title": "Cardrona Bra Fence",
+    "url": "https://en.wikipedia.org/wiki/Cardrona_Bra_Fence",
+    "extract": "The Cardrona Bra Fence is a tourist attraction in Central Otago, New Zealand. At some point between 1998 and 1999, passers-by began to attach bras to a rural fence. The fence gradually became a well known site as the number of bras grew to hundreds. The fence is located on a public road reserve, adjacent to farm property in the Cardrona Valley area southwest of Wānaka, near to Cardrona."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 2.5 (File:Cardrona bra fence.jpg)"
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Second Amendments: By day, they're vile, crooked, shady politicians. By night, they're rocking, rolling, fun-loving musicians.",
+   "article": {
+    "title": "Second Amendments",
+    "url": "https://en.wikipedia.org/wiki/Second_Amendments",
+    "extract": "The Second Amendments was a bipartisan conservative rock/country/country rock band, all of the members of which were also members of the United States House of Representatives. It featured Representatives Collin Peterson (DFL-Minnesota) on guitar and lead vocals, Thaddeus McCotter (R-Michigan) on lead guitar, Dave Weldon (R-Florida) on bass, Jon Porter (R-Nevada) on keyboards, and Kenny Hulshof (R-Missouri) on drums.  The band broke up after the 2008 elections when two of its members, Hulshof and Weldon, retired, and Porter lost his reelection bid.\nThe name is a reference to the Second Amendment to the United States Constitution as well as a previous band of Peterson's named the Amendments."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/TheSecondAmendments-CongressionalBandin2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:TheSecondAmendments-CongressionalBandin2006.jpg",
+    "file": "File:TheSecondAmendments-CongressionalBandin2006.jpg",
+    "artist": "JustinDC",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 640,
+    "height": 480,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 4,
+    "closest": "https://www.youtube.com/watch?v=B0Cs4kziENQ"
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Zipporah at the inn: God apparently tries (and fails) to kill Moses.",
+   "article": {
+    "title": "Zipporah at the inn",
+    "url": "https://en.wikipedia.org/wiki/Zipporah_at_the_inn",
+    "extract": "Zipporah at the Inn is the name given to an episode alluded to in three verses in the 4th chapter of the Book of Exodus. The much-debated passage is one of the more perplexing conundrums of the Torah due to ambiguous references through pronouns and phrases with unclear designations. Various translations of the Bible have sought to make the section clearer through a restructuring of the sentences with a more indirect, yet more straightforward, interpretation."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Weenix_Circumcision_of_son_of_Moses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Weenix_Circumcision_of_son_of_Moses.jpg",
+    "file": "File:Weenix Circumcision of son of Moses.jpg",
+    "artist": "Jan Baptist Weenix",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1234,
+    "height": 840,
+    "ok": true
+   },
+   "second_source": {
+    "name": "intertextual.bible",
+    "url": "https://intertextual.bible/text/exodus-4.24-jubilees-48.2",
+    "title": "Compare Exodus 4:24 and Jubilees 48:2 | intertextual.bible",
+    "matched": [
+     "zipporah",
+     "tries",
+     "moses"
+    ]
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Confederados: A small group of white Brazilians with roots in the southern United States.",
+   "article": {
+    "title": "Confederados",
+    "url": "https://en.wikipedia.org/wiki/Confederados",
+    "extract": "Confederados (Brazilian Portuguese: [kõfedeˈɾadus]) is the Portuguese name for Confederate immigrants, all White Southerners who fled the Southern United States during the Reconstruction era, and their Brazilian descendants. They were enticed to Brazil by offers of cheap land from Emperor Pedro II, who had hoped to gain expertise in cotton farming. The regime in Brazil had a number of features that attracted the Confederados, namely the continued legality of slavery, but also political decentralization and a relatively high commitment to free trade.\nIt is estimated that up to 20,000 American Confederates immigrated to the Empire of Brazil from the Southern United States after the American Civil War."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Festa-confederada-brasil-estados-unidos-santa-b%C3%A1rbara-doeste.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Festa-confederada-brasil-estados-unidos-santa-b%C3%A1rbara-doeste.JPG",
+    "file": "File:Festa-confederada-brasil-estados-unidos-santa-bárbara-doeste.JPG",
+    "artist": "Felipeattilio",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 600,
+    "height": 450,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "George W. Bush shoe-throwing incident: An incident where Iraqi journalist Muntadhar al-Zaidi threw a pair of shoes at George W. Bush on December 14th, 2008 during a press conference.",
+   "article": {
+    "title": "George W. Bush shoe-throwing incident",
+    "url": "https://en.wikipedia.org/wiki/George_W._Bush_shoe-throwing_incident",
+    "extract": "On 14 December 2008, Iraqi journalist Muntadhar al-Zaidi removed his shoes and threw them at United States president George W. Bush during a joint press conference with Iraqi prime minister Nouri al-Maliki in Baghdad, Iraq. Bush quickly ducked, avoiding being hit by either shoe. The second shoe collided with a U.S. flag positioned behind Bush. Al-Zaidi was subsequently grabbed and removed from the room by security."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bush_shoeing_incident.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bush_shoeing_incident.jpg",
+    "file": "File:Bush shoeing incident.jpg",
+    "artist": "U.S. Federal Government",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 360,
+    "height": 216,
+    "ok": true
+   },
+   "second_source": {
+    "name": "news.bbc.co.uk",
+    "url": "https://news.bbc.co.uk/1/hi/7782422.stm",
+    "title": "BBC NEWS | World | Middle East | Shoes thrown at Bush on Iraq trip",
+    "matched": [
+     "14",
+     "2008",
+     "george",
+     "incident",
+     "iraqi",
+     "journalist",
+     "muntadhar",
+     "zaidi",
+     "threw",
+     "shoes",
+     "december",
+     "press",
+     "conference"
+    ]
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Panotti: And you thought you had atypically large ears.",
+   "article": {
+    "title": "Panotti",
+    "url": "https://en.wikipedia.org/wiki/Panotti",
+    "extract": "The Panotti (also called Phanesii, Panotii and Panotioi, from the Greek words πᾶν and οὖς for \"all ears\") were a mythical race of people, described as possessing large ears that covered their entire bodies."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Schedel%27sche_Weltchronik-Large_ears.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Schedel%27sche_Weltchronik-Large_ears.jpg",
+    "file": "File:Schedel'sche Weltchronik-Large ears.jpg",
+    "artist": "Hartmann Schedel",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 662,
+    "height": 618,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=4:chapter=27&highlight=panotii"
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Him (1974 film): One of the most sought-after lost films is a 1974 gay porno about Jesus.",
+   "article": {
+    "title": "Him (1974 film)",
+    "url": "https://en.wikipedia.org/wiki/Him_(1974_film)",
+    "extract": "Him is a lost 1974 American gay pornographic film directed by Ed Lui (credited under the pseudonym \"Ed D. Louie\") and distributed by Hand in Hand Films. The plot follows a young gay man who develops an erotic fixation on Jesus Christ, played by mural artist Gustav \"Tava\" Von Will. After premiering at the 55th Street Playhouse in March 1974, it received mixed reviews, including a notice from Variety calling it \"brazen\". Him gained lasting notoriety when it was included in Michael Medved and Harry Medved's 1980 book The Golden Turkey Awards."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Him1974-28Mar74.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Him1974-28Mar74.jpg",
+    "file": "File:Him1974-28Mar74.jpg",
+    "artist": "The Village Voice",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1036,
+    "height": 705,
+    "ok": true
+   },
+   "second_source": {
+    "name": "melmagazine.com",
+    "url": "https://melmagazine.com/en-us/story/gay-jesus-movie-him",
+    "title": "The Amateur Detectives Obsessed With Finding ‘Him,’ the Lost Gay Jesus Porn Film",
+    "matched": [
+     "1974",
+     "films",
+     "porno",
+     "jesus"
+    ]
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Sea monk: An aquatic hallelujah.",
+   "article": {
+    "title": "Sea monk",
+    "url": "https://en.wikipedia.org/wiki/Sea_monk",
+    "extract": "The sea monk (also monk-fish or monkfish) was a sea creature found off the eastern coast of the Danish island of Zealand in 1546. It was described as a \"fish\" that outwardly resembled a human monk in his habit."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/The_Sea_Monk-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Sea_Monk-1.jpg",
+    "file": "File:The Sea Monk-1.jpg",
+    "artist": "Johannes Sluperius",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 240,
+    "height": 334,
+    "ok": true
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Gothabilly: What if Buddy Holly was goth?",
+   "article": {
+    "title": "Gothabilly",
+    "url": "https://en.wikipedia.org/wiki/Gothabilly",
+    "extract": "Gothabilly (sometimes hellbilly) is music genre influenced by rockabilly and the goth subculture. The name is a portmanteau word that combines gothic and rockabilly, first used by the Cramps in the late 1970s to describe their somber blend of rockabilly and punk rock. Since then, the term has come to describe a fashion style influenced by gothic fashion, as seen in its use of black silks, satins, lace and velvet, corsets, top hats, antique jewellery, PVC and leather."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Cramps1982-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cramps1982-07.jpg",
+    "file": "File:Cramps1982-07.jpg",
+    "artist": "Canada Jack aka Jeremy Gilbert",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 790,
+    "height": 1002,
+    "ok": true
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that Canada's first Chinese Anglican church started as a mission and night school for migrant railway workers?",
+   "article": {
+    "title": "Church of the Good Shepherd (Vancouver)",
+    "url": "https://en.wikipedia.org/wiki/Church_of_the_Good_Shepherd_(Vancouver)",
+    "extract": "The Church of the Good Shepherd (formally the Anglican Network Church of the Good Shepherd) is an Anglican church in Vancouver, British Columbia, Canada. It was the first Chinese-speaking Anglican church in Canada, remains known for serving the Chinese Canadian community in Greater Vancouver, and grew to be the largest Chinese Anglican congregation in Canada.\nThe congregation began as a mission to migrant Chinese workers in the 1880s before becoming the Good Shepherd Mission of the Anglican Diocese of New Westminster in 1892. It relocated multiple times within Vancouver as the congregation grew, reaching more than 200 members by 2008."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Anglican_Network_Church_of_the_Good_Shepherd_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Anglican_Network_Church_of_the_Good_Shepherd_(cropped).png",
+    "file": "File:Anglican Network Church of the Good Shepherd (cropped).png",
+    "artist": "Anglican Network Church of the Good Shepherd",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 1235,
+    "height": 567,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://dioceseofcanada.ca/leadership-staff/2017/6/1/the-right-reverend-stephen-leung"
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that 19th-century inventor Amanda Jones was also a poet, business leader, and Spiritualist?",
+   "article": {
+    "title": "Amanda Jones (inventor)",
+    "url": "https://en.wikipedia.org/wiki/Amanda_Jones_(inventor)",
+    "extract": "Amanda Theodosia Jones (October 19, 1835 – March 31, 1914) was an American inventor, poet, author, businesswoman, and Spiritualist. She is best known for developing the Jones Process, a vacuum method of canning devised in 1872 and covered by a series of patents the following year. The process preserved fruits and vegetables without extensive cooking and became the basis of the Woman's Canning and Preserving Company, which Jones founded in Chicago in 1890 as a business operated primarily by women. She also developed an oil burner, valves, and other mechanical devices, and later published technical writing on the use of liquid fuel."
+   },
+   "related": [
+    "Spiritualism (movement)"
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Amanda_T_Jones_1870_Geary_history_cropped_infobox.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Amanda_T_Jones_1870_Geary_history_cropped_infobox.png",
+    "file": "File:Amanda T Jones 1870 Geary history cropped infobox.png",
+    "artist": "Same as prior, cropped by me.",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1092,
+    "height": 1440,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of shoe-throwing incidents: The recurring trend of high-ranking people being attacked with shoes.",
+   "article": {
+    "title": "List of shoe-throwing incidents",
+    "url": "https://en.wikipedia.org/wiki/List_of_shoe-throwing_incidents",
+    "extract": "Shoe-throwing, showing the sole of one's shoe, or using shoes to insult are forms of protest in many parts of the world. Shoe-throwing as an insult dates back to ancient times, being mentioned in verse 10 of Psalm 60 and the similar verse 10 of Psalm 108 in the Old Testament. Modern incidents where shoes were thrown at political figures have taken place in Australia, India, Ireland, Taiwan, Hong Kong, Pakistan, the United Kingdom, the United States, and most notably the Arab world.\nPosters of former U.S. president George W. Bush's face have long appeared through the Middle East with shoes attached to them, and some people have called former secretary of state Condoleezza Rice kundara, meaning \"shoe\"."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bush_shoeing_incident.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bush_shoeing_incident.jpg",
+    "file": "File:Bush shoeing incident.jpg",
+    "artist": "U.S. Federal Government",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 360,
+    "height": 216,
+    "ok": true
+   },
+   "second_source": {
+    "name": "news.bbc.co.uk",
+    "url": "https://news.bbc.co.uk/1/hi/7782422.stm",
+    "title": "BBC NEWS | World | Middle East | Shoes thrown at Bush on Iraq trip",
+    "matched": [
+     "incidents",
+     "people",
+     "attacked",
+     "shoes"
+    ]
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bricks & Minifigs–Reckless Ben controversy: How an investigation over a $200,000 Lego Star Wars collection turned into a rabbit hole involving a lawsuit against the investigator, police corruption, and possibly the Mormon church.",
+   "article": {
+    "title": "Bricks & Minifigs–Reckless Ben controversy",
+    "url": "https://en.wikipedia.org/wiki/Bricks_%26_Minifigs%E2%80%93Reckless_Ben_controversy",
+    "extract": "In 2026, the American retail franchise Bricks & Minifigs (BAM) and YouTuber Benjamin \"Reckless Ben\" Schneider became involved in a widely publicized dispute concerning a Lego Star Wars collection consigned to a BAM franchise in Keizer, Oregon. The collection belonged to Ed Mansell and had been placed with the store in 2023. After the store changed ownership in 2024, Mansell's family, including his son Bryan, alleged that the store did not return unsold portions of the collection. The collection's value was disputed; Bryan Mansell, the franchise, and statements from BAM estimated it at $150,000 to $200,000, while store records placed it at around $100,000."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Reckless_Ben_in_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Reckless_Ben_in_2026_(cropped).jpg",
+    "file": "File:Reckless Ben in 2026 (cropped).jpg",
+    "artist": "JB films",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "width": 554,
+    "height": 738,
+    "ok": true
+   },
+   "second_source": {
+    "name": "tribune.com.pk",
+    "url": "https://tribune.com.pk/story/2610288/bricks-and-minifigs-lego-scandal-deepens-as-reckless-ben-claims-arrest-and-raises-questions-over-ceo",
+    "title": "Bricks and Minifigs Lego scandal deepens as Reckless Ben claims arrest and raises questions over CEO",
+    "matched": [
+     "200000",
+     "bricks",
+     "minifigs",
+     "reckless",
+     "controversy",
+     "investigation",
+     "collection",
+     "turned",
+     "involving",
+     "against",
+     "investigator"
+    ]
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Jerome of Sandy Cove: A man, unable to speak any language known to locals, was discovered on the beaches of Nova Scotia in 1861 with his legs cut off. He lived for fifty more years, but remains unidentified to this day.",
+   "article": {
+    "title": "Jerome of Sandy Cove",
+    "url": "https://en.wikipedia.org/wiki/Jerome_of_Sandy_Cove",
+    "extract": "Jerome (also spelled Jérôme; c. 1830s – April 15, 1912) was an unidentified man discovered on the beach of Sandy Cove, Digby, Nova Scotia, Canada, on September 8, 1863. He was found with both legs cut off to stumps, and when questioned by locals he said very little, suggesting he did not speak English or French. When asked for his name he mumbled something that resembled \"Jerome\", and so that was how he became known."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Jerome_of_Sandy_Cove.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jerome_of_Sandy_Cove.png",
+    "file": "File:Jerome of Sandy Cove.png",
+    "artist": "Daily Echo",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 301,
+    "height": 447,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://lifeasahuman.com/2011/arts-culture/history/the-story-of-jerome/"
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Windsor Swastikas: Another Canadian ice hockey team with a well-known logo.",
+   "article": {
+    "title": "Windsor Swastikas",
+    "url": "https://en.wikipedia.org/wiki/Windsor_Swastikas",
+    "extract": "The Windsor Swastikas were a Canadian ice hockey team in Windsor, Nova Scotia, from 1905–1916. Not to be confused with the Fernie Swastikas across the country in British Columbia, the “Swastikas” was chosen by them as the swastika is also a symbol of luck and success, and at the time did not have the stigma associated with the then-nonexistent Nazi Party."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Windsor_Swastikas_hockey_team_Dark_Outfits_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Windsor_Swastikas_hockey_team_Dark_Outfits_1910.jpg",
+    "file": "File:Windsor Swastikas hockey team Dark Outfits 1910.jpg",
+    "artist": "Windsor Swastikas",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 432,
+    "height": 343,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://news.bbc.co.uk/2/hi/4178643.stm"
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Oomoto: L. L. Zamenhof as kami.",
+   "article": {
+    "title": "Oomoto",
+    "url": "https://en.wikipedia.org/wiki/Oomoto",
+    "extract": "Oomoto (大本, Ōmoto; lit. \"Great Source\" or \"Great Origin\"), also known as Oomoto-kyo (大本教, Ōmoto-kyō), is a religion founded in the 1890s by Deguchi Nao (1836–1918) and Deguchi Onisaburō (1871–1948). Oomoto is typically categorized as a Shinto-based Japanese new religion. The spiritual leaders of the movement have always been women within the Deguchi family, along with Onisaburō as its founding seishi (spiritual teacher)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/%E3%81%8A%E3%81%BB%E3%82%82%E3%81%A8.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%E3%81%8A%E3%81%BB%E3%82%82%E3%81%A8.png",
+    "file": "File:おほもと.png",
+    "artist": "Gameposo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 150,
+    "height": 197,
+    "ok": true
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Uncombable hair syndrome: Not just a bad hair day.",
+   "article": {
+    "title": "Uncombable hair syndrome",
+    "url": "https://en.wikipedia.org/wiki/Uncombable_hair_syndrome",
+    "extract": "Uncombable hair syndrome (UHS) is a rare structural anomaly of the hair with a variable degree of effect. It is characterized by hair that is silvery, dry, frizzy, wiry, and impossible to comb. It was first reported in the early 20th century. UHS has several names, including pili trianguli et canaliculi (Latin), cheveux incoiffables (French), and \"spun-glass hair\"."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Scalp_hair-uncombable_hair_syndrome.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Scalp_hair-uncombable_hair_syndrome.gif",
+    "file": "File:Scalp hair-uncombable hair syndrome.gif",
+    "artist": "Hana Kathryn Cobb, Alvin Yuhico Tiu",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "width": 500,
+    "height": 274,
+    "ok": true
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Vladimiro Montesinos: Did you know that Russian revolutionary and leader of the Bolsheviks Vladimir Lenin was a CIA asset?",
+   "article": {
+    "title": "Vladimiro Montesinos",
+    "url": "https://en.wikipedia.org/wiki/Vladimiro_Montesinos",
+    "extract": "Vladimiro Lenin Ilich Montesinos Torres (Spanish pronunciation: [bla.ð̞iˌmi.ɾo ˌle.nĩn iˌlit͡ʃ mõn̪.t̪eˌsi.nos ˈt̪o.res]; born 20 May 1945) is a Peruvian former intelligence officer and lawyer who served as the head of Peru's National Intelligence Service (SIN) during the presidency of Alberto Fujimori. Montesinos, supported by the Peruvian Armed Forces, was widely regarded as the power behind the throne in Fujimori's government.\nMontesinos' career was marked by his deep connections with the U.S. Central Intelligence Agency (CIA), through which he received substantial funding ostensibly for anti-terrorism efforts. His tenure saw numerous human rights abuses and corruption scandals."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Militar_Vladimiro_Montesinos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Militar_Vladimiro_Montesinos.jpg",
+    "file": "File:Militar Vladimiro Montesinos.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 236,
+    "height": 302,
+    "ok": true
+   },
+   "second_source": {
+    "name": "newsweek.com",
+    "url": "https://www.newsweek.com/questions-and-answers-mario-vargas-llosa-150783",
+    "title": "Questions And Answers: Mario Vargas Llosa - Newsweek",
+    "matched": [
+     "vladimiro",
+     "montesinos",
+     "russian",
+     "leader",
+     "vladimir"
+    ]
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Elephant sword: Swords for elephants attached via their tusks.",
+   "article": {
+    "title": "Elephant sword",
+    "url": "https://en.wikipedia.org/wiki/Elephant_sword",
+    "extract": "An elephant sword, also called a tusk sword, is an edged weapon designed to be attached to the tip of a war elephant's tusk, normally used in pairs.\nWar elephants were used for centuries, primarily from Indian subcontinent to the Middle East, and were often armored. Made of iron or steel, elephant swords were probably used from a relatively early date. Over a thousand years ago, elephants equipped with steel-tipped tusks were reportedly effectively used in battle."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Elephant_sword_at_Met.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Elephant_sword_at_Met.jpg",
+    "file": "File:Elephant sword at Met.jpg",
+    "artist": "Station1",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 576,
+    "height": 768,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 3,
+    "closest": "https://royalarmouries.org/collection/object/object-106591"
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Hammersmith Ghost murder case: Murder is still illegal, even if you think you're being attacked by a ghost.",
+   "article": {
+    "title": "Hammersmith Ghost murder case",
+    "url": "https://en.wikipedia.org/wiki/Hammersmith_Ghost_murder_case",
+    "extract": "The Hammersmith Ghost murder case of 1804 set a legal precedent in the UK regarding self-defence: that someone could be held liable for their actions even if they were the consequence of a mistaken belief. \nNear the end of 1803, many people claimed to have seen or even been attacked by a ghost in the Hammersmith area of London, a ghost believed by locals to be the spirit of a suicide victim. On January 3, 1804, a 29-year-old excise officer named Francis Smith, a member of one of the armed patrols set up in the wake of the reports, shot and killed a bricklayer, Thomas Millwood, mistaking the white clothes of Millwood's trade for the shroud of a ghostly apparition. Smith was found guilty of murder and sentenced to death, later commuted to one year's hard labour."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Hammersmith_Ghost.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hammersmith_Ghost.PNG",
+    "file": "File:Hammersmith Ghost.PNG",
+    "artist": "The original uploader was Colonel Warden at English Wikipedia.",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1278,
+    "height": 2132,
+    "ok": true
+   },
+   "second_source": {
+    "name": "news.bbc.co.uk",
+    "url": "https://news.bbc.co.uk/2/hi/uk_news/england/london/3364467.stm",
+    "title": "BBC NEWS | England | London | The case of the murdered ghost",
+    "matched": [
+     "hammersmith",
+     "ghost",
+     "murder",
+     "still",
+     "attacked"
+    ]
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Jesus nut: Not your local Bible-thumping preacher but the bolt on the top of a helicopter that connects it to the rotor blades.",
+   "article": {
+    "title": "Jesus nut",
+    "url": "https://en.wikipedia.org/wiki/Jesus_nut",
+    "extract": "The main rotor retaining nut or mast nut, often colloquially referred to as the Jesus nut, holds the main rotor to the mast of some helicopters. The related slang term Jesus pin refers to the lock pin used to secure the retaining nut. A failure of this nut is likely to result in a crash."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Jesus_nut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jesus_nut.jpg",
+    "file": "File:Jesus nut.jpg",
+    "artist": "Alan Radecki Akradecki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1200,
+    "height": 600,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.airspacemag.com/military-aviation/legends-of-an-ocean-crossing-seaplane-180971743/"
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Turkey bowling: So much for \"don't play with your food\".",
+   "article": {
+    "title": "Turkey bowling",
+    "url": "https://en.wikipedia.org/wiki/Turkey_bowling",
+    "extract": "Turkey bowling is a sport which is based on ordinary bowling, played with a frozen turkey and 10 liquid-filled plastic beverage bottles. The turkey is bowled like a bowling ball down a smooth surface such as ice or a soap-covered sheet of painter's plastic, striking the bottles as if they were bowling pins. The sport is commonly associated with Thanksgiving.\nThe original variant involves turkey bowling in an aisle of a grocery store."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Turkey-bowl-Willowick-Ohio-2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Turkey-bowl-Willowick-Ohio-2006.jpg",
+    "file": "File:Turkey-bowl-Willowick-Ohio-2006.jpg",
+    "artist": "nieznany autor",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 640,
+    "height": 480,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.manchestereveningnews.co.uk/news/s/71/71914_protestors_cry_foul_at_turkey_bowling.html"
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bob's Game: An unreleased homebrew game of a game, in a game, within a game. The developer went on a protest against the evil corporation known as \"Gantendo\".",
+   "article": {
+    "title": "Bob's Game",
+    "url": "https://en.wikipedia.org/wiki/Bob%27s_Game",
+    "extract": "Bob's Game (stylized as \"bob's game\") is a role-playing video game under development since 2003 or 2004 by independent video game developer Robert Pelloni. The project is most notable for the erratic behaviour of its developer, whose quest to get an official SDK for the Nintendo DS eventually escalated into a 30-day protest, vandalizing a store, an announcement of a competing console, and several crowdfunding campaigns, with Pelloni intermittently giving eccentric statements and interviews."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Bobsgame_nice_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bobsgame_nice_logo.png",
+    "file": "File:Bobsgame nice logo.png",
+    "artist": "Robert Pelloni",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 512,
+    "height": 512,
+    "ok": true
+   },
+   "second_source": {
+    "name": "kotaku.com",
+    "url": "https://kotaku.com/updated-bobs-protest-and-bobs-game-is-over-5128206",
+    "title": "[Updated] Bob's Protest — and Bob's Game — is Over - Kotaku",
+    "matched": [
+     "homebrew",
+     "developer",
+     "protest",
+     "corporation",
+     "gantendo"
+    ]
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Toronto circus riot: Firefighters fought clowns and set their circus tent on fire.",
+   "article": {
+    "title": "Toronto circus riot",
+    "url": "https://en.wikipedia.org/wiki/Toronto_circus_riot",
+    "extract": "The Toronto circus riot occurred on 13 July 1855 in Fair Green, a few blocks east of the St. Lawrence Market in Toronto, in the British Province of Canada. It began as a brothel fight between American circus clowns traveling with the S. B. Howes' Star Troupe Menagerie & Circus and local firefighters associated with the Hook & Ladder company, and resulted in the firefighters destroying the circus. The Toronto Police Service was present at the riot, but, showing favoritism to members of the Orange Order, refused to identify any of the rioters."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/St._Lawrence_Market_by_Micklethwaite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:St._Lawrence_Market_by_Micklethwaite.jpg",
+    "file": "File:St. Lawrence Market by Micklethwaite.jpg",
+    "artist": "F. W. Micklethwaite",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 919,
+    "height": 651,
+    "ok": true
+   },
+   "second_source": {
+    "name": "spacing.ca",
+    "url": "https://spacing.ca/toronto/2012/10/02/the-toronto-circus-riot-of-1855-the-day-the-clowns-picked-the-wrong-toronto-brothel/",
+    "title": "The Toronto Circus Riot of 1855 — the day the clowns picked the wrong Toronto brothel - Spacing Toronto | Spacing Toronto",
+    "matched": [
+     "toronto",
+     "circus",
+     "firefighters",
+     "clowns"
+    ]
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of former counties, cities, and towns of Virginia: All the places that are no longer found in Virginia, such as Illinois County, and a few that never were (including Walton's Mountain).",
+   "article": {
+    "title": "List of former counties, cities, and towns of Virginia",
+    "url": "https://en.wikipedia.org/wiki/List_of_former_counties,_cities,_and_towns_of_Virginia",
+    "extract": "Former counties, cities, and towns of Virginia are those that existed within the English Colony of Virginia or, after statehood, the Commonwealth of Virginia, and no longer retain the same form within its boundaries. The settlements, towns, and administrative units discussed here ceased to exist in a number of ways. A number of smaller settlements became extinct due to loss of population. In time, others changed names, ascended to higher levels (or occasionally, descended to lower levels) of autonomy, or were occasionally annexed by larger nearby units."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Virginiacolony.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Virginiacolony.png",
+    "file": "File:Virginiacolony.png",
+    "artist": "nieznany autor",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "width": 600,
+    "height": 627,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6
+   }
+  },
+  {
+   "id": "c44",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of prematurely reported obituaries: Weird how much this happens.",
+   "article": {
+    "title": "List of prematurely reported obituaries",
+    "url": "https://en.wikipedia.org/wiki/List_of_prematurely_reported_obituaries",
+    "extract": "A prematurely reported obituary is an obituary of someone who was still alive at the time of publication. Examples include that of inventor and philanthropist Alfred Nobel, whose premature obituary condemning him as a \"merchant of death\" for creating military explosives may have prompted him to create the Nobel Prize; black nationalist Marcus Garvey, whose actual death may have been precipitated by reading his own obituary; and actor Abe Vigoda, who was the subject of so many death reports and rumours that a website was created to state whether he was alive or dead.\nThis article lists the recipients of incorrect death reports (not just formal obituaries) from publications, media organisations, official bodies, and widely used information sources; but not mere rumours of deaths. People who were presumed (though not categorically declared) to be dead, and joke death reports that were widel"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/John_Paul_II_Medal_of_Freedom_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:John_Paul_II_Medal_of_Freedom_2004.jpg",
+    "file": "File:John Paul II Medal of Freedom 2004.jpg",
+    "artist": "Eric Draper",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 515,
+    "height": 772,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.time.com/time/magazine/article/0,9171,998209,00.html"
+   }
+  },
+  {
+   "id": "c45",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Gary Wilson (musician): An experimental musician who sings about stalking girls and plays with duct tape, fake blood, powder, and mannequins when on stage.",
+   "article": {
+    "title": "Gary Wilson (musician)",
+    "url": "https://en.wikipedia.org/wiki/Gary_Wilson_(musician)",
+    "extract": "Gary Wilson (born October 23, 1953) is an American experimental musician and performance artist most notable for his 1977 album You Think You Really Know Me."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Gary_Wilson_%28Far_right%2C_playing_bass%29_in_his_hometown_Endicott%2C_NY_in_1971.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Gary_Wilson_(Far_right,_playing_bass)_in_his_hometown_Endicott,_NY_in_1971.jpg",
+    "file": "File:Gary Wilson (Far right, playing bass) in his hometown Endicott, NY in 1971.jpg",
+    "artist": "Bill Sloma",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 959,
+    "height": 959,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://brainwashed.com/index.php?option=com_content&task=view&id=4822&Itemid=1"
+   }
+  },
+  {
+   "id": "c46",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Piganino: Like a harpsichord, but instead of plucking strings, you're poking pigs. May not have existed, but inspired some good music anyway.",
+   "article": {
+    "title": "Piganino",
+    "url": "https://en.wikipedia.org/wiki/Piganino",
+    "extract": "The Piganino is a conjectural musical instrument using a keyboard as to produce sound from pigs by poking them. Satirical use includes further terms as in German: Schweineorgel (pig organ), French: l’orgue à cochons, and \"Hog Harmonium\", \"Swineway\" (a play on \"Steinway\"), or \"Porko Forte\" (a play on \"pianoforte\") in English."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/La_Piganino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:La_Piganino.jpg",
+    "file": "File:La Piganino.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 800,
+    "height": 602,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 5,
+    "closest": "http://www.porkopolis.org/pig_artist/piganino/"
+   }
+  },
+  {
+   "id": "c47",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Puckle gun: A gun with square bullets, to \"convince the Turks of the benefits of Christian civilization\". Appear in Assassin's Creed Rogue.",
+   "article": {
+    "title": "Puckle gun",
+    "url": "https://en.wikipedia.org/wiki/Puckle_gun",
+    "extract": "The Puckle gun (also known as the defence gun) was a primitive crew-served, manually operated flintlock revolver patented in 1718 by James Puckle (1667–1724), a British inventor, lawyer and writer. It was one of the earliest weapons to be referred to as a \"machine gun\", being called such in a 1722 shipping manifest, though its operation does not match the modern use of the term. There is no surviving evidence it was used during any combat operation or war."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Puckle_gun_advertisement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Puckle_gun_advertisement.jpg",
+    "file": "File:Puckle gun advertisement.jpg",
+    "artist": "artist not identified",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1000,
+    "height": 767,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.youtube.com/watch?v=q9Ig3LvGakE"
+   }
+  },
+  {
+   "id": "c48",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "\"Whitey on the Moon\": Not everybody was happy to see the first man on the Moon.",
+   "article": {
+    "title": "Whitey on the Moon",
+    "url": "https://en.wikipedia.org/wiki/Whitey_on_the_Moon",
+    "extract": "\"Whitey on the Moon\" is a spoken word poem by Gil Scott-Heron, released as the ninth track on his debut album Small Talk at 125th and Lenox in 1970. Accompanied by conga drums, Scott-Heron's narrative tells of medical debt, high taxes and poverty experienced at the time of the Apollo Moon landings. The poem critiques the resources spent on the space program while Black Americans were experiencing social and economic disparities at home.\n\"Whitey on the Moon\" was prominently featured in the 2018 biographical film about Neil Armstrong, First Man, and \"Whitey's on the Moon\", the second episode of HBO's 2020 television series Lovecraft Country."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Gil_Scott_Heron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Gil_Scott_Heron.jpg",
+    "file": "File:Gil Scott Heron.jpg",
+    "artist": "Robman94",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 330,
+    "height": 467,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.businessinsider.com/whitey-on-the-moon-poem-resurfaces-amid-bezos-branson-spaceflight-2021-7"
+   }
+  },
+  {
+   "id": "c49",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Koteka: An unusual traditional garment of western New Guinea, also known as the \"penis gourd\".",
+   "article": {
+    "title": "Koteka",
+    "url": "https://en.wikipedia.org/wiki/Koteka",
+    "extract": "The koteka (Mee, lit. 'clothing'), also referred to as a horim or penis gourd, is a penis sheath traditionally worn by native male inhabitants of some (mainly highland) ethnic groups in New Guinea. The koteka is normally made from a dried-out gourd, Lagenaria siceraria, although unrelated species such as pitcher-plant (Nepenthes mirabilis) are also used. The koteka is held in place by a small loop of fiber attached to the base of the koteka and placed around the scrotum. A secondary loop placed around the chest or abdomen is attached to the main body of the koteka."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Koteka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Koteka.jpg",
+    "file": "File:Koteka.jpg",
+    "artist": "The original uploader was Billga at English Wikipedia.",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 510,
+    "height": 702,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://lanitribe.github.io/katalog/"
+   }
+  },
+  {
+   "id": "c50",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Flex (singer): A Panamanian singer adopted the name “Nigga” after being told he sang like a Jamaican. Renamed himself Flex in 2009.",
+   "article": {
+    "title": "Flex (singer)",
+    "url": "https://en.wikipedia.org/wiki/Flex_(singer)",
+    "extract": "Félix Danilo Gómez Bosquez (born 29 August 1980), known by his stage name Flex (formerly Nigga), is a Panamanian reggaeton singer. He originally adopted the name  Nigga after being told by another Panamanian artist that he \"sings like a black guy from Jamaica.\" Before releasing his debut album in the United States in 2010, Flex removed references to his nickname in songs, and his albums were reissued with the new name, \"Flex\" and he permanently adopted the moniker in 2016."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Flex_cantante.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Flex_cantante.png",
+    "file": "File:Flex cantante.png",
+    "artist": "107.1 La Z",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 844,
+    "height": 809,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.panamaamerica.com.pa/ey/llamenme-flex-1009057/amp?utm_source=chatgpt.com"
+   }
+  },
+  {
+   "id": "c51",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Elections in the Soviet Union: Over 100 million votes. Only one party to vote for.",
+   "article": {
+    "title": "Elections in the Soviet Union",
+    "url": "https://en.wikipedia.org/wiki/Elections_in_the_Soviet_Union",
+    "extract": "The electoral system of the Union of Soviet Socialist Republics was varying over time, being based upon Chapter XIII of the provisional Fundamental Law of 1922, articles 9 and 10 of the 1924 Constitution and Chapter XI of the 1936 Constitution, with the electoral laws enacted in conformity with those. The Constitution and laws applied to elections in all Soviets, from the Supreme Soviet of the Soviet Union, the Union republics and  autonomous republics, through to regions, districts and towns. Voting was claimed to be secret and direct with universal suffrage. However, in practice, between 1936 and 1989, voters could vote against candidates preselected by the Communist Party only by spoiling their ballots, or by voting against the only candidate, whereas votes for the party candidates could be cast simply by submitting a blank ballot."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Stamp_of_USSR_1499.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stamp_of_USSR_1499.jpg",
+    "file": "File:Stamp of USSR 1499.jpg",
+    "artist": "Post of USSR",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 321,
+    "height": 439,
+    "ok": true
+   },
+   "second_source": {
+    "name": "marxists.org",
+    "url": "https://www.marxists.org/reference/archive/stalin/works/1936/12/05.htm",
+    "title": "Constitution (Fundamental law) of the Union of Soviet Socialist Republics",
+    "matched": [
+     "100",
+     "elections",
+     "soviet",
+     "union",
+     "votes",
+     "party"
+    ]
+   }
+  },
+  {
+   "id": "c52",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "William McGonagall: A writer widely held to be the worst poet in the English language.",
+   "article": {
+    "title": "William McGonagall",
+    "url": "https://en.wikipedia.org/wiki/William_McGonagall",
+    "extract": "William McGonagall (March 1825 – 29 September 1902) was a Scottish poet and public performer. He gained notoriety as an exceptionally poor poet (also called a poetaster) who exhibited no recognition of or concern for his peers' opinions of his work. McGonagall wrote about 200 poems, including \"The Tay Bridge Disaster\" and \"The Famous Tay Whale\", which are widely regarded as some of the worst in English literature. Groups throughout Scotland engaged him to give recitations from his work, and contemporary descriptions of these performances indicate that many listeners appreciated McGonagall's apparent skill as a comic music hall character."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/William_McGonagall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:William_McGonagall.jpg",
+    "file": "File:William McGonagall.jpg",
+    "artist": "Parisian Photo Co, Edinburgh",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 990,
+    "height": 1287,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.libraryireland.com/names/macc/mac-congail-mac-congaile.php"
+   }
+  },
+  {
+   "id": "c53",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Infernal machine (weapon): A homemade, 25-barrel volley gun made to kill the French king.",
+   "article": {
+    "title": "Infernal machine (weapon)",
+    "url": "https://en.wikipedia.org/wiki/Infernal_machine_(weapon)",
+    "extract": "The infernal machine (French: machine infernale) is a homemade 25-barrel volley gun built by Giuseppe Marco Fieschi and used in his failed assassination attempt on King Louis Philippe I of France on July 28, 1835. The original gun is now on display at the Musée des Archives Nationales in Paris, France."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Machine_infernale.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Machine_infernale.JPG",
+    "file": "File:Machine infernale.JPG",
+    "artist": "Parisette",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1024,
+    "height": 768,
+    "ok": true
+   },
+   "second_source": {
+    "name": "atlasobscura.com",
+    "url": "https://www.atlasobscura.com/articles/objects-of-intrigue-the-infernal-machine",
+    "title": "Objects of Intrigue: The Infernal Machine - Atlas Obscura",
+    "matched": [
+     "25",
+     "infernal",
+     "machine",
+     "barrel",
+     "volley",
+     "french"
+    ]
+   }
+  },
+  {
+   "id": "c54",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Crown Prince Sado: To prevent him from becoming the new monarch of Joseon Korea, his father, the king, locked him in a rice chest for eight days, killing him through dehydration.",
+   "article": {
+    "title": "Crown Prince Sado",
+    "url": "https://en.wikipedia.org/wiki/Crown_Prince_Sado",
+    "extract": "Crown Prince Sado (Korean: 사도세자; Hanja: 思悼世子; 13 February 1735 – 12 July 1762), personal name Yi Seon, also known by his temple name King Jangjo, was the second son of King Yeongjo, the 21st monarch of Joseon, and the biological father of King Jeongjo. Due to the prior death of his elder half-brother, Crown Prince Hyojang, he was the probable future monarch. However, at the age of 27, he died, most likely of dehydration and possibly of starvation, after being confined in a rice chest in the heat of summer at the order of his father. Following the establishment of the Korean Empire, he was honored as Emperor Ui."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/%EC%82%AC%EB%8F%84%EC%84%B8%EC%9E%90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%EC%82%AC%EB%8F%84%EC%84%B8%EC%9E%90.jpg",
+    "file": "File:사도세자.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 461,
+    "height": 735,
+    "ok": true
+   },
+   "second_source": {
+    "name": "historicmysteries.com",
+    "url": "https://www.historicmysteries.com/prince-sado/",
+    "title": "Prince Sado in the Rice Chest: Political Victim or Psychopath? - Historic Mysteries",
+    "matched": [
+     "crown",
+     "prince",
+     "joseon",
+     "korea",
+     "father",
+     "chest",
+     "eight",
+     "killing"
+    ]
+   }
+  },
+  {
+   "id": "c55",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Regulation of flamethrowers in the United States: No permit needed in 48 states.",
+   "article": {
+    "title": "Regulation of flamethrowers in the United States",
+    "url": "https://en.wikipedia.org/wiki/Regulation_of_flamethrowers_in_the_United_States",
+    "extract": "In the United States, flamethrowers are broadly legal for personal ownership and use. California requires a permit for the possession of a flamethrower, and only Maryland has outright banned their ownership and use. No federal laws exist regarding flamethrowers, as they are not defined as weapons under the National Firearms Act. The United States is a signatory of the Convention on Certain Conventional Weapons, protocol III of which limits military use of flamethrowers; this does not extend to civilian use."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Lieutenant_Bailey_demonstrates_the_spray_can_flamethrower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lieutenant_Bailey_demonstrates_the_spray_can_flamethrower.jpg",
+    "file": "File:Lieutenant Bailey demonstrates the spray can flamethrower.jpg",
+    "artist": "Federal Bureau of Investigation",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 629,
+    "height": 482,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6
+   }
+  },
+  {
+   "id": "c56",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "The All-Joking, All-Drunken Synod of Fools and Jesters: Started by Peter the Great, and consisted mostly of drinking and partying.",
+   "article": {
+    "title": "The All-Joking, All-Drunken Synod of Fools and Jesters",
+    "url": "https://en.wikipedia.org/wiki/The_All-Joking,_All-Drunken_Synod_of_Fools_and_Jesters",
+    "extract": "The All-Joking, All-Drunken Synod of Fools and Jesters (1692–1725) was a club founded by Peter I of Russia. The group included many of Peter's closest friends, and its activities centered mostly around drinking and reveling. The group was not without controversies; some of its parodies against the Russian Orthodox Church in particular were heavily criticized."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Lefort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lefort.jpg",
+    "file": "File:Lefort.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 413,
+    "height": 600,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 1,
+    "closest": "https://api.semanticscholar.org/CorpusID:164057552"
+   }
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "On the Road With a Relic of St. Francis of Assisi",
+   "article": {
+    "title": "On the Road With a Relic of St. Francis of Assisi",
+    "url": "https://www.atlasobscura.com/articles/st-francis-relic-tour-across-america",
+    "extract": "In late November, a cloth soaked in the blood of St. Francis of Assisi arrived in America for a cross-country road trip. To honor the 800th anniversary of the saint’s death, Franciscan Friars Charities is exhibiting the artifact at churches and missions in 11 U.S. cities, starting in Santa Barbara and ending in New York. This marks the first time the relic has left Italy and perhaps the only time "
+   },
+   "published": "Mon, 21 Dec 2026 17:06:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Ky Co Beach in Quy Nhon Dong, Vietnam",
+   "article": {
+    "title": "Ky Co Beach in Quy Nhon Dong, Vietnam",
+    "url": "https://www.atlasobscura.com/places/ky-co-beach",
+    "extract": "Wedged at the foot of towering granite mountains on the southeastern edge of the Phuong Mai peninsula, Ky Co Beach forms a secluded crescent cove where three sides of rugged stone wall off the shore from the surrounding terrain. This natural geological pocket shields the bay from open-ocean swells, creating shallow, crystal-clear turquoise waters over fine golden sand and scattered tide pools that"
+   },
+   "published": "Mon, 21 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Vértice in Madrid, Spain",
+   "article": {
+    "title": "Vértice in Madrid, Spain",
+    "url": "https://www.atlasobscura.com/places/vertice",
+    "extract": "Not every monument needs bronze muscles or a stone pedestal to make a statement. In Madrid's Salamanca district, a slender, six-meter-tall prism of light does the talking instead. Named Vértice, this striking luminous monument was inaugurated on March 18, 2026, in front of the headquarters of the Madrid Press Association. Created by Madrid-born artist Daniel Canogar, it is dedicated to journalists"
+   },
+   "published": "Mon, 21 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Corning Whistle in Corning, New York",
+   "article": {
+    "title": "Corning Whistle in Corning, New York",
+    "url": "https://www.atlasobscura.com/places/corning-whistle",
+    "extract": "Visitors to Corning, New York may know of the region's history in glassmaking and glass research. However, those same visitors may be surprised to hear a loud steam whistle at 6:45 AM, when the first shift for the glass factory workers would soon be ready. While the large factories are no more, Corning still carries on the tradition of sounding a steam whistle marking shift starts, lunchtime, and "
+   },
+   "published": "Mon, 21 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Little Sally in High Point, North Carolina",
+   "article": {
+    "title": "Little Sally in High Point, North Carolina",
+    "url": "https://www.atlasobscura.com/places/little-sally",
+    "extract": "One of seven trolls hidden through North Carolina, Sally is over 10 ft tall. She is clutching a vine-covered tree, which she wields as a scepter. Note the 'hair' is made of old furniture legs, as is fitting for the furniture capital of North America. Sally is hidden in the woods, not visible from the road, but easily accessible by a short walk."
+   },
+   "published": "Mon, 21 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Top 10 Foods of 2026",
+   "article": {
+    "title": "The Top 10 Foods of 2026",
+    "url": "https://www.atlasobscura.com/articles/the-top-10-foods-of-2026",
+    "extract": "At Gastro Obscura, we’ve been seeking out and sharing the world’s most wondrous food for almost ten years now. In that time, we’ve amassed a collection of nearly 1,400 drinks, dishes, condiments, and produce from around the globe — many of which get shared in our weekly Gastro newsletter (subscribe here). In 2026, our community loved reading about pricey melons, decadent sandwiches, wasp-based cra"
+   },
+   "published": "Fri, 18 Dec 2026 16:31:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Fort de Chartres in Prairie Du Rocher, Illinois",
+   "article": {
+    "title": "Fort de Chartres in Prairie Du Rocher, Illinois",
+    "url": "https://www.atlasobscura.com/places/fort-de-chartres",
+    "extract": "Long before Illinois became a state, French soldiers guarded the Mississippi River from a massive stone fortress known as Fort de Chartres. Established in 1720 as the seat of French government in the Illinois Country, the fort was eventually rebuilt in limestone in the 1750s after earlier wooden fortifications proved vulnerable to flooding. But even its imposing 18-foot walls couldn't withstand th"
+   },
+   "published": "Fri, 18 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Old Brick in Ste. Genevieve, Missouri",
+   "article": {
+    "title": "The Old Brick in Ste. Genevieve, Missouri",
+    "url": "https://www.atlasobscura.com/places/the-old-brick",
+    "extract": "In the heart of Sainte Geneviève, Missouri, a building rumored to be the oldest brick house west of the Mississippi River serves an unlikely regional delicacy: liver dumplings. The Old Brick House stands at the corner of Third and Market Streets, where its handmade bricks, laid in Flemish bond, have witnessed more than two centuries of the town's changing history. Traditionally dated to around 178"
+   },
+   "published": "Fri, 18 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Brunnslockspoesi in Gothenburg, Sweden",
+   "article": {
+    "title": "Brunnslockspoesi in Gothenburg, Sweden",
+    "url": "https://www.atlasobscura.com/places/brunnslockspoesi",
+    "extract": "“Manhole Cover Poetry” was started in Gothenburg in 2019 for the city’s 400th anniversary, based on the idea of ​​doing something with the manhole covers that are cast and installed across the city regularly. The aim of the project is to draw attention to the relationship between people, rain, the city, and the vital underground infrastructure that sustains society. At least 12 cities across Swede"
+   },
+   "published": "Fri, 18 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Pearl S. Buck National Historic Landmark in Perkasie, Pennsylvania",
+   "article": {
+    "title": "Pearl S. Buck National Historic Landmark in Perkasie, Pennsylvania",
+    "url": "https://www.atlasobscura.com/places/pearl-s-buck-national-historic-landmark",
+    "extract": "Purchased by Pearl S. Buck in 1934, this 1825 stone farmhouse became a radical experiment in cultural synthesis, serving as a sanctuary where she brought her deep love for China to the rolling hills of Bucks County. Inside its walls, she famously wrote The Good Earth and housed a sprawling collection of Asian art alongside traditional American antiques, reflecting the duality of her identity. More"
+   },
+   "published": "Thu, 17 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Typewriter Muse in Riverside, California",
+   "article": {
+    "title": "Typewriter Muse in Riverside, California",
+    "url": "https://www.atlasobscura.com/places/typewriter-muse",
+    "extract": "Typewriter Muse is a place with a single devotion: reconditioning manual typewriters. Visitors are greeted by the smell of fresh coffee, the symphony of tinkering from the line of workbenches in the back, and a showroom featuring row upon row of fully functional, ready to take home, vintage writing machines. Muse was founded by Bob Marshall after the death of his father. The last words his father "
+   },
+   "published": "Thu, 17 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Model of the Grand Hotel in Scarborough, England",
+   "article": {
+    "title": "Model of the Grand Hotel in Scarborough, England",
+    "url": "https://www.atlasobscura.com/places/model-of-the-grand-hotel",
+    "extract": "There’s a grand hotel in Scarborough, and inside that grand hotel is another one—only this version is small enough to fit beside the reception desk. The miniature Grand Hotel offers a curious introduction to one of Yorkshire’s most celebrated seaside landmarks, but it also provides a reminder of Scarborough’s long love affair with the British seaside. Perched on the North Sea coast, the town has b"
+   },
+   "published": "Thu, 17 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Every Major ‘Grinch’ Movie and TV Special, Ranked by Rotten Tomatoes",
+   "article": {
+    "title": "Every Major ‘Grinch’ Movie and TV Special, Ranked by Rotten Tomatoes",
+    "url": "https://www.mentalfloss.com/entertainment/grinch-movie-tv-special-adaptation-ranked-rotten-tomatoes?utm_source=RSS",
+    "extract": "There have been a few different adaptations of the Grinch, but only one truly lives up to Dr. Seuss' original story."
+   },
+   "published": "Tue, 22 Dec 2026 13:00:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Unexpected Reason the Color Green Was Chosen for the Grinch",
+   "article": {
+    "title": "The Unexpected Reason the Color Green Was Chosen for the Grinch",
+    "url": "https://www.mentalfloss.com/entertainment/movies/reason-green-chosen-for-grinch?utm_source=RSS",
+    "extract": "The Grinch wasn't always his signature shade of lime green—instead, his color came from a surprising source during the creation of 1966's 'How the Grinch Stole Christmas!'"
+   },
+   "published": "Mon, 21 Dec 2026 21:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "20 Last Minute Christmas Gift Ideas, No Shipping Required",
+   "article": {
+    "title": "20 Last Minute Christmas Gift Ideas, No Shipping Required",
+    "url": "https://www.mentalfloss.com/holidays/christmas/last-minute-christmas-gift-ideas?utm_source=RSS",
+    "extract": "Forget packages lost in snowstorms on Christmas Eve—from subscriptions to DIY options, these fun and creative gifts are sure to be a hit with even your family's Grinch."
+   },
+   "published": "Mon, 21 Dec 2026 19:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Every ‘Avengers’ Movie, Ranked by Rotten Tomatoes",
+   "article": {
+    "title": "Every ‘Avengers’ Movie, Ranked by Rotten Tomatoes",
+    "url": "https://www.mentalfloss.com/entertainment/movies/avengers-movies-ranked-rotten-tomatoes?utm_source=RSS",
+    "extract": "The latest ‘Avengers’ movie had the biggest U.S. opening weekend of any movie ever, but critics weren’t buying it."
+   },
+   "published": "Mon, 21 Dec 2026 18:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Why Do We Hang Up Christmas Stockings?",
+   "article": {
+    "title": "Why Do We Hang Up Christmas Stockings?",
+    "url": "https://www.mentalfloss.com/holidays/christmas/why-we-hang-christmas-stockings?utm_source=RSS",
+    "extract": "Why do we hang Christmas stockings? Skip the drying-laundry myth and trace the real paper trail from medieval legends to 1809 New York printmakers."
+   },
+   "published": "Mon, 21 Dec 2026 17:23:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most Popular Snack the Year You Were Born",
+   "article": {
+    "title": "The Most Popular Snack the Year You Were Born",
+    "url": "https://www.mentalfloss.com/food/most-popular-snack-year-you-were-born?utm_source=RSS",
+    "extract": "From occasional desserts to everyday sweet treats, this is 90 years of snacking."
+   },
+   "published": "Mon, 21 Dec 2026 15:00:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The World's Best Places to Visit in 2027, Ranked",
+   "article": {
+    "title": "The World's Best Places to Visit in 2027, Ranked",
+    "url": "https://www.mentalfloss.com/geography/wanderlust/world-best-places-visit-2027-ranked?utm_source=RSS",
+    "extract": "How many of these destinations have you already crossed off your travel bucket list?"
+   },
+   "published": "Mon, 21 Dec 2026 01:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "7 Christmas Traditions That Were Everywhere in the ’80s",
+   "article": {
+    "title": "7 Christmas Traditions That Were Everywhere in the ’80s",
+    "url": "https://www.mentalfloss.com/holidays/christmas/1980s-christmas-traditions?utm_source=RSS",
+    "extract": "Pre-internet days, things went a little differently on the holidays. From department store window shopping to reading the physical TV guide for Christmas movies, here are traditions we used to do in the ‘80s."
+   },
+   "published": "Sun, 20 Dec 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Where to Visit the Real-Life Dunes That Inspired Frank Herbert to Write ‘Dune’",
+   "article": {
+    "title": "Where to Visit the Real-Life Dunes That Inspired Frank Herbert to Write ‘Dune’",
+    "url": "https://www.mentalfloss.com/entertainment/movies/where-visit-real-life-dunes-inspired-frank-herbert-write-dune?utm_source=RSS",
+    "extract": "The sand that gave us Arrakis is shrinking, but you can still walk it for $5."
+   },
+   "published": "Sun, 20 Dec 2026 22:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "What Christmas Actually Looked Like in Jane Austen’s England",
+   "article": {
+    "title": "What Christmas Actually Looked Like in Jane Austen’s England",
+    "url": "https://www.mentalfloss.com/literature/authors/christmas-jane-austen-england?utm_source=RSS",
+    "extract": "Ever wondered how Lizzy Bennet and co. spent the holidays? Here’s what was typical for the Regency period of the late 18th and early 19th centuries."
+   },
+   "published": "Sun, 20 Dec 2026 19:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "5 Unconventional Christmas Movies That Aren’t Your Typical Holiday Classics",
+   "article": {
+    "title": "5 Unconventional Christmas Movies That Aren’t Your Typical Holiday Classics",
+    "url": "https://www.mentalfloss.com/entertainment/movies/unconventional-christmas-movies-aren-t-typical-holiday-classics?utm_source=RSS",
+    "extract": "Who needs another predictable holiday romance when you could have gangsters, gremlins, and a little Christmas Eve carnage?"
+   },
+   "published": "Sun, 20 Dec 2026 16:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "5 Ways Shakespeare Inspired J.R.R. Tolkien's 'The Lord of the Rings'",
+   "article": {
+    "title": "5 Ways Shakespeare Inspired J.R.R. Tolkien's 'The Lord of the Rings'",
+    "url": "https://www.mentalfloss.com/literature/books/how-shakespeare-inspired-tolkien-lord-of-rings?utm_source=RSS",
+    "extract": "Despite Tolkien's apparent lack of enthusiasm for the Bard's work, 'The Lord of the Rings' is filled with parallels to key scenes in 'Macbeth,' 'A Midsummer Night's Dream,' and more."
+   },
+   "published": "Sat, 19 Dec 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "This Fragile, 3,300-Year-Old Ostrich-Feather Fan Was Crafted for Tutankhamun Himself to Hold. It's a Rare Look at the Pharaoh's Everyday Life",
+   "article": {
+    "title": "This Fragile, 3,300-Year-Old Ostrich-Feather Fan Was Crafted for Tutankhamun Himself to Hold. It's a Rare Look at the Pharaoh's Everyday Life",
+    "url": "https://www.smithsonianmag.com/smart-news/this-fragile-3300-year-old-ostrich-feather-fan-was-crafted-for-tutankhamun-himself-to-hold-its-a-rare-look-at-the-pharaoh-everyday-life-180990095/",
+    "extract": "After a year of restoration, 3D scanning and custom mounting, the fragile ivory and gold accessory has a new home inside a nitrogen-sealed case at the Grand Egyptian Museum in Giza"
+   },
+   "published": "Mon, 21 Dec 2026 21:38:27 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Meet Roger, a 35-Year-Old Chimpanzee Who Just Made History After Becoming the First of His Species to Receive a Pacemaker",
+   "article": {
+    "title": "Meet Roger, a 35-Year-Old Chimpanzee Who Just Made History After Becoming the First of His Species to Receive a Pacemaker",
+    "url": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092/",
+    "extract": "Earlier this year, experts diagnosed the alpha male chimp with a complete heart block, which can cause cardiac arrest. Now, thanks to medical innovations and a groundbreaking procedure, Roger is back to running the show among his family group at a Florida sanctuary"
+   },
+   "published": "Mon, 21 Dec 2026 20:11:54 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "'Almost All' the Works at a Picasso Show at This French Chateau Were Fakes, Authorities Say, Pointing to a Vast European Forgery Network",
+   "article": {
+    "title": "'Almost All' the Works at a Picasso Show at This French Chateau Were Fakes, Authorities Say, Pointing to a Vast European Forgery Network",
+    "url": "https://www.smithsonianmag.com/smart-news/almost-all-the-works-at-a-picasso-show-at-this-french-chateau-were-fakes-authorities-say-pointing-to-a-vast-european-forgery-network-180990091/",
+    "extract": "During raids at homes and storage facilities this month, Belgian police seized thousands of pieces, as well as tools that could be used to fake provenance. Their investigations are building on intelligence from across the continent"
+   },
+   "published": "Mon, 21 Dec 2026 18:58:31 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Meet the Rottweiler of Raptor Dinosaurs: a Stocky, Canadian Cousin of Velociraptor That Sported a Thick, Short Snout",
+   "article": {
+    "title": "Meet the Rottweiler of Raptor Dinosaurs: a Stocky, Canadian Cousin of Velociraptor That Sported a Thick, Short Snout",
+    "url": "https://www.smithsonianmag.com/smart-news/meet-the-rottweiler-of-raptor-dinosaurs-a-stocky-canadian-cousin-of-velociraptor-that-sported-a-thick-short-snout-180990085/",
+    "extract": "Newly discovered fossils reveal additional details about Atrociraptor marshalli, a carnivore about as big as a medium-size dog that lived in what's now Alberta roughly 70 million years ago"
+   },
+   "published": "Mon, 21 Dec 2026 16:35:33 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Did the Vikings Make It All the Way to Cuba? A Possible Shipwreck Could Reveal a Lost Chapter of History",
+   "article": {
+    "title": "Did the Vikings Make It All the Way to Cuba? A Possible Shipwreck Could Reveal a Lost Chapter of History",
+    "url": "https://www.smithsonianmag.com/smart-news/did-the-vikings-make-it-all-the-way-to-cuba-a-possible-shipwreck-could-reveal-a-lost-chapter-of-history-180990089/",
+    "extract": "Archaeologists have known about the wreck since the 1950s, but the Cuban Revolution and the country's current fuel shortage have stalled excavations"
+   },
+   "published": "Mon, 21 Dec 2026 15:23:54 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "See the World's Smallest Christmas Tree, a Single Molecule Made of 56 Atoms That Twinkles Thanks to Quantum Physics",
+   "article": {
+    "title": "See the World's Smallest Christmas Tree, a Single Molecule Made of 56 Atoms That Twinkles Thanks to Quantum Physics",
+    "url": "https://www.smithsonianmag.com/smart-news/see-the-worlds-smallest-christmas-tree-a-single-molecule-made-of-56-atoms-that-twinkles-thanks-to-quantum-physics-180990086/",
+    "extract": "The Christmascene molecule can only be seen with specialized tools. Changing the voltage between a microscope's tip and the structure can reveal different quantum states, which, when each is represented by a distinct color, make the tiny tree \"light up\""
+   },
+   "published": "Mon, 21 Dec 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
+   "article": {
+    "title": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
+    "url": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
+    "extract": "Set to open its first gallery in late 2027, the Yuge Yugeen Bharat National Museum will surpass the Louvre and the British Museum in display space, drawing its collection of roughly 1.8 million artifacts from across the country"
+   },
+   "published": "Fri, 18 Dec 2026 21:53:20 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914",
+   "article": {
+    "title": "The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914",
+    "url": "https://www.smithsonianmag.com/smart-news/the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bird-extinct-marking-its-first-avian-extinction-since-1914-180990084/",
+    "extract": "Hundreds of thousands of Eskimo curlews once flew the skies above North, Central and South America. But the last confirmed one was spotted in 1963 when it was accidentally shot in Barbados"
+   },
+   "published": "Fri, 18 Dec 2026 19:36:48 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
+   "article": {
+    "title": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
+    "url": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/",
+    "extract": "The blockbuster game will be preserved among 25,000 other video game-related items, as well as archival works by the likes of Colette, Hugo, Mozart and Proust"
+   },
+   "published": "Fri, 18 Dec 2026 18:52:32 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Cut Marks on Neanderthal Bones Hinted to Scientists That Our Extinct Cousins Practiced Cannibalism. Was That Interpretation Wrong?",
+   "article": {
+    "title": "Cut Marks on Neanderthal Bones Hinted to Scientists That Our Extinct Cousins Practiced Cannibalism. Was That Interpretation Wrong?",
+    "url": "https://www.smithsonianmag.com/smart-news/cut-marks-on-neanderthal-bones-hinted-to-scientists-that-our-extinct-cousins-practiced-cannibalism-was-that-interpretation-wrong-180990074/",
+    "extract": "Researchers found major differences between cut marks on Neanderthal and reindeer bones, suggesting the ancient humans may have defleshed their dead as a cultural practice, rather than for nutritional purposes"
+   },
+   "published": "Fri, 18 Dec 2026 17:35:54 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Naked Mole-Rats Just Got Weirder. The Wrinkly, Hairless Critters Can Breathe Partly Through Their Skin Throughout Their Lives",
+   "article": {
+    "title": "Naked Mole-Rats Just Got Weirder. The Wrinkly, Hairless Critters Can Breathe Partly Through Their Skin Throughout Their Lives",
+    "url": "https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/",
+    "extract": "Skin breathing is rare in mammals, especially in adults, in which the form of respiration typically accounts for less than 1 percent of gas exchange. Naked mole-rats seem to defy scientists' understanding of mammalian physiology"
+   },
+   "published": "Fri, 18 Dec 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c92",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Researchers Went Looking for a Lost Air Force Jet at the Bottom of Lake Superior. They Found a 145-Year-Old Shipwreck Instead",
+   "article": {
+    "title": "Researchers Went Looking for a Lost Air Force Jet at the Bottom of Lake Superior. They Found a 145-Year-Old Shipwreck Instead",
+    "url": "https://www.smithsonianmag.com/smart-news/researchers-went-looking-for-a-lost-air-force-jet-at-the-bottom-of-lake-superior-they-stumbled-on-a-145-year-old-shipwreck-instead-180990076/",
+    "extract": "While searching for an F-101 Voodoo Air Force jet that crashed into Lake Superior in 1962, researchers came across the wreck of the \"Tom Boy,\" a 50-foot-long wooden schooner that slipped beneath the waves in 1880"
+   },
+   "published": "Fri, 18 Dec 2026 13:25:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c93",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Jak naziści używali kina, by uzasadnić przymusową sterylizację",
+   "article": {
+    "title": "Jak naziści używali kina, by uzasadnić przymusową sterylizację",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/17/obled-w-breslau-zbrodnia-w-imie-czystosci-rasy/",
+    "extract": "Reżim dociera już ze swoimi radiowymi audycjami do niemal każdego domu w Niemczech. Ale Goebbels kocha też film i kino. Kochają je też Niemcy. Ta wciąż nowa rozrywka przyciąga miliony. Państwo wyposaża w projektory sale konferencyjne podległych mu przedsiębiorstw. Dostają je również organizacje partyjne. Ludzie bardzo chętnie przychodzą na seanse nie tylko do kin. W […] The post Jak naziści używal"
+   },
+   "published": "Thu, 17 Dec 2026 15:02:20 +0000",
+   "image": null
+  },
+  {
+   "id": "c94",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+   "article": {
+    "title": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/06/krol-leopold-ii-jak-belgijski-monarcha-zdobyl-prywatna-kolonie-w-afryce/",
+    "extract": "Pod płaszczykiem niesienia pomocy humanitarnej i cywilizowania Afryki Leopold II stworzył własne kolonialne imperium. W realizacji jego ambicji ważną rolę odegrali Brytyjczycy. Dlaczego Londyn przez lata przymykał oko na zbrodnie popełniane w Kongu? The post Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce? first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 06 Dec 2026 11:38:16 +0000",
+   "image": null
+  },
+  {
+   "id": "c95",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+   "article": {
+    "title": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/mroczne-poczatki-ameryki-co-zastali-pasazerowie-mayflower/",
+    "extract": "W listopadzie 1620 roku do wybrzeży Ameryki dotarł słynny statek Mayflower. Zamiast tętniących życiem indiańskich osad angielscy pielgrzymi zastali opuszczone domy, puste pola i ludzkie szczątki. Zaledwie kilka lat wcześniej Europejczycy opisywali tę krainę jako raj na ziemi. Co się wydarzyło? The post Mroczne początki Ameryki. Co zastali pasażerowie Mayflower? first appeared on CiekawostkiHistory"
+   },
+   "published": "Sat, 05 Dec 2026 17:19:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c96",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+   "article": {
+    "title": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/seks-zakazany-przez-kosciol-kiedy-malzonkowie-musieli-zachowac-wstrzemiezliwosc/",
+    "extract": "W średniowieczu nawet małżonkowie nie mogli cieszyć się pełną swobodą w sypialni. Kościół określał, kiedy, w jaki sposób i w jakim celu wolno było współżyć. Lista zakazów i zaleceń była tak długa, że według niektórych historyków okresy wstrzemięźliwości mogły obejmować nawet osiem miesięcy w roku. The post Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość? first appe"
+   },
+   "published": "Sat, 05 Dec 2026 10:43:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c97",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+   "article": {
+    "title": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/cia-pomogla-zestrzelic-samolot-z-misjonarzami-potem-probowala-ukryc-prawde/",
+    "extract": "W kwietniu 2001 roku nad amazońską dżunglą doszło do tragedii. W ramach walki z przemytem narkotyków zestrzelono samolot, którym podróżowała rodzina amerykańskich misjonarzy. Początkowo CIA przedstawiała zdarzenie jako nieszczęśliwy wyjątek w doskonale prowadzonej operacji. W rzeczywistości za tragedią kryła się znacznie mroczniejsza historia. The post CIA pomogła zestrzelić samolot z misjonarzami"
+   },
+   "published": "Fri, 04 Dec 2026 17:19:37 +0000",
+   "image": null
+  },
+  {
+   "id": "c98",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+   "article": {
+    "title": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/sowieckie-wyzwolenie-kulisy-agresji-na-polske-w-1939-roku/",
+    "extract": "17 września 1939 roku Armia Czerwona wkroczyła na terytorium Polski bez wypowiedzenia wojny. Sowiecka propaganda przedstawiała agresję jako misję wyzwoleńczą, która miała przynieść ludności pokój i bezpieczeństwo. Jednak już na kilka dni przed przekroczeniem polskiej granicy Stalin dysponował potężnymi siłami przygotowanymi do inwazji. Jak wyglądały kulisy tej rzekomo pokojowej operacji? The post "
+   },
+   "published": "Fri, 04 Dec 2026 16:40:05 +0000",
+   "image": null
+  },
+  {
+   "id": "c99",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+   "article": {
+    "title": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/29/krwawa-sched%d0%b0-po-karolu-wielkim-bratobojcza-bitwa-pod-fontenoy/",
+    "extract": "„Ludwik Pobożny zmarł 20 czerwca 840 roku. Niemal dokładnie rok później jego synowie próbowali wzajemnie się pozabijać. Wszystko, co próbował zbudować, zostało zniweczone, a kruki i wilki ucztowały na ciałach Franków”. Ten cytat idealnie oddaje kontekst bitwy pod Fontenoy. The post Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 29 Nov 2026 14:54:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c100",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c101",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c102",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c103",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c104",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  }
+ ]
+}
