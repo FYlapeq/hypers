@@ -1,5 +1,398 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-23": {
+    "date": "2026-12-23",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-22",
+        "who": "Blowek",
+        "initials": "BL",
+        "category": "Jedzenie",
+        "hype": 3,
+        "title": "Blowek i Łatwogang zrobili trzy wigilie: tanią, średnią i od Magdy Gessler",
+        "summary": "Blowek i Łatwogang przetestowali wigilijne dania w trzech wersjach cenowych, w tym najdroższej od Magdy Gessler. Ich zadaniem było zgadnąć, co ile kosztowało.",
+        "body": [
+          "Na kanale Blowka pojawił się świąteczny odcinek nagrany z Piotrem, czyli Łatwogangiem. Duet przygotował wigilię „razy trzy”: tanią, średnią i bardzo drogą, z daniami od Magdy Gessler.",
+          "Jak piszą w opisie filmu, zadaniem obu było odgadnąć, ile kosztowała każda wersja, i sprawdzić, czy drogie naprawdę znaczy lepsze.",
+          "Film trwa 24 minuty. W komentarzach widzowie dziwili się m.in. sushi na wigilijnym stole i porównywali ceny ryby po grecku. We wtorek wieczorem odcinek miał ok. 106 tys. wyświetleń (odczyt 23.12, 6:16)."
+        ],
+        "sources": [
+          {
+            "name": "Blowek / YouTube",
+            "url": "https://www.youtube.com/watch?v=fAF27m0wXg4",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=fAF27m0wXg4",
+        "caption": {
+          "credit": "Blowek / YouTube",
+          "text": "Miniatura odcinka, w którym Blowek i Łatwogang porównują trzy wersje wigilii. To z tego filmu pochodzą wszystkie informacje w newsie."
+        },
+        "insta": {
+          "tytul": "Blowek i Łatwogang zjedli trzy wigilie. Najdroższa była od Magdy Gessler",
+          "opis": "Tania, średnia i bardzo droga. Mieli zgadnąć, co ile kosztowało i czy drożej znaczy lepiej 🎄"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/fAF27m0wXg4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/fAF27m0wXg4/hqdefault.jpg",
+          "credit": "Blowek / YouTube",
+          "href": "https://www.youtube.com/watch?v=fAF27m0wXg4",
+          "alt": "Miniatura filmu Blowka o tanich i drogich daniach wigilijnych",
+          "caption": "Kadr z filmu Blowka z Łatwogangiem o daniach wigilijnych."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-22",
+        "who": "Jake Paul",
+        "initials": "JP",
+        "category": "Kariera",
+        "hype": 3,
+        "title": "Jake Paul wyreżyserował swoją pierwszą reklamę telewizyjną. Zagrała w niej obsada „Ekipy”",
+        "summary": "Jake Paul pokazał pierwszą reklamę, którą sam wyreżyserował. Wystąpili w niej m.in. Jeremy Piven, Adrian Grenier i Kevin Dillon z serialu „Ekipa” (Entourage) oraz Tony Romo.",
+        "body": [
+          "Jake Paul opublikował na YouTube film „I Directed My First TV Commercial”. Jak pisze w opisie, tym razem stanął za kamerą jako reżyser.",
+          "Spot promuje aplikację Betr, którą Paul współtworzy. W obsadzie są m.in. były rozgrywający NFL Tony Romo, Ashton Hall, Johnny Manziel oraz Jeremy Piven, Adrian Grenier i Kevin Dillon, znani z serialu HBO „Ekipa”.",
+          "W komentarzach widzowie najczęściej wspominają właśnie „Ekipę” i proszą o nowy sezon serialu. Film miał ponad milion wyświetleń w ok. 12 godzin (odczyt 23.12, 6:16).",
+          "Reklama pojawiła się w tygodniu walki: 24 grudnia Paul zmierzy się w Dubaju z Cédrikiem Doumbé."
+        ],
+        "sources": [
+          {
+            "name": "Jake Paul / YouTube",
+            "url": "https://www.youtube.com/watch?v=K2Bsh9ku8ls",
+            "origin": true
+          },
+          {
+            "name": "Jake Paul / YouTube (konferencja w Dubaju)",
+            "url": "https://www.youtube.com/watch?v=lG2NgQzLimc"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=K2Bsh9ku8ls",
+        "caption": {
+          "credit": "Jake Paul / YouTube",
+          "text": "Miniatura filmu, w którym Jake Paul pokazuje kulisy i efekt swojej pierwszej reklamy jako reżyser. Obsadę i reklamowaną aplikację podał sam w opisie."
+        },
+        "ig": [
+          "jakepaul"
+        ],
+        "insta": {
+          "tytul": "Jake Paul wyreżyserował reklamę i ściągnął do niej obsadę „Ekipy”",
+          "opis": "Piven, Grenier i Dillon znowu razem, plus Tony Romo. Fani w komentarzach chcą już tylko nowego sezonu serialu."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/K2Bsh9ku8ls/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/K2Bsh9ku8ls/hqdefault.jpg",
+          "credit": "Jake Paul / YouTube",
+          "href": "https://www.youtube.com/watch?v=K2Bsh9ku8ls",
+          "alt": "Miniatura filmu Jake'a Paula o jego pierwszej reklamie",
+          "caption": "Kadr z filmu Jake'a Paula o reżyserowaniu reklamy."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-22",
+        "who": "wiliextreme",
+        "initials": "WE",
+        "category": "Gry",
+        "hype": 4,
+        "title": "wiliextreme zrecenzował GTA 6: „najlepsze i najgorsze GTA, w jakie grałem”",
+        "summary": "wiliextreme opublikował recenzję GTA 6 bez spoilerów. Chwali świat gry, ale krytykuje drugą połowę fabuły i misje, które jego zdaniem „przechodzą się same”.",
+        "body": [
+          "Na kanale wiliextreme ukazała się 26-minutowa recenzja GTA 6 bez spoilerów. W opisie autor podsumował grę jednym zdaniem: to dla niego najlepsze i najgorsze GTA, w jakie grał.",
+          "Z rozdziałów filmu wynika, co omawia: świat gry, pogodę i kryjówki, ale też „słabe wykorzystanie mapy”, dobry początek i słaby koniec fabuły, zbyt częste checkpointy oraz misje, które „przechodzą się same”. Na końcu porównuje oceny krytyków i graczy na Metacritic i wystawia własną.",
+          "W przypiętym komentarzu dopisał sprostowania: grał na Xbox Series X, gdzie gra trzymała zwykle 30 klatek, a w pościgach spadała do 20–25. Wytknął też, że można nosić tylko dwie duże bronie.",
+          "Widzowie w komentarzach w większości zgadzają się z krytyką fabuły. Film miał ok. 358 tys. wyświetleń i 1,3 tys. komentarzy (odczyt 23.12, 6:16)."
+        ],
+        "sources": [
+          {
+            "name": "wiliextreme / YouTube",
+            "url": "https://www.youtube.com/watch?v=kWQoxgO1CLo",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=kWQoxgO1CLo",
+        "caption": {
+          "credit": "wiliextreme / YouTube",
+          "text": "Miniatura recenzji GTA 6 od wiliextreme. Opis i rozdziały filmu pokazują, co chwali, a co krytykuje."
+        },
+        "ig": [
+          "wiliextreme"
+        ],
+        "insta": {
+          "tytul": "wiliextreme o GTA 6: najlepsze i najgorsze GTA, w jakie grał",
+          "opis": "Świat super, ale druga połowa fabuły i misje, które przechodzą się same, już nie. Komentujący w większości przytakują."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/kWQoxgO1CLo/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/kWQoxgO1CLo/hqdefault.jpg",
+          "credit": "wiliextreme / YouTube",
+          "href": "https://www.youtube.com/watch?v=kWQoxgO1CLo",
+          "alt": "Miniatura recenzji GTA 6 na kanale wiliextreme",
+          "caption": "Kadr z recenzji GTA 6 na kanale wiliextreme."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-22",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 2,
+        "title": "Arkadikuss o kolejnej reorganizacji Ubisoftu: szef od Total Wara i 448 mln euro od Tencentu",
+        "summary": "Arkadikuss omówił zmiany w Ubisofcie: Roger Collum z Creative Assembly pokieruje Creative House 4, a Tencent dokłada 448 mln euro. Do tego doniesienia o powrocie Watch Dogs Legion.",
+        "body": [
+          "W nowym materiale Arkadikuss zebrał najnowsze informacje o Ubisofcie. Jak podaje w opisie, Roger Collum, który w Creative Assembly nadzorował zespół Total Wara, a wcześniej pracował w EA DICE i Epic Games, od 11 stycznia pokieruje Creative House 4.",
+          "Pod ten dom kreatywny mają trafić m.in. Rayman, Prince of Persia, Anno, Beyond Good & Evil i Might & Magic.",
+          "Arkadikuss przytacza też doniesienia Insider Gaming, potwierdzone według niego przez Stephena Totilo z Game File, o odświeżonej wersji Watch Dogs Legion. Ubisoft niczego w tej sprawie nie ogłosił. Osobny wątek to umowa z Tencentem na kolejne 448 mln euro inwestycji, która ma dać mu większy udział w Vantage Studios."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=Ke6duT6Y-k4",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Ke6duT6Y-k4",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura materiału Arkadikussa o zmianach w Ubisofcie. Fakty w newsie pochodzą z opisu filmu, a plotka o Watch Dogs jest oznaczona jako niepotwierdzona."
+        },
+        "insta": {
+          "tytul": "Ubisoft znowu się przemeblowuje. Rayman i Prince of Persia dostają szefa od Total Wara",
+          "opis": "Do tego Tencent dokłada 448 mln euro. Arkadikuss rozpisał, co się zmienia."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Ke6duT6Y-k4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Ke6duT6Y-k4/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=Ke6duT6Y-k4",
+          "alt": "Miniatura filmu Arkadikussa o reorganizacji Ubisoftu",
+          "caption": "Kadr z filmu Arkadikussa o Ubisofcie."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-22",
+        "who": "Barwi",
+        "initials": "BA",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Barwi i Twixtaz wydali „CLIO” z klipem od OG Jerzyka",
+        "summary": "Na kanale Eastern Block Klan wyszedł numer „CLIO” Barwiego i Twixtaza. Teledysk nakręcił OG Jerzyk, utwór jest też w streamingach.",
+        "body": [
+          "Eastern Block Klan opublikował teledysk do utworu „CLIO”. Rapują w nim Barwi i Twixtaz, który odpowiada też za muzykę oraz mix i mastering.",
+          "Za klip odpowiada OG Jerzyk. Numer jest dostępny również na Spotify.",
+          "W komentarzach widzowie chwalą postęp reżysera „z klipu na klip”, a kilka osób zapowiada, że puści utwór przy wigilijnym stole."
+        ],
+        "sources": [
+          {
+            "name": "Eastern Block Klan / YouTube",
+            "url": "https://www.youtube.com/watch?v=BPMETvJGg_0",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=BPMETvJGg_0",
+        "caption": {
+          "credit": "Eastern Block Klan / YouTube",
+          "text": "Kadr z teledysku „CLIO”. Twórców utworu i klipu podano w opisie filmu."
+        },
+        "ig": [
+          "barwi_ebk_uskc",
+          "twixtaz_uskc"
+        ],
+        "insta": {
+          "tytul": "Barwi i Twixtaz wrzucili „CLIO”. Klip robił OG Jerzyk",
+          "opis": "Numer jest już w streamingach, a w komentarzach ludzie planują puścić go przy wigilii."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/BPMETvJGg_0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/BPMETvJGg_0/hqdefault.jpg",
+          "credit": "Eastern Block Klan / YouTube",
+          "href": "https://www.youtube.com/watch?v=BPMETvJGg_0",
+          "alt": "Kadr z teledysku CLIO Barwiego i Twixtaza",
+          "caption": "Kadr z teledysku „CLIO”."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-23",
+        "who": "Kevin MacLeod",
+        "initials": "KM",
+        "category": "Muzyka",
+        "hype": 4,
+        "title": "Jeden kawałek Kevina MacLeoda zagrano na TikToku ponad 31 mld razy. Muzyk oddaje utwory za darmo",
+        "summary": "Kevin MacLeod skomponował ponad 2000 utworów i udostępnia je na wolnej licencji. Jego „Monkeys Spinning Monkeys” odtworzono na TikToku ponad 31,6 mld razy.",
+        "body": [
+          "Amerykański kompozytor Kevin MacLeod napisał ponad 2000 utworów muzyki bibliotecznej i udostępnia je na licencji Creative Commons. Każdy może ich użyć, wystarczy podać autora. „New York Times” nazwał go najpłodniejszym kompozytorem, o którym nikt nie słyszał.",
+          "Dlatego jego muzyka leci w tysiącach filmów i milionach nagrań na YouTube. Sam „Monkeys Spinning Monkeys” zagrano na TikToku ponad 31,6 mld razy w latach 2021–2026."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Kevin_MacLeod"
+          },
+          {
+            "name": "vulture.com",
+            "url": "https://www.vulture.com/2024/01/fluffing-a-duck-kevin-mcleod-interview.html"
+          }
+        ],
+        "caption": {
+          "credit": "Kevin MacLeod / Wikimedia Commons",
+          "text": "Zdjęcie Kevina MacLeoda, autora muzyki z niezliczonych filmów w sieci. Sam udostępnił je na wolnej licencji."
+        },
+        "insta": {
+          "tytul": "Ten gość zrobił muzykę, którą słyszałeś w milionach filmików",
+          "opis": "Kevin MacLeod oddaje utwory za darmo. Jego „Monkeys Spinning Monkeys” poleciał na TikToku ponad 31 mld razy."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Kevin_Macleod_%28cropped_2%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Kevin_Macleod_(cropped_2).jpg",
+          "credit": "Kevin MacLeod / Wikimedia Commons, CC BY 3.0",
+          "alt": "Portret kompozytora Kevina MacLeoda",
+          "caption": "Kompozytor Kevin MacLeod."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-23",
+        "who": "Mongolia",
+        "initials": "MN",
+        "category": "Legendy",
+        "hype": 3,
+        "title": "Na pustyni Gobi ma żyć „robak śmierci”, który zabija kwasem i prądem. Nikt go nigdy nie złapał",
+        "summary": "Olgoi-chorchoj to stwór z mongolskich legend, czerwony robak z pustyni Gobi. Gdy w 1983 r. pokazano miejscowym boa piaskowego, uznali, że to właśnie on.",
+        "body": [
+          "Mongolski „robak śmierci” (olgoi-chorchoj, dosłownie „robak-jelito”) to stworzenie z folkloru, które ma żyć na pustyni Gobi. Według opowieści jest duży, jaskrawoczerwony i zabija kwasem albo wyładowaniem elektrycznym.",
+          "Na Zachodzie usłyszano o nim dzięki książce paleontologa Roya Chapmana Andrewsa z 1926 r. Nikt z jego rozmówców go nie widział, ale wszyscy w niego wierzyli. W 1983 r. świadkom pokazano boa piaskowego i potwierdzili, że to ten sam zwierz."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Mongolian_death_worm"
+          },
+          {
+            "name": "livescience.com",
+            "url": "https://www.livescience.com/46450-mongolian-death-worm.html"
+          }
+        ],
+        "caption": {
+          "credit": "Pieter0024 / Wikimedia Commons",
+          "text": "Rysunek przedstawiający legendarnego robaka z Gobi. To wyobrażenie, nie zdjęcie, bo stwora nigdy nie udokumentowano."
+        },
+        "insta": {
+          "tytul": "Mongołowie wierzą w czerwonego robaka, który zabija prądem",
+          "opis": "Ma żyć na pustyni Gobi. Gdy świadkom pokazano boa piaskowego, powiedzieli, że to właśnie on."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Allghoikhorkhoi.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Allghoikhorkhoi.jpg",
+          "credit": "Pieter0024 / Wikimedia Commons, CC BY-SA 1.0",
+          "alt": "Rysunek czerwonego robaka na piasku pustyni",
+          "caption": "Wyobrażenie mongolskiego robaka śmierci."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-23",
+        "who": "RPA",
+        "initials": "RP",
+        "category": "Geologia",
+        "hype": 3,
+        "title": "W RPA górnicy znajdują kulki z rowkami w skałach sprzed 3 mld lat. Wyglądają jak zrobione przez kogoś",
+        "summary": "Kule z Klerksdorp pochodzą ze złóż pirofyllitu w RPA. Pseudonaukowcy widzą w nich dzieło inteligentnych istot, geolodzy: efekt naturalnych procesów.",
+        "body": [
+          "Kule z Klerksdorp to małe, kuliste albo spłaszczone obiekty, które górnicy i zbieracze minerałów wydobywają ze złóż pirofyllitu sprzed ok. 3 mld lat koło Ottosdal w RPA. Część ma równoległe rowki.",
+          "W książkach i w internecie opisywano je jako artefakty, których nie da się wytłumaczyć. Geolodzy, którzy je badali, uznali jednak, że nikt ich nie wytworzył, tylko powstały naturalnie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Klerksdorp_sphere"
+          },
+          {
+            "name": "virtuescience.com",
+            "url": "http://www.virtuescience.com/grooved-spheres.html"
+          }
+        ],
+        "caption": {
+          "credit": "Robert Huggett / Wikimedia Commons",
+          "text": "Kula z okolic Ottosdal z widocznym rowkiem na obwodzie. Właśnie takie obiekty uchodziły za dowód starożytnej cywilizacji."
+        },
+        "insta": {
+          "tytul": "Kulki z rowkami w skałach sprzed 3 mld lat. Nie, to nie kosmici",
+          "opis": "Górnicy w RPA wykopują je od lat. Geolodzy mówią: natura, nie żadne artefakty."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ottosdal1.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Ottosdal1.jpg",
+          "credit": "Robert Huggett / Wikimedia Commons, domena publiczna",
+          "alt": "Kamienna kula z rowkiem dookoła",
+          "caption": "Kula z Klerksdorp z okolic Ottosdal."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-23",
+        "who": "Evel Knievel",
+        "initials": "EK",
+        "category": "Rekordy",
+        "hype": 3,
+        "title": "Evel Knievel próbował ponad 75 skoków motocyklem z rampy na rampę. Słynny stał się przez wypadek",
+        "summary": "Amerykański kaskader Evel Knievel zrobił karierę na skokach motocyklem nad autami i przeszkodami. Do legendy przeszedł m.in. dzięki spektakularnej wywrotce.",
+        "body": [
+          "Robert „Evel” Knievel (1938–2007) z Montany był kaskaderem i showmanem. W karierze podjął ponad 75 prób skoków motocyklem z rampy na rampę, a w 1999 r. trafił do Motocyklowej Galerii Sław.",
+          "Jak opisuje Smithsonian, natychmiastową legendą uczyniła go nie udana próba, tylko fatalna wywrotka przy jednym ze skoków."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Evel_Knievel"
+          },
+          {
+            "name": "smithsonianmag.com",
+            "url": "https://www.smithsonianmag.com/smithsonian-institution/woeful-wipeout-made-evel-knievel-instant-legend-180967601/"
+          }
+        ],
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons",
+          "text": "Evel Knievel na zdjęciu z ok. 1974 r., w okresie, gdy występował z pokazami skoków."
+        },
+        "insta": {
+          "tytul": "Ten kaskader skakał motocyklem ponad 75 razy. Sławę dała mu wywrotka",
+          "opis": "Evel Knievel skakał nad autami i przeszkodami. Legendą stał się po jednym spektakularnym upadku."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Evel_Knievel_c1974cr.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Evel_Knievel_c1974cr.jpg",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Evel Knievel w białym kombinezonie z gwiazdami",
+          "caption": "Evel Knievel, ok. 1974 r."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-22": {
     "date": "2026-12-22",
     "ryby": [],

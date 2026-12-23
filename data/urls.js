@@ -1,5 +1,20 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-23": {
+  "luz": [
+   "artykuly/2026-12-23/blowek-i-latwogang-zrobili-trzy-wigilie-tania-srednia-i-od-magdy.html",
+   "artykuly/2026-12-23/jake-paul-wyrezyserowal-swoja-pierwsza-reklame-telewizyjna-zagrala.html",
+   "artykuly/2026-12-23/wiliextreme-zrecenzowal-gta-6-najlepsze-i-najgorsze-gta-w-jakie-gralem.html",
+   "artykuly/2026-12-23/arkadikuss-o-kolejnej-reorganizacji-ubisoftu-szef-od-total-wara-i-448.html",
+   "artykuly/2026-12-23/barwi-i-twixtaz-wydali-clio-z-klipem-od-og-jerzyka.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-23/jeden-kawalek-kevina-macleoda-zagrano-na-tiktoku-ponad-31-mld-razy.html",
+   "artykuly/2026-12-23/na-pustyni-gobi-ma-zyc-robak-smierci-ktory-zabija-kwasem-i-pradem.html",
+   "artykuly/2026-12-23/w-rpa-gornicy-znajduja-kulki-z-rowkami-w-skalach-sprzed-3-mld-lat.html",
+   "artykuly/2026-12-23/evel-knievel-probowal-ponad-75-skokow-motocyklem-z-rampy-na-rampe.html"
+  ]
+ },
  "2026-12-22": {
   "luz": [
    "artykuly/2026-12-22/wersow-zrobila-mukbang-z-julita-rozmawialy-o-jej-nowym-kanale-i-o-tym.html",
