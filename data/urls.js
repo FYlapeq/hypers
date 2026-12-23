@@ -2,6 +2,8 @@
 window.HYPERS_URLS = {
  "2026-12-23": {
   "luz": [
+   "artykuly/2026-12-23/ishowspeed-zrobil-stream-w-singapurze-w-ramach-trasy-po-azji-prawie-4.html",
+   "artykuly/2026-12-23/linus-tech-tips-wlozyl-do-zwyklej-karty-graficznej-chlodzenie-robione.html",
    "artykuly/2026-12-23/blowek-i-latwogang-zrobili-trzy-wigilie-tania-srednia-i-od-magdy.html",
    "artykuly/2026-12-23/jake-paul-wyrezyserowal-swoja-pierwsza-reklame-telewizyjna-zagrala.html",
    "artykuly/2026-12-23/wiliextreme-zrecenzowal-gta-6-najlepsze-i-najgorsze-gta-w-jakie-gralem.html",
@@ -9,6 +11,12 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-23/barwi-i-twixtaz-wydali-clio-z-klipem-od-og-jerzyka.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-23/ostatni-dwaj-zydzi-w-kabulu-mieszkali-w-jednej-synagodze-i-tak-sie.html",
+   "artykuly/2026-12-23/chinczycy-omijali-cenzure-koniem-z-trawy-i-blota-nazwa-brzmi-jak.html",
+   "artykuly/2026-12-23/istnieja-lejki-dzieki-ktorym-kobiety-moga-sikac-na-stojaco-sa-coraz.html",
+   "artykuly/2026-12-23/mech-irlandzki-wcale-nie-jest-mchem-to-czerwony-wodorost-z-ktorego.html",
+   "artykuly/2026-12-23/polska-i-wegry-maja-wspolne-swieto-przyjazni-wegierski-parlament.html",
+   "artykuly/2026-12-23/w-tybecie-sciga-sie-na-jakach-wyscigi-sa-atrakcja-swiat-a-jaki.html",
    "artykuly/2026-12-23/jeden-kawalek-kevina-macleoda-zagrano-na-tiktoku-ponad-31-mld-razy.html",
    "artykuly/2026-12-23/na-pustyni-gobi-ma-zyc-robak-smierci-ktory-zabija-kwasem-i-pradem.html",
    "artykuly/2026-12-23/w-rpa-gornicy-znajduja-kulki-z-rowkami-w-skalach-sprzed-3-mld-lat.html",

@@ -5,6 +5,95 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "world",
+        "published": "2026-12-23",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Podróże",
+        "hype": 4,
+        "title": "IShowSpeed zrobił stream w Singapurze w ramach trasy po Azji. Prawie 4 mln wyświetleń w kilka godzin",
+        "summary": "IShowSpeed nadawał na żywo z Singapuru, to kolejny przystanek jego trasy po 13 krajach Azji. Ponad czterogodzinna transmisja miała w środę po południu prawie 3,9 mln wyświetleń.",
+        "body": [
+          "IShowSpeed opublikował na YouTube zapis transmisji „irl stream in Singapore”. Materiał trwa ponad cztery godziny i został wrzucony 23 grudnia. O 14:16 miał ok. 3,88 mln wyświetleń i prawie 69 tys. polubień.",
+          "Singapur to jeden z przystanków jego trasy po Azji. Streamer zapowiedział ją w filmie 3 grudnia: 13 krajów, start 7 grudnia, a na liście są m.in. Japonia, Korea Południowa, Tajlandia, Wietnam i Filipiny. To jego pierwsza wizyta w Singapurze od września 2024 r.",
+          "W komentarzach widzowie najczęściej wspominają kąpiel w stroju syreny, spotkanie ze Świętym Mikołajem i grę w kosza. Część pisze, że to jeden z najlepszych jego streamów IRL. Według wpisów widzów planowany stream z Tokio nie został odwołany, tylko przesunięty przez złą pogodę."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube",
+            "url": "https://www.youtube.com/watch?v=VnK2QEnDGjw",
+            "origin": true
+          },
+          {
+            "name": "Mothership",
+            "url": "https://mothership.sg/2026/12/ishowspeed-singapore-2026/"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=VnK2QEnDGjw",
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "Zapis ponad czterogodzinnej transmisji z Singapuru. To jeden z przystanków grudniowej trasy streamera po Azji."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "IShowSpeed wpadł do Singapuru. Stream ma już prawie 4 mln wyświetleń",
+          "opis": "To kolejny przystanek jego trasy po 13 krajach Azji. Widzowie najbardziej zapamiętali pływanie w stroju syreny 🧜"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/VnK2QEnDGjw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/VnK2QEnDGjw/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/watch?v=VnK2QEnDGjw",
+          "alt": "Miniatura transmisji IShowSpeeda z Singapuru",
+          "caption": "Miniatura transmisji „irl stream in Singapore”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-22",
+        "who": "Linus Tech Tips",
+        "initials": "LT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips włożył do zwykłej karty graficznej chłodzenie robione jak chipy dla serwerowni",
+        "summary": "Linus testował blok wodny Frore LiquidJet, robiony technikami z produkcji półprzewodników i przeznaczony dla GPU w centrach danych. Zamontował go na gamingowej karcie.",
+        "body": [
+          "Na kanale Linus Tech Tips wyszedł film „This Cooler is Impossible”. Bohaterem jest Frore LiquidJet, blok chłodzenia cieczą od firmy Frore Systems.",
+          "Według opisu filmu blok powstaje technikami znanymi z produkcji półprzewodników: trawieniem na mokro i monolitycznym łączeniem metalu z metalem. Ma wielopoziomowy układ kanałów i w kartach do centrów danych wypada lepiej od klasycznych bloków. Linus postanowił sprawdzić go na zwykłej karcie do gier.",
+          "Film trwa ok. 17 minut. Rano 23 grudnia (odczyt 6:16) miał ponad 612 tys. wyświetleń. Widzowie w komentarzach chwalą precyzję wykonania bloku, a część żartuje, że trafi on później na aukcję LTT."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=Vp3NE0XldBk",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Vp3NE0XldBk",
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "Film, w którym Linus montuje serwerowy blok Frore LiquidJet na gamingowej karcie. Opis wyjaśnia, jak ten blok powstaje."
+        },
+        "insta": {
+          "tytul": "Linus wsadził do karty dla graczy chłodzenie z serwerowni",
+          "opis": "Blok Frore LiquidJet robi się metodami jak przy produkcji chipów. Linus sprawdził, czy da radę na zwykłym GPU."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Vp3NE0XldBk/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Vp3NE0XldBk/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=Vp3NE0XldBk",
+          "alt": "Miniatura filmu Linus Tech Tips o chłodzeniu Frore LiquidJet",
+          "caption": "Miniatura filmu „This Cooler is Impossible”."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "pl",
         "published": "2026-12-22",
         "who": "Blowek",
@@ -227,6 +316,252 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-23",
+        "who": "Afganistan",
+        "initials": "AF",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Ostatni dwaj Żydzi w Kabulu mieszkali w jednej synagodze i tak się kłócili, że talibowie zamknęli obu",
+        "summary": "W synagodze w Kabulu mieszkali Zablon Simintow i Icchak Lewin, uważani za ostatnich Żydów w Afganistanie. Ciągle donosili na siebie nawzajem, aż talibowie wsadzili do więzienia obu.",
+        "body": [
+          "Synagogę w Kabulu ukończono w 1966 r., gdy w Afganistanie żyły tysiące Żydów. Po latach emigracji i wojen zostało dwóch opiekunów budynku: Zablon Simintow i Icchak Lewin.",
+          "Zamiast trzymać się razem, mężczyźni byli skłóceni i bez przerwy skarżyli się na siebie. Talibów zmęczyły te skargi tak bardzo, że w końcu uwięzili obu."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Kabul_synagogue"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2002/jan/05/afghanistan.weekend7"
+          }
+        ],
+        "insta": {
+          "tytul": "Ostatni dwaj Żydzi w Kabulu tak się kłócili, że talibowie zamknęli obu",
+          "opis": "Mieszkali razem w synagodze i ciągle na siebie donosili. W końcu talibowie mieli dość."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Jason_Everman_and_Zablon_Simintov%2C_Kabul_Synagogue%2C_2005.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Jason_Everman_and_Zablon_Simintov,_Kabul_Synagogue,_2005.jpg",
+          "credit": "GeorgeCarlinn / Wikimedia Commons, CC0",
+          "alt": "Zablon Simintow i Jason Everman w synagodze w Kabulu w 2005 roku",
+          "caption": "Zablon Simintow i jego gość Jason Everman w synagodze w Kabulu w 2005 r."
+        },
+        "caption": {
+          "credit": "GeorgeCarlinn / Wikimedia Commons, CC0",
+          "text": "Zablon Simintow, jeden z dwóch ostatnich opiekunów synagogi, na zdjęciu z 2005 r. Zrobiono je w budynku, o którym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-23",
+        "who": "Chiny",
+        "initials": "CN",
+        "category": "Internet",
+        "hype": 4,
+        "title": "Chińczycy omijali cenzurę „koniem z trawy i błota”. Nazwa brzmi jak wulgarne przekleństwo",
+        "summary": "„Koń z trawy i błota” to chiński mem z 2009 r. Jego nazwa po mandaryńsku brzmi niemal jak ostre przekleństwo, a stał się symbolem protestu przeciw cenzurze internetu.",
+        "body": [
+          "Mem narodził się w 2009 r. jako jedno z „dziesięciu mitycznych stworzeń” wymyślonych w żartobliwym haśle na Baidu Baike. Nazwa każdego z nich to gra słów na wulgaryzmy, a „koń z trawy i błota” brzmi prawie jak obelga dotycząca czyjejś matki.",
+          "Stworzenie, które ma przypominać alpakę, szybko stało się symbolem sprzeciwu wobec cenzury w chińskiej sieci. Powstały o nim filmy, rysunki i gadżety."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Grass_Mud_Horse"
+          },
+          {
+            "name": "BBC",
+            "url": "http://www.bbc.com/future/story/20130701-the-internets-undercover-code"
+          }
+        ],
+        "insta": {
+          "tytul": "Chińczycy omijali cenzurę alpaką, której nazwa brzmi jak przekleństwo",
+          "opis": "„Koń z trawy i błota” po mandaryńsku brzmi prawie jak obelga o czyjejś matce. Od 2009 r. to symbol protestu przeciw cenzurze."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Bolivian_Alpaca.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Bolivian_Alpaca.jpg",
+          "credit": "Patrick Furlong from Santiago, Chile / Wikimedia Commons, CC BY 2.0",
+          "alt": "Alpaka na tle gór",
+          "caption": "Alpaka, czyli zwierzę, które przypomina mityczny „koń z trawy i błota”."
+        },
+        "caption": {
+          "credit": "Patrick Furlong from Santiago, Chile / Wikimedia Commons, CC BY 2.0",
+          "text": "Alpaka, bo to ją przypomina mityczny „koń z trawy i błota”. Wizerunek tego zwierzęcia stał się twarzą memu."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-23",
+        "who": "Wynalazki",
+        "initials": "WY",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Istnieją lejki, dzięki którym kobiety mogą sikać na stojąco. Są coraz popularniejsze od lat 90.",
+        "summary": "Urządzenia do oddawania moczu na stojąco dla kobiet to lejki jednorazowe albo wielorazowe. Popularność zyskują od lat 90.",
+        "body": [
+          "Takie urządzenia pozwalają precyzyjnie skierować strumień moczu na stojąco. Są proste jednorazowe lejki i bardziej rozbudowane modele wielorazowe.",
+          "Korzystają z nich m.in. osoby pracujące w terenie, turystki i ludzie z powodów medycznych. Na rynku jest dziś wiele modeli, które porównują serwisy z recenzjami."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Female_urination_device"
+          },
+          {
+            "name": "menstrualcupreviews.net",
+            "url": "https://menstrualcupreviews.net/best-female-urination-devices-pee-funnels-reviews/"
+          }
+        ],
+        "insta": {
+          "tytul": "Są lejki, dzięki którym kobiety mogą sikać na stojąco",
+          "opis": "Przydają się w górach, w pracy w terenie i na festiwalach. Popularność zyskują od lat 90."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Urinella.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Urinella.jpg",
+          "credit": "TheGiantVermin from Kitchener, Ontario, Canada / Wikimedia Commons, CC BY-SA 2.0",
+          "alt": "Jednorazowy lejek do oddawania moczu na stojąco",
+          "caption": "Jednorazowy lejek tego typu."
+        },
+        "caption": {
+          "credit": "TheGiantVermin from Kitchener, Ontario, Canada / Wikimedia Commons, CC BY-SA 2.0",
+          "text": "Jeden z jednorazowych lejków, o których mowa. Tak wygląda najprostsza wersja takiego urządzenia."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-23",
+        "who": "Irlandia",
+        "initials": "IR",
+        "category": "Przyroda",
+        "hype": 3,
+        "title": "Mech irlandzki wcale nie jest mchem. To czerwony wodorost, z którego robi się karagen",
+        "summary": "Chondrus crispus, potocznie mech irlandzki, to morski krasnorost. Pozyskuje się z niego karagen, a w Irlandii robiono z niego zupy i galaretki.",
+        "body": [
+          "Chrząstnica kędzierzawa, znana jako mech irlandzki, to gatunek morskiego krasnorostu. Rośnie na skałach i w pływach przybrzeżnych, dorasta do ok. 15 cm.",
+          "Jest źródłem karagenu i od dawna trafia do kuchni: robi się z niego zupy i galaretki. W Irlandii był też domowym lekarstwem, a emigranci zabrali go do Nowej Anglii."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (PL)",
+            "url": "https://pl.wikipedia.org/wiki/Chrz%C4%85stnica_k%C4%99dzierzawa"
+          },
+          {
+            "name": "Seaweed.ie",
+            "url": "https://www.seaweed.ie/descriptions/Chondrus_crispus.php"
+          }
+        ],
+        "insta": {
+          "tytul": "Mech irlandzki to wcale nie mech, tylko wodorost",
+          "opis": "To czerwony krasnorost z morskich skał. Robi się z niego karagen, a Irlandczycy gotowali z niego zupy i galaretki."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Chondrus_crispus_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-034.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Chondrus_crispus_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-034.jpg",
+          "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons, domena publiczna",
+          "alt": "Botaniczna ilustracja wodorostu Chondrus crispus",
+          "caption": "Chondrus crispus na XIX-wiecznej tablicy botanicznej."
+        },
+        "caption": {
+          "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen / Wikimedia Commons, domena publiczna",
+          "text": "XIX-wieczna tablica botaniczna z mchem irlandzkim. Widać na niej, że to rozgałęziony wodorost, a nie mech."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-23",
+        "who": "Polska i Węgry",
+        "initials": "PW",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Polska i Węgry mają wspólne święto przyjaźni. Węgierski parlament uchwalił je jednogłośnie",
+        "summary": "Od 2007 r. 23 marca to Dzień Przyjaźni Polsko-Węgierskiej. Węgierski parlament przyjął deklarację jednogłośnie, a Sejm przez aklamację.",
+        "body": [
+          "Przyjaźń obu narodów ma swoje przysłowie: po polsku „Polak, Węgier – dwa bratanki”, a po węgiersku w wersji o dwóch dobrych przyjaciołach.",
+          "12 marca 2007 r. wszyscy posłowie Węgier zagłosowali za ustanowieniem 23 marca Dniem Przyjaźni. Cztery dni później Sejm przyjął taką uchwałę przez aklamację. Obchody odbywają się co roku na zmianę w Polsce i na Węgrzech."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Pole_and_Hungarian_brothers_be"
+          },
+          {
+            "name": "Ambasada RP w Budapeszcie (gov.pl)",
+            "url": "https://www.gov.pl/web/wegry/dzien-przyjazni-polsko-wegierskiej"
+          }
+        ],
+        "insta": {
+          "tytul": "Polska i Węgry mają własne święto przyjaźni. Jest 23 marca",
+          "opis": "W 2007 r. węgierski parlament uchwalił je jednogłośnie, a Sejm przez aklamację. Dwa bratanki, serio."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Wegrzy_polacy_XVIIw.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Wegrzy_polacy_XVIIw.jpg",
+          "credit": "Johann Wilhelm Baur / Wikimedia Commons, domena publiczna",
+          "alt": "XVII-wieczna rycina przedstawiająca Węgrów i Polaków",
+          "caption": "XVII-wieczna rycina Johanna Wilhelma Baura z Węgrami i Polakami."
+        },
+        "caption": {
+          "credit": "Johann Wilhelm Baur / Wikimedia Commons, domena publiczna",
+          "text": "XVII-wieczna rycina z Węgrami i Polakami. Przyjaźń obu narodów ma długą historię, stąd przysłowie i święto."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-23",
+        "who": "Tybet",
+        "initials": "TY",
+        "category": "Sport",
+        "hype": 3,
+        "title": "W Tybecie ściga się na jakach. Wyścigi są atrakcją świąt, a jaki potrafią zaskakująco szybko biec",
+        "summary": "Wyścigi jaków to widowisko na tradycyjnych świętach w Tybecie, Mongolii czy Kirgistanie. Startuje zwykle 10–12 jeźdźców.",
+        "body": [
+          "Wyścigi jaków odbywają się na wielu tradycyjnych festiwalach w Tybecie, a także m.in. w Mongolii, Kazachstanie i Kirgistanie, razem z tańcami, śpiewem i dawnymi grami.",
+          "Zwykle startuje 10 lub 12 zawodników, którzy na jakach sprintem pędzą na drugi koniec toru. Zwycięzca dostaje kilka chust khatag i drobną nagrodę pieniężną."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Yak_racing"
+          },
+          {
+            "name": "Tibet Travel",
+            "url": "https://www.tibettravel.org/tibetan-local-customs/yak-racing-in-tibet.html"
+          }
+        ],
+        "insta": {
+          "tytul": "W Tybecie robią wyścigi na jakach",
+          "opis": "Startuje zwykle 10–12 jeźdźców, a jaki na krótkim dystansie są naprawdę szybkie. Wygrany dostaje chusty i trochę kasy."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Yak_racing.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Yak_racing.jpg",
+          "credit": "unknown, uploaded by Sammy R. / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Jeźdźcy na jakach podczas wyścigu",
+          "caption": "Wyścig jaków podczas tradycyjnego święta."
+        },
+        "caption": {
+          "credit": "unknown, uploaded by Sammy R. / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Jeźdźcy na jakach podczas wyścigu. Tak wygląda to widowisko na tradycyjnych świętach."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-23",
