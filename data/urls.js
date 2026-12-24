@@ -1,5 +1,21 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-24": {
+  "luz": [
+   "artykuly/2026-12-24/ishowspeed-wrzucil-film-i-joined-bts-ponad-milion-wyswietlen-w-kilka.html",
+   "artykuly/2026-12-24/logan-paul-rozdal-obcym-ludziom-50-tys-dolarow-na-swieta.html",
+   "artykuly/2026-12-24/rembol-podsumowal-polski-internet-w-2026-roku-w-290-odcinku.html",
+   "artykuly/2026-12-24/drwal-rebajlo-o-avengers-doomsday-zabralo-mu-2-5-godziny-i-21-40-zl.html",
+   "artykuly/2026-12-24/arkadikuss-zebral-nowe-konkrety-o-wiedzminie-4-zakonczenia-trojki-nie.html",
+   "artykuly/2026-12-24/xntentacion-zagral-w-duecie-z-ai-udajacym-randombruce-a-i-udostepnil.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-24/brazylia-i-francja-poklocily-sie-o-to-czy-langusty-plywaja-czy-chodza.html",
+   "artykuly/2026-12-24/gimnastyczka-oksana-czusowitina-wystapila-na-osmiu-igrzyskach-nikt.html",
+   "artykuly/2026-12-24/hiszpan-alejandro-cao-de-benos-oficjalnie-pracuje-dla-rzadu-korei.html",
+   "artykuly/2026-12-24/japonska-miejska-legenda-kobieta-w-masce-pyta-czy-jest-ladna-kazda.html"
+  ]
+ },
  "2026-12-23": {
   "luz": [
    "artykuly/2026-12-23/ishowspeed-zrobil-stream-w-singapurze-w-ramach-trasy-po-azji-prawie-4.html",

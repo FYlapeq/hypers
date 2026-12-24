@@ -1,5 +1,439 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-24": {
+    "date": "2026-12-24",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "world",
+        "published": "2026-12-24",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Muzyka",
+        "hype": 5,
+        "title": "IShowSpeed wrzucił film „I JOINED BTS!”. Ponad milion wyświetleń w kilka godzin",
+        "summary": "IShowSpeed opublikował w nocy 12-minutowy film zatytułowany „I JOINED BTS!”. O 6:16 miał ponad 1,1 mln wyświetleń i prawie 90 tys. polubień.",
+        "body": [
+          "IShowSpeed wrzucił na swój główny kanał YouTube film „I JOINED BTS!” (dosłownie: „Dołączyłem do BTS!”). Materiał trwa niecałe 12 minut i pojawił się tuż po północy czasu polskiego 24 grudnia.",
+          "Według statystyk odczytanych o 6:16 film miał ponad 1,1 mln wyświetleń, ok. 89,5 tys. polubień i ponad 5 tys. komentarzy. W opisie są tylko linki do kanałów Speeda i podpisy montażysty oraz operatora.",
+          "W komentarzach dominują fani BTS. Najczęściej piszą, że zespół nie robi takich wspólnych materiałów z nikim i że Speed spełnił swoje marzenie. Część widzów podkreśla, jak pozytywna jest sekcja komentarzy w porównaniu z innymi platformami."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube",
+            "url": "https://www.youtube.com/watch?v=OZahxEpKnqE",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=OZahxEpKnqE",
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "Miniatura filmu „I JOINED BTS!” z kanału IShowSpeeda. To o tym materiale piszemy: tytuł, statystyki i reakcje widzów."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "IShowSpeed wrzucił film „I JOINED BTS!” i w kilka godzin ma ponad milion wyświetleń",
+          "opis": "Fani BTS w komentarzach piszą, że zespół z nikim tak nie współpracuje. Prawie 90 tys. lajków przed świtem 💜"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/OZahxEpKnqE/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/OZahxEpKnqE/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/watch?v=OZahxEpKnqE",
+          "alt": "Miniatura filmu IShowSpeeda „I JOINED BTS!”",
+          "caption": "Miniatura filmu „I JOINED BTS!” z kanału IShowSpeeda."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-24",
+        "who": "Logan Paul",
+        "initials": "LP",
+        "category": "Akcja charytatywna",
+        "hype": 3,
+        "title": "Logan Paul rozdał obcym ludziom 50 tys. dolarów na święta",
+        "summary": "Logan Paul wrzucił vlog „I Secretly Surprised Strangers With $50,000 For Christmas”. W opisie zachęca widzów, żeby „podali dobro dalej”.",
+        "body": [
+          "Logan Paul opublikował świąteczny vlog, w którym według tytułu po cichu zaskakiwał nieznajomych ludzi łączną kwotą 50 tys. dolarów. Film trwa ok. 13 minut.",
+          "W opisie Paul pisze „this is your sign to pay it forward”, czyli zachęca widzów do robienia dobrych uczynków dla innych. Dziękuje też ekipie MDMotivatora i swoim partnerom z Polymarketu, którzy według opisu umożliwili akcję.",
+          "O 6:16 film miał ok. 110 tys. wyświetleń i 4,5 tys. polubień. Widzowie w komentarzach piszą, że vlog przypomina im dawnego Logana z 2017 roku."
+        ],
+        "sources": [
+          {
+            "name": "Logan Paul / YouTube",
+            "url": "https://www.youtube.com/watch?v=BKb6fKR7sdQ",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=BKb6fKR7sdQ",
+        "caption": {
+          "credit": "Logan Paul / YouTube",
+          "text": "Miniatura świątecznego vloga Logana Paula o rozdawaniu pieniędzy nieznajomym. Tytuł i opis filmu to podstawa tego newsa."
+        },
+        "ig": [
+          "loganpaul"
+        ],
+        "insta": {
+          "tytul": "Logan Paul rozdał obcym ludziom 50 tys. dolarów na święta",
+          "opis": "Nowy vlog i jedno hasło w opisie: podaj dobro dalej. Widzowie piszą, że to klimat Logana z 2017 roku 🎁"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/BKb6fKR7sdQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/BKb6fKR7sdQ/hqdefault.jpg",
+          "credit": "Logan Paul / YouTube",
+          "href": "https://www.youtube.com/watch?v=BKb6fKR7sdQ",
+          "alt": "Miniatura vloga Logana Paula o 50 tys. dolarów dla nieznajomych",
+          "caption": "Miniatura vloga „I Secretly Surprised Strangers With $50,000 For Christmas”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-23",
+        "who": "REMBOL",
+        "initials": "RE",
+        "category": "Podsumowanie roku",
+        "hype": 3,
+        "title": "REMBOL podsumował polski internet w 2026 roku w 290. odcinku „Zagubionego w internecie”",
+        "summary": "REMBOL wrzucił odcinek „POLSKI INTERNET w 2026.mp4”, czyli 290. część serii „Zagubiony w internecie”. Widzowie dziękują mu w komentarzach za cały rok.",
+        "body": [
+          "REMBOL opublikował 290. odcinek swojej serii „Zagubiony w internecie” pod tytułem „POLSKI INTERNET w 2026.mp4”. To ponad 18-minutowe podsumowanie tego, czym żył polski internet w mijającym roku.",
+          "O 6:16 film miał ok. 58 tys. wyświetleń, 3 tys. polubień i ponad 850 komentarzy.",
+          "W komentarzach widzowie dziękują twórcy za daily robione w tym roku i za wydaną płytę, życzą mu wesołych świąt i chwalą początek odcinka."
+        ],
+        "sources": [
+          {
+            "name": "REMBOL / YouTube",
+            "url": "https://www.youtube.com/watch?v=GSOEKOoZYAc",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=GSOEKOoZYAc",
+        "caption": {
+          "credit": "REMBOL / YouTube",
+          "text": "Miniatura 290. odcinka „Zagubionego w internecie”. Odcinek podsumowuje polski internet w 2026 roku."
+        },
+        "ig": [
+          "rembolek"
+        ],
+        "insta": {
+          "tytul": "REMBOL podsumował cały polski internet w 2026 roku",
+          "opis": "290. odcinek „Zagubionego w internecie”. W komentarzach widzowie dziękują mu za daily i płytę z tego roku."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/GSOEKOoZYAc/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/GSOEKOoZYAc/hqdefault.jpg",
+          "credit": "REMBOL / YouTube",
+          "href": "https://www.youtube.com/watch?v=GSOEKOoZYAc",
+          "alt": "Miniatura odcinka REMBOLA „POLSKI INTERNET w 2026.mp4”",
+          "caption": "Miniatura odcinka „POLSKI INTERNET w 2026.mp4”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-23",
+        "who": "DRWAL Rębajło",
+        "initials": "DR",
+        "category": "Film",
+        "hype": 3,
+        "title": "DRWAL Rębajło o „Avengers: Doomsday”: zabrało mu 2,5 godziny i 21,40 zł",
+        "summary": "DRWAL Rębajło zrecenzował nowy film Marvela. Już tytułem daje znać, że seans uważa za stracony czas i pieniądze.",
+        "body": [
+          "DRWAL Rębajło wrzucił recenzję „Avengers: Doomsday” pod tytułem „Avengers: DOOMSDAY zabrało mi 2 godziny 30 minut 21 złotych i 40 groszy. Nie odzyskam ich już nigdy.”. Materiał trwa ok. 27 minut.",
+          "Kilka dni temu Hypers pisał o jego ostrej recenzji trzeciej „Diuny”. Tym razem twórca bierze na warsztat najnowszy film o Avengersach.",
+          "O 6:16 film miał prawie 59 tys. wyświetleń. Widzowie w komentarzach żartują z Dooma i cytują opinię, że film wygląda jak kontynuacja filmu, który nigdy nie powstał."
+        ],
+        "sources": [
+          {
+            "name": "DRWAL Rębajło / YouTube",
+            "url": "https://www.youtube.com/watch?v=X1t8BpwdWiI",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=X1t8BpwdWiI",
+        "caption": {
+          "credit": "DRWAL Rębajło / YouTube",
+          "text": "Miniatura recenzji „Avengers: Doomsday” z kanału DRWAL Rębajło. Ocena filmu jest już w samym tytule."
+        },
+        "insta": {
+          "tytul": "DRWAL Rębajło po „Avengers: Doomsday”: szkoda 2,5 godziny i 21,40 zł",
+          "opis": "Już tytuł recenzji mówi wszystko. Widzowie w komentarzach piszą, że to sequel filmu, który nigdy nie powstał."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/X1t8BpwdWiI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/X1t8BpwdWiI/hqdefault.jpg",
+          "credit": "DRWAL Rębajło / YouTube",
+          "href": "https://www.youtube.com/watch?v=X1t8BpwdWiI",
+          "alt": "Miniatura recenzji „Avengers: Doomsday” DRWALA Rębajły",
+          "caption": "Miniatura recenzji „Avengers: Doomsday”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-23",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Arkadikuss zebrał nowe konkrety o Wiedźminie 4: zakończenia „trójki” nie zostaną zignorowane",
+        "summary": "Arkadikuss omówił wywiady szefów Wiedźmina 4 dla Bloomberga i PC Gamera. Najważniejsze według niego: śledztwa, nowe potwory i to, że zakończenia Wiedźmina 3 będą miały znaczenie.",
+        "body": [
+          "Arkadikuss opublikował film „Zakończenia Wiedźmina 3 NIE ZOSTANĄ zignorowane – nowe konkrety o Wiedźminie 4”. Jak pisze w opisie, po zwiastunie najwięcej mówiło się o Lady Gadze, a ciekawsze konkrety przyniosły wywiady Sebastiana Kalemby i Philippa Webera dla Bloomberga i PC Gamera.",
+          "Według jego streszczenia CD Projekt Red nie ściga się z GTA 6, chce zachęcać do samodzielnego odkrywania świata, inspirując się Red Dead Redemption 2, i stawia na zadania poboczne. Twórca wymienia też śledztwa, w których gracz sam interpretuje ślady, potwory dopasowane do siedlisk, magię pomagającą w skradaniu, Zayina ze Szkoły Gryfa i Aurelię Vanderhoff granej przez Lady Gagę.",
+          "O 6:16 film miał ok. 18 tys. wyświetleń. W komentarzach widzowie spierają się, czy Aurelia ze zwiastuna to wampir, czy nowy potwór."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=IZJzEieJ9r4",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=IZJzEieJ9r4",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu Arkadikussa o nowych informacjach na temat Wiedźmina 4. Wszystkie szczegóły w newsie pochodzą z opisu tego materiału."
+        },
+        "insta": {
+          "tytul": "Wiedźmin 4 nie zignoruje zakończeń „trójki”. Arkadikuss zebrał konkrety",
+          "opis": "Śledztwa, w których sam czytasz ślady, nowe potwory i magia do skradania. Wszystko z wywiadów twórców gry."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/IZJzEieJ9r4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/IZJzEieJ9r4/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=IZJzEieJ9r4",
+          "alt": "Miniatura filmu Arkadikussa o Wiedźminie 4",
+          "caption": "Miniatura filmu o nowych konkretach na temat Wiedźmina 4."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-23",
+        "who": "xntentacion",
+        "initials": "XN",
+        "category": "AI",
+        "hype": 3,
+        "title": "xntentacion zagrał w duecie z AI udającym RandomBruce'a. I udostępnił prompt",
+        "summary": "xntentacion nagrał film z dwoma wersjami bota naśladującego RandomBruce'a. Prompt do „Bruce'a 2.0” wrzucił do opisu.",
+        "body": [
+          "xntentacion opublikował film „Zagrałem duo z AI Randombruca”. Materiał ma dwie części: „Randombruce 1.0” i „Randombruce 2.0”, a w opisie twórca udostępnił prompt, z którego zbudował drugą wersję bota.",
+          "Na kanale pojawił się też short „RandomBruceAI roastuje RandomBruceTV”, w którym bot zwraca się do prawdziwego twórcy.",
+          "O 6:16 główny film miał prawie 43 tys. wyświetleń. Widzowie żartują w komentarzach, że to sposób na content z Bruce'em bez Bruce'a, i czekają na wersję 3.0."
+        ],
+        "sources": [
+          {
+            "name": "xntentacion / YouTube",
+            "url": "https://www.youtube.com/watch?v=q0az92uFZXI",
+            "origin": true
+          },
+          {
+            "name": "xntentacion / YouTube (short)",
+            "url": "https://www.youtube.com/shorts/iBcdGE39zEQ"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=q0az92uFZXI",
+        "caption": {
+          "credit": "xntentacion / YouTube",
+          "text": "Miniatura filmu, w którym xntentacion gra z botem AI naśladującym RandomBruce'a. Podział na wersje 1.0 i 2.0 pochodzi z opisu filmu."
+        },
+        "ig": [
+          "fake_chess_coach"
+        ],
+        "insta": {
+          "tytul": "xntentacion zrobił AI RandomBruce'a i zagrał z nim w duecie",
+          "opis": "Są dwie wersje bota, a prompt do drugiej leży w opisie. Widzowie: content z Bruce'em bez Bruce'a 😅"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/q0az92uFZXI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/q0az92uFZXI/hqdefault.jpg",
+          "credit": "xntentacion / YouTube",
+          "href": "https://www.youtube.com/watch?v=q0az92uFZXI",
+          "alt": "Miniatura filmu xntentaciona „Zagrałem duo z AI Randombruca”",
+          "caption": "Miniatura filmu „Zagrałem duo z AI Randombruca”."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-24",
+        "who": "Brazylia i Francja",
+        "initials": "BF",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Brazylia i Francja pokłóciły się o to, czy langusty pływają, czy chodzą. Wysłały okręty",
+        "summary": "W latach 1961–1963 trwała „wojna o langusty”. Brazylia twierdziła, że langusty pełzają po jej szelfie, Francja, że pływają, więc może je łowić każdy.",
+        "body": [
+          "Brazylia nie chciała wpuścić francuskich kutrów na łowiska langust ok. 160 km od swojego północno-wschodniego wybrzeża. Argumentowała, że langusty „pełzają po szelfie kontynentalnym”, więc należą do niej. Francuzi odpowiadali, że „langusty pływają”, więc wolno je łowić każdemu.",
+          "Spór zakończyła umowa z 10 grudnia 1964 r., która pozwoliła 26 francuskim statkom łowić przez najwyżej pięć lat."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Lobster_War"
+          },
+          {
+            "name": "naval.com.br",
+            "url": "https://www.naval.com.br/blog/2016/01/28/a-guerra-da-lagosta-e-suas-licoes/"
+          }
+        ],
+        "insta": {
+          "tytul": "Brazylia i Francja wysłały okręty, bo nie mogły ustalić, czy langusty pływają",
+          "opis": "Brazylia: pełzają po naszym dnie, więc są nasze. Francja: pływają, więc łowi każdy. Spór trwał ponad dwa lata 🦞"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Brazilian_Boeing_B-17_flies_over_the_French_destroyer_Tartu_%28D636%29_during_the_1963_Lobster_War.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Brazilian_Boeing_B-17_flies_over_the_French_destroyer_Tartu_(D636)_during_the_1963_Lobster_War.jpg",
+          "credit": "Marine brésilienne / Wikimedia Commons, Public domain",
+          "alt": "Brazylijski samolot B-17 przelatuje nad francuskim niszczycielem Tartu na morzu",
+          "caption": "Brazylijski B-17 nad francuskim niszczycielem Tartu podczas „wojny o langusty” w 1963 r."
+        },
+        "caption": {
+          "credit": "Marine brésilienne / Wikimedia Commons",
+          "text": "Brazylijski B-17 nad francuskim niszczycielem Tartu podczas „wojny o langusty” w 1963 r. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-24",
+        "who": "Oksana Czusowitina",
+        "initials": "OC",
+        "category": "Sport",
+        "hype": 3,
+        "title": "Gimnastyczka Oksana Czusowitina wystąpiła na ośmiu igrzyskach. Nikt inny w gimnastyce tego nie zrobił",
+        "summary": "Urodzona w 1975 r. Czusowitina jako jedyna gimnastyczka startowała na ośmiu igrzyskach olimpijskich. Reprezentowała trzy różne drużyny.",
+        "body": [
+          "Kariera Oksany Czusowitiny trwa ponad trzy dekady: międzynarodowo startuje od 1989 r., zanim urodziło się wiele jej rywalek. Jest jedyną gimnastyczką w historii, która wystąpiła na ośmiu igrzyskach.",
+          "Startowała w barwach Wspólnoty Niepodległych Państw (1992), Uzbekistanu (1996, 2000, 2004, 2016 i 2020) i Niemiec (2008 i 2012)."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Oksana_Chusovitina"
+          },
+          {
+            "name": "NBC Sports",
+            "url": "https://www.nbcsports.com/olympics/news/oksana-chusovitina-gymnastics-olympics-paris-2024"
+          }
+        ],
+        "insta": {
+          "tytul": "Ta gimnastyczka startowała na ośmiu igrzyskach. Pierwsze miała w 1992 roku",
+          "opis": "Oksana Czusowitina reprezentowała trzy różne drużyny, a na zawodach rywalizowała z dziewczynami młodszymi od jej kariery."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Oksana_Chusovitina_Portrait.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Oksana_Chusovitina_Portrait.jpg",
+          "credit": "Autor nieznany / Wikimedia Commons, CC BY 4.0",
+          "alt": "Portret gimnastyczki Oksany Czusowitiny",
+          "caption": "Oksana Czusowitina, jedyna gimnastyczka z ośmioma startami olimpijskimi."
+        },
+        "caption": {
+          "credit": "Autor nieznany / Wikimedia Commons",
+          "text": "Oksana Czusowitina, jedyna gimnastyczka z ośmioma startami olimpijskimi. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-24",
+        "who": "Korea Północna",
+        "initials": "KP",
+        "category": "Ludzie",
+        "hype": 4,
+        "title": "Hiszpan Alejandro Cao de Benós oficjalnie pracuje dla rządu Korei Północnej",
+        "summary": "Urodzony w Hiszpanii Alejandro Cao de Benós jest specjalnym przedstawicielem północnokoreańskiego MSZ. Uchodzi za jedynego nie-Koreańczyka oficjalnie zatrudnionego przez ten rząd.",
+        "body": [
+          "Alejandro Cao de Benós urodził się w 1974 r. w Hiszpanii. Dziś jest specjalnym przedstawicielem Ministerstwa Spraw Zagranicznych Korei Północnej i według własnych słów także delegatem jej komitetu ds. kontaktów kulturalnych z zagranicą.",
+          "Pojawia się w dokumentach o Korei Północnej, m.in. w „The Propaganda Game” i „The Mole: Undercover in North Korea”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Alejandro_Cao_de_Ben%C3%B3s"
+          },
+          {
+            "name": "Catalan News",
+            "url": "https://www.catalannews.com/politics/item/a-catalan-north-korean-official-ensures-that-the-government-will-be-collective-for-some-years-until-kim-jong-un-becomes-the-great-leader"
+          }
+        ],
+        "insta": {
+          "tytul": "Hiszpan, który oficjalnie pracuje dla rządu Korei Północnej",
+          "opis": "Alejandro Cao de Benós jest specjalnym przedstawicielem tamtejszego MSZ. Pokazują go nawet dokumenty o Korei Północnej."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Alejandro_Cao_de_Ben%C3%B3s_de_Les_y_P%C3%A9rez_in_Pyongyang_in_2012.JPG",
+          "href": "https://commons.wikimedia.org/wiki/File:Alejandro_Cao_de_Ben%C3%B3s_de_Les_y_P%C3%A9rez_in_Pyongyang_in_2012.JPG",
+          "credit": "Al83tito / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Alejandro Cao de Benós w Pjongjangu",
+          "caption": "Alejandro Cao de Benós w Pjongjangu w 2012 r."
+        },
+        "caption": {
+          "credit": "Al83tito / Wikimedia Commons",
+          "text": "Alejandro Cao de Benós w Pjongjangu w 2012 r. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-24",
+        "who": "Japonia",
+        "initials": "JP",
+        "category": "Folklor",
+        "hype": 4,
+        "title": "Japońska miejska legenda: kobieta w masce pyta, czy jest ładna. Każda odpowiedź jest zła",
+        "summary": "Kuchisake-onna, „kobieta z rozciętymi ustami”, to postać z japońskich miejskich legend. Zasłania twarz maską i zadaje jedno podchwytliwe pytanie.",
+        "body": [
+          "Kuchisake-onna to według legend mściwy duch kobiety, która zasłania maską bliznę na twarzy i nosi nożyczki albo inny ostry przedmiot. Zaczepia przechodniów pytaniem, czy jest ładna, a żadna odpowiedź nie jest bezpieczna.",
+          "Według jednej z wersji ratunkiem jest trzykrotne powiedzenie słowa „pomada”. Postać bywa nazywana współczesnym yōkai, czyli japońskim duchem lub demonem."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Kuchisake-onna"
+          },
+          {
+            "name": "Nippon.com",
+            "url": "https://www.nippon.com/en/japan-topics/g00789/japanese-urban-legends-from-the-slit-mouthed-woman-to-kisaragi-station.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Japońska legenda: kobieta w masce pyta, czy jest ładna. Nie ma dobrej odpowiedzi",
+          "opis": "To Kuchisake-onna. Ponoć jedyny ratunek to trzy razy powiedzieć „pomada”."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Shungyosai_Tayu-no-kao.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Shungyosai_Tayu-no-kao.jpg",
+          "credit": "Hayami Shungyōsai / Wikimedia Commons, Public domain",
+          "alt": "Dawna japońska ilustracja kobiety z rozciętymi ustami",
+          "caption": "Ilustracja Hayamiego Shungyōsaia, którą Wikipedia ilustruje hasło o Kuchisake-onna."
+        },
+        "caption": {
+          "credit": "Hayami Shungyōsai / Wikimedia Commons",
+          "text": "Ilustracja Hayamiego Shungyōsaia, którą Wikipedia ilustruje hasło o Kuchisake-onna. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-23": {
     "date": "2026-12-23",
     "ryby": [],
