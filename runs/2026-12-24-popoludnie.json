@@ -1,0 +1,1863 @@
+{
+ "run": {
+  "date": "2026-12-24",
+  "slot": "popoludnie",
+  "generated_at": "2026-12-24T13:16:31.372Z",
+  "candidates": 94,
+  "with_free_image": 30,
+  "ready": 14
+ },
+ "status": {
+  "wiki-pl:Szablon:Czy wiesz": "ok 6",
+  "wiki-en:Template:Did you know": "ok 9",
+  "rss:Atlas Obscura": "ok 12",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 11",
+  "rss:Mental Floss": "ok 12",
+  "wiki-en:Wikipedia:Recent additions": "ok 259",
+  "rss:Smithsonian Smart News": "ok 12",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4274",
+  "drugie-zrodlo": "ok 14/27"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…gdzie Centronopini noszą złożone sensille gwiazdkowate?",
+   "article": {
+    "title": "Centronopini",
+    "url": "https://pl.wikipedia.org/wiki/Centronopini",
+    "extract": "Centronopini – plemię chrząszczy z rodziny czarnuchowatych i podrodziny mącznikowatych."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 2.0 (File:Centronopus calcaratus (50140843591).jpg)"
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że na łamach wydawnictwa „Co Tydzień Powieść” publikowano m.in. wczesną twórczość Stanisława Lema?",
+   "article": {
+    "title": "Co Tydzień Powieść",
+    "url": "https://pl.wikipedia.org/wiki/Co_Tydzie%C5%84_Powie%C5%9B%C4%87",
+    "extract": "Co Tydzień Powieść, także Co tydzień powieść – polska seria wydawnicza literatury popularnej, początkowo ukazująca się w Łodzi w latach 1933–1939, wznowiona w Katowicach w 1946 roku jako tygodnik literacki (czasopismo powieściowe), wydawany do 1949 roku. W okresie międzywojennym publikowano przede wszystkim kompletne powieści kryminalne i romanse, natomiast po wojnie repertuar poszerzono o opowiadania, nowele i powieści w odcinkach."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…co stało się z naturalnym ujściem rzeki Prądnik, które do XVII wieku znajdowało się w miejscu dzisiejszej ulicy św. Łazarza?",
+   "article": {
+    "title": "Ulica św. Łazarza w Krakowie",
+    "url": "https://pl.wikipedia.org/wiki/Ulica_%C5%9Bw._%C5%81azarza_w_Krakowie",
+    "extract": "Ulica św. Łazarza – ulica w Krakowie, w Dzielnicy II Grzegórzki, na Wesołej.\nŁączy ulicę Hugona Kołłątaja z ulicą Grzegórzecką."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:UlicaŚwiętegoŁazarza-WidokNaPołudnie-POL, Kraków.jpg)"
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kiedy krakowscy radni podjęli uchwałę o nadaniu ulicy Hugona Kołłątaja obecnej nazwy?",
+   "article": {
+    "title": "Ulica Hugona Kołłątaja w Krakowie",
+    "url": "https://pl.wikipedia.org/wiki/Ulica_Hugona_Ko%C5%82%C5%82%C4%85taja_w_Krakowie",
+    "extract": "Ulica Hugona Kołłątaja – ulica w Krakowie, w Dzielnicy II Grzegórzki, na Wesołej.\nŁączy ulicę Blich z ulicą św. Łazarza."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:UlicaHugonaKołłątaja-WidokNaPołudniowyZachód-POL, Kraków.jpg)"
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że czytanki były w XIX wieku przeznaczone nie tylko dla dzieci, ale również dla dorosłych, a ich pozaszkolne odmiany ukazywały się nawet w formie czasopism?",
+   "article": {
+    "title": "Czytanka",
+    "url": "https://pl.wikipedia.org/wiki/Czytanka",
+    "extract": "Czytanka – krótki tekst literacki lub paraliteracki albo zbiór takich tekstów, przeznaczony do nauki płynnego czytania oraz utrwalania nawyku obcowania ze słowem drukowanym. Określenie to odnosi się przede wszystkim do podręcznika szkolnego dla uczniów młodszych klas lub pojedynczego tekstu w nim zamieszczonego. Czytanki pełnią zarówno funkcję dydaktyczną, jak i wychowawczą."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Czytanka narodowa 1909 (97730241).jpg)"
+  },
+  {
+   "id": "c6",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak działa Advanced Mobile Location?",
+   "article": {
+    "title": "Advanced Mobile Location",
+    "url": "https://pl.wikipedia.org/wiki/Advanced_Mobile_Location",
+    "extract": "Advanced Mobile Location (AML) – mechanizm automatycznego przekazywania informacji o położeniu telefonu komórkowego do służb ratunkowych podczas kontaktu z numerem alarmowym. Wykorzystuje dane lokalizacyjne ustalane przez smartfon, które mogą być znacznie dokładniejsze niż pozycja określona wyłącznie na podstawie infrastruktury sieci komórkowej. AML nie jest odrębną aplikacją i nie wymaga dodatkowego działania osoby wzywającej pomocy."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c7",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…czy wielosporka werońskiego możesz spotkać tylko w Weronie?",
+   "article": {
+    "title": "Wielosporek weroński",
+    "url": "https://pl.wikipedia.org/wiki/Wielosporek_wero%C5%84ski",
+    "extract": "Wielosporek weroński (Acarospora veronensis A. Massal.) – gatunek grzybów z rodziny Acarosporaceae. Ze względu na współżycie z glonami zaliczany jest do porostów."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Acarospora veronensis.jpg)"
+  },
+  {
+   "id": "c8",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak szybko Jakub Kulik i Artur Morański unieszkodliwili krakowskiego zamachowca?",
+   "article": {
+    "title": "Jakub Kulik",
+    "url": "https://pl.wikipedia.org/wiki/Jakub_Kulik",
+    "extract": "Jakub Kulik (ur. 2002) – polski policjant w stopniu starszego posterunkowego, strażak-ochotnik, były żołnierz zawodowy, w listopadzie 2026 wraz z innym policjantem – Arturem Morańskim – uczestniczył w pościgu po strzelaninie w Krakowie, podczas którego unieszkodliwił zamachowca."
+   },
+   "related": [
+    "Artur Morański"
+   ],
+   "image": null
+  },
+  {
+   "id": "c9",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Regulation of flamethrowers in the United States: No permit needed in 48 states.",
+   "article": {
+    "title": "Regulation of flamethrowers in the United States",
+    "url": "https://en.wikipedia.org/wiki/Regulation_of_flamethrowers_in_the_United_States",
+    "extract": "In the United States, flamethrowers are broadly legal for personal ownership and use. California requires a permit for the possession of a flamethrower, and only Maryland has outright banned their ownership and use. No federal laws exist regarding flamethrowers, as they are not defined as weapons under the National Firearms Act. The United States is a signatory of the Convention on Certain Conventional Weapons, protocol III of which limits military use of flamethrowers; this does not extend to civilian use."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Lieutenant_Bailey_demonstrates_the_spray_can_flamethrower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lieutenant_Bailey_demonstrates_the_spray_can_flamethrower.jpg",
+    "file": "File:Lieutenant Bailey demonstrates the spray can flamethrower.jpg",
+    "artist": "Federal Bureau of Investigation",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 629,
+    "height": 482,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6
+   }
+  },
+  {
+   "id": "c10",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Lesbian rule: Not the replacement for the Patriarchy, but an archaic term meaning legal flexibility (and originally a building tool from Lesbos).",
+   "article": {
+    "title": "Lesbian rule",
+    "url": "https://en.wikipedia.org/wiki/Lesbian_rule",
+    "extract": "A Lesbian rule was historically a flexible mason's rule made of lead that could be bent to the curves of a molding, and used to measure or reproduce irregular curves.  Lesbian rules were originally constructed of a pliable kind of lead found on the island of Lesbos. It is from the island that the ruler gets its name."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Krzywik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Krzywik.jpg",
+    "file": "File:Krzywik.jpg",
+    "artist": "Zielu20",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 311,
+    "height": 237,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 4,
+    "closest": "https://www.oed.com/search/dictionary/?q=lesbian+rule"
+   }
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Narcissistic number: The pluperfect digital invariant says \"Count me in\"!",
+   "article": {
+    "title": "Narcissistic number",
+    "url": "https://en.wikipedia.org/wiki/Narcissistic_number",
+    "extract": "In number theory, a narcissistic number (also known as a pluperfect digital invariant (PPDI), an Armstrong number (after Michael F. Armstrong) or a plus perfect number) in a given number base b is a number that is the sum of its own digits each raised to the power of the number of digits."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Pyongyang (restaurant chain): A restaurant chain whose sole proprietor is the Government of North Korea.",
+   "article": {
+    "title": "Pyongyang (restaurant chain)",
+    "url": "https://en.wikipedia.org/wiki/Pyongyang_(restaurant_chain)",
+    "extract": "Pyongyang (Korean: 평양관; MR: P'yŏngyanggwan) is a restaurant chain named after the capital of North Korea, with around 130 locations worldwide. The restaurants are owned and operated by the Haedanghwa Group."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 2.0 (File:Pyongyang Restaurant in Phnom Penh.jpg)"
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "John G. Trump: A physicist and inventor with a quite underrated career. Among other things, he was the co-inventor of one of the first million-volt X-ray generators and the man that analyzed Nikola Tesla's hotel room after his death. Also the paternal uncle of Donald Trump.",
+   "article": {
+    "title": "John G. Trump",
+    "url": "https://en.wikipedia.org/wiki/John_G._Trump",
+    "extract": "John George Trump (August 21, 1907 – February 21, 1985) was an American electrical engineer and professor at the Massachusetts Institute of Technology (MIT). He pioneered the use of high-voltage generators in cancer treatment and was founding chairman of High Voltage Engineering Corporation, a leading manufacturer of particle accelerators.\nTrump received his electrical engineering doctorate as an early student of MIT physicist Robert J. Van de Graaff. He joined MIT's faculty in 1935 and designed compact, high-voltage Van de Graaff generators for use in cancer radiotherapy."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:John G Trump portrait c1955 cropped.png)"
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Boaty McBoatface: What happens when you allow the British public to name a ship in an online poll?",
+   "article": {
+    "title": "Boaty McBoatface",
+    "url": "https://en.wikipedia.org/wiki/Boaty_McBoatface",
+    "extract": "Boaty McBoatface (informally known as Boaty) is part of a fleet of six \"over-the-horizon\" autonomous underwater vehicles (AUVs) of the Autosub Long Range (ALR) class. Launched in 2017, the ALRs are designed, owned and operated by the National Oceanography Centre in the UK. One of the many features of ALRs is a shore-launch capability. \nBoaty and her fleet-mates are part of the UK National Marine Equipment Pool operated and maintained by the National Oceanography Centre in Southampton.  The ALRs can contain or carry a wide range of oceanographic instruments and sensors to gather data to help understand ocean current and activity, and ultimately the Earth's climate."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Drawing of BoatyMcBoatface.png)"
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Sequential time: When the time forms a series of sequential numbers, such as 23 minutes past 1 AM on April 5, 1967 being 1:23 4/5/67.",
+   "article": {
+    "title": "Sequential time",
+    "url": "https://en.wikipedia.org/wiki/Sequential_time",
+    "extract": "A sequential time is one in which the numbers form a normal sequence, such as 1:02:03 4/5/06 (two minutes and three seconds past 1 am on 4 May 2006 (or April 5, 2006 in the United States) or the same time and date in the \"06\" year of any other century).  Short sequential times such as 1:23:45 or 12:34:56 appear every day. Larger sequential times rarely appear, such as 12:34:56 7/8/90, or 01:23:45 on 6/7/89. These times can be dependent on the date format being used; the month/day format will produce different results from the day/month format."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Barry Marshall: A doctor who, against the consensus of mainstream medicine, drank a vial of bacterial culture to prove that stomach ulcers were caused by bacteria rather than stress, spicy foods, and too much acid as was believed at the time. He won the Nobel Prize for it, too.",
+   "article": {
+    "title": "Barry Marshall",
+    "url": "https://en.wikipedia.org/wiki/Barry_Marshall",
+    "extract": "Barry James Marshall (born 30 September 1951) is an Australian physician, Nobel Laureate in Physiology or Medicine, Professor of Clinical Microbiology and Co-Director of the Marshall Centre at the University of Western Australia. Marshall and Robin Warren showed that the bacterium Helicobacter pylori (H. pylori) plays a major role in causing many peptic ulcers, challenging decades of medical doctrine holding that ulcers were caused primarily by stress, spicy foods, and too much acid. This discovery has allowed for a breakthrough in understanding a causative link between Helicobacter pylori infection and stomach cancer.\nHe is a prominent example, in the tradition of John Scott Haldane, JBS Haldane and, much later, Jonas Salk, of testing a medical hypothesis by self-administration."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Barry J Marshall.jpg)"
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Small penis rule: A technique used by authors to avoid libel lawsuits.",
+   "article": {
+    "title": "Small penis rule",
+    "url": "https://en.wikipedia.org/wiki/Small_penis_rule",
+    "extract": "The small penis rule is an informal strategy used by authors to evade libel lawsuits. It was described in a New York Times article by Dinitia Smith in 1998:\n\n\"For a fictional portrait to be actionable, it must be so accurate that a reader of the book would have no problem linking the two,\" said Mr. Friedman. Thus, he continued, libel lawyers have what is known as \"the small penis rule\"."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that members of the National Socialist Network were chased away by skinheads when they attempted to gatecrash an antifascist event?",
+   "article": {
+    "title": "National Socialist Network",
+    "url": "https://en.wikipedia.org/wiki/National_Socialist_Network",
+    "extract": "The National Socialist Network (NSN) was an Australian neo-Nazi political organisation formed from two far-right organisations, the Lads Society and the Antipodean Resistance, in 2020. The organisation, based in Melbourne, was active in all six state capitals and several regional cities. The group used the protests against COVID-19 policies and other methods, such as media manipulation and attention-grabbing, to recruit new members. The organisation was led by Thomas Sewell, a neo-Nazi, convicted criminal and former soldier."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Operation Flagship: Do not trust the San Diego Chicken.",
+   "article": {
+    "title": "Operation Flagship",
+    "url": "https://en.wikipedia.org/wiki/Operation_Flagship",
+    "extract": "Operation Flagship was a sting operation jointly organized by the United States Marshals Service (USMS) and the Metropolitan Police Department in Washington, D.C. that resulted in the arrest of 101 wanted fugitives on December 15, 1985.\nThe fugitives voluntarily went to the Washington Convention Center, responding to an invitation sent by the fictitious television company Flagship International Sports Television (which had the same initials, F.I.S.T., as Fugitive Investigative Strike Team) to claim two free tickets to watch the Washington Redskins American football home game against the Cincinnati Bengals and for a chance to win tickets to Super Bowl XX. A total of 166 marshals and police officers were involved in the operation, with undercover personnel posing as tuxedo-wearing ushers, cheerleaders, emcees, caterers, mascots, and maintenance staff.\nThe operation has been hailed as one o"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Operation_Flagship_welcome_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Operation_Flagship_welcome_banner.jpg",
+    "file": "File:Operation Flagship welcome banner.jpg",
+    "artist": "United States Marshals Service",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 450,
+    "height": 225,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.upi.com/Archives/1984/11/21/3300-fugitives-lured-to-capture/4663469861200/"
+   }
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Mordred: Mordred is back for revenge—watch out!",
+   "article": {
+    "title": "Mordred",
+    "url": "https://en.wikipedia.org/wiki/Mordred",
+    "extract": "Mordred or Modred (; Welsh: Medraut or Medrawt) is a major figure in the legend of King Arthur. The earliest known mention of a possibly historical Medraut is in the Welsh chronicle Annales Cambriae, wherein he and Arthur are ambiguously associated with the Battle of Camlann in a brief entry for the year 537. Medraut's figure seemed to have been regarded positively in the early Welsh tradition and may have been related to that of Arthur's son.\nAs Modredus, Mordred was depicted as Arthur's traitorous nephew and a legitimate son of King Lot in the pseudo-historical work Historia Regum Britanniae, which then served as the basis for the subsequent evolution of the legend from the 12th century."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Sir_Mordred_by_H._J._Ford.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sir_Mordred_by_H._J._Ford.png",
+    "file": "File:Sir Mordred by H. J. Ford.png",
+    "artist": "Henry Justice Ford (1860–1941)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 384,
+    "height": 582,
+    "ok": true
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Cup of coffee (sports idiom): A minor-league player who makes it to the majors just long enough to have a…",
+   "article": {
+    "title": "Cup of coffee (sports idiom)",
+    "url": "https://en.wikipedia.org/wiki/Cup_of_coffee_(sports_idiom)",
+    "extract": "A \"cup of coffee\" is a North American sports idiom for a short time spent by a minor league player at the major league level. The idea behind the term is that the player was only in the big leagues long enough to have a cup of coffee before being returned to the minors. The term originated in baseball and is extensively used in ice hockey, both of whose professional leagues (MLB and the NHL) utilize extensive farm systems; it is rarely used in basketball or American football since neither the NBA nor NFL have implemented a true farm system."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Joe_Nuxhall_1957.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Joe_Nuxhall_1957.png",
+    "file": "File:Joe Nuxhall 1957.png",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 286,
+    "height": 428,
+    "ok": true
+   },
+   "second_source": {
+    "name": "baseball-reference.com",
+    "url": "https://www.baseball-reference.com/j/jacksjo01.shtml",
+    "title": "Joe Jackson Stats, Height, Weight, Position, Rookie Status & More | Baseball-Reference.com",
+    "matched": [
+     "coffee",
+     "minor",
+     "league",
+     "player"
+    ]
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Silentó: The creator of the \"Watch me whip, watch me nae nae\" song who later fatally shot his older cousin",
+   "article": {
+    "title": "Silentó",
+    "url": "https://en.wikipedia.org/wiki/Silent%C3%B3",
+    "extract": "Richard Lamar Hawk (born January 23, 1998), known professionally as Silentó, is an American former rapper and convicted felon. Raised in Atlanta, Georgia, Hawk is best known for his 2015 debut single \"Watch Me (Whip/Nae Nae)\", which peaked at number three on the US Billboard Hot 100 when he was 17 years old.\nIn 2021, he was arrested in DeKalb County, Georgia, after a string of arrests for various crimes and charged with the murder of his cousin, Frederick Rooks III. In 2025, he was sentenced to 30 years in prison after pleading guilty to the lesser charge of voluntary manslaughter."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Sinento_%282018%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sinento_(2018).png",
+    "file": "File:Sinento (2018).png",
+    "artist": "News Of The World",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "width": 446,
+    "height": 639,
+    "ok": true
+   },
+   "second_source": {
+    "name": "fox5atlanta.com",
+    "url": "https://www.fox5atlanta.com/news/rapper-silento-sentenced-30-years-2021-death-cousin-metro-atlanta",
+    "title": "Rapper Silento sentenced to 30 years for 2021 death of cousin in metro Atlanta | FOX 5 Atlanta",
+    "matched": [
+     "silento",
+     "watch",
+     "later",
+     "cousin"
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Tsavo Man-Eaters: O-oh, here they come… a famous case of killer lions from the 1890s.",
+   "article": {
+    "title": "Tsavo Man-Eaters",
+    "url": "https://en.wikipedia.org/wiki/Tsavo_Man-Eaters",
+    "extract": "The Tsavo Man-Eaters were a pair of large man-eating male lions in the Tsavo region of Kenya, which were responsible for the deaths of many construction workers on the Kenya-Uganda Railway between March and December 1898. The lion pair was said to have killed dozens of people, with some early estimates reaching over a hundred deaths. While the terrors of man-eating lions were not new in the British public perception, the Tsavo Man-Eaters became one of the most notorious instances of dangers posed to Indian and native African workers of the Uganda Railway. They were eventually killed by Lieutenant-Colonel John Henry Patterson, who wrote his account of his hunting experience in a semi-biography The Man-eaters of Tsavo."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Lionsoftsavo2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lionsoftsavo2008.jpg",
+    "file": "File:Lionsoftsavo2008.jpg",
+    "artist": "Superx308 Jeffrey Jung email: superx308 at gmail.com",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1024,
+    "height": 685,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.fieldmuseum.org/blog/tsavo-lions"
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that soprano Helen Boatwright was still performing publicly in her 90s?",
+   "article": {
+    "title": "Helen Boatwright",
+    "url": "https://en.wikipedia.org/wiki/Helen_Boatwright",
+    "extract": "Helen Boatwright (born Helena Johanna Strassburger, November 17, 1916 – December 1, 2010) was an American soprano and voice teacher. A native of Wisconsin, she was educated at Mission House College and Oberlin College. While she occasionally performed in operas, she was primarily active as a recitalist and in oratorios among other concert literature. She began performing in public concerts as an amateur while a teenager in the 1930s and moved into professional work in the 1940s."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Helen_Boatwright_performing_series_February_1968_%28cropped_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Helen_Boatwright_performing_series_February_1968_(cropped_3).jpg",
+    "file": "File:Helen Boatwright performing series February 1968 (cropped 3).jpg",
+    "artist": "Probably Claire Kilton (died 2017)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 570,
+    "height": 1046,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "British Israelism: A long discredited form of British nationalism, by way of the idea that the Ten Lost Tribes of Israel made their way to Britain.",
+   "article": {
+    "title": "British Israelism",
+    "url": "https://en.wikipedia.org/wiki/British_Israelism",
+    "extract": "British Israelism (also called Anglo-Israelism) is a pseudohistorical belief that the people of Great Britain are \"genetically, racially, and linguistically the direct descendants\" of the Ten Lost Tribes of ancient Israel. With roots in the 18th century, British Israelism was inspired by several 19th-century English writings such as John Wilson's 1840 Our Israelitish Origin. From the 1870s onward, numerous independent British Israelite organizations were set up throughout the British Empire as well as in the United States; as of the early 21st century, a number of these organizations are still active. In the United States, the idea gave rise to the Christian Identity movement."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Israelinbritainb00garn_0005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Israelinbritainb00garn_0005.jpg",
+    "file": "File:Israelinbritainb00garn 0005.jpg",
+    "artist": "Colonel John Garnier (1838-1929)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 338,
+    "height": 535,
+    "ok": true
+   },
+   "second_source": {
+    "name": "irishtimes.com",
+    "url": "https://www.irishtimes.com/news/the-ark-at-the-seat-of-kings-1.356282",
+    "title": "The Ark at the seat of kings – The Irish Times",
+    "matched": [
+     "british",
+     "israelism",
+     "nationalism",
+     "tribes",
+     "israel"
+    ]
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Year 2000 problem: A possible computing problem in the 1990's that was supposed to have occurred when the 21st century and 3rd millennium arrived. Of course, that never happened.",
+   "article": {
+    "title": "Year 2000 problem",
+    "url": "https://en.wikipedia.org/wiki/Year_2000_problem",
+    "extract": "The Year 2000 problem (Y2K) was the potential for computer errors on the Gregorian calendar related to the formatting and storage of calendar data for dates in and after the year 2000. Many programs represented four-digit years with only the final two digits, e.g. 1985 as 85, making the year 2000 indistinguishable from 1900. This was believed to have the potential to bring down worldwide infrastructures for computer-reliant industries."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Bug_de_l%27an_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bug_de_l%27an_2000.jpg",
+    "file": "File:Bug de l'an 2000.jpg",
+    "artist": "Bug de l'an 2000",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 640,
+    "height": 480,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://time.com/5752129/y2k-bug-history/"
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Raël: A French journalist who started a religion named after himself in the 1970s.",
+   "article": {
+    "title": "Raël",
+    "url": "https://en.wikipedia.org/wiki/Ra%C3%ABl",
+    "extract": "Raël (born Claude Maurice Marcel Vorilhon, 30 September 1946) is a French journalist and religious leader who founded and leads the Raëlian Movement, an international UFO religion.\nBefore becoming a religious leader, Raël, then known as Claude Vorilhon, worked as a sports car journalist and test driver for his car-racing magazine, Autopop. He reported an extraterrestrial encounter in December 1973 and subsequently formed the Raëlian Movement and changed his name to Raël. He later published several books, which detail the encounter with a being called Yahweh in 1973."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Claude_Vorilhon_%28Ra%C3%ABl%29_%28Santa_Maria_Times%2C_1978%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Claude_Vorilhon_(Ra%C3%ABl)_(Santa_Maria_Times,_1978).jpg",
+    "file": "File:Claude Vorilhon (Raël) (Santa Maria Times, 1978).jpg",
+    "artist": "Times photo by Ed Beitiks",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 825,
+    "height": 1596,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.religionnewsblog.com/17537/rael"
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Nasra Ali Abukar: Possibly the record holder for the slowest ever competitive 100-meter dash, after she got into the University Games by being related to the chair of the Somali Athletics Committee.",
+   "article": {
+    "title": "Nasra Ali Abukar",
+    "url": "https://en.wikipedia.org/wiki/Nasra_Ali_Abukar",
+    "extract": "Nasra Abukar Ali (Somali: Nasra Abuukar Cali; born September 15, 2004) is a Somali university student known for her participation in the 100-meter race at the XXXI FISU World University Games in Chengdu, China, in 2023, where she came last. Her remarkably poor result and perceived lack of athleticism caused international outrage and accusations of nepotism when she was found out to have family ties with the chair of the Somali Athletics Committee."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Nasra_Ali_Abukar_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nasra_Ali_Abukar_2023_(cropped).jpg",
+    "file": "File:Nasra Ali Abukar 2023 (cropped).jpg",
+    "artist": "SONNA",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 510,
+    "height": 741,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.bbc.com/somali/articles/c72lnlek6j8o"
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Human–animal breastfeeding: If you have breast milk to spare, a puppy, piglet or monkey would like to hear from you.",
+   "article": {
+    "title": "Human–animal breastfeeding",
+    "url": "https://en.wikipedia.org/wiki/Human%E2%80%93animal_breastfeeding",
+    "extract": "Human to animal breastfeeding has been practiced in some different cultures during various time periods. The practice of breastfeeding or suckling between humans and other species occurred in both directions: women sometimes breastfed young animals, and animals were used to suckle babies and children. Animals were used as substitute wet nurses for infants, particularly after the rise of syphilis increased the health risks of wet nursing. Goats and donkeys were widely used to feed abandoned babies in foundling hospitals in 18th- and 19th-century Europe."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Cuban_Wet_Nurse_-_Curt_Teich_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cuban_Wet_Nurse_-_Curt_Teich_1903.jpg",
+    "file": "File:Cuban Wet Nurse - Curt Teich 1903.jpg",
+    "artist": "Curt Teich (photographer)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 800,
+    "height": 501,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.theguardian.com/artanddesign/2011/mar/20/peter-wild-boy-condition-revealed"
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that Iryna Terekh trained as an architect before heading a defense contractor?",
+   "article": {
+    "title": "Iryna Terekh",
+    "url": "https://en.wikipedia.org/wiki/Iryna_Terekh",
+    "extract": "Iryna Viacheslavivna Terekh is a Ukrainian architect and business executive who is the CEO of the Ukrainian defence contractor Fire Point. She trained as an architect but left college after her third year. She soon founded and ran a company that produced outdoor furniture and architectural concrete, and also led multiple other companies including nonprofit Frieden Ukraine and a real estate agency. She became the Director of Production of Fire Point after fleeing from her home during the 2022 Russian invasion of Ukraine, and subsequently became its CTO and CEO. She is best known for her work on the FP-5 Flamingo cruise missile."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Iryna_Terekh.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Iryna_Terekh.png",
+    "file": "File:Iryna Terekh.png",
+    "artist": "Aug 21, 2025",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "width": 420,
+    "height": 556,
+    "ok": true
+   },
+   "second_source": {
+    "name": "dev.ua",
+    "url": "https://dev.ua/en/news/terekh-1758537263",
+    "title": "The architect who creates lethal weapons. Who is Irina Terek, who now manages the production of Flamingo missiles? | dev.ua",
+    "matched": [
+     "iryna",
+     "terekh",
+     "architect",
+     "defense",
+     "contractor"
+    ]
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "iPTF14hls: Argh, why won't this star die!?",
+   "article": {
+    "title": "IPTF14hls",
+    "url": "https://en.wikipedia.org/wiki/IPTF14hls",
+    "extract": "iPTF14hls is an unusual supernova star that erupted continuously for about 1,000 days beginning in September 2014 before becoming a remnant nebula.  It had previously erupted in 1954. None of the theories nor proposed hypotheses fully explain all the aspects of the object."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/IPTF14hls.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:IPTF14hls.png",
+    "file": "File:IPTF14hls.png",
+    "artist": "Lithopsian",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 500,
+    "height": 237,
+    "ok": true
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Alan Mcilwraith: A call center worker who pretended to be a British Army officer, and then pretended to be a magician.",
+   "article": {
+    "title": "Alan Mcilwraith",
+    "url": "https://en.wikipedia.org/wiki/Alan_Mcilwraith",
+    "extract": "Alan Mcilwraith (born 3 March 1978) is a Scottish former call centre worker from Glasgow who was exposed as a military impostor by a tabloid newspaper after he passed himself off as a much-decorated British Army officer.\nHe convinced a number of charities and media outlets that he was \"Captain Sir Alan Mcilwraith, KBE, DSO, MC\". The National Children's Home charity invited him to the Women of Influence Awards at the Barony Halls. Celebrity magazine No1 carried a picture of him which was captioned \"Lady Shona [McLaughlan] and Sir Alan McIlwraith\", showing him wearing the dress uniform of the Parachute Regiment with medals."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/MilitaryPro_userpage_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:MilitaryPro_userpage_photo.jpg",
+    "file": "File:MilitaryPro userpage photo.jpg",
+    "artist": "Alan Mcilwraith/MilitaryPro at English Wikipedia",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 337,
+    "height": 500,
+    "ok": true
+   },
+   "second_source": {
+    "name": "dailyrecord.co.uk",
+    "url": "http://www.dailyrecord.co.uk/news/scottish-news/fantasist-alan-mcilwraith-back-up-1028144",
+    "title": "Fantasist Alan McIlwraith back up to his old tricks.. now he&#x27;s a &#x27;millionaire property tycoon&#x27; - Daily Record",
+    "matched": [
+     "mcilwraith",
+     "worker",
+     "pretended",
+     "officer",
+     "magician"
+    ]
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "COINTELPRO: The FBI's name for their undercover operation of investigation, and at times disruption, of influential groups and people in the inland United States during the Cold War. Some of the most famous individuals observed in this operation include: Martin Luther King Jr., Muhammad Ali, John Lennon, Charlie Chaplin and Malcolm X.",
+   "article": {
+    "title": "COINTELPRO",
+    "url": "https://en.wikipedia.org/wiki/COINTELPRO",
+    "extract": "COINTELPRO (a syllabic abbreviation derived from Counter Intelligence Program) was a series of covert projects conducted between 1956 and 1971 by the United States Federal Bureau of Investigation (FBI) aimed at surveilling, infiltrating, discrediting, and disrupting American political parties and organizations that the FBI concluded were subversive.\nGroups and individuals targeted by the FBI included feminist organizations, the Communist Party USA, anti-Vietnam War organizers, activists in the civil rights and Black power movements (e.g., Martin Luther King Jr., Malcolm X, and the Black Panther Party), student organizations such as Students for a Democratic Society (SDS) and Student Nonviolent Coordinating Committee (SNCC), the American Indian Movement (AIM), Chicano and Mexican-American groups like the Brown Berets and the United Farm Workers, and independence movements (including Puert"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/COINTELPRO_-_Jean_Seberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:COINTELPRO_-_Jean_Seberg.jpg",
+    "file": "File:COINTELPRO - Jean Seberg.jpg",
+    "artist": "Richard W. Held",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 687,
+    "height": 809,
+    "ok": true
+   },
+   "second_source": {
+    "name": "latimes.com",
+    "url": "https://www.latimes.com/archives/la-xpm-2006-mar-08-oe-jalon8-story.html",
+    "title": "A break-in to end all break-ins - Los Angeles Times",
+    "matched": [
+     "cointelpro",
+     "operation",
+     "investigation",
+     "times",
+     "disruption",
+     "influential",
+     "groups",
+     "people",
+     "united",
+     "states"
+    ]
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Stinky tofu: Fermented soybean curd is apparently a delicacy for some people. One external link describes its scent as \"a used tampon baking in the desert.\"",
+   "article": {
+    "title": "Stinky tofu",
+    "url": "https://en.wikipedia.org/wiki/Stinky_tofu",
+    "extract": "Stinky tofu (Chinese: 臭豆腐; pinyin: chòu dòufu) is a traditional Chinese delicacy made from fermented tofu, renowned for its distinctive and pungent aroma. Despite its strong odor, it typically has a surprisingly mild and savoury flavour. \nIt is commonly sold as a snack at night markets or roadside stalls, or served as a side dish in casual eateries rather than in formal restaurants. Traditionally, stinky tofu is fermented for several months in a brine containing vegetables and meat."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Stinkender_Tofu_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stinkender_Tofu_1.JPG",
+    "file": "File:Stinkender Tofu 1.JPG",
+    "artist": "Pilzland",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 1280,
+    "height": 957,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://doed.gov.taipei/cp.aspx?n=901DAFB134FA9A12&s=C999872AA6AC0528"
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Anti-tank dog: Man's best friend turns into man's worst weapon. Other animals have also been used to deliver explosives.",
+   "article": {
+    "title": "Anti-tank dog",
+    "url": "https://en.wikipedia.org/wiki/Anti-tank_dog",
+    "extract": "Anti-tank dogs (Russian: собаки-истребители танков sobaki-istrebiteli tankov or противотанковые собаки protivotankovye sobaki; German: Panzerabwehrhunde or Hundeminen, \"dog-mines\") were dogs taught to carry explosives to tanks, armored vehicles, and other military targets. They were intensively trained by Soviet military forces between 1930 and 1946, and used from 1941 to 1943 against German tanks in World War II. Initially, dogs were trained to leave a timer-detonated bomb and retreat, but this routine was eventually replaced by an impact-detonation procedure that killed the dog in the process."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Dogtrainingschool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Dogtrainingschool.jpg",
+    "file": "File:Dogtrainingschool.jpg",
+    "artist": "Unknown. File originally uploaded on English Wikipedia in August 28, 2009 by Materialscientist",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 502,
+    "height": 383,
+    "ok": true
+   },
+   "second_source": {
+    "name": "historyofyesterday.com",
+    "url": "https://historyofyesterday.com/the-soviet-anti-tank-dog/",
+    "title": "The Soviet Anti-Tank Dog | History of Yesterday",
+    "matched": [
+     "friend",
+     "worst",
+     "weapon",
+     "animals",
+     "explosives"
+    ]
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "George W. Bush shoe-throwing incident: An incident where Iraqi journalist Muntadhar al-Zaidi threw a pair of shoes at George W. Bush on December 14th, 2008 during a press conference.",
+   "article": {
+    "title": "George W. Bush shoe-throwing incident",
+    "url": "https://en.wikipedia.org/wiki/George_W._Bush_shoe-throwing_incident",
+    "extract": "On 14 December 2008, Iraqi journalist Muntadhar al-Zaidi removed his shoes and threw them at United States president George W. Bush during a joint press conference with Iraqi prime minister Nouri al-Maliki in Baghdad, Iraq. Bush quickly ducked, avoiding being hit by either shoe. The second shoe collided with a U.S. flag positioned behind Bush. Al-Zaidi was subsequently grabbed and removed from the room by security."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bush_shoeing_incident.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bush_shoeing_incident.jpg",
+    "file": "File:Bush shoeing incident.jpg",
+    "artist": "U.S. Federal Government",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 360,
+    "height": 216,
+    "ok": true
+   },
+   "second_source": {
+    "name": "news.bbc.co.uk",
+    "url": "https://news.bbc.co.uk/1/hi/7782422.stm",
+    "title": "BBC NEWS | World | Middle East | Shoes thrown at Bush on Iraq trip",
+    "matched": [
+     "14",
+     "2008",
+     "george",
+     "incident",
+     "iraqi",
+     "journalist",
+     "muntadhar",
+     "zaidi",
+     "threw",
+     "shoes",
+     "december",
+     "press",
+     "conference"
+    ]
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Polydactyl cat: Cats with extraordinary numbers of toes.",
+   "article": {
+    "title": "Polydactyl cat",
+    "url": "https://en.wikipedia.org/wiki/Polydactyl_cat",
+    "extract": "A polydactyl cat is a cat with a congenital physical anomaly called feline polydactyly (also known as polydactylism or hyperdactyly), which causes the cat to be born with more than the usual number of toes on one or more of its paws.\nA point mutation in the noncoding region of the ZRS regulatory sequence causes abnormal SHH expression during limb development, causing variable polydactyly through following developmental processes rather than the mutation alone, explaining why the phenotypic expression of polydactyly varies. Cats with this genetically inherited trait are most commonly found along the East Coast of North America (in the United States and Canada) and in South West England and Wales.\nThe breed, American polydactyl cats, are bred with normal-toed cats by breeders, since the trait is inherited dominantly and can be passed on to offspring reliably."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Polydactyl_cat_7toes_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Polydactyl_cat_7toes_(cropped).jpg",
+    "file": "File:Polydactyl cat 7toes (cropped).jpg",
+    "artist": "Onyxrain",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 597,
+    "height": 594,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.purina.co.uk/articles/cats/behaviour/common-questions/polydactyl-cats"
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Richard Temple-Nugent-Brydges-Chandos-Grenville, 3rd Duke of Buckingham and Chandos: A warning to us all about taking double-barrelled surnames too far…",
+   "article": {
+    "title": "Richard Temple-Nugent-Brydges-Chandos-Grenville, 3rd Duke of Buckingham and Chandos",
+    "url": "https://en.wikipedia.org/wiki/Richard_Temple-Nugent-Brydges-Chandos-Grenville,_3rd_Duke_of_Buckingham_and_Chandos",
+    "extract": "Richard Plantagenet Campbell Temple-Nugent-Brydges-Chandos-Grenville, 3rd Duke of Buckingham and Chandos,  (10 September 1823 – 26 March 1889), styled Earl Temple until 1839 and Marquess of Chandos from 1839 to 1861, was a British soldier, politician and administrator of the 19th century. He was a close friend and subordinate of Benjamin Disraeli and served as the secretary of state for the colonies from 1867 to 1868 and governor of Madras from 1875 to 1880.\nBuckingham was the only son of Richard Temple-Grenville, 2nd Duke of Buckingham and Chandos, and was educated at Eton and Christ Church, Oxford. He joined the British Army, eventually rising to become a colonel."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Richard_Temple-Grenville%2C_3rd_Duke_of_Buckingham_and_Chandos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Richard_Temple-Grenville,_3rd_Duke_of_Buckingham_and_Chandos.jpg",
+    "file": "File:Richard Temple-Grenville, 3rd Duke of Buckingham and Chandos.jpg",
+    "artist": "William Walker",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 408,
+    "height": 562,
+    "ok": true
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ulrich Schnaft: A former Waffen-SS soldier reinvents himself as a Holocaust survivor named Gavriel Weissman and moves to Israel.",
+   "article": {
+    "title": "Ulrich Schnaft",
+    "url": "https://en.wikipedia.org/wiki/Ulrich_Schnaft",
+    "extract": "Ulrich Schnaft (3 October 1923 – 1 November 2013) was a German military officer. During World War II he served in the Waffen-SS rising to the rank of captain. After the war, he immigrated to Israel in 1949 by posing as a Jew, where he later served in the Israeli Army. Afterwards he was later convicted of spying for Egypt."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Ulrich_Schnaft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ulrich_Schnaft.jpg",
+    "file": "File:Ulrich Schnaft.jpg",
+    "artist": "The Israeli government",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 474,
+    "height": 789,
+    "ok": true
+   },
+   "second_source": {
+    "name": "ynetnews.com",
+    "url": "https://www.ynetnews.com/magazine/article/sjkqlwxebl",
+    "title": "The Schnaft affair: how a Nazi SS soldier became an IDF officer",
+    "matched": [
+     "ulrich",
+     "schnaft",
+     "former",
+     "waffen",
+     "soldier",
+     "reinvents",
+     "himself",
+     "holocaust",
+     "survivor",
+     "named",
+     "gavriel"
+    ]
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Mpreg: Men can't get pregnant? Fanfiction writers think quite differently.",
+   "article": {
+    "title": "Mpreg",
+    "url": "https://en.wikipedia.org/wiki/Mpreg",
+    "extract": "Mpreg, short for male pregnancy, is a trope in fiction in which male characters become pregnant. The trope is most commonly found in fanfiction, for example in slash fiction, but has also appeared in published fiction."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Homestuck_mpreg_fanart_by_icedcoolatta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Homestuck_mpreg_fanart_by_icedcoolatta.jpg",
+    "file": "File:Homestuck mpreg fanart by icedcoolatta.jpg",
+    "artist": "icedcoolatta",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "width": 417,
+    "height": 612,
+    "ok": true
+   },
+   "second_source": {
+    "name": "brightwalldarkroom.com",
+    "url": "https://www.brightwalldarkroom.com/2023/06/12/mpreg-and-me/",
+    "title": "Mpreg and Me: On 'Junior' (1994) and 'Titane' (2021)",
+    "matched": [
+     "mpreg",
+     "pregnant",
+     "fanfiction",
+     "writers",
+     "think",
+     "quite",
+     "differently"
+    ]
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Eskimo words for snow: The claim that Eskimo languages have an unusually large number of words for \"snow\".",
+   "article": {
+    "title": "Eskimo words for snow",
+    "url": "https://en.wikipedia.org/wiki/Eskimo_words_for_snow",
+    "extract": "The claim that Eskimo words for snow are unusually numerous, particularly in contrast to English, is a cliché commonly used to support the controversial linguistic relativity hypothesis. In linguistic terminology, the relevant languages are the Eskaleut languages, specifically the Yupik and Inuit varieties.\nThe strongest interpretation of the linguistic relativity hypothesis posits that a language's vocabulary (among other features) shapes or limits its speakers' view of the world. This interpretation is widely criticized by linguists, though a 2010 study supports the core notion that the Yupik and Inuit languages have many more root words for frozen variants of water than the English language."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Alaskan_Inuit_winter_home_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Alaskan_Inuit_winter_home_1900.jpg",
+    "file": "File:Alaskan Inuit winter home 1900.jpg",
+    "artist": "not indicated",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 600,
+    "height": 449,
+    "ok": true
+   },
+   "second_source": {
+    "name": "languagelog.ldc.upenn.edu",
+    "url": "https://languagelog.ldc.upenn.edu/nll/?p=4419",
+    "title": "Language Log &raquo; Bad science reporting again: the Eskimos are back",
+    "matched": [
+     "eskimo",
+     "words",
+     "claim",
+     "languages",
+     "unusually",
+     "number"
+    ]
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that Ana Correia da Veiga briefly raised a clenched fist upon being sworn in as the first black member of parliament in Luxembourg?",
+   "article": {
+    "title": "Ana Correia da Veiga",
+    "url": "https://en.wikipedia.org/wiki/Ana_Correia_da_Veiga",
+    "extract": "Ana Correia da Veiga (born 11 January 1983) is a Cape Verdean and Luxembourgish politician. A member of the Left, she has served as a member of the Chamber of Deputies since 2026, and served on the Luxembourg City Communal Council from 2020 to 2023. She is the first black MP and first MP of Cape Verdean descent in Luxembourg.\nBorn to Cape Verdean immigrants and raised mostly in the Luxembourg City district of Bonnevoie, Correia da Veiga obtained her baccalauréat in Metz and a degree in special education in Liège, working as an educator until 2024."
+   },
+   "related": [
+    "Raised fist"
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ana_Correia_da_Veiga_14.10.2026_%28chd.lu%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ana_Correia_da_Veiga_14.10.2026_(chd.lu).jpg",
+    "file": "File:Ana Correia da Veiga 14.10.2026 (chd.lu).jpg",
+    "artist": "Chambre des Députés Luxembourg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 1200,
+    "height": 1500,
+    "ok": true
+   },
+   "second_source": {
+    "name": "forum.lu",
+    "url": "https://www.forum.lu/article/there-is-no-greater-agonythan-bearing-an-untold-storyinside-you-1/",
+    "title": "“There is no greater agony than bearing an untold story inside you.”[1] – forum",
+    "matched": [
+     "correia",
+     "veiga",
+     "raised",
+     "black",
+     "member",
+     "luxembourg"
+    ]
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Trimethylaminuria: Do you smell something fishy? It may be you!",
+   "article": {
+    "title": "Trimethylaminuria",
+    "url": "https://en.wikipedia.org/wiki/Trimethylaminuria",
+    "extract": "Trimethylaminuria (TMAU), also known as fish odor syndrome or fish malodor syndrome, is a rare metabolic disorder that causes a defect in the normal production of an enzyme named flavin-containing monooxygenase 3 (FMO3). When FMO3 is not working correctly or if not enough enzyme is produced, the body loses the ability to properly convert the rotting fish-smelling chemical trimethylamine (TMA) from precursor compounds in food digestion into trimethylamine oxide (TMAO), through a process called N-oxidation.\nTrimethylamine can temporarily build up in the bloodstream and is released in the person's urine, sweat, and breath, potentially giving off a rotten fish odor. Primary trimethylaminuria is caused by genetic mutations that affect the FMO3 function of the liver."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Trimethylamine_chemical_structure.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Trimethylamine_chemical_structure.png",
+    "file": "File:Trimethylamine chemical structure.png",
+    "artist": "User Cacycle on en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 144,
+    "height": 121,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://pubmed.ncbi.nlm.nih.gov/11259343"
+   }
+  },
+  {
+   "id": "c44",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Puyi: He became the last Emperor of China at the age of two and died as an ordinary citizen, ending 2,133 years of dynastic rule in China. In his twilight years, he also did community theater.",
+   "article": {
+    "title": "Puyi",
+    "url": "https://en.wikipedia.org/wiki/Puyi",
+    "extract": "Puyi (Chinese: 溥儀; pinyin: Pǔ Yí; Wade–Giles: P'u-i; 7 February 1906 – 17 October 1967) was the last emperor of China, having reigned as the Xuantong Emperor of the Qing dynasty (1908–1912, with a brief restoration in 1917) and later as the Kangde Emperor of Manchukuo, a puppet state of the Empire of Japan during World War II. After the war, he was held as a war criminal in the Soviet Union and the People's Republic of China until 1959, when the Chinese Communist Party granted him amnesty and presented him as a model of successful reeducation.\nIn 1908, chosen by Empress Dowager Cixi to succeed the childless Guangxu Emperor, Puyi ascended the throne at age two with his father Prince Chun as regent. Following the Xinhai Revolution, Empress Dowager Longyu signed the abdication edict on Puyi's behalf; in return, the Articles of Favorable Treatment allowed him to retain his imperial title and"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Puyi%2C_Manchukuo_period_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Puyi,_Manchukuo_period_(cropped).jpg",
+    "file": "File:Puyi, Manchukuo period (cropped).jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 800,
+    "height": 1000,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.sohu.com/a/363336978_120497496"
+   }
+  },
+  {
+   "id": "c45",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Jaime Sin: A Catholic Archbishop of Manila who was instrumental in the People Power Revolution.",
+   "article": {
+    "title": "Jaime Sin",
+    "url": "https://en.wikipedia.org/wiki/Jaime_Sin",
+    "extract": "Jaime Lachica Sin (August 31, 1928 – June 21, 2005) was a Filipino Catholic prelate who served as the 30th archbishop of Manila from 1974 until his retirement in 2003. He was elevated to the rank of cardinal by Pope Paul VI in 1976.\nBorn in New Washington, Aklan, Sin began his ministry as a priest in the Diocese of Capiz and later served as Archbishop of Jaro. He rose to national prominence as Archbishop of Manila during the martial law era under President Ferdinand Marcos."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Cardinal_Jaime_Sin_in_1988.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cardinal_Jaime_Sin_in_1988.jpg",
+    "file": "File:Cardinal Jaime Sin in 1988.jpg",
+    "artist": "Ernmuhl",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 669,
+    "height": 836,
+    "ok": true
+   },
+   "second_source": {
+    "name": "rvasia.org",
+    "url": "https://www.rvasia.org/feature-story/philippines-cardinal-sin-voice-summoned-waves-peaceful-edsa-revolution",
+    "title": "Philippines’ Cardinal Sin: The voice that summoned the waves of peaceful EDSA Revolution | RVA",
+    "matched": [
+     "jaime",
+     "catholic",
+     "archbishop",
+     "manila",
+     "people",
+     "power",
+     "revolution"
+    ]
+   }
+  },
+  {
+   "id": "c46",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Aron Ralston: One tough guy who, to escape from death, cut off his own arm with a dull knife after a boulder fell on it. Inspired the movie 127 Hours.",
+   "article": {
+    "title": "Aron Ralston",
+    "url": "https://en.wikipedia.org/wiki/Aron_Ralston",
+    "extract": "Aron Lee Ralston (born October 27, 1975) is an American mountaineer, mechanical engineer, and motivational speaker. He survived a canyoneering accident in 2003 by cutting off part of his own right arm.\nOn April 26, 2003, during a solo descent of Bluejohn Canyon in southeastern Utah, Ralston dislodged a boulder, pinning his right wrist to the side of the canyon wall. After five days, he had to break his forearm and amputate it with a dull pocket knife to break free."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Aron_Ralston_on_Capitol_Peak_Winter_2003_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aron_Ralston_on_Capitol_Peak_Winter_2003_(cropped).JPG",
+    "file": "File:Aron Ralston on Capitol Peak Winter 2003 (cropped).JPG",
+    "artist": "Aron Ralston",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1152,
+    "height": 1536,
+    "ok": true
+   },
+   "second_source": {
+    "name": "ladailymirror.com",
+    "url": "https://ladailymirror.com/2010/11/07/aron-ralston-the-real-story/",
+    "title": "Aron Ralston &ndash; the Real Story |",
+    "matched": [
+     "127",
+     "ralston",
+     "tough",
+     "death",
+     "knife",
+     "boulder",
+     "hours"
+    ]
+   }
+  },
+  {
+   "id": "c47",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Balboa Island Ferry in Newport Beach, California",
+   "article": {
+    "title": "Balboa Island Ferry in Newport Beach, California",
+    "url": "https://www.atlasobscura.com/places/balboa-island-ferry",
+    "extract": "The Balboa Island Ferry has been providing passage between Balboa Peninsula and Balboa Island since 1919. The crossing is about 800 feet across the Newport Harbor. It is Newport Beach's oldest continuously running business, and has been owned by the Beek family since the beginning. In 1919, Joseph Beek began his ferry operation with \"The Ark,\" which was basically an oversized rowboat with a single"
+   },
+   "published": "Wed, 23 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c48",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Salzburg Witch Tower Memorial in Salzburg, Austria",
+   "article": {
+    "title": "Salzburg Witch Tower Memorial in Salzburg, Austria",
+    "url": "https://www.atlasobscura.com/places/salzburg-witch-tower-memorial",
+    "extract": "On the corner of Paris-Lodron-Straße and Wolf-Dietrich-Straße, a plain postwar building carries a dark memory: a burning pyre in mosaic, signed \"KW 1964.\" The Hexenturm, or Witch Tower, once stood here. Built in the 15th century as a corner tower of the city fortifications, it became a prison in 1678, when 14 cells were installed to hold the overflow of suspects from the Zaubererjackl trials. This"
+   },
+   "published": "Wed, 23 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c49",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Heaven Skate Park in Hartford, Connecticut",
+   "article": {
+    "title": "Heaven Skate Park in Hartford, Connecticut",
+    "url": "https://www.atlasobscura.com/places/heaven-skate-park",
+    "extract": "At least as early as the 1860s it has been said, to paraphrase slightly, one person’s trash is another person’s treasure. This proved true for New Ross, County Wexford Park, built on a platform over Interstate-84/U.S. 6 and dedicated on February 27, 1995 to Hartford’s sister city in the Republic of Ireland. Ten years and three weeks later (to be precise), the Hartford Courant published an unsigned"
+   },
+   "published": "Wed, 23 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c50",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Stone Bridge (Камен Мост) in Shkupi, North Macedonia",
+   "article": {
+    "title": "Stone Bridge (Камен Мост) in Shkupi, North Macedonia",
+    "url": "https://www.atlasobscura.com/places/stone-bridge",
+    "extract": "Crossing the Vardar River in the heart of Skopje, the Stone Bridge has connected the two sides of the city for centuries. Its massive stone piers and semicircular arches form one of the defining sights of the Macedonian capital, linking Macedonia Square on one side with the Old Bazaar on the other. The bridge is roughly 220 metres long and is built from finely worked stone blocks. Over its long hi"
+   },
+   "published": "Wed, 23 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c51",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Uiam Rock (Rock of Righteousness) in Jinju-si, South Korea",
+   "article": {
+    "title": "Uiam Rock (Rock of Righteousness) in Jinju-si, South Korea",
+    "url": "https://www.atlasobscura.com/places/uiam-rock-rock-of-righteousness",
+    "extract": "According to legend, this rock is where the Korean courtesan Nongae threw herself off, along with the Japanese general Keyamura Rokusuke in a revenge- and patriotism-laden drowning. Japan invaded Korea in 1592-3. Some Japanese generals were celebrating a battle victory at Chokseoknu Pavilion (which you passed if you made your way to the rock), and Nongae was called to \"entertain\" these generals. B"
+   },
+   "published": "Tue, 22 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c52",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Enoura Observatory in Odawara, Japan",
+   "article": {
+    "title": "Enoura Observatory in Odawara, Japan",
+    "url": "https://www.atlasobscura.com/places/enoura-observatory",
+    "extract": "While the Enoura Observatory isn't what one thinks of as an observatory with a telescope on a mountaintop, it is an amazing feat of modern architecture and terraced landscaping — not to mention a relaxing way to spend an afternoon being inspired by the sprawling grounds designed by the artist Hiroshi Sugimoto. The Enoura Observatory is a cultural facility with space for performance and exhibitions"
+   },
+   "published": "Tue, 22 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c53",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Maquette for the Leeds Brick Man in Leeds, England",
+   "article": {
+    "title": "Maquette for the Leeds Brick Man in Leeds, England",
+    "url": "https://www.atlasobscura.com/places/maquette-for-the-leeds-brick-man",
+    "extract": "Standing almost two meters tall, this curious clay-and-cement figure in Leeds Art Gallery was supposed to be just a miniature of something considerably more ambitious. Created in 1986 by British sculptor Sir Antony Gormley, the Maquette for the Leeds 'Brick Man' was the blueprint for a colossal 120-foot (36-meter) human figure intended to tower over Holbeck Triangle, a patch of wasteland near Leed"
+   },
+   "published": "Tue, 22 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c54",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Lang Song Seminary in Tuy Phuoc, Vietnam",
+   "article": {
+    "title": "Lang Song Seminary in Tuy Phuoc, Vietnam",
+    "url": "https://www.atlasobscura.com/places/lang-song-seminary",
+    "extract": "Hidden away behind a sea of quiet green rice fields, Lang Song Seminary appears like a vanished fragment of nineteenth-century Europe materialized deep within the Vietnamese countryside. Complete with striking Gothic arches, symmetrical colonnades, and intricate window frames, this architectural anomaly was once the beating heart of regional ecclesiastic scholarship. But its true mystery lies bene"
+   },
+   "published": "Tue, 22 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c55",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "On the Road With a Relic of St. Francis of Assisi",
+   "article": {
+    "title": "On the Road With a Relic of St. Francis of Assisi",
+    "url": "https://www.atlasobscura.com/articles/st-francis-relic-tour-across-america",
+    "extract": "In late November, a cloth soaked in the blood of St. Francis of Assisi arrived in America for a cross-country road trip. To honor the 800th anniversary of the saint’s death, Franciscan Friars Charities is exhibiting the artifact at churches and missions in 11 U.S. cities, starting in Santa Barbara and ending in New York. This marks the first time the relic has left Italy and perhaps the only time "
+   },
+   "published": "Mon, 21 Dec 2026 17:06:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c56",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Ky Co Beach in Quy Nhon Dong, Vietnam",
+   "article": {
+    "title": "Ky Co Beach in Quy Nhon Dong, Vietnam",
+    "url": "https://www.atlasobscura.com/places/ky-co-beach",
+    "extract": "Wedged at the foot of towering granite mountains on the southeastern edge of the Phuong Mai peninsula, Ky Co Beach forms a secluded crescent cove where three sides of rugged stone wall off the shore from the surrounding terrain. This natural geological pocket shields the bay from open-ocean swells, creating shallow, crystal-clear turquoise waters over fine golden sand and scattered tide pools that"
+   },
+   "published": "Mon, 21 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Vértice in Madrid, Spain",
+   "article": {
+    "title": "Vértice in Madrid, Spain",
+    "url": "https://www.atlasobscura.com/places/vertice",
+    "extract": "Not every monument needs bronze muscles or a stone pedestal to make a statement. In Madrid's Salamanca district, a slender, six-meter-tall prism of light does the talking instead. Named Vértice, this striking luminous monument was inaugurated on March 18, 2026, in front of the headquarters of the Madrid Press Association. Created by Madrid-born artist Daniel Canogar, it is dedicated to journalists"
+   },
+   "published": "Mon, 21 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Corning Whistle in Corning, New York",
+   "article": {
+    "title": "Corning Whistle in Corning, New York",
+    "url": "https://www.atlasobscura.com/places/corning-whistle",
+    "extract": "Visitors to Corning, New York may know of the region's history in glassmaking and glass research. However, those same visitors may be surprised to hear a loud steam whistle at 6:45 AM, when the first shift for the glass factory workers would soon be ready. While the large factories are no more, Corning still carries on the tradition of sounding a steam whistle marking shift starts, lunchtime, and "
+   },
+   "published": "Mon, 21 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "What Christmas Dinner Looked Like During World War II",
+   "article": {
+    "title": "What Christmas Dinner Looked Like During World War II",
+    "url": "https://www.mentalfloss.com/holidays/christmas/world-war-ii-christmas-dinner?utm_source=RSS",
+    "extract": "From shirtless cooks carving turkeys on Guadalcanal to canned poultry in POW camps, here is how the U.S. military pulled off Christmas dinner during World War II."
+   },
+   "published": "Wed, 23 Dec 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Classic Christmas Song Written About Nuclear Apocalypse",
+   "article": {
+    "title": "The Classic Christmas Song Written About Nuclear Apocalypse",
+    "url": "https://www.mentalfloss.com/entertainment/music/beloved-christmas-classic-written-cuban-missile-crisis?utm_source=RSS",
+    "extract": "The classic Christmas carol 'Do You Hear What I Hear?' was actually written at the height of the Cuban Missile Crisis."
+   },
+   "published": "Wed, 23 Dec 2026 21:00:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Best Music Trivia Questions for Anyone Who Swears They Know Every Lyric",
+   "article": {
+    "title": "The Best Music Trivia Questions for Anyone Who Swears They Know Every Lyric",
+    "url": "https://www.mentalfloss.com/entertainment/music/music-trivia-quiz-questions?utm_source=RSS",
+    "extract": "Test your memory on classic rock, pop hits, and iconic verses with these tricky music trivia questions."
+   },
+   "published": "Wed, 23 Dec 2026 19:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Surprisingly Short Amount of Time It Took Charles Dickens to Write ‘A Christmas Carol’",
+   "article": {
+    "title": "The Surprisingly Short Amount of Time It Took Charles Dickens to Write ‘A Christmas Carol’",
+    "url": "https://www.mentalfloss.com/literature/books/charles-dickens-short-time-write-christmas-carol?utm_source=RSS",
+    "extract": "Dickens penned 'A Christmas Carol' in a six-week frenzy while in the middle of another project."
+   },
+   "published": "Wed, 23 Dec 2026 17:00:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "5 Things Every ’90s Kid Remembers About Christmas Morning",
+   "article": {
+    "title": "5 Things Every ’90s Kid Remembers About Christmas Morning",
+    "url": "https://www.mentalfloss.com/5-things-every-90s-kid-remembers-about-christmas-morning-01m9d30rkbtg?utm_source=RSS",
+    "extract": "These 5 things made Christmas mornings in the '90s truly one-of-a-kind."
+   },
+   "published": "Wed, 23 Dec 2026 15:00:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "What Was Christmas Like 100 Years Ago?",
+   "article": {
+    "title": "What Was Christmas Like 100 Years Ago?",
+    "url": "https://www.mentalfloss.com/holidays/christmas/christmas-100-years-ago?utm_source=RSS",
+    "extract": "In 1926, many of the Christmas traditions we know and love today were alive and well—with some key differences."
+   },
+   "published": "Wed, 23 Dec 2026 00:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most Popular Holiday Pet Name in Every State, Mapped",
+   "article": {
+    "title": "The Most Popular Holiday Pet Name in Every State, Mapped",
+    "url": "https://www.mentalfloss.com/geography/maps/most-popular-holiday-pet-name-every-state?utm_source=RSS",
+    "extract": "From Snowball to Coco, these are the most common choices for pets with festive, Christmas-themed names."
+   },
+   "published": "Tue, 22 Dec 2026 23:00:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Spiritual Meaning of December's Cold Moon",
+   "article": {
+    "title": "The Spiritual Meaning of December's Cold Moon",
+    "url": "https://www.mentalfloss.com/culture/folklore-mythology/spiritual-meaning-december-cold-moon?utm_source=RSS",
+    "extract": "December's supermoon, which falls near the winter solstice, has long been connected to stillness, reflection, and finding light in the darkness."
+   },
+   "published": "Fri, 18 Dec 2026 22:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "‘Home Alone’ Cast Then and Now: Where They Are 36 Years Later",
+   "article": {
+    "title": "‘Home Alone’ Cast Then and Now: Where They Are 36 Years Later",
+    "url": "https://www.mentalfloss.com/entertainment/movies/home-alone-cast-then-now?utm_source=RSS",
+    "extract": "One former child star who appeared in the 1990 Christmas classic ‘Home Alone’ went on to win an Academy Award in 2025."
+   },
+   "published": "Tue, 22 Dec 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Streaming Services With the Most Christmas Movies for Your Money, Ranked",
+   "article": {
+    "title": "The Streaming Services With the Most Christmas Movies for Your Money, Ranked",
+    "url": "https://www.mentalfloss.com/holidays/christmas/christmas-movie-streaming-services-ranked?utm_source=RSS",
+    "extract": "Before you subscribe for holiday movie night, see how Prime Video, Hallmark+, Netflix, and more rank by cost per Christmas movie—and watch out for the rental catch."
+   },
+   "published": "Tue, 22 Dec 2026 19:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "5 Things You’d Find in a 1970s Department Store at Christmas That Have Disappeared",
+   "article": {
+    "title": "5 Things You’d Find in a 1970s Department Store at Christmas That Have Disappeared",
+    "url": "https://www.mentalfloss.com/holidays/christmas/things-find-1970s-department-store-disappeared?utm_source=RSS",
+    "extract": "From elaborate window displays to children’s rides, these festive practices aren’t the norm any longer."
+   },
+   "published": "Tue, 22 Dec 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Every Major ‘Grinch’ Movie and TV Special, Ranked by Rotten Tomatoes",
+   "article": {
+    "title": "Every Major ‘Grinch’ Movie and TV Special, Ranked by Rotten Tomatoes",
+    "url": "https://www.mentalfloss.com/entertainment/grinch-movie-tv-special-adaptation-ranked-rotten-tomatoes?utm_source=RSS",
+    "extract": "There have been a few different adaptations of the Grinch, but only one truly lives up to Dr. Seuss' original story."
+   },
+   "published": "Tue, 22 Dec 2026 13:00:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+   "article": {
+    "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+    "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+    "extract": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate"
+   },
+   "published": "Wed, 23 Dec 2026 21:24:19 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
+   "article": {
+    "title": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
+    "url": "https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111/",
+    "extract": "A viral trend encourages children to microwave the gel-filled toys, which can cause them to explode. The U.S. Consumer Product Safety Commission has issued a warning against attempting or imitating the videos after an increase in gel-related burns"
+   },
+   "published": "Wed, 23 Dec 2026 19:34:17 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
+   "article": {
+    "title": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
+    "url": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
+    "extract": "Mucha gifted his series of paintings to the city of Prague on the condition that they be displayed in a purpose-built exhibition hall. After legal disputes, a plan is taking shape, but an opening remains years away"
+   },
+   "published": "Wed, 23 Dec 2026 19:00:11 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
+   "article": {
+    "title": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
+    "url": "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
+    "extract": "For centuries, astronomers have proposed various explanations for the Christmas Star, including comets, exploding stars and planetary alignments. Now, a physicist is casting doubt on all of them"
+   },
+   "published": "Wed, 23 Dec 2026 16:19:39 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Party Hard, Get Bitten: Mosquitoes Seem to Favor Festivalgoers Who Let Loose by Drinking Beer, Smoking Weed and Sharing Beds",
+   "article": {
+    "title": "Party Hard, Get Bitten: Mosquitoes Seem to Favor Festivalgoers Who Let Loose by Drinking Beer, Smoking Weed and Sharing Beds",
+    "url": "https://www.smithsonianmag.com/smart-news/party-hard-get-bitten-mosquitoes-seem-to-favor-festivalgoers-who-let-loose-by-drinking-beer-smoking-weed-and-sharing-beds-180990104/",
+    "extract": "An unconventional study conducted at a three-day summer music festival in the Netherlands offers fresh clues about mosquito attraction"
+   },
+   "published": "Wed, 23 Dec 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleaned",
+   "article": {
+    "title": "A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleaned",
+    "url": "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
+    "extract": "Restorers at the Vatican are working to determine if the spots were caused by the same source as the earlier buildup: sweat from tourists mixing with calcium carbonate in the walls"
+   },
+   "published": "Wed, 23 Dec 2026 13:20:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Archaeologists in Egypt Unearthed a 3,200-Year-Old Burial Shaft and Three Sarcophagi Linked to the Royal Family of Ramses II",
+   "article": {
+    "title": "Archaeologists in Egypt Unearthed a 3,200-Year-Old Burial Shaft and Three Sarcophagi Linked to the Royal Family of Ramses II",
+    "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
+    "extract": "The tombs discovered in Saqqara belong to one of the 19th Dynasty pharaoh's wives and his son, Prince Khaemwaset, who is considered the world's first Egyptologist for his work restoring older royal monuments"
+   },
+   "published": "Tue, 22 Dec 2026 20:55:36 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Scientists Invent a Technique That Pulls Planet-Warming Carbon Dioxide Out of the Air and Repurposes It Into Recyclable Plastic",
+   "article": {
+    "title": "Scientists Invent a Technique That Pulls Planet-Warming Carbon Dioxide Out of the Air and Repurposes It Into Recyclable Plastic",
+    "url": "https://www.smithsonianmag.com/smart-news/scientists-invent-a-technique-that-pull-planet-warming-carbon-dioxide-out-of-the-air-and-repurposes-it-into-make-recyclable-plastic-180990099/",
+    "extract": "Researchers created a special substance that, within seconds of being exposed to room-temperature carbon dioxide, can turn into plastic. The resulting material is held together with strong but reversible molecular bonds, so it can be broken down and remade relatively easily"
+   },
+   "published": "Tue, 22 Dec 2026 19:53:27 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "As He Ascended to the Presidency, John F. Kennedy Carried This Crocodile Hermès Briefcase Everywhere. His 'Constant Companion' Could Fetch Over $2 Million at Auction",
+   "article": {
+    "title": "As He Ascended to the Presidency, John F. Kennedy Carried This Crocodile Hermès Briefcase Everywhere. His 'Constant Companion' Could Fetch Over $2 Million at Auction",
+    "url": "https://www.smithsonianmag.com/smart-news/as-he-ascended-to-the-presidency-john-f-kennedy-carried-this-crocodile-hermes-briefcase-everywhere-his-constant-companion-could-fetch-over-2-million-at-auction-180990101/",
+    "extract": "The briefcase is thought to have been bought for Kennedy in the 1930s by his father, who served as ambassador to the United Kingdom. For decades, it held the young politician's speeches, memos and confidential documents"
+   },
+   "published": "Tue, 22 Dec 2026 19:18:36 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Rudolph the Red-Nosed Reindeer Isn't That Far-Fetched. White-Tailed Deer Seem to Glow at Twilight—but Humans Typically Can't See It",
+   "article": {
+    "title": "Rudolph the Red-Nosed Reindeer Isn't That Far-Fetched. White-Tailed Deer Seem to Glow at Twilight—but Humans Typically Can't See It",
+    "url": "https://www.smithsonianmag.com/smart-news/rudolph-the-red-nosed-reindeer-isnt-that-far-fetched-white-tailed-deer-seem-to-glow-at-twilight-but-humans-typically-cant-see-it-180990093/",
+    "extract": "The crepuscular creatures tend to be most active when it's relatively dark outside. But even in the dim light, the animals may stand out to one another, new research suggests"
+   },
+   "published": "Tue, 22 Dec 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "These Two Very Good Dogs Are Sniffing Out Pests in Museum Collections. They've Screened More Than 25,000 Items So Far",
+   "article": {
+    "title": "These Two Very Good Dogs Are Sniffing Out Pests in Museum Collections. They've Screened More Than 25,000 Items So Far",
+    "url": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
+    "extract": "Tarlie and Stan have been trained to detect pheromones emitted by the larvae of carpet beetles and webbing clothes moths, which feed on protein-rich materials like wool, fur, feathers, silk, leather and taxidermy animals"
+   },
+   "published": "Tue, 22 Dec 2026 13:10:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "This Fragile, 3,300-Year-Old Ostrich-Feather Fan Was Crafted for Tutankhamun Himself to Hold. It's a Rare Look at the Pharaoh's Everyday Life",
+   "article": {
+    "title": "This Fragile, 3,300-Year-Old Ostrich-Feather Fan Was Crafted for Tutankhamun Himself to Hold. It's a Rare Look at the Pharaoh's Everyday Life",
+    "url": "https://www.smithsonianmag.com/smart-news/this-fragile-3300-year-old-ostrich-feather-fan-was-crafted-for-tutankhamun-himself-to-hold-its-a-rare-look-at-the-pharaoh-everyday-life-180990095/",
+    "extract": "After a year of restoration, 3D scanning and custom mounting, the fragile ivory and gold accessory has a new home inside a nitrogen-sealed case at the Grand Egyptian Museum in Giza"
+   },
+   "published": "Mon, 21 Dec 2026 21:38:27 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Jak naziści używali kina, by uzasadnić przymusową sterylizację",
+   "article": {
+    "title": "Jak naziści używali kina, by uzasadnić przymusową sterylizację",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/17/obled-w-breslau-zbrodnia-w-imie-czystosci-rasy/",
+    "extract": "Reżim dociera już ze swoimi radiowymi audycjami do niemal każdego domu w Niemczech. Ale Goebbels kocha też film i kino. Kochają je też Niemcy. Ta wciąż nowa rozrywka przyciąga miliony. Państwo wyposaża w projektory sale konferencyjne podległych mu przedsiębiorstw. Dostają je również organizacje partyjne. Ludzie bardzo chętnie przychodzą na seanse nie tylko do kin. W […] The post Jak naziści używal"
+   },
+   "published": "Thu, 17 Dec 2026 15:02:20 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+   "article": {
+    "title": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/06/krol-leopold-ii-jak-belgijski-monarcha-zdobyl-prywatna-kolonie-w-afryce/",
+    "extract": "Pod płaszczykiem niesienia pomocy humanitarnej i cywilizowania Afryki Leopold II stworzył własne kolonialne imperium. W realizacji jego ambicji ważną rolę odegrali Brytyjczycy. Dlaczego Londyn przez lata przymykał oko na zbrodnie popełniane w Kongu? The post Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce? first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 06 Dec 2026 11:38:16 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+   "article": {
+    "title": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/mroczne-poczatki-ameryki-co-zastali-pasazerowie-mayflower/",
+    "extract": "W listopadzie 1620 roku do wybrzeży Ameryki dotarł słynny statek Mayflower. Zamiast tętniących życiem indiańskich osad angielscy pielgrzymi zastali opuszczone domy, puste pola i ludzkie szczątki. Zaledwie kilka lat wcześniej Europejczycy opisywali tę krainę jako raj na ziemi. Co się wydarzyło? The post Mroczne początki Ameryki. Co zastali pasażerowie Mayflower? first appeared on CiekawostkiHistory"
+   },
+   "published": "Sat, 05 Dec 2026 17:19:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+   "article": {
+    "title": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/seks-zakazany-przez-kosciol-kiedy-malzonkowie-musieli-zachowac-wstrzemiezliwosc/",
+    "extract": "W średniowieczu nawet małżonkowie nie mogli cieszyć się pełną swobodą w sypialni. Kościół określał, kiedy, w jaki sposób i w jakim celu wolno było współżyć. Lista zakazów i zaleceń była tak długa, że według niektórych historyków okresy wstrzemięźliwości mogły obejmować nawet osiem miesięcy w roku. The post Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość? first appe"
+   },
+   "published": "Sat, 05 Dec 2026 10:43:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+   "article": {
+    "title": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/cia-pomogla-zestrzelic-samolot-z-misjonarzami-potem-probowala-ukryc-prawde/",
+    "extract": "W kwietniu 2001 roku nad amazońską dżunglą doszło do tragedii. W ramach walki z przemytem narkotyków zestrzelono samolot, którym podróżowała rodzina amerykańskich misjonarzy. Początkowo CIA przedstawiała zdarzenie jako nieszczęśliwy wyjątek w doskonale prowadzonej operacji. W rzeczywistości za tragedią kryła się znacznie mroczniejsza historia. The post CIA pomogła zestrzelić samolot z misjonarzami"
+   },
+   "published": "Fri, 04 Dec 2026 17:19:37 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+   "article": {
+    "title": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/sowieckie-wyzwolenie-kulisy-agresji-na-polske-w-1939-roku/",
+    "extract": "17 września 1939 roku Armia Czerwona wkroczyła na terytorium Polski bez wypowiedzenia wojny. Sowiecka propaganda przedstawiała agresję jako misję wyzwoleńczą, która miała przynieść ludności pokój i bezpieczeństwo. Jednak już na kilka dni przed przekroczeniem polskiej granicy Stalin dysponował potężnymi siłami przygotowanymi do inwazji. Jak wyglądały kulisy tej rzekomo pokojowej operacji? The post "
+   },
+   "published": "Fri, 04 Dec 2026 16:40:05 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+   "article": {
+    "title": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/29/krwawa-sched%d0%b0-po-karolu-wielkim-bratobojcza-bitwa-pod-fontenoy/",
+    "extract": "„Ludwik Pobożny zmarł 20 czerwca 840 roku. Niemal dokładnie rok później jego synowie próbowali wzajemnie się pozabijać. Wszystko, co próbował zbudować, zostało zniweczone, a kruki i wilki ucztowały na ciałach Franków”. Ten cytat idealnie oddaje kontekst bitwy pod Fontenoy. The post Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 29 Nov 2026 14:54:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c92",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c93",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c94",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  }
+ ]
+}
