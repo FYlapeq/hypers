@@ -5,6 +5,92 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "pl",
+        "published": "2026-12-24",
+        "who": "Arkadikuss",
+        "initials": "AK",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Arkadikuss wybrał najgorsze świąteczne gry. Na liście jest „Kevin sam w domu” od Bethesdy",
+        "summary": "W wigilijnym odcinku Arkadikuss przegląda pięć świątecznych gier, od dziwnych po jedną z najgorzej ocenianych w historii Metacritica. Na pierwszym miejscu ląduje Elf Bowling.",
+        "body": [
+          "Arkadikuss wrzucił w Wigilię film „Najgorsze »świąteczne« gry... a jedną z nich zrobiła BETHESDA!”. Jak pisze w opisie, to materiał do posłuchania w tle, kiedy bigos się podgrzewa, a do kolacji zostało kilka godzin.",
+          "Według opisu i spisu treści zestawienie ma pięć pozycji: Daze Before Christmas (platformówka, w której Mikołaj po kawie zamienia się w swoje złe wcielenie), grę o Rudolfie Czerwononosym, którą da się przejść w kilkanaście minut, grę Bethesdy na podstawie „Kevina samego w domu”, Dead Rising 4 oraz Elf Bowling.",
+          "Dead Rising 4 autor opisuje jako grę, która z prezentu marzeń zamieniła się w pogrzeb studia. Elf Bowling, zwycięzca zestawienia, to według opisu darmowa gierka rozsyłana mailem, którą ktoś postanowił sprzedać na kartridżu.",
+          "Na koniec Arkadikuss zastanawia się, co łączy te gry i dlaczego czerwona czapka na okładce wciąż dobrze się sprzedaje. O 14:16 film miał ok. 4,8 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=OsC8VnldiN0",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=OsC8VnldiN0",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura wigilijnego odcinka, w którym Arkadikuss przegląda pięć nieudanych świątecznych gier. Film jest podzielony na rozdziały, po jednym na każde miejsce w zestawieniu."
+        },
+        "insta": {
+          "tytul": "Arkadikuss wybrał najgorsze świąteczne gry. Jedną zrobiła Bethesda",
+          "opis": "Jest Kevin sam w domu, Dead Rising 4 i Elf Bowling, czyli gierka z maila, którą ktoś wydał na kartridżu 🎄"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/OsC8VnldiN0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/OsC8VnldiN0/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=OsC8VnldiN0",
+          "alt": "Miniatura filmu Arkadikussa o najgorszych świątecznych grach",
+          "caption": "Kadr z filmu Arkadikussa o najgorszych świątecznych grach."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-24",
+        "who": "Exaited",
+        "initials": "EX",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Exaited wydali w Wigilię klip do świątecznej ballady „Nie trać nadziei”",
+        "summary": "Duet Agnieszki Drewnickiej i Tomasza Sidoruka opublikował teledysk do nowej piosenki. To spokojny numer o spotkaniu z samotnym nieznajomym przy kawie i świecy.",
+        "body": [
+          "Exaited, czyli wokalistka Agnieszka Drewnicka i producent Tomasz Sidoruk, wrzucili 24 grudnia oficjalny teledysk do piosenki „Nie trać nadziei”. Muzykę i słowa podpisali razem z Dariuszem Godlewskim, a klip zrobiło Vandavimedia.",
+          "Tekst opublikowany w opisie filmu opowiada o rozmowie z samotnym, smutnym mężczyzną, którego narratorka zaprasza na kawę. Pod koniec okazuje się, że widzi w nim własne odbicie.",
+          "Widzowie w komentarzach piszą głównie o świątecznym klimacie i o tym, że piosenka chwyta za serce. O 14:16 klip miał ok. 230 wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "OfficialExaited / YouTube",
+            "url": "https://www.youtube.com/watch?v=66OLOm3cfA4",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=66OLOm3cfA4",
+        "caption": {
+          "credit": "OfficialExaited / YouTube",
+          "text": "Miniatura teledysku do „Nie trać nadziei”, opublikowanego przez duet w Wigilię. Słowa piosenki są w opisie filmu."
+        },
+        "ig": [
+          "exaited_official"
+        ],
+        "insta": {
+          "tytul": "Exaited wypuścili na Wigilię spokojną balladę „Nie trać nadziei”",
+          "opis": "Piosenka o kawie z samotnym nieznajomym, w którym bohaterka widzi siebie. Klip wyszedł 24 grudnia."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/66OLOm3cfA4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/66OLOm3cfA4/hqdefault.jpg",
+          "credit": "OfficialExaited / YouTube",
+          "href": "https://www.youtube.com/watch?v=66OLOm3cfA4",
+          "alt": "Miniatura teledysku Exaited „Nie trać nadziei”",
+          "caption": "Kadr z teledysku Exaited „Nie trać nadziei”."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "world",
         "published": "2026-12-24",
         "who": "IShowSpeed",
@@ -268,6 +354,252 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-24",
+        "who": "Szkocja",
+        "initials": "SZ",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Pracownik call center ze Szkocji udawał odznaczonego kapitana armii. Brał udział w galach",
+        "summary": "Alan Mcilwraith z Glasgow przedstawiał się jako „kapitan sir Alan Mcilwraith” z medalami. Zdemaskował go tabloid.",
+        "body": [
+          "Alan Mcilwraith pracował w call center w Glasgow, ale organizacjom charytatywnym i mediom przedstawiał się jako wielokrotnie odznaczony oficer armii brytyjskiej z tytułem szlacheckim. Zapraszano go na gale, a magazyn o celebrytach opublikował jego zdjęcie w mundurze spadochroniarzy z medalami.",
+          "Oszustwo ujawniła gazeta. Później Mcilwraith wracał do starych sztuczek: według Daily Record podawał się m.in. za iluzjonistę i milionera."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Alan_Mcilwraith"
+          },
+          {
+            "name": "dailyrecord.co.uk",
+            "url": "http://www.dailyrecord.co.uk/news/scottish-news/fantasist-alan-mcilwraith-back-up-1028144"
+          }
+        ],
+        "insta": {
+          "tytul": "Gość z call center udawał bohatera wojennego z tytułem „sir”",
+          "opis": "Alan Mcilwraith z Glasgow chodził w mundurze z medalami na gale charytatywne. Aż wydała go gazeta."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/MilitaryPro_userpage_photo.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:MilitaryPro_userpage_photo.jpg",
+          "credit": "Alan Mcilwraith/MilitaryPro / Wikimedia Commons, Public domain",
+          "alt": "Alan Mcilwraith w mundurze wojskowym z medalami",
+          "caption": "Alan Mcilwraith w mundurze, w którym podawał się za oficera."
+        },
+        "caption": {
+          "credit": "Alan Mcilwraith/MilitaryPro / Wikimedia Commons",
+          "text": "Alan Mcilwraith w mundurze, w którym podawał się za oficera. Zdjęcie pokazuje to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-24",
+        "who": "Język",
+        "initials": "JZ",
+        "category": "Język",
+        "hype": 3,
+        "title": "Słynne „setki słów na śnieg” u Eskimosów to w dużej mierze mit powtarzany w mediach",
+        "summary": "Teza o wyjątkowo wielu słowach na śnieg to językoznawczy frazes. Badanie z 2010 r. potwierdziło jednak, że języki inuickie i jupik mają więcej rdzeni na zamarzniętą wodę niż angielski.",
+        "body": [
+          "Twierdzenie, że języki „eskimoskie” mają niezwykle dużo słów na śnieg, od dawna służy jako przykład na to, że język kształtuje sposób widzenia świata. Językoznawcy w większości krytykują tę mocną wersję hipotezy, a blog Language Log wielokrotnie wyśmiewał media za powtarzanie tego frazesu.",
+          "Jest w tym jednak ziarno prawdy: badanie z 2010 r. wskazało, że języki jupik i inuickie mają więcej słów-rdzeni na różne formy zamarzniętej wody niż angielski."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Eskimo_words_for_snow"
+          },
+          {
+            "name": "Language Log",
+            "url": "https://languagelog.ldc.upenn.edu/nll/?p=4419"
+          }
+        ],
+        "insta": {
+          "tytul": "„Eskimosi mają setki słów na śnieg”? Językoznawcy mają z tym problem",
+          "opis": "To frazes powtarzany od lat. Choć badanie z 2010 r. pokazało, że rdzeni na zamarzniętą wodę mają faktycznie więcej niż angielski ❄️"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Alaskan_Inuit_winter_home_1900.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Alaskan_Inuit_winter_home_1900.jpg",
+          "credit": "autor nieznany / Wikimedia Commons, Public domain",
+          "alt": "Zimowy dom Inuitów na Alasce otoczony śniegiem, zdjęcie z 1900 roku",
+          "caption": "Zimowy dom Inuitów na Alasce, ok. 1900 r."
+        },
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons",
+          "text": "Zimowy dom Inuitów na Alasce, ok. 1900 r. Zdjęcie pokazuje to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-24",
+        "who": "Irak",
+        "initials": "IR",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Iracki dziennikarz rzucił w prezydenta USA dwoma butami na konferencji prasowej",
+        "summary": "14 grudnia 2008 r. w Bagdadzie Muntadhar al-Zaidi cisnął butami w George'a W. Busha. Prezydent zrobił unik.",
+        "body": [
+          "Podczas wspólnej konferencji Busha z premierem Iraku Nurim al-Malikim w Bagdadzie dziennikarz Muntadhar al-Zaidi zdjął buty i rzucił nimi w prezydenta USA. Bush szybko się schylił i żaden but go nie trafił, drugi uderzył w amerykańską flagę za jego plecami.",
+          "Ochrona od razu wyprowadziła dziennikarza z sali. W kulturze arabskiej rzucenie butem w kogoś to wyjątkowo poważna obelga."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/George_W._Bush_shoe-throwing_incident"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://news.bbc.co.uk/1/hi/7782422.stm"
+          }
+        ],
+        "insta": {
+          "tytul": "Dziennikarz rzucił w Busha dwoma butami. Prezydent zrobił unik",
+          "opis": "Bagdad, grudzień 2008. Drugi but trafił we flagę za plecami prezydenta."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bush_shoeing_incident.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Bush_shoeing_incident.jpg",
+          "credit": "U.S. Federal Government / Wikimedia Commons, Public domain",
+          "alt": "George W. Bush schyla się na konferencji prasowej, gdy leci w niego but",
+          "caption": "Moment rzutu butem w George'a W. Busha w Bagdadzie w 2008 r."
+        },
+        "caption": {
+          "credit": "U.S. Federal Government / Wikimedia Commons",
+          "text": "Moment rzutu butem w George'a W. Busha w Bagdadzie w 2008 r. Zdjęcie pokazuje to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-24",
+        "who": "USA",
+        "initials": "US",
+        "category": "Prawo",
+        "hype": 4,
+        "title": "W USA miotacz ognia jest legalny w niemal całym kraju. Zakazał go tylko jeden stan",
+        "summary": "Nie ma federalnego prawa o miotaczach ognia. Pozwolenia wymaga Kalifornia, a całkowicie zakazuje ich tylko Maryland.",
+        "body": [
+          "Amerykańskie prawo federalne nie traktuje miotaczy ognia jako broni w rozumieniu ustawy o broni palnej, więc nie ma przepisów na poziomie całego kraju. Konwencja, którą podpisały USA, ogranicza ich użycie przez wojsko, ale nie przez cywilów.",
+          "Według FindLaw regulują je tylko dwa stany: Kalifornia wymaga pozwolenia, a Maryland całkowicie ich zakazuje. Jak zauważa serwis, nigdy nie było fali przestępstw z miotaczami ognia, która skłoniłaby polityków do zmiany prawa."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Regulation_of_flamethrowers_in_the_United_States"
+          },
+          {
+            "name": "FindLaw",
+            "url": "https://www.findlaw.com/legalblogs/criminal-defense/elon-musk-sells-flamethrowers-are-they-legal-to-own/"
+          }
+        ],
+        "insta": {
+          "tytul": "W USA możesz legalnie mieć miotacz ognia. Prawie wszędzie",
+          "opis": "Nie ma o nich prawa federalnego. Pozwolenia chce tylko Kalifornia, a zakazał ich jedynie Maryland 🔥"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Lieutenant_Bailey_demonstrates_the_spray_can_flamethrower.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Lieutenant_Bailey_demonstrates_the_spray_can_flamethrower.jpg",
+          "credit": "Federal Bureau of Investigation / Wikimedia Commons, Public domain",
+          "alt": "Funkcjonariusz pokazuje płomień z prowizorycznego miotacza ognia ze spreju",
+          "caption": "Pokaz improwizowanego miotacza ognia z puszki sprayu przygotowany przez FBI."
+        },
+        "caption": {
+          "credit": "Federal Bureau of Investigation / Wikimedia Commons",
+          "text": "Pokaz improwizowanego miotacza ognia z puszki sprayu przygotowany przez FBI. Zdjęcie pokazuje to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-24",
+        "who": "Tajwan",
+        "initials": "TW",
+        "category": "Jedzenie",
+        "hype": 3,
+        "title": "Na Tajwanie przysmakiem jest „śmierdzące tofu”. Im bardziej cuchnie, tym lepsze",
+        "summary": "Tofu fermentuje w solance z warzyw, a czasem mięsa czy krewetek. Zapach porównuje się do palonych śmieci, a smak bywa zaskakująco łagodny.",
+        "body": [
+          "Śmierdzące tofu to tradycyjna chińska przekąska, popularna zwłaszcza na tajwańskich nocnych targach. Tofu fermentuje w solance, do której restauracje dodają m.in. kapustę, liście herbaty, mięso, krewetki albo mleko, a przepisy trzymają w tajemnicy.",
+          "Reuters pisał, że zapach to coś między palonymi śmieciami a potem, a na Tajwanie obowiązuje zasada: im bardziej śmierdzi, tym lepiej. Mimo to smak jest zwykle łagodny i pikantny."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Stinky_tofu"
+          },
+          {
+            "name": "Malay Mail (Reuters)",
+            "url": "https://www.malaymail.com/news/eat/drink/2013/08/05/stinky-tofu-taiwans-tasty-snack-packs-a-rotten-stench/505179"
+          }
+        ],
+        "insta": {
+          "tytul": "Na Tajwanie zajadają się tofu, które pachnie jak palone śmieci",
+          "opis": "Fermentuje w solance, a zasada jest prosta: im bardziej śmierdzi, tym lepsze. W smaku podobno łagodne."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Stinkender_Tofu_1.JPG",
+          "href": "https://commons.wikimedia.org/wiki/File:Stinkender_Tofu_1.JPG",
+          "credit": "Pilzland / Wikimedia Commons, CC0",
+          "alt": "Porcja smażonego śmierdzącego tofu z dodatkami",
+          "caption": "Porcja śmierdzącego tofu."
+        },
+        "caption": {
+          "credit": "Pilzland / Wikimedia Commons",
+          "text": "Porcja śmierdzącego tofu. Zdjęcie pokazuje to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-24",
+        "who": "Wielka Brytania",
+        "initials": "WB",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Część Brytyjczyków wierzyła, że pochodzi od zaginionych plemion Izraela. Te grupy wciąż działają",
+        "summary": "Brytyjski izraelizm to pseudohistoryczna teoria z korzeniami w XVIII wieku. Od lat 70. XIX wieku powstawały jej organizacje w całym imperium.",
+        "body": [
+          "Według brytyjskiego izraelizmu mieszkańcy Wielkiej Brytanii mieli być bezpośrednimi potomkami dziesięciu zaginionych plemion starożytnego Izraela. Idea ma korzenie w XVIII wieku, a rozpowszechniły ją XIX-wieczne książki, m.in. „Our Israelitish Origin” Johna Wilsona z 1840 r.",
+          "Od lat 70. XIX wieku w całym Imperium Brytyjskim i w USA powstawały organizacje wyznawców tej teorii. Część z nich działa do dziś, choć historycy dawno ją odrzucili."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/British_Israelism"
+          },
+          {
+            "name": "The Irish Times",
+            "url": "https://www.irishtimes.com/news/the-ark-at-the-seat-of-kings-1.356282"
+          }
+        ],
+        "insta": {
+          "tytul": "Byli Brytyjczycy, którzy wierzyli, że są potomkami zaginionych plemion Izraela",
+          "opis": "Teoria z XIX wieku miała własne organizacje w całym imperium. Niektóre działają do dziś."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Israelinbritainb00garn_0005.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Israelinbritainb00garn_0005.jpg",
+          "credit": "Colonel John Garnier / Wikimedia Commons, Public domain",
+          "alt": "Strona z XIX-wiecznej książki „Israel in Britain” pułkownika Johna Garniera",
+          "caption": "Strona z książki „Israel in Britain” Johna Garniera, propagującej tę teorię."
+        },
+        "caption": {
+          "credit": "Colonel John Garnier / Wikimedia Commons",
+          "text": "Strona z książki „Israel in Britain” Johna Garniera, propagującej tę teorię. Zdjęcie pokazuje to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-24",

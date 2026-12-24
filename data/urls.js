@@ -2,6 +2,8 @@
 window.HYPERS_URLS = {
  "2026-12-24": {
   "luz": [
+   "artykuly/2026-12-24/arkadikuss-wybral-najgorsze-swiateczne-gry-na-liscie-jest-kevin-sam.html",
+   "artykuly/2026-12-24/exaited-wydali-w-wigilie-klip-do-swiatecznej-ballady-nie-trac-nadziei.html",
    "artykuly/2026-12-24/ishowspeed-wrzucil-film-i-joined-bts-ponad-milion-wyswietlen-w-kilka.html",
    "artykuly/2026-12-24/logan-paul-rozdal-obcym-ludziom-50-tys-dolarow-na-swieta.html",
    "artykuly/2026-12-24/rembol-podsumowal-polski-internet-w-2026-roku-w-290-odcinku.html",
@@ -10,6 +12,12 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-24/xntentacion-zagral-w-duecie-z-ai-udajacym-randombruce-a-i-udostepnil.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-24/pracownik-call-center-ze-szkocji-udawal-odznaczonego-kapitana-armii.html",
+   "artykuly/2026-12-24/slynne-setki-slow-na-snieg-u-eskimosow-to-w-duzej-mierze-mit.html",
+   "artykuly/2026-12-24/iracki-dziennikarz-rzucil-w-prezydenta-usa-dwoma-butami.html",
+   "artykuly/2026-12-24/w-usa-miotacz-ognia-jest-legalny-w-niemal-calym-kraju-zakazal.html",
+   "artykuly/2026-12-24/na-tajwanie-przysmakiem-jest-smierdzace-tofu-im-bardziej-cuchnie-tym.html",
+   "artykuly/2026-12-24/czesc-brytyjczykow-wierzyla-ze-pochodzi-od-zaginionych-plemion.html",
    "artykuly/2026-12-24/brazylia-i-francja-poklocily-sie-o-to-czy-langusty-plywaja-czy-chodza.html",
    "artykuly/2026-12-24/gimnastyczka-oksana-czusowitina-wystapila-na-osmiu-igrzyskach-nikt.html",
    "artykuly/2026-12-24/hiszpan-alejandro-cao-de-benos-oficjalnie-pracuje-dla-rzadu-korei.html",
