@@ -2,12 +2,20 @@
 window.HYPERS_URLS = {
  "2026-12-25": {
   "luz": [
+   "artykuly/2026-12-25/arkadikuss-w-swieta-bez-newsow-wspomina-pegasusa-commodore-64.html",
+   "artykuly/2026-12-25/unchained-zmierzyl-sie-w-geoguessrze-z-bylym-mistrzem-swiata-dal.html",
+   "artykuly/2026-12-25/t-series-wrzucilo-druga-piosenke-z-golmaal-5-w-kilka-godzin-prawie-5.html",
    "artykuly/2026-12-25/jake-paul-znokautowany-przez-cedrica-doumbe-w-dubaju-to-jego-druga.html",
    "artykuly/2026-12-25/arkadikuss-wrzucil-w-wigilie-film-musimy-pogadac-widzowie-najlepsze.html",
    "artykuly/2026-12-25/kordian-wydal-w-wigilie-klip-do-piosenki-otworzmy-serca.html",
    "artykuly/2026-12-25/bachus-w-wigilijnym-gta-6-news-lucia-w-teledysku-travisa-scotta.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-25/w-xix-w-francuz-zbudowal-slimaczy-telegraf-wierzyl-ze-slimaki.html",
+   "artykuly/2026-12-25/przez-wieki-we-francji-i-hiszpanii-przesladowano-kagotow-do-dzis-nie.html",
+   "artykuly/2026-12-25/w-kenii-jest-wioska-w-ktorej-mieszkaja-tylko-kobiety-dziala-od-1990.html",
+   "artykuly/2026-12-25/czlonkini-k-popowego-twice-pokazala-w-tv-flage-tajwanu-skonczylo-sie.html",
+   "artykuly/2026-12-25/wspinacz-aron-ralston-przez-5-dni-byl-uwieziony-przez-glaz-w-kanionie.html",
    "artykuly/2026-12-25/nazisci-probowali-przerobic-boze-narodzenie-tak-zeby-zniknal-z-niego.html",
    "artykuly/2026-12-25/przy-autostradzie-w-kalifornii-stoja-dwa-gigantyczne-dinozaury.html",
    "artykuly/2026-12-25/hitler-wzial-pod-ochrone-gestapo-jednego-zyda-lekarza-ktory-leczyl.html",

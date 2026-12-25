@@ -5,6 +5,134 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "pl",
+        "published": "2026-12-25",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Arkadikuss w święta bez newsów: wspomina Pegasusa, Commodore 64 i PlayStation pod choinką",
+        "summary": "Arkadikuss wrzucił w pierwszy dzień świąt spokojny film bez newsów i dramy. Wspomina pierwsze konsole, kartridże „9999 in 1” i granie z kuzynem przy jednym telewizorze.",
+        "body": [
+          "Arkadikuss, który na co dzień komentuje newsy z branży gier, opublikował 25 grudnia film „Pegasus pod choinką, Commodore i chodzenie na PALCACH – świąteczno-giereczkowe wspominki”. W opisie zapowiada, że tym razem nie będzie newsów, dramy ani narzekania na wydawców, bo są święta.",
+          "Według opisu i spisu treści film to około 16 minut wspomnień: Commodore 64 i wczytywanie gry, przy którym cały dom chodził na palcach, historia Pegasusa, kartridże „168 in 1” i „9999 in 1”, dmuchanie w styki i konsola zostawiana włączona na całą noc, bo gry nie miały zapisów.",
+          "Są też rozdziały o jednym telewizorze na całą rodzinę, pirackim „Resident Evil”, w którym działał tylko parter, czekaniu na PlayStation pod choinką i pirackich płytach kupowanych w spożywczaku. Ostatni rozdział nosi tytuł „Nie pamiętamy gier, tylko ludzi”.",
+          "Twórca pyta widzów w opisie, jaki był ich pierwszy sprzęt i w co grają w święta. Film trafił na kanał kilka minut po 14:00."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=Y0Twy0pkv0g",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Y0Twy0pkv0g",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura świątecznego filmu Arkadikussa. Zamiast newsów są wspomnienia z ery Pegasusa i Commodore, rozpisane w spisie treści pod filmem."
+        },
+        "ig": [
+          "arkadikuss"
+        ],
+        "insta": {
+          "tytul": "Arkadikuss w święta odpuścił newsy i wspomina Pegasusa",
+          "opis": "Dmuchanie w kartridże, „9999 in 1” i konsola włączona całą noc, bo nie było zapisów. Kto to pamięta? 🎮"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Y0Twy0pkv0g/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Y0Twy0pkv0g/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=Y0Twy0pkv0g",
+          "alt": "Miniatura filmu Arkadikussa ze świątecznymi wspomnieniami o grach",
+          "caption": "Kadr z filmu „Pegasus pod choinką, Commodore i chodzenie na PALCACH”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-25",
+        "who": "Unchained Gaming",
+        "initials": "UG",
+        "category": "Gry",
+        "hype": 2,
+        "title": "Unchained zmierzył się w GeoGuessrze z byłym mistrzem świata. Dał sobie „przegięte” ułatwienia",
+        "summary": "Francuski youtuber Unchained Gaming zagrał w GeoGuessra przeciw Blinky'emu, byłemu mistrzowi świata. Żeby mieć szansę, dał sobie mocne ułatwienia. Film obejrzano ponad 220 tys. razy w kilkanaście godzin.",
+        "body": [
+          "Unchained Gaming, francuski twórca znany z filmów o GeoGuessrze, opublikował w Wigilię film „J'ai Triché pour battre un Pro à GeoGuessr..” („Oszukiwałem, żeby pokonać zawodowca w GeoGuessrze”).",
+          "Jak pisze w opisie, jego rywalem był Blinky, były mistrz świata w GeoGuessrze, a sam Unchained grał z „całkowicie przegiętymi” przewagami, żeby spróbować go pokonać. Film powstał we współpracy z twórcami gry.",
+          "Dla widzów przygotował darmowe wyzwanie z dziewięcioma lokacjami z jego starszych filmów. Dziesięć najlepszych osób w rankingu po tygodniu dostanie w grze koszulkę reprezentacji Francji.",
+          "Według odczytu z 25 grudnia, godz. 6:16, film miał ok. 224 tys. wyświetleń i 3,5 tys. polubień. W komentarzach widzowie składają twórcy życzenia świąteczne."
+        ],
+        "sources": [
+          {
+            "name": "Unchained Gaming / YouTube",
+            "url": "https://www.youtube.com/watch?v=Qlo1yWb90q4",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Qlo1yWb90q4",
+        "caption": {
+          "credit": "Unchained Gaming / YouTube",
+          "text": "Miniatura wigilijnego filmu Unchained Gaming. W opisie twórca tłumaczy, że grał z ułatwieniami przeciw byłemu mistrzowi świata Blinky'emu."
+        },
+        "insta": {
+          "tytul": "Youtuber dał sobie ułatwienia, żeby ograć mistrza świata w GeoGuessra",
+          "opis": "Unchained zagrał z Blinkym, byłym mistrzem świata. Dla widzów zrobił wyzwanie z lokacjami ze swoich starych filmów."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Qlo1yWb90q4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Qlo1yWb90q4/hqdefault.jpg",
+          "credit": "Unchained Gaming / YouTube",
+          "href": "https://www.youtube.com/watch?v=Qlo1yWb90q4",
+          "alt": "Miniatura filmu Unchained Gaming o GeoGuessrze",
+          "caption": "Kadr z filmu „J'ai Triché pour battre un Pro à GeoGuessr..”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-25",
+        "who": "T-Series",
+        "initials": "TS",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "T-Series wrzuciło drugą piosenkę z „Golmaal 5”. W kilka godzin prawie 5,7 mln wyświetleń",
+        "summary": "Indyjska wytwórnia T-Series pokazała utwór „Satya Hai” z komedii „Golmaal 5”, która wchodzi do kin 8 stycznia 2027 r. Piosenkę zaśpiewał i skomponował Yashraj Mukhate.",
+        "body": [
+          "T-Series, jeden z największych kanałów na YouTube, opublikował 25 grudnia rano drugą piosenkę z bollywoodzkiej komedii „Golmaal 5” w reżyserii Rohita Shetty'ego. Utwór nazywa się „Satya Hai”.",
+          "Według opisu za wokal, muzykę i produkcję odpowiada Yashraj Mukhate, który współtworzył też tekst. W obsadzie filmu są m.in. Ajay Devgn, Akshay Kumar, Arshad Warsi, Tusshar Kapoor i Kunal Kemmu. Premiera kinowa: 8 stycznia 2027 r.",
+          "Według odczytu z godz. 14:16 klip miał ok. 5,7 mln wyświetleń i ponad 25 tys. polubień. Najwyżej oceniane komentarze cieszą się z powrotu postaci Bali, jednej z ulubionych w serii."
+        ],
+        "sources": [
+          {
+            "name": "T-Series / YouTube",
+            "url": "https://www.youtube.com/watch?v=2GHoD2XIyQs",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=2GHoD2XIyQs",
+        "caption": {
+          "credit": "T-Series / YouTube",
+          "text": "Miniatura klipu „Satya Hai” z filmu „Golmaal 5”. W opisie T-Series podaje twórców utworu i datę premiery kinowej."
+        },
+        "insta": {
+          "tytul": "Nowa piosenka z „Golmaal 5” wbiła prawie 5,7 mln wyświetleń w kilka godzin",
+          "opis": "T-Series pokazało „Satya Hai”, drugi utwór z filmu. Do kin wchodzi 8 stycznia."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/2GHoD2XIyQs/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/2GHoD2XIyQs/hqdefault.jpg",
+          "credit": "T-Series / YouTube",
+          "href": "https://www.youtube.com/watch?v=2GHoD2XIyQs",
+          "alt": "Miniatura klipu Satya Hai z filmu Golmaal 5",
+          "caption": "Kadr z klipu „Golmaal 5: Satya Hai”."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "world",
         "published": "2026-12-25",
         "who": "Jake Paul",
@@ -196,6 +324,211 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-25",
+        "who": "Francja",
+        "initials": "FR",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "W XIX w. Francuz zbudował „ślimaczy telegraf”. Wierzył, że ślimaki po kopulacji łączy telepatia",
+        "summary": "Kompas pazylaliczno-sympatyczny miał wysyłać wiadomości na odległość dzięki parom ślimaków. Zbudował go w latach 50. XIX w. francuski okultysta Jacques-Toussaint Benoît.",
+        "body": [
+          "Urządzenie, nazywane też ślimaczym telegrafem, miało sprawdzić hipotezę, że ślimaki po kopulacji zostają połączone trwałą więzią telepatyczną. Gdyby to działało, ślimak z pary mógłby „przekazać” sygnał drugiemu, nawet bardzo daleko.",
+          "Konstrukcję opracował francuski okultysta Jacques-Toussaint Benoît, podobno z pomocą amerykańskiego kolegi. Jak łatwo się domyślić, telegraf się nie przyjął."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Pasilalinic-sympathetic_compass"
+          },
+          {
+            "name": "Atlas Obscura",
+            "url": "http://www.atlasobscura.com/articles/psychic-snail-sex-couldnt-replace-the-telegraph-but-one-frenchman-sure-tried"
+          }
+        ],
+        "caption": {
+          "credit": "Honoré Daumier / Wikimedia Commons, Public domain",
+          "text": "Karykatura Honoré Daumiera, którą Wikipedia ilustruje hasło o ślimaczym kompasie. Pochodzi z tej samej epoki co wynalazek."
+        },
+        "insta": {
+          "tytul": "Francuz chciał wysyłać wiadomości przez… telepatyczne ślimaki",
+          "opis": "Wierzył, że para ślimaków po kopulacji czuje się na odległość. Zbudował nawet do tego urządzenie 🐌"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Daumier_Progr%C3%A8s.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Daumier_Progr%C3%A8s.jpg",
+          "credit": "Honoré Daumier / Wikimedia Commons, Public domain",
+          "alt": "Karykatura Honoré Daumiera „Progrès”",
+          "caption": "Karykatura Honoré Daumiera z hasła o ślimaczym telegrafie."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-25",
+        "who": "Francja i Hiszpania",
+        "initials": "FH",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Przez wieki we Francji i Hiszpanii prześladowano Kagotów. Do dziś nie wiadomo dlaczego",
+        "summary": "Kagoci byli dyskryminowaną mniejszością w zachodniej Francji i północnej Hiszpanii, poświadczoną już ok. 1000 r. Ich pochodzenie wciąż jest zagadką.",
+        "body": [
+          "Kagoci żyli m.in. w Pirenejach nawarskich, Kraju Basków, Béarn, Aragonii, Gaskonii i Bretanii, a w każdym regionie nazywano ich inaczej. Byli spychani na margines aż do XX wieku.",
+          "Skąd się wzięli, nie wiadomo. Hipotezy mówią o potomkach przeklętych postaci biblijnych lub legendarnych, średniowiecznych trędowatych, katarach, a nawet o „upadłym” cechu cieśli."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Cagot"
+          },
+          {
+            "name": "The New Republic",
+            "url": "https://newrepublic.com/article/61993/bicycle-history"
+          }
+        ],
+        "caption": {
+          "credit": "Jmenj / Wikimedia Commons, CC BY-SA 4.0",
+          "text": "Zdjęcie z Commons opisane jako Agoci z hiszpańskiej Nawarry. Tak w tej części Pirenejów nazywano Kagotów."
+        },
+        "insta": {
+          "tytul": "Przez wieki prześladowano ludzi, o których nikt nie wie, kim byli",
+          "opis": "Kagoci żyli na pograniczu Francji i Hiszpanii. Do dziś nie wiadomo, skąd się wzięli i czemu ich odtrącano."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Agotes_Navarre_espagnole.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Agotes_Navarre_espagnole.jpg",
+          "credit": "Jmenj / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Agoci z hiszpańskiej Nawarry",
+          "caption": "Agoci (Kagoci) z hiszpańskiej Nawarry."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-25",
+        "who": "Kenia",
+        "initials": "KE",
+        "category": "Społeczeństwo",
+        "hype": 3,
+        "title": "W Kenii jest wioska, w której mieszkają tylko kobiety. Działa od 1990 roku",
+        "summary": "Umoja w hrabstwie Samburu założyła Rebecca Lolosoli jako schronienie dla kobiet. Nazwa w suahili znaczy „jedność”.",
+        "body": [
+          "Umoja Uaso leży w środkowej Kenii, niedaleko miasteczka Archers Post, ok. 380 km od Nairobi. To matriarchalna wioska, w której mieszkają wyłącznie kobiety.",
+          "Założyła ją w 1990 r. Rebecca Lolosoli z ludu Samburu jako schronienie dla kobiet bez dachu nad głową i dziewczyn uciekających przed przymusowymi małżeństwami."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Umoja,_Kenya"
+          },
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/news/nbcblk/kenya-s-umoja-village-sisterhood-preserves-past-prepares-future-n634391"
+          }
+        ],
+        "caption": {
+          "credit": "Jean Crousillac et Jean-Marc Sainclair / Wikimedia Commons, CC BY-SA 4.0",
+          "text": "Zdjęcie Pauliny i Margaret, którym Wikipedia ilustruje hasło o wiosce Umoja."
+        },
+        "insta": {
+          "tytul": "W Kenii jest wioska, w której mieszkają tylko kobiety",
+          "opis": "Umoja powstała w 1990 r. jako schronienie dla kobiet. Mężczyźni tam nie mieszkają."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Paulina_et_Margaret.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Paulina_et_Margaret.jpg",
+          "credit": "Jean Crousillac et Jean-Marc Sainclair / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Dwie kobiety, Paulina i Margaret, z wioski Umoja",
+          "caption": "Paulina i Margaret, zdjęcie z hasła o wiosce Umoja."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-25",
+        "who": "Tajwan",
+        "initials": "TW",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Członkini K-popowego Twice pokazała w TV flagę Tajwanu. Skończyło się bojkotem w Chinach",
+        "summary": "Pod koniec 2015 r. Tzuyu z Twice trzymała flagę Tajwanu w koreańskim programie. Po wpisie innego artysty na Weibo w Chinach ruszył bojkot jej, zespołu i wytwórni JYP.",
+        "body": [
+          "Tajwański showman Huang An oskarżył Tzuyu o wspieranie separatystów, bo w programie „My Little Television” trzymała flagę Tajwanu. Jego post na Weibo wywołał falę niechęci chińskich internautów.",
+          "Tzuyu straciła kontrakt reklamowy, a Twice odwołano zaplanowany występ w Chinach. 15 stycznia 2016 r. na kanale JYP na YouTube pojawiło się nagranie z jej przeprosinami, w którym nazwała się „Chinką”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Tzuyu_Incident"
+          },
+          {
+            "name": "New Bloom Magazine",
+            "url": "https://newbloommag.net/2016/01/19/chou-tzuyu-incident/"
+          }
+        ],
+        "caption": {
+          "credit": "Hey Day / Wikimedia Commons, CC BY 4.0",
+          "text": "Tzuyu podczas występu w 2016 r., kilka miesięcy po aferze z flagą."
+        },
+        "insta": {
+          "tytul": "Gwiazda K-popu pokazała flagę Tajwanu i zrobiła się z tego afera w Chinach",
+          "opis": "Tzuyu z Twice straciła kontrakt reklamowy, a zespołowi odwołano koncert. Skończyło się nagraniem z przeprosinami."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Chou_Tzu-yu_performing_at_SAC_2016_03.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Chou_Tzu-yu_performing_at_SAC_2016_03.jpg",
+          "credit": "Hey Day / Wikimedia Commons, CC BY 4.0",
+          "alt": "Tzuyu z zespołu Twice na scenie",
+          "caption": "Tzuyu z Twice na scenie w 2016 r."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-25",
+        "who": "Aron Ralston",
+        "initials": "AR",
+        "category": "Ludzie",
+        "hype": 4,
+        "title": "Wspinacz Aron Ralston przez 5 dni był uwięziony przez głaz w kanionie. Jego historia to film „127 godzin”",
+        "summary": "W 2003 r. w kanionie w Utah głaz przygniótł mu rękę do ściany. Po pięciu dniach uwolnił się sam scyzorykiem. Przeżył i dziś jest mówcą motywacyjnym.",
+        "body": [
+          "26 kwietnia 2003 r. Ralston samotnie schodził kanionem Bluejohn w południowo-wschodnim Utah. Poruszył głaz, który przycisnął jego prawy nadgarstek do skalnej ściany.",
+          "Po pięciu dniach podjął dramatyczną decyzję: uwolnił się, poświęcając część ręki, i zdołał się uratować. Jego historię opowiada film „127 godzin”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Aron_Ralston"
+          },
+          {
+            "name": "L.A. Daily Mirror",
+            "url": "https://ladailymirror.com/2010/11/07/aron-ralston-the-real-story/"
+          }
+        ],
+        "caption": {
+          "credit": "Aron Ralston / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Ralston na szczycie Capitol Peak zimą 2003 r., kilka miesięcy przed wypadkiem w kanionie Bluejohn."
+        },
+        "insta": {
+          "tytul": "Przez 5 dni był uwięziony przez głaz w kanionie i uratował się sam",
+          "opis": "Aron Ralston przeżył w 2003 r. w Utah coś, z czego zrobiono film „127 godzin”."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Aron_Ralston_on_Capitol_Peak_Winter_2003_%28cropped%29.JPG",
+          "href": "https://commons.wikimedia.org/wiki/File:Aron_Ralston_on_Capitol_Peak_Winter_2003_(cropped).JPG",
+          "credit": "Aron Ralston / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Aron Ralston na zaśnieżonym szczycie Capitol Peak",
+          "caption": "Aron Ralston na Capitol Peak zimą 2003 r."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-25",
