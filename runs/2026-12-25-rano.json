@@ -1,0 +1,1771 @@
+{
+ "run": {
+  "date": "2026-12-25",
+  "slot": "rano",
+  "generated_at": "2026-12-25T05:16:39.485Z",
+  "candidates": 91,
+  "with_free_image": 30,
+  "ready": 10
+ },
+ "status": {
+  "wiki-en:Template:Did you know": "ok 9",
+  "wiki-pl:Szablon:Czy wiesz": "ok 5",
+  "rss:Atlas Obscura": "ok 12",
+  "wiki-en:Wikipedia:Recent additions": "ok 268",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 5",
+  "rss:Mental Floss": "ok 12",
+  "rss:Smithsonian Smart News": "ok 12",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4275",
+  "drugie-zrodlo": "ok 10/25"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…gdzie przypadkiem znalazł się Michał Pędziwiatr?",
+   "article": {
+    "title": "Michał Pędziwiatr",
+    "url": "https://pl.wikipedia.org/wiki/Micha%C5%82_P%C4%99dziwiatr",
+    "extract": "Michał Jan Pędziwiatr (ur. 21 września 1983 we Wrocławiu) – polski lekarz chirurg, profesor, wykładowca Uniwersytetu Jagiellońskiego."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…który gatunek pszczoły pojawił się w Polsce dopiero w 2023 roku?",
+   "article": {
+    "title": "Lepiarka bluszczówka",
+    "url": "https://pl.wikipedia.org/wiki/Lepiarka_bluszcz%C3%B3wka",
+    "extract": "Lepiarka bluszczówka, lepiarka bluszczowa (Colletes hederae) – gatunek pszczoły z rodziny lepiarkowatych."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 2.0 (File:Colletes hederae (49312085321).jpg)"
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że czytanki były w XIX wieku przeznaczone nie tylko dla dzieci, ale również dla dorosłych, a ich pozaszkolne odmiany ukazywały się nawet w formie czasopism?",
+   "article": {
+    "title": "Czytanka",
+    "url": "https://pl.wikipedia.org/wiki/Czytanka",
+    "extract": "Czytanka – krótki tekst literacki lub paraliteracki albo zbiór takich tekstów, przeznaczony do nauki płynnego czytania oraz utrwalania nawyku obcowania ze słowem drukowanym. Określenie to odnosi się przede wszystkim do podręcznika szkolnego dla uczniów młodszych klas lub pojedynczego tekstu w nim zamieszczonego. Czytanki pełnią zarówno funkcję dydaktyczną, jak i wychowawczą."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Czytanka narodowa 1909 (97730241).jpg)"
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak działa Advanced Mobile Location?",
+   "article": {
+    "title": "Advanced Mobile Location",
+    "url": "https://pl.wikipedia.org/wiki/Advanced_Mobile_Location",
+    "extract": "Advanced Mobile Location (AML) – mechanizm automatycznego przekazywania informacji o położeniu telefonu komórkowego do służb ratunkowych podczas kontaktu z numerem alarmowym. Wykorzystuje dane lokalizacyjne ustalane przez smartfon, które mogą być znacznie dokładniejsze niż pozycja określona wyłącznie na podstawie infrastruktury sieci komórkowej. AML nie jest odrębną aplikacją i nie wymaga dodatkowego działania osoby wzywającej pomocy."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…czy wielosporka werońskiego możesz spotkać tylko w Weronie?",
+   "article": {
+    "title": "Wielosporek weroński",
+    "url": "https://pl.wikipedia.org/wiki/Wielosporek_wero%C5%84ski",
+    "extract": "Wielosporek weroński (Acarospora veronensis A. Massal.) – gatunek grzybów z rodziny Acarosporaceae. Ze względu na współżycie z glonami zaliczany jest do porostów."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Acarospora veronensis.jpg)"
+  },
+  {
+   "id": "c6",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "House hippo: The world's biggest domestic pest. If you can believe that.",
+   "article": {
+    "title": "House hippo",
+    "url": "https://en.wikipedia.org/wiki/House_hippo",
+    "extract": "The house hippo is a fictitious species of hippopotamus, and the subject of a Canadian television public service announcement (PSA) produced by Concerned Children's Advertisers in May 1999 and reintroduced by MediaSmarts in 2019."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c7",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Jordanhill railway station: An ordinary railway station in Glasgow… is what this would've been had it not been the subject of the millionth article on Wikipedia.",
+   "article": {
+    "title": "Jordanhill railway station",
+    "url": "https://en.wikipedia.org/wiki/Jordanhill_railway_station",
+    "extract": "Jordanhill railway station is a side-platformed suburban railway station in the Jordanhill area in the West End of Glasgow, Scotland. The station, which is governed by Transport Scotland and managed by ScotRail, lies on the Argyle Line and the North Clyde Line. It is 12 chains (240 metres) from Hyndland West Junction and approximately four miles (six kilometres) from Glasgow City Centre. It has received international recognition for being the subject of the millionth article on the English Wikipedia."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Jordanhill station 2016-08-25.jpg)"
+  },
+  {
+   "id": "c8",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Dahala Khagrabari: India inside Bangladesh inside India inside Bangladesh. Formerly the only third-order enclave in the world.",
+   "article": {
+    "title": "Dahala Khagrabari",
+    "url": "https://en.wikipedia.org/wiki/Dahala_Khagrabari",
+    "extract": "Dahala Khagrabari (#51) (Bengali: দাহালা খাগড়াবাড়ী (#৫১)) was an Indian enclave located on the Bangladesh–India border belonging to the district of Cooch Behar in the state of West Bengal. This was a piece of India within a piece of Bangladesh within a piece of India within Bangladesh, making it the only third-order enclave (or counter-counter enclave) in the world until 1 August 2015, when it was ceded to Bangladesh.\nAt 7,000 square metres (1.7 acres)— approximately the size of an association football field— it was one of the smallest of the India–Bangladesh enclaves: 106 Indian exclaves inside Bangladesh and 92 Bangladeshi exclaves inside India."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 4.0 (File:Dahala Khagrabari English.svg)"
+  },
+  {
+   "id": "c9",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Battle of Domažlice: A Hussite army routs the twice as numerous crusading Holy Roman army with the power of singing.",
+   "article": {
+    "title": "Battle of Domažlice",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Doma%C5%BElice",
+    "extract": "The Battle of Domažlice (Czech: Bitva u Domažlic) or Battle of Taus (German: Schlacht bei Taus) or Battle of Tausch was fought on 14 August 1431 as the part of the 5th crusade against Hussites. The crusade was sent to Bohemia after negotiations, held in Pressburg and Cheb, between Hussites and the emperor Sigismund had failed."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:U Domažlic.gif)"
+  },
+  {
+   "id": "c10",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Christmas Humphreys: Helped make Buddhism popular in the UK.",
+   "article": {
+    "title": "Christmas Humphreys",
+    "url": "https://en.wikipedia.org/wiki/Christmas_Humphreys",
+    "extract": "Travers Christmas Humphreys, QC (15 February 1901 – 13 April 1983) was a British jurist who prosecuted several controversial cases in the 1940s and 1950s, and who later became a judge at the Old Bailey. He also wrote a number of works on Mahayana Buddhism and in his day was the best-known British convert to Buddhism. In 1924 he founded what became the London Buddhist Society, which was to have a seminal influence on the growth of the Buddhist tradition in Britain. His former home in St John's Wood, London, is now a Buddhist temple."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Products produced from The Simpsons: Fictional trademarks gone real.",
+   "article": {
+    "title": "Products produced from The Simpsons",
+    "url": "https://en.wikipedia.org/wiki/Products_produced_from_The_Simpsons",
+    "extract": "The long-running television animation The Simpsons has featured a number of products, sometimes spoofs of real-life products, that have subsequently been recreated by real world companies attempting to exploit the popularity of The Simpsons. In 2007, as part of a \"reverse product placement\" marketing campaign for The Simpsons Movie, real life versions of a number of Simpsons products were sold in 7-Eleven stores. Real cans of Buzz Cola, boxes of Krusty-O's cereal, Squishees, and a special edition (#711) of the Radioactive Man Comic were all sold in stores alongside other The Simpsons merchandise."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 2.5 (File:BuzzCan.jpg)"
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "American Civil War widows who survived into the 21st century: Four women achieved this feat through very large age gaps with their husbands.",
+   "article": {
+    "title": "American Civil War widows who survived into the 21st century",
+    "url": "https://en.wikipedia.org/wiki/American_Civil_War_widows_who_survived_into_the_21st_century",
+    "extract": "At least four widows of veterans of the American Civil War (fought 1861–1865) are known to have survived into the 21st century. All were born in the 20th century and married their husbands while the women were still young and the men were in advanced age. This practice was not uncommon at the time due to the possibility of receiving pensions as dependents of Civil War veterans; the pensions were known for their generosity. Some of these unions were in name only, while others lived together as married couples."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Names of Soviet origin: In the wake of the Russian Revolution, there was a craze for parents giving names of overtly revolutionary or Soviet inspiration. Examples include \"Vladlen\" (short for Vladimir Lenin), \"Revmir\" (\"Revolution of the world\"), \"Elmira\" (electrification of the world), \"Barrikad\" (barricade) and \"Geliy\" (helium).",
+   "article": {
+    "title": "Names of Soviet origin",
+    "url": "https://en.wikipedia.org/wiki/Names_of_Soviet_origin",
+    "extract": "Given names of Soviet origin appeared in the early history of the Soviet Union, coinciding with the period of intensive word formation, both being part of the so-called \"revolutionary transformation of the society\" with the corresponding fashion of neologisms and acronyms, which Richard Stites characterized as a utopian vision of creating a new reality by means of verbal imagery. They constituted a notable part of the new Soviet phraseology.\nSuch names may be primarily found in Russian persons, and sometimes in Belarusians and Ukrainians, as well as in other minorities of the former USSR (e.g. Tatar)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/%D0%A2%D0%BE%D0%BA%D0%B0%D1%80%D0%B5%D0%B2_%D0%92%D0%B8%D0%BB%D0%BB%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%BE%D0%BA%D0%B0%D1%80%D0%B5%D0%B2_%D0%92%D0%B8%D0%BB%D0%BB%D0%B8.jpg",
+    "file": "File:Токарев Вилли.jpg",
+    "artist": "Mikhail Popov",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 300,
+    "height": 300,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 3,
+    "closest": "http://akazak.ru/chitalnyj-zal/interesnye-stati/117-villi-tokarev-lkogda-tebya-podgonyayut-nado-govorit-lokejr-i-delat-po-svoemur.html"
+   }
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that the Bolivian Local Workers' Federation helped to bring down governments in 1936 and again in 1946, then opposed the governments that replaced them?",
+   "article": {
+    "title": "Local Workers' Federation",
+    "url": "https://en.wikipedia.org/wiki/Local_Workers%27_Federation",
+    "extract": "The Local Workers' Federation (Spanish: Federación Obrera Local; FOL) was a Bolivian trade union federation, based in La Paz. Established in 1926 by anarchist trade unions from several sectors, it quickly grew to become the leading trade union organization in the Bolivian capital, attracting the adhesion of the city's predominantly Indigenous working class. It established a Women Workers' Federation in 1927, led a strike for an eight-hour working day in 1928 and participated in the formation of the American Continental Workers' Association in 1929. By the time of the Great Depression, the anarcho-syndicalist FOL had gained the support of trade unions in Oruro, led the formation of a national trade union confederation and made plans to carry out a social revolution against the government, but each of these efforts were suppressed following the rise of a military dictatorship in the countr"
+   },
+   "related": [
+    "1936 Bolivian coup d'état",
+    "1946 La Paz riots"
+   ],
+   "image": null,
+   "image_rejected": "Public domain (File:Manifestación de la FOL, 1930.jpg)"
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Stoolball: An ancestor of cricket (a game it resembles), baseball, and rounders.",
+   "article": {
+    "title": "Stoolball",
+    "url": "https://en.wikipedia.org/wiki/Stoolball",
+    "extract": "Stoolball is a sport that dates back to at least the 15th century, originating in Sussex, southern England. It is considered a \"traditional striking and fielding sport\" and may be an ancestor of cricket (a game it resembles in some respects), baseball, softball, and rounders. The sport has been called \"cricket in the air\". There is evidence to suggest that it was played as a tradition by milkmaids who used their milking stools as a \"wicket\" and the bittle, or milk bowl as a bat, hence its archaic name of bittle-battle."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/King_Georges_Field%2C_South_Park%2C_Reigate_-_geograph.org.uk_-_1424804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:King_Georges_Field,_South_Park,_Reigate_-_geograph.org.uk_-_1424804.jpg",
+    "file": "File:King Georges Field, South Park, Reigate - geograph.org.uk - 1424804.jpg",
+    "artist": "Richard Rogerson",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 640,
+    "height": 480,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.stoolball.org.uk/"
+   }
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Utautai ga Uta Utai ni Kite Uta Utae to Iu ga Utautai ga Uta Utau dake Utaikire ba Uta Utau keredomo Utautai dake Uta Utaikirenai kara Uta Utawanu!?: For some reason Greeeen tried to come up with a tongue-twisting album title.",
+   "article": {
+    "title": "Utautai ga Uta Utai ni Kite Uta Utae to Iu ga Utautai ga Uta Utau dake Utaikire ba Uta Utau keredomo Utautai dake Uta Utaikirenai kara Uta Utawanu!?",
+    "url": "https://en.wikipedia.org/wiki/Utautai_ga_Uta_Utai_ni_Kite_Uta_Utae_to_Iu_ga_Utautai_ga_Uta_Utau_dake_Utaikire_ba_Uta_Utau_keredomo_Utautai_dake_Uta_Utaikirenai_kara_Uta_Utawanu!%3F",
+    "extract": "Utautai ga Uta Utai ni Kite Uta Utae to Iu ga Utautai ga Uta Utau dake Utaikire ba Uta Utau keredomo Utautai dake Uta Utaikirenai kara Uta Utawanu!? (歌うたいが歌うたいに来て　歌うたえと言うが　歌うたいが歌うたうだけうたい切れば　歌うたうけれども　歌うたいだけ　歌うたい切れないから　歌うたわぬ！？) is Japanese band Greeeen's fourth studio album, which was released on June 27, 2012. It reached the 2nd place on the Oricon Weekly Albums Chart."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Utautai_ga_Uta_Utai_ni_Kite_Uta_Utae_to_Iu_ga_Utautai_ga_Uta_Utau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Utautai_ga_Uta_Utai_ni_Kite_Uta_Utae_to_Iu_ga_Utautai_ga_Uta_Utau.jpg",
+    "file": "File:Utautai ga Uta Utai ni Kite Uta Utae to Iu ga Utautai ga Uta Utau.jpg",
+    "artist": "Nayutawave Records",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1080,
+    "height": 1080,
+    "ok": true
+   }
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Henry Lee Lucas: Claimed to be the most prolific serial killer in history, confessing to over 600 murders. Later recanted almost all of them.",
+   "article": {
+    "title": "Henry Lee Lucas",
+    "url": "https://en.wikipedia.org/wiki/Henry_Lee_Lucas",
+    "extract": "Henry Lee Lucas (August 23, 1936 – March 12, 2001), also known as the Confession Killer, was an American murderer and serial killer who was convicted of murdering his mother in 1960 and two others in 1983. He rose to infamy as a claimed serial killer while incarcerated for these crimes, falsely confessing to approximately 600 other murders to the Texas Rangers and other law enforcement officials. Many unsolved cases were closed based on the confessions and the murders officially attributed to Lucas. He was convicted of murdering eleven people and condemned to death for a single case with a then-unidentified victim, later identified as Debra Jackson."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Henry_Lee_Lucas_arrives_at_Texas_courthouse_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Henry_Lee_Lucas_arrives_at_Texas_courthouse_(cropped).jpg",
+    "file": "File:Henry Lee Lucas arrives at Texas courthouse (cropped).jpg",
+    "artist": "UPI Wirephoto",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 878,
+    "height": 1170,
+    "ok": true
+   },
+   "second_source": {
+    "name": "theguardian.com",
+    "url": "https://www.theguardian.com/tv-and-radio/2019/dec/05/the-confession-killer-netflix-henry-lee-lucas-robert-keener-taki-oldham",
+    "title": "He was America's most deadly serial killer – but it was all a lie | Documentary | The Guardian",
+    "matched": [
+     "600",
+     "henry",
+     "lucas",
+     "claimed",
+     "prolific",
+     "serial",
+     "killer",
+     "confessing",
+     "murders",
+     "later",
+     "almost"
+    ]
+   }
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Holy Prepuce: One of several relics purported to be associated with Jesus. Also known as The Holy Foreskin. (See also Circumcision of Jesus.)",
+   "article": {
+    "title": "Holy Prepuce",
+    "url": "https://en.wikipedia.org/wiki/Holy_Prepuce",
+    "extract": "The Holy Prepuce, or Holy Foreskin (Latin præputium or prepucium), is one of several relics attributed to Jesus, consisting of the foreskin removed during the circumcision of Jesus. At various points in history, as many as 31 churches in Europe have claimed to possess the Prepuce, sometimes at the same time. Various miraculous powers have been ascribed to it, such as claims the relic has the power of duplication."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/St._Jakob_%28Rothenburg_ob_der_Tauber%29%2C_Circoncision.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:St._Jakob_(Rothenburg_ob_der_Tauber),_Circoncision.jpg",
+    "file": "File:St. Jakob (Rothenburg ob der Tauber), Circoncision.jpg",
+    "artist": "Friedrich Herlin",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1024,
+    "height": 768,
+    "ok": true
+   },
+   "second_source": {
+    "name": "medievalists.net",
+    "url": "https://www.medievalists.net/2024/04/holy-foreskin-medieval-relic/",
+    "title": "The Holy Foreskin: The Story of Christianity's Strangest Relic - Medievalists.net",
+    "matched": [
+     "several",
+     "relics",
+     "associated",
+     "jesus",
+     "known",
+     "foreskin"
+    ]
+   }
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "\"Whitey on the Moon\": Not everybody was happy to see the first man on the Moon.",
+   "article": {
+    "title": "Whitey on the Moon",
+    "url": "https://en.wikipedia.org/wiki/Whitey_on_the_Moon",
+    "extract": "\"Whitey on the Moon\" is a spoken word poem by Gil Scott-Heron, released as the ninth track on his debut album Small Talk at 125th and Lenox in 1970. Accompanied by conga drums, Scott-Heron's narrative tells of medical debt, high taxes and poverty experienced at the time of the Apollo Moon landings. The poem critiques the resources spent on the space program while Black Americans were experiencing social and economic disparities at home.\n\"Whitey on the Moon\" was prominently featured in the 2018 biographical film about Neil Armstrong, First Man, and \"Whitey's on the Moon\", the second episode of HBO's 2020 television series Lovecraft Country."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Gil_Scott_Heron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Gil_Scott_Heron.jpg",
+    "file": "File:Gil Scott Heron.jpg",
+    "artist": "Robman94",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 330,
+    "height": 467,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.businessinsider.com/whitey-on-the-moon-poem-resurfaces-amid-bezos-branson-spaceflight-2021-7"
+   }
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Fnord: Deliberately misleading, irrelevant or false information meant to suggest conspiracy. A popular word among Discordians.",
+   "article": {
+    "title": "Fnord",
+    "url": "https://en.wikipedia.org/wiki/Fnord",
+    "extract": "Fnord () is a word coined in 1965 by Kerry Thornley and Greg Hill in the Discordian religious text Principia Discordia.  It entered into popular culture after appearing in The Illuminatus! Trilogy (1975) of novels written by Robert Shea and Robert Anton Wilson. Here, the interjection fnord is given hypnotic power over the unenlightened, and children in grade school are taught to be unable to see the word consciously."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Fnord_text.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Fnord_text.png",
+    "file": "File:Fnord text.png",
+    "artist": "The Anome",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1110,
+    "height": 512,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.earlsdon.org.uk/history/anarchybridge.html"
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Jenny Everywhere: An open-source webcomic character.",
+   "article": {
+    "title": "Jenny Everywhere",
+    "url": "https://en.wikipedia.org/wiki/Jenny_Everywhere",
+    "extract": "Jenny Everywhere, also known as \"The Shifter\", is an open-source, freely licensed character, created by Canadian comic book artist Steven Wintle. The character was co-developed by members of the Barbelith online community.\nJenny Everywhere was created when her creators could not find any other truly open-source or public domain characters. She is described both as existing in every reality and being able to shift between realities."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Jenny_PublicDomain1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jenny_PublicDomain1.jpg",
+    "file": "File:Jenny PublicDomain1.jpg",
+    "artist": "Steven Wintle (\"Moriarty\")",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 300,
+    "height": 573,
+    "ok": true
+   },
+   "second_source": {
+    "name": "theguardian.com",
+    "url": "https://www.theguardian.com/books/booksblog/2008/nov/06/jenny-everywhere",
+    "title": "Jenny Everywhere never went away | Comics and graphic novels | The Guardian",
+    "matched": [
+     "jenny",
+     "everywhere",
+     "source",
+     "character"
+    ]
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Cabazon Dinosaurs: A pair of 150-ton sculptures of a Brontosaurus and Tyrannosaurus rex in the Southern California desert. Also previously home to a creationist gift shop.",
+   "article": {
+    "title": "Cabazon Dinosaurs",
+    "url": "https://en.wikipedia.org/wiki/Cabazon_Dinosaurs",
+    "extract": "Cabazon Dinosaurs, formerly Claude Bell's Dinosaurs, is a roadside attraction in Cabazon, California, featuring two enormous, steel-and-concrete dinosaurs named Dinny the Dinosaur and Mr. Rex. Located just west of Palm Springs, California, the 150-foot-long (46 m) Brontosaurus and the 65-foot-tall (20 m) Tyrannosaurus rex are visible from the freeway to travelers passing by on Southern California's Interstate 10. The roadside dinosaurs are best known for their appearance in the film Pee-wee's Big Adventure (1985)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Cabazon_Dinosaurs%2C_Mr._Rex%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cabazon_Dinosaurs,_Mr._Rex,_2014.jpg",
+    "file": "File:Cabazon Dinosaurs, Mr. Rex, 2014.jpg",
+    "artist": "CityMorgue",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1280,
+    "height": 853,
+    "ok": true
+   },
+   "second_source": {
+    "name": "patch.com",
+    "url": "https://patch.com/california/banning-beaumont/dinosaurs-keep-watch-over-cabazon",
+    "title": "Dinosaurs Keep Watch Over Cabazon | Banning, CA Patch",
+    "matched": [
+     "150",
+     "cabazon",
+     "dinosaurs",
+     "sculptures",
+     "tyrannosaurus",
+     "southern",
+     "california",
+     "desert",
+     "creationist"
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Magic Roundabout (Hemel Hempstead): Only in the United Kingdom would you find a large roundabout with six mini-roundabouts. (Not to be confused with the \"Magic Roundabout\"s in Colchester, Swindon or High Wycombe – or, for that matter, this \"Magic Roundabout\".)",
+   "article": {
+    "title": "Magic Roundabout (Hemel Hempstead)",
+    "url": "https://en.wikipedia.org/wiki/Magic_Roundabout_(Hemel_Hempstead)",
+    "extract": "The Plough Roundabout (known locally as the \"Magic Roundabout\") is a ring junction in Hemel Hempstead, England, notable for its design comprising six mini roundabouts connected in a circle by two-way roads. The local name stems from the children's television programme The Magic Roundabout, similar to the Swindon Magic Roundabout."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Plough_roundabout_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Plough_roundabout_sign.jpg",
+    "file": "File:Plough roundabout sign.jpg",
+    "artist": "ClickRick",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 367,
+    "height": 400,
+    "ok": true
+   },
+   "second_source": {
+    "name": "hertfordshire.gov.uk",
+    "url": "https://www.hertfordshire.gov.uk/about-the-council/contact-us/our-offices.aspx",
+    "title": "Our offices | Hertfordshire County Council",
+    "matched": [
+     "magic",
+     "roundabout",
+     "roundabouts"
+    ]
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Therac-25: Top tip for anyone developing a new revolutionary radiotherapy machine: double check the code.",
+   "article": {
+    "title": "Therac-25",
+    "url": "https://en.wikipedia.org/wiki/Therac-25",
+    "extract": "The Therac-25 was a computer-controlled radiation therapy machine produced by Atomic Energy of Canada Limited (AECL) in 1982 after the Therac-6 (neptune) and Therac-20 units (the earlier units had been produced in partnership with Compagnie générale de radiologie (CGR) of France).\nThe Therac-25 was involved in at least six incident overdoses of radiation between 1985 and 1987, leading to patient death in what was described as \"the worst series of radiation accidents in the 35-year history of medical accelerators\".  Because of concurrent programming errors (also known as race conditions), it sometimes gave its patients radiation doses that were up to 250 times higher than normal, resulting in death or serious injury. These accidents highlighted the dangers of software control of safety-critical systems."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Therac_25.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Therac_25.png",
+    "file": "File:Therac 25.png",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 850,
+    "height": 1138,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://openlibrary.org/books/OL25355635M"
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Ota Benga: The tragic story of a Pygmy man from the Congo Free State who was briefly exhibited in the Bronx Zoo.",
+   "article": {
+    "title": "Ota Benga",
+    "url": "https://en.wikipedia.org/wiki/Ota_Benga",
+    "extract": "Ota Benga (c. 1883 – March 20, 1916) was a Mbuti (Congo pygmy) former slave and performer at an exhibit at the 1904 Louisiana Purchase Exposition in St. Louis, Missouri, and as a human zoo exhibit in 1906 at the Bronx Zoo. Benga had been purchased from native African slave traders by Samuel Phillips Verner, a businessman searching for African people for the exhibition, who brought him to the United States and hired him for stagework. While at the Bronx Zoo, Benga was allowed to walk the grounds before and after he was exhibited in the zoo's Monkey House."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ota_Benga_at_1904_World%27s_Fair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ota_Benga_at_1904_World%27s_Fair.jpg",
+    "file": "File:Ota Benga at 1904 World's Fair.jpg",
+    "artist": "Gerhard Sisters",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 900,
+    "height": 1200,
+    "ok": true
+   },
+   "second_source": {
+    "name": "critograph.com",
+    "url": "https://critograph.com/2017/09/14/ota-benga-honored/",
+    "title": "Ota Benga Honored",
+    "matched": [
+     "benga",
+     "story",
+     "pygmy",
+     "congo",
+     "exhibited",
+     "bronx"
+    ]
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Christmas in Nazi Germany: The Nazi Party reinvented Christmas by removing a certain baby boy raised in the Jewish faith.",
+   "article": {
+    "title": "Christmas in Nazi Germany",
+    "url": "https://en.wikipedia.org/wiki/Christmas_in_Nazi_Germany",
+    "extract": "The celebration of Christmas in Nazi Germany included attempts by the regime to bring the Christian religious holiday into line with Nazi ideology. The Jewish origins of Jesus and the commemoration of his birth as the Jewish Messiah was troubling for some members of the Nazi Party and their racialist beliefs. Between 1933 and 1945, some government officials attempted to remove these aspects of Christmas from civil celebrations and concentrate on cultural pre-Christian aspects of the festival. However, church and private celebrations remained Christian in nature."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Bundesarchiv_Bild_102-17313%2C_Berlin%2C_Weihnachtspakete_f%C3%BCr_das_Winterhilfswerk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-17313,_Berlin,_Weihnachtspakete_f%C3%BCr_das_Winterhilfswerk.jpg",
+    "file": "File:Bundesarchiv Bild 102-17313, Berlin, Weihnachtspakete für das Winterhilfswerk.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "width": 800,
+    "height": 536,
+    "ok": true
+   },
+   "second_source": {
+    "name": "theconversation.com",
+    "url": "https://theconversation.com/how-the-nazis-co-opted-christmas-52186",
+    "title": "How the Nazis co-opted Christmas",
+    "matched": [
+     "christmas",
+     "germany",
+     "party",
+     "jewish",
+     "faith"
+    ]
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Panotti: And you thought you had atypically large ears.",
+   "article": {
+    "title": "Panotti",
+    "url": "https://en.wikipedia.org/wiki/Panotti",
+    "extract": "The Panotti (also called Phanesii, Panotii and Panotioi, from the Greek words πᾶν and οὖς for \"all ears\") were a mythical race of people, described as possessing large ears that covered their entire bodies."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Schedel%27sche_Weltchronik-Large_ears.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Schedel%27sche_Weltchronik-Large_ears.jpg",
+    "file": "File:Schedel'sche Weltchronik-Large ears.jpg",
+    "artist": "Hartmann Schedel",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 662,
+    "height": 618,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=4:chapter=27&highlight=panotii"
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "L'Art de péter: A pioneering treatise on farts.",
+   "article": {
+    "title": "L'Art de péter",
+    "url": "https://en.wikipedia.org/wiki/L%27Art_de_p%C3%A9ter",
+    "extract": "L'Art de péter (\"The Art of Farting\") is a humorous pseudo-medical essay by Pierre-Thomas-Nicolas Hurtaut, published anonymously in 1751. The book is subtitled: L’Art de péter, Essai théori-physique et méthodique à l’usage des personnes constipées, des personnes graves et austères, des dames mélancoliques et de tous ceux qui restent esclaves du préjugé."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Art-de-peter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Art-de-peter.jpg",
+    "file": "File:Art-de-peter.jpg",
+    "artist": "Pierre-Thomas-Nicolas Hurtaut",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1000,
+    "height": 809,
+    "ok": true
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bertrand's postulate: Despite now being a theorem, still conventionally called a postulate.",
+   "article": {
+    "title": "Bertrand's postulate",
+    "url": "https://en.wikipedia.org/wiki/Bertrand%27s_postulate",
+    "extract": "In number theory, Bertrand's postulate is the theorem that for any integer n>3, there exists at least one prime number p with \n\nn<p<2n−2.\nA less restrictive formulation is: for every n>1, there is always at least one prime p such that \n\nn<p<2n.\nAnother formulation, where pn is the n-th prime, is: for n≥1\n\npn+1<2pn.\nThis hypothesis was first conjectured in 1845 by Joseph Bertrand, who verified it for all integers up to 3,000,000."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bertrand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bertrand.jpg",
+    "file": "File:Bertrand.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 622,
+    "height": 742,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://arxiv.org/abs/1901.07086v2"
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Pier Paolo Pasolini: Director of both one of the most beautiful films about Jesus ever made (which is kinda ironic considering he was a gay Marxist atheist) and one of the most disturbing movies ever made. He was one of the very few communists during the protests of 1968 to side with the police over the students. He naturally made a lot of enemies, and he got murdered by getting run over by his own car in 1975, with his assassins being, depending on who you ask, either a sole teenage prostitute or a team of neo-fascist terrorists.",
+   "article": {
+    "title": "Pier Paolo Pasolini",
+    "url": "https://en.wikipedia.org/wiki/Pier_Paolo_Pasolini",
+    "extract": "Pier Paolo Pasolini (Italian: [ˌpjɛr ˈpaːolo pazoˈliːni]; 5 March 1922 – 2 November 1975) was an Italian revolutionary, poet, writer, filmmaker, actor, and playwright. He is considered one of the defining public intellectuals in 20th-century Italian history, influential both as an artist and a political figure. He is known for directing The Gospel According to St. Matthew, Teorema, the films from Trilogy of Life (The Decameron, The Canterbury Tales and Arabian Nights) and Salò, or the 120 Days of Sodom."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/PierPaoloPasolini_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:PierPaoloPasolini_(crop).jpg",
+    "file": "File:PierPaoloPasolini (crop).jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 713,
+    "height": 1006,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.repubblica.it/cultura/2021/11/15/news/pier_paolo_pasolini_l_uomo_l_artista_l_intellettuale_un_volume_in_digitale_dell_espresso-325751209/"
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Black and white hat symbolism in film: The hat, sir, whatever could it mean?",
+   "article": {
+    "title": "Black and white hat symbolism in film",
+    "url": "https://en.wikipedia.org/wiki/Black_and_white_hat_symbolism_in_film",
+    "extract": "In American films of the Western genre between the 1920s and the 1940s, white hats were often worn by heroes and black hats by villains to symbolize the contrast in good versus evil. The 1903 short film The Great Train Robbery provides an early example of this convention. Two exceptions to the convention were portrayals by William Boyd (active 1918–1954), who wore dark clothing as Hopalong Cassidy, and Robert Taylor's portrayal in the film The Law and Jake Wade (1958).\nThe book Investigating Information Society said the convention was arbitrarily imposed by filmmakers in the genre with the expectation that audiences would understand the categorizations."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bundesarchiv_Bild_102-00053%2C_Tom_Mix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00053,_Tom_Mix.jpg",
+    "file": "File:Bundesarchiv Bild 102-00053, Tom Mix.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "width": 523,
+    "height": 800,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "brak przypisów online"
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "AVE Mizar: This nightmare lovechild of a Cessna Skymaster and a Ford Pinto eventually killed its inventor.",
+   "article": {
+    "title": "AVE Mizar",
+    "url": "https://en.wikipedia.org/wiki/AVE_Mizar",
+    "extract": "The AVE Mizar (named after the star Mizar) was a roadable aircraft built between 1971 and 1973 by Advanced Vehicle Engineers (AVE) of Van Nuys, Los Angeles, California. The company was started by Henry Smolinski and Harold Blake, both graduates of Northrop Institute of Technology's aeronautical engineering school."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/AVE-Mizar-1973-N68X-XL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:AVE-Mizar-1973-N68X-XL.jpg",
+    "file": "File:AVE-Mizar-1973-N68X-XL.jpg",
+    "artist": "Doug Duncan",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1024,
+    "height": 683,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Snail racing: Ready, steady, slow!",
+   "article": {
+    "title": "Snail racing",
+    "url": "https://en.wikipedia.org/wiki/Snail_racing",
+    "extract": "Snail racing is a form of humorous entertainment that involves the racing of two or more air-breathing land snails. Usually the garden snail (Cornu aspersum) is used. This species is native to Europe, but has been accidentally introduced to many countries all over the world.\nThere are numerous snail racing events in different places around the world, though the majority take place in the United Kingdom."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Melb_cup_07_041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Melb_cup_07_041.jpg",
+    "file": "File:Melb cup 07 041.jpg",
+    "artist": "Simon Jardine",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 800,
+    "height": 600,
+    "ok": true
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Beer can pyramid: Or beeramid, if you prefer.",
+   "article": {
+    "title": "Beer can pyramid",
+    "url": "https://en.wikipedia.org/wiki/Beer_can_pyramid",
+    "extract": "A beer can pyramid, often called a beeramid as a portmanteau, is a pyramid made of discarded beer cans or cups. It can also refer to a drinking game that utilizes playing cards in the shape of a pyramid."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Beeramid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Beeramid.JPG",
+    "file": "File:Beeramid.JPG",
+    "artist": "User Lightdarkness on en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 450,
+    "height": 754,
+    "ok": true
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Clinton Road (New Jersey): In addition to having the longest traffic light in the country, the road is also notorious for reported occurrences of paranormal activity.",
+   "article": {
+    "title": "Clinton Road (New Jersey)",
+    "url": "https://en.wikipedia.org/wiki/Clinton_Road_(New_Jersey)",
+    "extract": "Clinton Road is located in West Milford, Passaic County, New Jersey, United States. It runs in a generally north–south direction, beginning at Route 23 near Newfoundland and running roughly 10 mi (16 km) to its northern terminus at Upper Greenwood Lake.\nThe road and the land around it have gained notoriety over the years as an area rife with many legends of paranormal occurrences such as sightings of ghosts, strange creatures, and gatherings of witches, Satanists, and the Ku Klux Klan. It is also rumored that professional killers dispose of bodies in the surrounding woods—with one recorded case of this occurring."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Clinton_Road_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Clinton_Road_sign.jpg",
+    "file": "File:Clinton Road sign.jpg",
+    "artist": "Daniel Case at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 800,
+    "height": 495,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://archive.seattletimes.com/archive/19980813/2766254/haunted-house-nightmare----rumors-bring-visitors-who-make-new-jersey-familys-life-miserable"
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "New Swabia: The Nazi territory in Antarctica.",
+   "article": {
+    "title": "New Swabia",
+    "url": "https://en.wikipedia.org/wiki/New_Swabia",
+    "extract": "New Swabia (Norwegian and German: Neuschwabenland) was an area of Antarctica explored, with the intention to claim it, by Nazi Germany between 1938 and 1939, within the Norwegian territorial claim of Queen Maud Land. The region was named after the expedition's ship, Schwabenland, itself named after the German region of Swabia. Although the name \"New Swabia\" is occasionally mentioned in historical contexts, it is not an officially recognized cartographic name in modern use. The area is now part of Queen Maud Land, governed under the Antarctic Treaty System."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/NewSwabiaMap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:NewSwabiaMap.jpg",
+    "file": "File:NewSwabiaMap.jpg",
+    "artist": "Thomas Blomberg",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "width": 714,
+    "height": 714,
+    "ok": true
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Charles Manson discography: Wait, whose discography??",
+   "article": {
+    "title": "Charles Manson discography",
+    "url": "https://en.wikipedia.org/wiki/Charles_Manson_discography",
+    "extract": "Several recordings by Charles Manson and members of his \"Family\" have been released since Manson was indicted in late 1969 for the Tate–LaBianca murders."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Charles-mansonbookingphoto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Charles-mansonbookingphoto.jpg",
+    "file": "File:Charles-mansonbookingphoto.jpg",
+    "artist": "San Quentin",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 661,
+    "height": 849,
+    "ok": true
+   },
+   "second_source": {
+    "name": "esquarterly.com",
+    "url": "http://www.esquarterly.com/bellagio/unreleased.html",
+    "title": "UNRELEASED",
+    "matched": [
+     "charles",
+     "manson",
+     "discography"
+    ]
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "One red paperclip: A man's small piece of metal turns out to be worth more than expected.",
+   "article": {
+    "title": "One red paperclip",
+    "url": "https://en.wikipedia.org/wiki/One_red_paperclip",
+    "extract": "One red paperclip is a website created by Canadian blogger Kyle MacDonald, who traded his way from a single red paperclip to a house in a series of 14 online trades over the course of a year. MacDonald was inspired by the children's game Bigger, Better. His site received a considerable amount of notice for tracking the transactions. \"A lot of people have been asking how I've stirred up so much publicity around the project, and my simple answer is: 'I have no idea'\", he told the BBC. The story has inspired countless copycats, who have attempted to trade their way up from a paperclip or other small items to something expensive, with varying degrees of success."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/One_red_paperclip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:One_red_paperclip.jpg",
+    "file": "File:One red paperclip.jpg",
+    "artist": "Kyle MacDonald",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 515,
+    "height": 345,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://news.bbc.co.uk/2/hi/technology/5167388.stm"
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Russian warship, go fuck yourself: An eternalized catchphrase of the Russo-Ukrainian war.",
+   "article": {
+    "title": "Russian warship, go fuck yourself",
+    "url": "https://en.wikipedia.org/wiki/Russian_warship,_go_fuck_yourself",
+    "extract": "\"Russian warship, go fuck yourself\"  was the final communication made on 24 February, the first day of the 2022 Snake Island campaign, by Ukrainian border guard Roman Hrybov to the Russian missile cruiser Moskva. The phrase was widely adopted as a slogan during the Russian invasion of Ukraine, as well as in pro-Ukrainian protests and demonstrations in the West. Weeks later, the phrase was commemorated on a postage stamp by Ukrposhta, the Ukrainian postal service.\nThe Ukrainian border guards were originally believed to have been all killed, but Hrybov was later confirmed by the Ukrainian Navy to be \"alive and well\" and had surrendered to the Russian Navy in the attack."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Russian_ship%2C_go_f_yourself._Bright._2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Russian_ship,_go_f_yourself._Bright._2.jpg",
+    "file": "File:Russian ship, go f yourself. Bright. 2.jpg",
+    "artist": "Alex Blokha",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1042,
+    "height": 1014,
+    "ok": true
+   },
+   "second_source": {
+    "name": "lithub.com",
+    "url": "https://lithub.com/go-fuck-yourself-on-putins-propaganda-and-the-week-in-ukrainian-resistance/",
+    "title": "Literary Hub &raquo; “Go Fuck Yourself.” On Putin’s Propaganda and the Week in Ukrainian Resistance",
+    "matched": [
+     "russian",
+     "warship",
+     "yourself",
+     "ukrainian"
+    ]
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that the original refrigerator at Camp Bonaparte first served on a Lake Chelan shipping barge?",
+   "article": {
+    "title": "Camp Bonaparte",
+    "url": "https://en.wikipedia.org/wiki/Camp_Bonaparte",
+    "extract": "Camp Bonaparte is a Scouting America camp of approximately 80 acres (32 ha) located near Wauconda, Washington, United States, on the northern shore of Bonaparte Lake and at the foot of Mount Bonaparte. While it is located in northeastern Washington, it is under the ownership and management of the Chief Seattle Council, based in Seattle, Washington. The camp was first founded and run by the North-Central Washington Boy Scouts Council, later renamed the Grand Columbia Council. In 2023 ownership of the camp was transferred when the Grand Columbia Council officially merged into the larger Chief Seattle Council."
+   },
+   "related": [
+    "Lake Chelan"
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Camp_Bonaparte_USFS_img1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Camp_Bonaparte_USFS_img1.jpg",
+    "file": "File:Camp Bonaparte USFS img1.jpg",
+    "artist": "Kevmin",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 542,
+    "height": 507,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://usfs-public.app.box.com/s/zywlmugre6ozjp88vn7wf4xilziee3ud/folder/278884850365"
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Eduard Bloch: The Jewish doctor that treated Hitler's mother and was the only Jew that was protected by the dictator himself when Nazi Germany invaded Austria.",
+   "article": {
+    "title": "Eduard Bloch",
+    "url": "https://en.wikipedia.org/wiki/Eduard_Bloch",
+    "extract": "Eduard Bloch (30 January 1872 – 1 June 1945) was an Austrian physician practising in Linz. Born to a Jewish family of Czechoslovak origin, Bloch was the family doctor of Adolf Hitler and his family until 1907. Bloch oversaw the treatment of Hitler's mother, Klara, when she was dying of breast cancer, charging the family very little, to sometimes nothing, for her treatment.\nFollowing the German annexation of Austria in 1938, Hitler described him as an Edeljude ('noble Jew'), and bestowed Gestapo protection on him in the midst of Kristallnacht and the escalation of anti-Jewish sentiment in Germany."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Eduard_Bloch_%281872-1945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Eduard_Bloch_(1872-1945).jpg",
+    "file": "File:Eduard Bloch (1872-1945).jpg",
+    "artist": "AnonymousUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 409,
+    "height": 566,
+    "ok": true
+   },
+   "second_source": {
+    "name": "labrujulaverde.com",
+    "url": "https://www.labrujulaverde.com/en/2020/04/eduard-bloch-the-jewish-doctor-whom-hitler-helped-to-leave-germany-in-1940/",
+    "title": "Eduard Bloch, the Jewish doctor whom Hitler helped to leave Germany in 1940",
+    "matched": [
+     "eduard",
+     "bloch",
+     "jewish",
+     "doctor",
+     "treated",
+     "hitler",
+     "mother",
+     "protected",
+     "dictator",
+     "himself",
+     "germany"
+    ]
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "On Bullshit: A very serious essay by Harry Frankfurt sketching a philosophical theory of, well, bullshit.",
+   "article": {
+    "title": "On Bullshit",
+    "url": "https://en.wikipedia.org/wiki/On_Bullshit",
+    "extract": "On Bullshit is a 1986 essay, published as a book in 2005, by the American philosopher Harry G. Frankfurt which presents a theory of bullshit that defines the concept and analyzes the applications of bullshit in the context of communication.  Frankfurt determines that bullshit is speech intended to persuade without regard for truth.  The liar cares about the truth and attempts to hide it; the bullshitter doesn't care whether what they say is true or false. Frankfurt's philosophical analysis of bullshit has been analyzed, criticized and adopted by academics since its publication."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/On_Bullshit_cover.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:On_Bullshit_cover.jpeg",
+    "file": "File:On Bullshit cover.jpeg",
+    "artist": "Harry Frankfurt / Princeton University Press",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1240,
+    "height": 1872,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.youtube.com/watch?v=W1RO93OS0Sk"
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that soprano Helen Boatwright was still performing publicly in her 90s?",
+   "article": {
+    "title": "Helen Boatwright",
+    "url": "https://en.wikipedia.org/wiki/Helen_Boatwright",
+    "extract": "Helen Boatwright (born Helena Johanna Strassburger, November 17, 1916 – December 1, 2010) was an American soprano and voice teacher. A native of Wisconsin, she was educated at Mission House College and Oberlin College. While she occasionally performed in operas, she was primarily active as a recitalist and in oratorios among other concert literature. She began performing in public concerts as an amateur while a teenager in the 1930s and moved into professional work in the 1940s."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Helen_Boatwright_performing_series_February_1968_%28cropped_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Helen_Boatwright_performing_series_February_1968_(cropped_3).jpg",
+    "file": "File:Helen Boatwright performing series February 1968 (cropped 3).jpg",
+    "artist": "Probably Claire Kilton (died 2017)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 570,
+    "height": 1046,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6
+   }
+  },
+  {
+   "id": "c44",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Basilica of the Sacred Heart in Notre Dame, Indiana",
+   "article": {
+    "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
+    "url": "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
+    "extract": "While there are thousands of minor basilicas spread around the world, there are only 94 minor basilicas in the United States. The University of Notre Dame campus is blessed to have the Basilica of the Sacred Heart, which was consecrated in 1888 and designated a minor basilica in 1992. It serves as the church of the University of Notre Dame. A basilica is a church that has been recognized by the Po"
+   },
+   "published": "Thu, 24 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c45",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Cordero Coat of Arms in Madrid, Spain",
+   "article": {
+    "title": "The Cordero Coat of Arms in Madrid, Spain",
+    "url": "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
+    "extract": "Look up above the fast-food signs at the corner of Calle Mayor and Calle de Esparteros, and you might spot a curious stone coat of arms. Some visitors mistake it for Madrid’s official emblem, perhaps encouraged by the bears among its heraldic decorations. In fact, it belongs to a rather less familiar character: Santiago Alonso Cordero, a 19th-century businessman from León. Cordero supposedly acqui"
+   },
+   "published": "Thu, 24 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c46",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Revolution in Tbilisi, Georgia",
+   "article": {
+    "title": "Revolution in Tbilisi, Georgia",
+    "url": "https://www.atlasobscura.com/places/revolution-tbilisi",
+    "extract": "Inside Tbilisi’s Nikoloz Baratashvili Bridge, Revolution is a spacious music and art venue with a psychedelic, almost boudoir-like intimacy. Coloured light and soft seating bring listeners close to performers, while the city crosses the river overhead. A night here might mean a crowded punk gig, experimental electronics heard up close, or a photography exhibition beside an installation of old tele"
+   },
+   "published": "Thu, 24 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c47",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Monument to Human Rights in Paris, France",
+   "article": {
+    "title": "Monument to Human Rights in Paris, France",
+    "url": "https://www.atlasobscura.com/places/monument-to-human-rights",
+    "extract": "Across the Champ de Mars from the Eiffel Tower stands a tall, mysterious structure. Bronze panels and stone reliefs overflow with figures, symbols, diagrams, and texts in various languages. An acrobat does a backflip. A snake eats its tail. The All-Seeing Eye peeks over a pair of tablets. A statue of a naked child in a newspaper hat reaches out to you. A plaque credits the artists and craftsmen bu"
+   },
+   "published": "Thu, 24 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c48",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Balboa Island Ferry in Newport Beach, California",
+   "article": {
+    "title": "Balboa Island Ferry in Newport Beach, California",
+    "url": "https://www.atlasobscura.com/places/balboa-island-ferry",
+    "extract": "The Balboa Island Ferry has been providing passage between Balboa Peninsula and Balboa Island since 1919. The crossing is about 800 feet across the Newport Harbor. It is Newport Beach's oldest continuously running business, and has been owned by the Beek family since the beginning. In 1919, Joseph Beek began his ferry operation with \"The Ark,\" which was basically an oversized rowboat with a single"
+   },
+   "published": "Wed, 23 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c49",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Salzburg Witch Tower Memorial in Salzburg, Austria",
+   "article": {
+    "title": "Salzburg Witch Tower Memorial in Salzburg, Austria",
+    "url": "https://www.atlasobscura.com/places/salzburg-witch-tower-memorial",
+    "extract": "On the corner of Paris-Lodron-Straße and Wolf-Dietrich-Straße, a plain postwar building carries a dark memory: a burning pyre in mosaic, signed \"KW 1964.\" The Hexenturm, or Witch Tower, once stood here. Built in the 15th century as a corner tower of the city fortifications, it became a prison in 1678, when 14 cells were installed to hold the overflow of suspects from the Zaubererjackl trials. This"
+   },
+   "published": "Wed, 23 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c50",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Heaven Skate Park in Hartford, Connecticut",
+   "article": {
+    "title": "Heaven Skate Park in Hartford, Connecticut",
+    "url": "https://www.atlasobscura.com/places/heaven-skate-park",
+    "extract": "At least as early as the 1860s it has been said, to paraphrase slightly, one person’s trash is another person’s treasure. This proved true for New Ross, County Wexford Park, built on a platform over Interstate-84/U.S. 6 and dedicated on February 27, 1995 to Hartford’s sister city in the Republic of Ireland. Ten years and three weeks later (to be precise), the Hartford Courant published an unsigned"
+   },
+   "published": "Wed, 23 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c51",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Stone Bridge (Камен Мост) in Shkupi, North Macedonia",
+   "article": {
+    "title": "Stone Bridge (Камен Мост) in Shkupi, North Macedonia",
+    "url": "https://www.atlasobscura.com/places/stone-bridge",
+    "extract": "Crossing the Vardar River in the heart of Skopje, the Stone Bridge has connected the two sides of the city for centuries. Its massive stone piers and semicircular arches form one of the defining sights of the Macedonian capital, linking Macedonia Square on one side with the Old Bazaar on the other. The bridge is roughly 220 metres long and is built from finely worked stone blocks. Over its long hi"
+   },
+   "published": "Wed, 23 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c52",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Uiam Rock (Rock of Righteousness) in Jinju-si, South Korea",
+   "article": {
+    "title": "Uiam Rock (Rock of Righteousness) in Jinju-si, South Korea",
+    "url": "https://www.atlasobscura.com/places/uiam-rock-rock-of-righteousness",
+    "extract": "According to legend, this rock is where the Korean courtesan Nongae threw herself off, along with the Japanese general Keyamura Rokusuke in a revenge- and patriotism-laden drowning. Japan invaded Korea in 1592-3. Some Japanese generals were celebrating a battle victory at Chokseoknu Pavilion (which you passed if you made your way to the rock), and Nongae was called to \"entertain\" these generals. B"
+   },
+   "published": "Tue, 22 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c53",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Enoura Observatory in Odawara, Japan",
+   "article": {
+    "title": "Enoura Observatory in Odawara, Japan",
+    "url": "https://www.atlasobscura.com/places/enoura-observatory",
+    "extract": "While the Enoura Observatory isn't what one thinks of as an observatory with a telescope on a mountaintop, it is an amazing feat of modern architecture and terraced landscaping — not to mention a relaxing way to spend an afternoon being inspired by the sprawling grounds designed by the artist Hiroshi Sugimoto. The Enoura Observatory is a cultural facility with space for performance and exhibitions"
+   },
+   "published": "Tue, 22 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c54",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Maquette for the Leeds Brick Man in Leeds, England",
+   "article": {
+    "title": "Maquette for the Leeds Brick Man in Leeds, England",
+    "url": "https://www.atlasobscura.com/places/maquette-for-the-leeds-brick-man",
+    "extract": "Standing almost two meters tall, this curious clay-and-cement figure in Leeds Art Gallery was supposed to be just a miniature of something considerably more ambitious. Created in 1986 by British sculptor Sir Antony Gormley, the Maquette for the Leeds 'Brick Man' was the blueprint for a colossal 120-foot (36-meter) human figure intended to tower over Holbeck Triangle, a patch of wasteland near Leed"
+   },
+   "published": "Tue, 22 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c55",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Lang Song Seminary in Tuy Phuoc, Vietnam",
+   "article": {
+    "title": "Lang Song Seminary in Tuy Phuoc, Vietnam",
+    "url": "https://www.atlasobscura.com/places/lang-song-seminary",
+    "extract": "Hidden away behind a sea of quiet green rice fields, Lang Song Seminary appears like a vanished fragment of nineteenth-century Europe materialized deep within the Vietnamese countryside. Complete with striking Gothic arches, symmetrical colonnades, and intricate window frames, this architectural anomaly was once the beating heart of regional ecclesiastic scholarship. But its true mystery lies bene"
+   },
+   "published": "Tue, 22 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c56",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "How ‘It’s a Wonderful Life’ Revived Jimmy Stewart’s Acting Career After World War II",
+   "article": {
+    "title": "How ‘It’s a Wonderful Life’ Revived Jimmy Stewart’s Acting Career After World War II",
+    "url": "https://www.mentalfloss.com/entertainment/its-a-wonderful-life-revived-jimmy-stewart-world-war-ii?utm_source=RSS",
+    "extract": "Jimmy Stewart’s personal connection to George Bailey’s struggle makes the Christmas classic all the more sentimental."
+   },
+   "published": "Thu, 24 Dec 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "What Was Christmas Like 100 Years Ago?",
+   "article": {
+    "title": "What Was Christmas Like 100 Years Ago?",
+    "url": "https://www.mentalfloss.com/holidays/christmas/christmas-100-years-ago?utm_source=RSS",
+    "extract": "In 1926, many of the Christmas traditions we know and love today were alive and well—with some key differences."
+   },
+   "published": "Wed, 23 Dec 2026 00:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The States With the Most Christmas-Themed Locations, Mapped",
+   "article": {
+    "title": "The States With the Most Christmas-Themed Locations, Mapped",
+    "url": "https://www.mentalfloss.com/holidays/christmas/states-most-christmas-themed-locations-usa?utm_source=RSS",
+    "extract": "From the North Pole in Alaska to the city of Santa Claus, Georgia, some places in the U.S. are more festive than others."
+   },
+   "published": "Thu, 24 Dec 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "What Disneyland Looked Like During Its First Christmas in 1955",
+   "article": {
+    "title": "What Disneyland Looked Like During Its First Christmas in 1955",
+    "url": "https://www.mentalfloss.com/entertainment/disney/disneyland-first-christmas-1955?utm_source=RSS",
+    "extract": "A lack of funds and a few missteps led to a lackluster Christmas celebration at Disneyland in 1955."
+   },
+   "published": "Thu, 24 Dec 2026 19:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Why Children in Iceland Leave Their Shoes by the Window Before Christmas",
+   "article": {
+    "title": "Why Children in Iceland Leave Their Shoes by the Window Before Christmas",
+    "url": "https://www.mentalfloss.com/culture/folklore-mythology/why-children-iceland-shoes-windows-christmas?utm_source=RSS",
+    "extract": "The Yule Lads have been around for centuries, but the shoe on the windowsill is younger than a lot of Icelandic grandparents."
+   },
+   "published": "Thu, 24 Dec 2026 17:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Best Literature Trivia Questions for Bibliophiles Who Read Between the Lines",
+   "article": {
+    "title": "The Best Literature Trivia Questions for Bibliophiles Who Read Between the Lines",
+    "url": "https://www.mentalfloss.com/literature/literature-trivia-quiz-questions?utm_source=RSS",
+    "extract": "One of the most endangered species left today is the bookworm. For every real reader, there are twice as many performative page-turners with SparkNotes on speed"
+   },
+   "published": "Thu, 24 Dec 2026 15:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "What Christmas Dinner Looked Like During World War II",
+   "article": {
+    "title": "What Christmas Dinner Looked Like During World War II",
+    "url": "https://www.mentalfloss.com/holidays/christmas/world-war-ii-christmas-dinner?utm_source=RSS",
+    "extract": "From shirtless cooks carving turkeys on Guadalcanal to canned poultry in POW camps, here is how the U.S. military pulled off Christmas dinner during World War II."
+   },
+   "published": "Wed, 23 Dec 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Classic Christmas Song Written About Nuclear Apocalypse",
+   "article": {
+    "title": "The Classic Christmas Song Written About Nuclear Apocalypse",
+    "url": "https://www.mentalfloss.com/entertainment/music/beloved-christmas-classic-written-cuban-missile-crisis?utm_source=RSS",
+    "extract": "The classic Christmas carol 'Do You Hear What I Hear?' was actually written at the height of the Cuban Missile Crisis."
+   },
+   "published": "Wed, 23 Dec 2026 21:00:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Best Music Trivia Questions for Anyone Who Swears They Know Every Lyric",
+   "article": {
+    "title": "The Best Music Trivia Questions for Anyone Who Swears They Know Every Lyric",
+    "url": "https://www.mentalfloss.com/entertainment/music/music-trivia-quiz-questions?utm_source=RSS",
+    "extract": "Test your memory on classic rock, pop hits, and iconic verses with these tricky music trivia questions."
+   },
+   "published": "Wed, 23 Dec 2026 19:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Surprisingly Short Amount of Time It Took Charles Dickens to Write ‘A Christmas Carol’",
+   "article": {
+    "title": "The Surprisingly Short Amount of Time It Took Charles Dickens to Write ‘A Christmas Carol’",
+    "url": "https://www.mentalfloss.com/literature/books/charles-dickens-short-time-write-christmas-carol?utm_source=RSS",
+    "extract": "Dickens penned 'A Christmas Carol' in a six-week frenzy while in the middle of another project."
+   },
+   "published": "Wed, 23 Dec 2026 17:00:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "5 Things Every ’90s Kid Remembers About Christmas Morning",
+   "article": {
+    "title": "5 Things Every ’90s Kid Remembers About Christmas Morning",
+    "url": "https://www.mentalfloss.com/5-things-every-90s-kid-remembers-about-christmas-morning-01m9d30rkbtg?utm_source=RSS",
+    "extract": "These 5 things made Christmas mornings in the '90s truly one-of-a-kind."
+   },
+   "published": "Wed, 23 Dec 2026 15:00:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most Popular Holiday Pet Name in Every State, Mapped",
+   "article": {
+    "title": "The Most Popular Holiday Pet Name in Every State, Mapped",
+    "url": "https://www.mentalfloss.com/geography/maps/most-popular-holiday-pet-name-every-state?utm_source=RSS",
+    "extract": "From Snowball to Coco, these are the most common choices for pets with festive, Christmas-themed names."
+   },
+   "published": "Tue, 22 Dec 2026 23:00:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+   "article": {
+    "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+    "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+    "extract": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate"
+   },
+   "published": "Wed, 23 Dec 2026 21:24:19 +0000",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
+   "article": {
+    "title": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
+    "url": "https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111/",
+    "extract": "A viral trend encourages children to microwave the gel-filled toys, which can cause them to explode. The U.S. Consumer Product Safety Commission has issued a warning against attempting or imitating the videos after an increase in gel-related burns"
+   },
+   "published": "Wed, 23 Dec 2026 19:34:17 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
+   "article": {
+    "title": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
+    "url": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
+    "extract": "Mucha gifted his series of paintings to the city of Prague on the condition that they be displayed in a purpose-built exhibition hall. After legal disputes, a plan is taking shape, but an opening remains years away"
+   },
+   "published": "Wed, 23 Dec 2026 19:00:11 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
+   "article": {
+    "title": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
+    "url": "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
+    "extract": "For centuries, astronomers have proposed various explanations for the Christmas Star, including comets, exploding stars and planetary alignments. Now, a physicist is casting doubt on all of them"
+   },
+   "published": "Wed, 23 Dec 2026 16:19:39 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Party Hard, Get Bitten: Mosquitoes Seem to Favor Festivalgoers Who Let Loose by Drinking Beer, Smoking Weed and Sharing Beds",
+   "article": {
+    "title": "Party Hard, Get Bitten: Mosquitoes Seem to Favor Festivalgoers Who Let Loose by Drinking Beer, Smoking Weed and Sharing Beds",
+    "url": "https://www.smithsonianmag.com/smart-news/party-hard-get-bitten-mosquitoes-seem-to-favor-festivalgoers-who-let-loose-by-drinking-beer-smoking-weed-and-sharing-beds-180990104/",
+    "extract": "An unconventional study conducted at a three-day summer music festival in the Netherlands offers fresh clues about mosquito attraction"
+   },
+   "published": "Wed, 23 Dec 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleaned",
+   "article": {
+    "title": "A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleaned",
+    "url": "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
+    "extract": "Restorers at the Vatican are working to determine if the spots were caused by the same source as the earlier buildup: sweat from tourists mixing with calcium carbonate in the walls"
+   },
+   "published": "Wed, 23 Dec 2026 13:20:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Archaeologists in Egypt Unearthed a 3,200-Year-Old Burial Shaft and Three Sarcophagi Linked to the Royal Family of Ramses II",
+   "article": {
+    "title": "Archaeologists in Egypt Unearthed a 3,200-Year-Old Burial Shaft and Three Sarcophagi Linked to the Royal Family of Ramses II",
+    "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
+    "extract": "The tombs discovered in Saqqara belong to one of the 19th Dynasty pharaoh's wives and his son, Prince Khaemwaset, who is considered the world's first Egyptologist for his work restoring older royal monuments"
+   },
+   "published": "Tue, 22 Dec 2026 20:55:36 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Scientists Invent a Technique That Pulls Planet-Warming Carbon Dioxide Out of the Air and Repurposes It Into Recyclable Plastic",
+   "article": {
+    "title": "Scientists Invent a Technique That Pulls Planet-Warming Carbon Dioxide Out of the Air and Repurposes It Into Recyclable Plastic",
+    "url": "https://www.smithsonianmag.com/smart-news/scientists-invent-a-technique-that-pull-planet-warming-carbon-dioxide-out-of-the-air-and-repurposes-it-into-make-recyclable-plastic-180990099/",
+    "extract": "Researchers created a special substance that, within seconds of being exposed to room-temperature carbon dioxide, can turn into plastic. The resulting material is held together with strong but reversible molecular bonds, so it can be broken down and remade relatively easily"
+   },
+   "published": "Tue, 22 Dec 2026 19:53:27 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "As He Ascended to the Presidency, John F. Kennedy Carried This Crocodile Hermès Briefcase Everywhere. His 'Constant Companion' Could Fetch Over $2 Million at Auction",
+   "article": {
+    "title": "As He Ascended to the Presidency, John F. Kennedy Carried This Crocodile Hermès Briefcase Everywhere. His 'Constant Companion' Could Fetch Over $2 Million at Auction",
+    "url": "https://www.smithsonianmag.com/smart-news/as-he-ascended-to-the-presidency-john-f-kennedy-carried-this-crocodile-hermes-briefcase-everywhere-his-constant-companion-could-fetch-over-2-million-at-auction-180990101/",
+    "extract": "The briefcase is thought to have been bought for Kennedy in the 1930s by his father, who served as ambassador to the United Kingdom. For decades, it held the young politician's speeches, memos and confidential documents"
+   },
+   "published": "Tue, 22 Dec 2026 19:18:36 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Rudolph the Red-Nosed Reindeer Isn't That Far-Fetched. White-Tailed Deer Seem to Glow at Twilight—but Humans Typically Can't See It",
+   "article": {
+    "title": "Rudolph the Red-Nosed Reindeer Isn't That Far-Fetched. White-Tailed Deer Seem to Glow at Twilight—but Humans Typically Can't See It",
+    "url": "https://www.smithsonianmag.com/smart-news/rudolph-the-red-nosed-reindeer-isnt-that-far-fetched-white-tailed-deer-seem-to-glow-at-twilight-but-humans-typically-cant-see-it-180990093/",
+    "extract": "The crepuscular creatures tend to be most active when it's relatively dark outside. But even in the dim light, the animals may stand out to one another, new research suggests"
+   },
+   "published": "Tue, 22 Dec 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "These Two Very Good Dogs Are Sniffing Out Pests in Museum Collections. They've Screened More Than 25,000 Items So Far",
+   "article": {
+    "title": "These Two Very Good Dogs Are Sniffing Out Pests in Museum Collections. They've Screened More Than 25,000 Items So Far",
+    "url": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
+    "extract": "Tarlie and Stan have been trained to detect pheromones emitted by the larvae of carpet beetles and webbing clothes moths, which feed on protein-rich materials like wool, fur, feathers, silk, leather and taxidermy animals"
+   },
+   "published": "Tue, 22 Dec 2026 13:10:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "This Fragile, 3,300-Year-Old Ostrich-Feather Fan Was Crafted for Tutankhamun Himself to Hold. It's a Rare Look at the Pharaoh's Everyday Life",
+   "article": {
+    "title": "This Fragile, 3,300-Year-Old Ostrich-Feather Fan Was Crafted for Tutankhamun Himself to Hold. It's a Rare Look at the Pharaoh's Everyday Life",
+    "url": "https://www.smithsonianmag.com/smart-news/this-fragile-3300-year-old-ostrich-feather-fan-was-crafted-for-tutankhamun-himself-to-hold-its-a-rare-look-at-the-pharaoh-everyday-life-180990095/",
+    "extract": "After a year of restoration, 3D scanning and custom mounting, the fragile ivory and gold accessory has a new home inside a nitrogen-sealed case at the Grand Egyptian Museum in Giza"
+   },
+   "published": "Mon, 21 Dec 2026 21:38:27 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Jak naziści używali kina, by uzasadnić przymusową sterylizację",
+   "article": {
+    "title": "Jak naziści używali kina, by uzasadnić przymusową sterylizację",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/17/obled-w-breslau-zbrodnia-w-imie-czystosci-rasy/",
+    "extract": "Reżim dociera już ze swoimi radiowymi audycjami do niemal każdego domu w Niemczech. Ale Goebbels kocha też film i kino. Kochają je też Niemcy. Ta wciąż nowa rozrywka przyciąga miliony. Państwo wyposaża w projektory sale konferencyjne podległych mu przedsiębiorstw. Dostają je również organizacje partyjne. Ludzie bardzo chętnie przychodzą na seanse nie tylko do kin. W […] The post Jak naziści używal"
+   },
+   "published": "Thu, 17 Dec 2026 15:02:20 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+   "article": {
+    "title": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/06/krol-leopold-ii-jak-belgijski-monarcha-zdobyl-prywatna-kolonie-w-afryce/",
+    "extract": "Pod płaszczykiem niesienia pomocy humanitarnej i cywilizowania Afryki Leopold II stworzył własne kolonialne imperium. W realizacji jego ambicji ważną rolę odegrali Brytyjczycy. Dlaczego Londyn przez lata przymykał oko na zbrodnie popełniane w Kongu? The post Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce? first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 06 Dec 2026 11:38:16 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+   "article": {
+    "title": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/mroczne-poczatki-ameryki-co-zastali-pasazerowie-mayflower/",
+    "extract": "W listopadzie 1620 roku do wybrzeży Ameryki dotarł słynny statek Mayflower. Zamiast tętniących życiem indiańskich osad angielscy pielgrzymi zastali opuszczone domy, puste pola i ludzkie szczątki. Zaledwie kilka lat wcześniej Europejczycy opisywali tę krainę jako raj na ziemi. Co się wydarzyło? The post Mroczne początki Ameryki. Co zastali pasażerowie Mayflower? first appeared on CiekawostkiHistory"
+   },
+   "published": "Sat, 05 Dec 2026 17:19:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+   "article": {
+    "title": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/seks-zakazany-przez-kosciol-kiedy-malzonkowie-musieli-zachowac-wstrzemiezliwosc/",
+    "extract": "W średniowieczu nawet małżonkowie nie mogli cieszyć się pełną swobodą w sypialni. Kościół określał, kiedy, w jaki sposób i w jakim celu wolno było współżyć. Lista zakazów i zaleceń była tak długa, że według niektórych historyków okresy wstrzemięźliwości mogły obejmować nawet osiem miesięcy w roku. The post Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość? first appe"
+   },
+   "published": "Sat, 05 Dec 2026 10:43:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+   "article": {
+    "title": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/cia-pomogla-zestrzelic-samolot-z-misjonarzami-potem-probowala-ukryc-prawde/",
+    "extract": "W kwietniu 2001 roku nad amazońską dżunglą doszło do tragedii. W ramach walki z przemytem narkotyków zestrzelono samolot, którym podróżowała rodzina amerykańskich misjonarzy. Początkowo CIA przedstawiała zdarzenie jako nieszczęśliwy wyjątek w doskonale prowadzonej operacji. W rzeczywistości za tragedią kryła się znacznie mroczniejsza historia. The post CIA pomogła zestrzelić samolot z misjonarzami"
+   },
+   "published": "Fri, 04 Dec 2026 17:19:37 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+   "article": {
+    "title": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/sowieckie-wyzwolenie-kulisy-agresji-na-polske-w-1939-roku/",
+    "extract": "17 września 1939 roku Armia Czerwona wkroczyła na terytorium Polski bez wypowiedzenia wojny. Sowiecka propaganda przedstawiała agresję jako misję wyzwoleńczą, która miała przynieść ludności pokój i bezpieczeństwo. Jednak już na kilka dni przed przekroczeniem polskiej granicy Stalin dysponował potężnymi siłami przygotowanymi do inwazji. Jak wyglądały kulisy tej rzekomo pokojowej operacji? The post "
+   },
+   "published": "Fri, 04 Dec 2026 16:40:05 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+   "article": {
+    "title": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/29/krwawa-sched%d0%b0-po-karolu-wielkim-bratobojcza-bitwa-pod-fontenoy/",
+    "extract": "„Ludwik Pobożny zmarł 20 czerwca 840 roku. Niemal dokładnie rok później jego synowie próbowali wzajemnie się pozabijać. Wszystko, co próbował zbudować, zostało zniweczone, a kruki i wilki ucztowały na ciałach Franków”. Ten cytat idealnie oddaje kontekst bitwy pod Fontenoy. The post Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 29 Nov 2026 14:54:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  }
+ ]
+}
