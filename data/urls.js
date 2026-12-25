@@ -1,5 +1,19 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-25": {
+  "luz": [
+   "artykuly/2026-12-25/jake-paul-znokautowany-przez-cedrica-doumbe-w-dubaju-to-jego-druga.html",
+   "artykuly/2026-12-25/arkadikuss-wrzucil-w-wigilie-film-musimy-pogadac-widzowie-najlepsze.html",
+   "artykuly/2026-12-25/kordian-wydal-w-wigilie-klip-do-piosenki-otworzmy-serca.html",
+   "artykuly/2026-12-25/bachus-w-wigilijnym-gta-6-news-lucia-w-teledysku-travisa-scotta.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-25/nazisci-probowali-przerobic-boze-narodzenie-tak-zeby-zniknal-z-niego.html",
+   "artykuly/2026-12-25/przy-autostradzie-w-kalifornii-stoja-dwa-gigantyczne-dinozaury.html",
+   "artykuly/2026-12-25/hitler-wzial-pod-ochrone-gestapo-jednego-zyda-lekarza-ktory-leczyl.html",
+   "artykuly/2026-12-25/istnieje-postac-z-komiksu-ktora-kazdy-moze-narysowac-i-wydac-jenny.html"
+  ]
+ },
  "2026-12-24": {
   "luz": [
    "artykuly/2026-12-24/arkadikuss-wybral-najgorsze-swiateczne-gry-na-liscie-jest-kevin-sam.html",

@@ -1,5 +1,367 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-25": {
+    "date": "2026-12-25",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "world",
+        "published": "2026-12-25",
+        "who": "Jake Paul",
+        "initials": "JP",
+        "category": "Boks",
+        "hype": 5,
+        "title": "Jake Paul znokautowany przez Cédrica Doumbé w Dubaju. To jego druga porażka przez KO z rzędu",
+        "summary": "Cédric Doumbé znokautował Jake'a Paula lewym sierpowym w 6. rundzie wigilijnej gali w Dubaju. Paul ma teraz bilans 12-3, a rok temu przegrał przed czasem z Anthonym Joshuą.",
+        "body": [
+          "Walka odbyła się 24 grudnia w Coca-Cola Arena w Dubaju. Pojedynek w kategorii junior ciężkiej (do 200 funtów) zaplanowano na osiem rund po trzy minuty, bez pasa na szali.",
+          "Według ESPN koniec przyszedł w 6. rundzie, w 2:59: Doumbé trafił Paula jednym lewym sierpowym, a ten upadł na plecy i nie zdążył wstać przed końcem liczenia. Sherdog pisze, że Paul miał już kłopoty pod koniec 2. rundy i ratował się klinczem.",
+          "To pierwszy występ Paula w ringu od grudnia 2025 r., gdy znokautował go Anthony Joshua, i druga porażka przed czasem w jego karierze. Jego bilans to teraz 12 zwycięstw i 3 porażki. Doumbé, 34-letni Francuz urodzony w Kamerunie, mistrz kickboxingu i zawodnik MMA, stoczył dopiero drugą zawodową walkę bokserską i ma bilans 2-0.",
+          "Po walce Doumbé mówił, że Paul jest dobrym bokserem i że spodziewał się łatwiejszej przeprawy. Według AP Paul zapowiadał wcześniej, że po porażce zakończy karierę, i po walce powiedział, że dotrzyma słowa. Sherdog i AP opisują też, że do ringu wszedł KSI i wezwał go do walki.",
+          "Kilka godzin po gali Paul wrzucił na swój kanał krótki film z nokautem podpisany „I had him right where I wanted”. O 6:16 miał ponad 154 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Jake Paul / YouTube",
+            "url": "https://www.youtube.com/shorts/iuonGKa95YY",
+            "origin": true
+          },
+          {
+            "name": "ESPN",
+            "url": "https://www.espn.com/boxing/story/_/id/50875440/jake-paul-knocked-cedric-doumbe-second-straight-ko-loss"
+          },
+          {
+            "name": "AP / ABC News",
+            "url": "https://abcnews.com/Entertainment/wireStory/cedric-doumbe-knocks-youtuber-turned-boxer-jake-paul-139175008"
+          },
+          {
+            "name": "Sherdog / Yahoo Sports",
+            "url": "https://sports.yahoo.com/boxing/articles/cedric-doumbe-knocks-jake-paul-231816721.html"
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/iuonGKa95YY",
+        "caption": {
+          "credit": "Jake Paul / YouTube",
+          "text": "Paul sam wrzucił moment nokautu z ironicznym podpisem. To jego pierwszy materiał po porażce z Doumbé."
+        },
+        "ig": [
+          "jakepaul"
+        ],
+        "insta": {
+          "tytul": "Jake Paul znowu leży. Doumbé znokautował go w 6. rundzie w Dubaju",
+          "opis": "Jeden lewy sierpowy i koniec. To druga porażka Paula przez KO z rzędu po Joshui, a wcześniej zapowiadał, że po przegranej kończy karierę."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/iuonGKa95YY/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/iuonGKa95YY/hqdefault.jpg",
+          "credit": "Jake Paul / YouTube",
+          "href": "https://www.youtube.com/shorts/iuonGKa95YY",
+          "alt": "Kadr z filmu Jake'a Paula po walce z Cédrikiem Doumbé",
+          "caption": "Kadr z krótkiego filmu, który Paul opublikował po gali w Dubaju."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-24",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Święta",
+        "hype": 3,
+        "title": "Arkadikuss wrzucił w Wigilię film „MUSIMY POGADAĆ”. Widzowie: najlepsze życzenia w tym roku",
+        "summary": "Pod niepokojąco brzmiącym tytułem Arkadikuss schował czterominutowe świąteczne życzenia „do każdego i bez wyjątku”. Widzowie piszą w komentarzach, że dawno nie słyszeli tak zabawnych życzeń.",
+        "body": [
+          "Film „MUSIMY POGADAĆ” pojawił się na kanale Arkadikussa w Wigilię po południu. Trwa niecałe cztery minuty, a w opisie jest tylko jedno zdanie: „Do każdego i bez wyjątku”.",
+          "Z komentarzy wynika, że to świąteczne życzenia dla widzów i graczy. Widzowie chwalą je jako jedne z najlepszych, jakie słyszeli w tym roku, a niektórzy piszą, że rozbawiły całą rodzinę przy stole.",
+          "Pod filmem sporo osób pisze też, jak spędza święta: z rodziną, z bliskimi albo w pojedynkę przy ulubionej grze.",
+          "O 6:16 film miał ok. 26 tys. wyświetleń, prawie 1,3 tys. polubień i ok. 190 komentarzy."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=47rLpAfvHb0",
+            "origin": true
+          }
+        ],
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Tytuł brzmi jak zapowiedź poważnej rozmowy, ale to świąteczne życzenia. Reakcje widzów w komentarzach są wyjątkowo ciepłe."
+        },
+        "ig": [
+          "arkadikuss"
+        ],
+        "insta": {
+          "tytul": "Arkadikuss dał tytuł „MUSIMY POGADAĆ”, a to były po prostu życzenia",
+          "opis": "Cztery minuty życzeń „do każdego i bez wyjątku”. Widzowie piszą, że to najlepsze, jakie słyszeli w tym roku 🎄"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/47rLpAfvHb0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/47rLpAfvHb0/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=47rLpAfvHb0",
+          "alt": "Miniatura filmu Arkadikussa „MUSIMY POGADAĆ”",
+          "caption": "Miniatura wigilijnego filmu Arkadikussa."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-24",
+        "who": "Kordian Cieślik",
+        "initials": "KC",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Kordian wydał w Wigilię klip do piosenki „Otwórzmy serca”",
+        "summary": "Kordian Cieślik opublikował teledysk do świątecznego utworu „Otwórzmy serca”. Widzowie w komentarzach chwalą go jako wzruszający.",
+        "body": [
+          "Teledysk „Otwórzmy serca” pojawił się na kanale Kordiana w Wigilię o 17:00. Utwór trwa nieco ponad trzy minuty.",
+          "W opisie artysta dziękuje wszystkim, którzy brali udział w nagraniu, i składa widzom życzenia świąteczne.",
+          "Pod klipem dominują ciepłe reakcje: widzowie piszą, że piosenka ich wzruszyła, i chwalą jej przesłanie o otwarciu się na drugiego człowieka.",
+          "O 6:16 klip miał ok. 7 tys. wyświetleń i ponad 110 komentarzy."
+        ],
+        "sources": [
+          {
+            "name": "Kordian Cieślik / YouTube",
+            "url": "https://www.youtube.com/watch?v=wObJCqW3qLY",
+            "origin": true
+          }
+        ],
+        "caption": {
+          "credit": "Kordian Cieślik / YouTube",
+          "text": "Kadr z teledysku do świątecznego singla, który Kordian wydał w Wigilię."
+        },
+        "ig": [
+          "kordian.cieslik"
+        ],
+        "insta": {
+          "tytul": "Kordian wrzucił w Wigilię świąteczny klip „Otwórzmy serca”",
+          "opis": "Nowa piosenka na święta. W komentarzach sporo osób pisze, że się przy niej wzruszyło."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/wObJCqW3qLY/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/wObJCqW3qLY/hqdefault.jpg",
+          "credit": "Kordian Cieślik / YouTube",
+          "href": "https://www.youtube.com/watch?v=wObJCqW3qLY",
+          "alt": "Miniatura teledysku Kordiana „Otwórzmy serca”",
+          "caption": "Miniatura teledysku „Otwórzmy serca”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-24",
+        "who": "Bachus",
+        "initials": "BA",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Bachus w wigilijnym GTA 6 NEWS: „Lucia w teledysku Travisa Scotta”",
+        "summary": "W wigilijnym odcinku „GTA 6 NEWS” Bachus omawia teledysk „Burn This Shit Down” Travisa Scotta, w którym pojawia się Manny L. Perez. Mówi też o projektach fanów związanych z GTA VI, które usuwa Take-Two.",
+        "body": [
+          "Bachus opublikował w Wigilię wieczorem kolejny odcinek swojej serii „GTA 6 NEWS”. W tytule zapowiada „Lucię w teledysku Travisa Scotta”.",
+          "Według opisu filmu w klipie „Burn This Shit Down” Travisa Scotta pojawia się Manny L. Perez. Bachus pokazuje też kulisy powstawania teledysku.",
+          "W odcinku są też inne wątki z opisu: Take-Two usuwa kolejne projekty związane z GTA VI, ktoś odtworzył artwork GTA 6 w Cyberpunku 2077, a aktorzy grający Nicole, Mattię i Karima opowiadają o swoich rolach. Na koniec są świąteczne życzenia od aktora, który grał Niko, i jego psa o tym samym imieniu.",
+          "O 6:16 film miał ok. 7 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Bachus / YouTube",
+            "url": "https://www.youtube.com/watch?v=_B1ag-CIdqM",
+            "origin": true
+          }
+        ],
+        "caption": {
+          "credit": "Bachus / YouTube",
+          "text": "Miniatura odcinka „GTA 6 NEWS”, w którym Bachus omawia teledysk Travisa Scotta i inne wątki wokół gry."
+        },
+        "ig": [
+          "bachus_to_ja"
+        ],
+        "insta": {
+          "tytul": "Lucia z GTA 6 w klipie Travisa Scotta? Bachus to rozkłada",
+          "opis": "W teledysku „Burn This Shit Down” pojawia się Manny L. Perez. W odcinku jest też o projektach fanów, które usuwa Take-Two."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/_B1ag-CIdqM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/_B1ag-CIdqM/hqdefault.jpg",
+          "credit": "Bachus / YouTube",
+          "href": "https://www.youtube.com/watch?v=_B1ag-CIdqM",
+          "alt": "Miniatura odcinka GTA 6 NEWS na kanale Bachusa",
+          "caption": "Miniatura wigilijnego odcinka „GTA 6 NEWS”."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-25",
+        "who": "Niemcy",
+        "initials": "NI",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Naziści próbowali przerobić Boże Narodzenie tak, żeby zniknął z niego żydowski Jezus",
+        "summary": "W latach 1933–1945 część nazistowskich urzędników chciała usunąć z państwowych obchodów świąt chrześcijańskie i żydowskie korzenie. Zamiast tego promowano przedchrześcijańskie zwyczaje.",
+        "body": [
+          "Żydowskie pochodzenie Jezusa i świętowanie jego narodzin jako Mesjasza nie pasowało do rasowej ideologii nazistów. Dlatego w państwowych obchodach próbowano zastąpić je „germańskimi”, przedchrześcijańskimi elementami święta.",
+          "Udało się to tylko częściowo: święta w kościołach i w domach pozostały chrześcijańskie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Christmas_in_Nazi_Germany"
+          },
+          {
+            "name": "The Conversation",
+            "url": "https://theconversation.com/how-the-nazis-co-opted-christmas-52186"
+          }
+        ],
+        "insta": {
+          "tytul": "Naziści chcieli Bożego Narodzenia bez Jezusa",
+          "opis": "Przeszkadzało im, że był Żydem, więc w państwowych obchodach pchali „germańskie” zwyczaje. W domach i kościołach i tak świętowano po staremu."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Bundesarchiv_Bild_102-17313%2C_Berlin%2C_Weihnachtspakete_f%C3%BCr_das_Winterhilfswerk.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-17313,_Berlin,_Weihnachtspakete_f%C3%BCr_das_Winterhilfswerk.jpg",
+          "credit": "Autor nieznany (Bundesarchiv) / Wikimedia Commons, CC BY-SA 3.0 DE",
+          "alt": "Paczki świąteczne dla nazistowskiej organizacji Winterhilfswerk w Berlinie",
+          "caption": "Świąteczne paczki dla Winterhilfswerk w Berlinie, archiwalne zdjęcie z Bundesarchiv."
+        },
+        "caption": {
+          "credit": "Autor nieznany (Bundesarchiv) / Wikimedia Commons",
+          "text": "Archiwalne zdjęcie świątecznych paczek nazistowskiej organizacji Winterhilfswerk w Berlinie. Pokazuje, jak reżim wciągał święta w swoją propagandę."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-25",
+        "who": "Kalifornia",
+        "initials": "KA",
+        "category": "Miejsca",
+        "hype": 3,
+        "title": "Przy autostradzie w Kalifornii stoją dwa gigantyczne dinozaury. Brontozaur ma 46 m długości",
+        "summary": "W Cabazon pod Palm Springs od lat stoją stalowo-betonowe dinozaury Dinny i Mr. Rex. Widać je z autostrady I-10.",
+        "body": [
+          "Brontozaur Dinny ma ok. 46 m długości, a tyranozaur Mr. Rex ok. 20 m wysokości. To przydrożna atrakcja, którą widzą kierowcy jadący autostradą międzystanową nr 10.",
+          "Dinozaury zagrały w filmie „Wielka przygoda Pee-wee” z 1985 r. Przez pewien czas działał przy nich sklep z pamiątkami promujący kreacjonizm."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Cabazon_Dinosaurs"
+          },
+          {
+            "name": "Patch",
+            "url": "https://patch.com/california/banning-beaumont/dinosaurs-keep-watch-over-cabazon"
+          }
+        ],
+        "insta": {
+          "tytul": "W Kalifornii przy autostradzie stoi betonowy tyranozaur na 20 metrów",
+          "opis": "Obok jest jeszcze 46-metrowy brontozaur. Przez jakiś czas działał tam sklep, który przekonywał, że dinozaury żyły z ludźmi."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Cabazon_Dinosaurs%2C_Mr._Rex%2C_2014.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Cabazon_Dinosaurs,_Mr._Rex,_2014.jpg",
+          "credit": "CityMorgue / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Betonowy tyranozaur Mr. Rex w Cabazon na tle nieba",
+          "caption": "Tyranozaur Mr. Rex w Cabazon, zdjęcie z 2014 r."
+        },
+        "caption": {
+          "credit": "CityMorgue / Wikimedia Commons",
+          "text": "Tyranozaur Mr. Rex, jeden z dwóch dinozaurów z Cabazon. Ma ok. 20 m wysokości."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-25",
+        "who": "Eduard Bloch",
+        "initials": "EB",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Hitler wziął pod ochronę Gestapo jednego Żyda: lekarza, który leczył jego matkę",
+        "summary": "Eduard Bloch był lekarzem rodziny Hitlerów w Linzu. Po aneksji Austrii Hitler nazwał go „szlachetnym Żydem” i dał mu ochronę.",
+        "body": [
+          "Bloch, austriacki lekarz z żydowskiej rodziny, opiekował się rodziną Hitlerów do 1907 r. Gdy umierała Klara Hitler, brał za leczenie bardzo mało albo nic.",
+          "Po przyłączeniu Austrii do Rzeszy w 1938 r. Hitler nazwał go „Edeljude” i zapewnił mu ochronę Gestapo, także w czasie nocy kryształowej."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Eduard_Bloch"
+          },
+          {
+            "name": "La Brújula Verde",
+            "url": "https://www.labrujulaverde.com/en/2020/04/eduard-bloch-the-jewish-doctor-whom-hitler-helped-to-leave-germany-in-1940/"
+          }
+        ],
+        "insta": {
+          "tytul": "Hitler dał ochronę Gestapo jednemu Żydowi. Był to lekarz jego matki",
+          "opis": "Eduard Bloch leczył rodzinę Hitlerów w Linzu prawie za darmo. Po 1938 r. Hitler nazwał go „szlachetnym Żydem”."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Eduard_Bloch_%281872-1945%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Eduard_Bloch_(1872-1945).jpg",
+          "credit": "Autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Portret Eduarda Blocha",
+          "caption": "Eduard Bloch (1872–1945), lekarz z Linzu."
+        },
+        "caption": {
+          "credit": "Autor nieznany / Wikimedia Commons",
+          "text": "Portret Eduarda Blocha, lekarza rodziny Hitlerów z Linzu."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-25",
+        "who": "Komiks",
+        "initials": "KO",
+        "category": "Kultura",
+        "hype": 3,
+        "title": "Istnieje postać z komiksu, którą każdy może narysować i wydać: Jenny Everywhere",
+        "summary": "Jenny Everywhere to postać na wolnej licencji. Stworzył ją kanadyjski rysownik Steven Wintle, bo nie mógł znaleźć żadnego naprawdę otwartego bohatera.",
+        "body": [
+          "Postać współtworzyli członkowie internetowej społeczności Barbelith. Każdy może jej używać we własnych historiach.",
+          "Jenny, zwana też „The Shifter”, istnieje we wszystkich rzeczywistościach naraz i potrafi przeskakiwać między nimi."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Jenny_Everywhere"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/books/booksblog/2008/nov/06/jenny-everywhere"
+          }
+        ],
+        "insta": {
+          "tytul": "Jest bohaterka komiksów, którą każdy może wziąć do swojej historii",
+          "opis": "Jenny Everywhere ma wolną licencję i istnieje we wszystkich rzeczywistościach naraz. Wymyślił ją Kanadyjczyk Steven Wintle."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Jenny_PublicDomain1.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Jenny_PublicDomain1.jpg",
+          "credit": "Steven Wintle / Wikimedia Commons, domena publiczna",
+          "alt": "Rysunek postaci Jenny Everywhere",
+          "caption": "Jenny Everywhere narysowana przez jej twórcę."
+        },
+        "caption": {
+          "credit": "Steven Wintle / Wikimedia Commons",
+          "text": "Rysunek Jenny Everywhere udostępniony przez twórcę w domenie publicznej. Tak jak postać, może go używać każdy."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-24": {
     "date": "2026-12-24",
     "ryby": [],
