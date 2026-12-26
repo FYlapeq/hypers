@@ -1,5 +1,20 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-26": {
+  "luz": [
+   "artykuly/2026-12-26/ksiazulo-znowu-przetestowal-swiateczny-catering-magdy-gessler-ponad.html",
+   "artykuly/2026-12-26/bachus-dostal-swiateczna-paczke-od-rockstar-games-widzowie-w-koncu.html",
+   "artykuly/2026-12-26/arkadikuss-o-kontynuacji-007-first-light-i-paradoxie-gdzie-si-ma-byc.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-26/brytyjski-youtuber-mial-piec-swiatecznych-numerow-1-z-rzedu-wszystkie.html",
+   "artykuly/2026-12-26/w-1973-r-w-michigan-urzadzono-pogrzeb-ponad-29-tys-mrozonych-pizz.html",
+   "artykuly/2026-12-26/pewdiepie-przez-osiem-miesiecy-walczyl-z-indyjska-wytwornia-o-tytul.html",
+   "artykuly/2026-12-26/w-iii-rzeszy-probowano-stworzyc-niemiecka-fizyke-odrzucajaca-teorie.html",
+   "artykuly/2026-12-26/powiesc-fantastyczna-z-1871-r-o-podziemnej-rasie-panow-czesc.html",
+   "artykuly/2026-12-26/nawet-31-kosciolow-w-europie-twierdzilo-ze-ma-napletek-jezusa-czasem.html"
+  ]
+ },
  "2026-12-25": {
   "luz": [
    "artykuly/2026-12-25/arkadikuss-w-swieta-bez-newsow-wspomina-pegasusa-commodore-64.html",

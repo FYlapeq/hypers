@@ -1,5 +1,393 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-26": {
+    "date": "2026-12-26",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-25",
+        "who": "Książulo",
+        "initials": "KS",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "Książulo znowu przetestował świąteczny catering Magdy Gessler. Ponad milion wyświetleń w niecałą dobę",
+        "summary": "W pierwszy dzień świąt Książulo wrzucił coroczny już odcinek o wigilijnym cateringu Magdy Gessler. Tytuł pyta o braki w zamówieniu i „popsute święta”, a film przekroczył 1,1 mln wyświetleń.",
+        "body": [
+          "Książulo opublikował 25 grudnia film „CATERING ŚWIĄTECZNY MAGDY GESSLER: BRAKI W ZAMÓWIENIU i POPSUTE ŚWIĘTA?”. W opisie zostawił tylko krótkie „wesołych świąt”. Materiał trwa ponad 80 minut.",
+          "Testowanie świątecznego cateringu Gessler to dla widzów kanału już tradycja: w komentarzach porównują ten odcinek do „Kevina samego w domu” w telewizji i piszą, że czekali na niego cały rok.",
+          "Widzowie cieszą się też, że w odcinkach coraz częściej pojawia się Wojek, i dopytują, czy wraca na stałe. Część komentujących pisze, że po takich testach woli sama przygotowywać potrawy na Wigilię.",
+          "Według odczytu z 26 grudnia, godz. 6:16, film miał ok. 1,12 mln wyświetleń, 17,7 tys. polubień i ponad 1,4 tys. komentarzy."
+        ],
+        "sources": [
+          {
+            "name": "Książulo / YouTube",
+            "url": "https://www.youtube.com/watch?v=rM3hLQlhTgM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=rM3hLQlhTgM",
+        "caption": {
+          "credit": "Książulo / YouTube",
+          "text": "Miniatura świątecznego odcinka, w którym Książulo sprawdza wigilijny catering Magdy Gessler. To kolejny rok, w którym kanał robi taki test."
+        },
+        "ig": [
+          "ksiazulo"
+        ],
+        "insta": {
+          "tytul": "Książulo znowu zamówił świąteczny catering od Magdy Gessler",
+          "opis": "Coroczna tradycja na kanale wróciła w pierwszy dzień świąt. W tytule: braki w zamówieniu i „popsute święta”. Ponad milion wyświetleń w niecałą dobę 🎄"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/rM3hLQlhTgM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/rM3hLQlhTgM/hqdefault.jpg",
+          "credit": "Książulo / YouTube",
+          "href": "https://www.youtube.com/watch?v=rM3hLQlhTgM",
+          "alt": "Miniatura filmu Książula o świątecznym cateringu Magdy Gessler",
+          "caption": "Kadr z filmu Książula o cateringu świątecznym Magdy Gessler."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-25",
+        "who": "Bachus",
+        "initials": "BA",
+        "category": "Gaming",
+        "hype": 3,
+        "title": "Bachus dostał świąteczną paczkę od Rockstar Games. Widzowie: „w końcu cię docenili”",
+        "summary": "Bachus, który od lat robi materiały o GTA VI, pokazał prezent od Rockstar Games. W filmie jest unboxing, jego kolekcja i zakupy ze sklepu Rockstara.",
+        "body": [
+          "Bachus wrzucił w pierwszy dzień świąt film „DOSTAŁEM TAJEMNICZĄ PACZKE z GTA VI”. W opisie pisze, że Rockstar Games wysłało mu świąteczny prezent, i zapowiada, że pokaże, co było w środku.",
+          "Według rozdziałów w opisie film składa się z unboxingu, prezentacji jego kolekcji gadżetów i części o sklepie Rockstara.",
+          "W komentarzach widzowie gratulują i piszą, że paczka mu się należała po latach robienia filmów o GTA VI. Część dziwiła się wcześniej, że kanał tak skupiony na tej grze nic od studia nie dostał.",
+          "Odczyt z 26 grudnia, godz. 6:16: ok. 14 tys. wyświetleń i 410 polubień."
+        ],
+        "sources": [
+          {
+            "name": "Bachus / YouTube",
+            "url": "https://www.youtube.com/watch?v=VKbBzjIXhMQ",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=VKbBzjIXhMQ",
+        "caption": {
+          "credit": "Bachus / YouTube",
+          "text": "Miniatura filmu, w którym Bachus otwiera paczkę od Rockstar Games. Według opisu to świąteczny prezent od twórców GTA VI."
+        },
+        "ig": [
+          "bachus_to_ja"
+        ],
+        "insta": {
+          "tytul": "Bachus po latach filmów o GTA 6 dostał paczkę od samego Rockstara",
+          "opis": "Świąteczny prezent od twórców gry. Widzowie w komentarzach: w końcu, należało się."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/VKbBzjIXhMQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/VKbBzjIXhMQ/hqdefault.jpg",
+          "credit": "Bachus / YouTube",
+          "href": "https://www.youtube.com/watch?v=VKbBzjIXhMQ",
+          "alt": "Miniatura filmu Bachusa o paczce od Rockstar Games",
+          "caption": "Kadr z filmu Bachusa o paczce od Rockstar Games."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-25",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gaming",
+        "hype": 3,
+        "title": "Arkadikuss o kontynuacji 007 First Light i Paradoxie, gdzie SI ma być obowiązkiem",
+        "summary": "Arkadikuss omówił potwierdzoną kontynuację 007 First Light od IO Interactive i Amazon MGM Studios. Druga część filmu dotyczy doniesień, że w Paradoxie korzystanie z SI stało się obowiązkowe.",
+        "body": [
+          "W filmie „James Bond WRACA, a pracownicy Paradoxu MUSZĄ używać SI” Arkadikuss opisuje, że IO Interactive i Amazon MGM Studios oficjalnie potwierdziły pracę nad kontynuacją 007 First Light.",
+          "Według opisu filmu pierwsza gra sprzedała się w ponad 5 mln egzemplarzy i jest najszybciej sprzedającą się produkcją studia, a jako Bond wraca Patrick Gibson. Szef IO zapewnia, że First Light powstało bez generatywnej SI, choć studio bada jej zastosowania.",
+          "Druga część dotyczy Paradoxu: według doniesień, które przywołuje Arkadikuss, korzystanie z SI stało się tam obowiązkiem, a pracownicy mają tłumaczyć, gdzie jej nie używają. Twórca przypomina też wpadkę z tekstami w dodatku do Crusader Kings III i na koniec podaje swoje zdanie o SI."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=_SUTukU_oug",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=_SUTukU_oug",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura odcinka Arkadikussa o kontynuacji 007 First Light i o SI w Paradoxie. Oba tematy omawia w jednym materiale."
+        },
+        "ig": [
+          "arkadikuss"
+        ],
+        "insta": {
+          "tytul": "Bond wraca w grze, a w Paradoxie SI ma być obowiązkowa",
+          "opis": "Arkadikuss o potwierdzonej kontynuacji 007 First Light (ponad 5 mln sprzedanych kopii) i doniesieniach z Paradoxu."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/_SUTukU_oug/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/_SUTukU_oug/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=_SUTukU_oug",
+          "alt": "Miniatura filmu Arkadikussa o 007 First Light i Paradoxie",
+          "caption": "Kadr z filmu Arkadikussa o kontynuacji 007 First Light."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "Wielka Brytania",
+        "initials": "LB",
+        "category": "Muzyka",
+        "hype": 4,
+        "title": "Brytyjski youtuber miał pięć świątecznych numerów 1 z rzędu. Wszystkie były o bułkach z kiełbasą",
+        "summary": "LadBaby, czyli Mark Hoyle z żoną Roxanne, zdobywał świąteczny szczyt brytyjskiej listy przebojów co roku od 2018 do 2022. Za każdym razem z parodią znanej piosenki o sausage rolls.",
+        "body": [
+          "Mark Hoyle, znany jako LadBaby, nagrywa filmy o ojcostwie razem z żoną Roxanne. W latach 2018–2022 ich piosenki pięć razy z rzędu były świątecznym numerem 1 na brytyjskiej liście singli. To najwięcej w historii, także łącznie.",
+          "Wszystkie utwory były żartobliwymi przeróbkami o bułkach z kiełbasą, np. „We Built This City” czy „Don't Stop Me Eatin'”. Nikt wcześniej w Wielkiej Brytanii nie miał pięciu świątecznych jedynek."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/LadBaby"
+          },
+          {
+            "name": "nottinghampost.com",
+            "url": "https://www.nottinghampost.com/whats-on/whats-on-news/who-ladbaby-you-need-know-2340980"
+          }
+        ],
+        "insta": {
+          "tytul": "Youtuber miał pięć świątecznych hitów nr 1 z rzędu. Wszystkie o bułkach z kiełbasą",
+          "opis": "LadBaby z żoną wygrywali brytyjską świąteczną listę co roku od 2018 do 2022. Nikt wcześniej tego nie zrobił 🌭"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/LadBaby_in_2022.jpg",
+          "credit": "Matthew04020 / Wikimedia Commons, CC BY 4.0",
+          "href": "https://commons.wikimedia.org/wiki/File:LadBaby_in_2022.jpg",
+          "alt": "Mark Hoyle, znany jako LadBaby, w 2022 roku",
+          "caption": "LadBaby, autor pięciu świątecznych numerów 1, na zdjęciu z 2022 roku."
+        },
+        "caption": {
+          "credit": "Matthew04020 / Wikimedia Commons",
+          "text": "Mark Hoyle, czyli LadBaby, na zdjęciu z 2022 roku, czyli z ostatniego z jego pięciu świątecznych numerów 1. Każdy z tych hitów był parodią o bułkach z kiełbasą."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "USA",
+        "initials": "MI",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W 1973 r. w Michigan urządzono pogrzeb ponad 29 tys. mrożonych pizz",
+        "summary": "Producent musiał wycofać pizze przez podejrzenie bakterii jadu kiełbasianego w pieczarkach. Zamiast po cichu je wyrzucić, zrobił z tego ceremonię z gubernatorem.",
+        "body": [
+          "5 marca 1973 r. w Ossineke w stanie Michigan zakopano 29 188 mrożonych pizz z serem i pieczarkami. Amerykańska FDA kazała producentowi, Mario Fabbriniemu, wycofać je po testach, które sugerowały bakterie jadu kiełbasianego w partii pieczarek z puszki.",
+          "Fabbrini chciał pokazać, że bierze odpowiedzialność, i zdobyć rozgłos. Pizze wrzucono do dołu głębokiego na ok. 5,5 m przy tłumie gapiów, a przemawiał gubernator Michigan William Milliken."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Great_Michigan_Pizza_Funeral"
+          },
+          {
+            "name": "The Alpena News",
+            "url": "https://www.thealpenanews.com/news/local-news/2017/03/tainted-mushrooms-end-immigrants-ossineke-pizza-factory/"
+          }
+        ],
+        "insta": {
+          "tytul": "W Michigan zrobili kiedyś pogrzeb 29 tysięcy pizz",
+          "opis": "Pizze trzeba było wycofać przez podejrzane pieczarki. Producent zakopał je w dole na oczach tłumu, a przemawiał gubernator."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Michigan_pizza_funeral.png",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "href": "https://commons.wikimedia.org/wiki/File:Michigan_pizza_funeral.png",
+          "alt": "Archiwalne zdjęcie z pogrzebu pizz w Michigan w 1973 roku",
+          "caption": "Pogrzeb mrożonych pizz w Ossineke w 1973 roku."
+        },
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons",
+          "text": "Archiwalne zdjęcie z ceremonii w Ossineke z 1973 roku. Tak wyglądało zakopywanie wycofanych pizz na oczach mieszkańców."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "YouTube",
+        "initials": "PT",
+        "category": "Internet",
+        "hype": 3,
+        "title": "PewDiePie przez osiem miesięcy walczył z indyjską wytwórnią o tytuł największego kanału na YouTube",
+        "summary": "Rywalizacja PewDiePie z T-Series trwała od końca 2018 do kwietnia 2019 r., gdy wytwórnia go wyprzedziła. Wspierali go m.in. MrBeast, KSI i Markiplier.",
+        "body": [
+          "Felix Kjellberg, czyli PewDiePie, był najczęściej subskrybowanym kanałem YouTube od sierpnia 2013 r. Pod koniec 2018 r. zaczęła go doganiać indyjska wytwórnia T-Series i wybuchła internetowa rywalizacja.",
+          "Po ośmiu miesiącach, w kwietniu 2019 r., T-Series go wyprzedziło. Samo straciło pierwsze miejsce w czerwcu 2024 r. na rzecz MrBeasta. PewDiePie wspierało wielu youtuberów, m.in. Markiplier, Jacksepticeye, MrBeast, KSI i Logan Paul."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/PewDiePie_vs_T-Series"
+          },
+          {
+            "name": "Business Insider",
+            "url": "https://www.businessinsider.com/pewdiepie-t-series-youtube-battle-100-million-subscribers-2019-5"
+          }
+        ],
+        "insta": {
+          "tytul": "PewDiePie przez 8 miesięcy bił się z wytwórnią z Indii o 1. miejsce na YouTube",
+          "opis": "Przegrał w kwietniu 2019. A T-Series i tak potem straciło tron na rzecz MrBeasta."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Pewdiepie_head_shot_%283x4_cropped%29.jpg",
+          "credit": "Cold Ones Clips / Wikimedia Commons, CC BY 3.0",
+          "href": "https://commons.wikimedia.org/wiki/File:Pewdiepie_head_shot_(3x4_cropped).jpg",
+          "alt": "Portret Felixa Kjellberga, znanego jako PewDiePie",
+          "caption": "PewDiePie, który przez lata miał najczęściej subskrybowany kanał na YouTube."
+        },
+        "caption": {
+          "credit": "Cold Ones Clips / Wikimedia Commons",
+          "text": "Felix Kjellberg, czyli PewDiePie. To jego kanał przez lata był największy na YouTube, aż wyprzedziło go T-Series."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "Niemcy",
+        "initials": "DP",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "W III Rzeszy próbowano stworzyć „niemiecką fizykę”, odrzucającą teorie Einsteina jako „żydowskie”",
+        "summary": "Deutsche Physik był nacjonalistycznym ruchem wśród niemieckich fizyków w latach 30. Popierał go m.in. noblista Philipp Lenard.",
+        "body": [
+          "Deutsche Physik, czyli „fizyka niemiecka” albo „aryjska”, to ruch z początku lat 30., popierany przez wielu znanych niemieckich fizyków. Nazwa pochodzi z tytułu czterotomowego podręcznika noblisty Philippa Lenarda.",
+          "Ruch odrzucał prace Alberta Einsteina i nowoczesną fizykę teoretyczną, nazywając je pogardliwie „fizyką żydowską”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Deutsche_Physik"
+          },
+          {
+            "name": "Scientific American",
+            "url": "https://www.scientificamerican.com/article/how-2-pro-nazi-nobelists-attacked-einstein-s-jewish-science-excerpt1/"
+          }
+        ],
+        "insta": {
+          "tytul": "W III Rzeszy wymyślili „niemiecką fizykę”, żeby nie uznawać Einsteina",
+          "opis": "Ruch popierał nawet noblista Philipp Lenard. Teorię względności nazywali „fizyką żydowską”."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Philippe_Lenard_-_Deutsche_Physik_-_2._Band_-_Akustik_und_W%C3%A4rmelehre%2C_M%C3%BCnchen_Lehmann%2C_1936-1937.jpg",
+          "credit": "Philipp Lenard / Wikimedia Commons, domena publiczna",
+          "href": "https://commons.wikimedia.org/wiki/File:Philippe_Lenard_-_Deutsche_Physik_-_2._Band_-_Akustik_und_W%C3%A4rmelehre,_M%C3%BCnchen_Lehmann,_1936-1937.jpg",
+          "alt": "Okładka drugiego tomu podręcznika Deutsche Physik Philippa Lenarda",
+          "caption": "Tom podręcznika „Deutsche Physik” Philippa Lenarda z lat 1936–1937."
+        },
+        "caption": {
+          "credit": "Philipp Lenard / Wikimedia Commons",
+          "text": "Tom podręcznika „Deutsche Physik” Philippa Lenarda, od którego wziął nazwę cały ruch. Lenard był noblistą i jednym z głównych przeciwników Einsteina."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "Wielka Brytania",
+        "initials": "VR",
+        "category": "Literatura",
+        "hype": 3,
+        "title": "Powieść fantastyczna z 1871 r. o podziemnej „rasie panów” część czytelników wzięła za prawdę",
+        "summary": "„The Coming Race” Edwarda Bulwera-Lyttona opisywała podziemną cywilizację i tajemniczą energię Vril. Teozofowie uznali ją za opartą na okultystycznej prawdzie.",
+        "body": [
+          "Brytyjski polityk i pisarz Edward Bulwer-Lytton wydał anonimowo w 1871 r. powieść „The Coming Race” o podziemnej, wyższej rasie i energii zwanej Vril.",
+          "Część czytelników uwierzyła, że to przynajmniej częściowo prawda. Za opartą na okultystycznej prawdzie uznali ją m.in. Helena Bławatska i Rudolf Steiner, a książka z 1960 r. twierdziła, że w weimarskim Berlinie działało tajne Towarzystwo Vril."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Vril"
+          },
+          {
+            "name": "alpenfestung.com",
+            "url": "http://www.alpenfestung.com/ley_pseudoscience.htm"
+          }
+        ],
+        "insta": {
+          "tytul": "Ktoś napisał powieść o podziemnej rasie, a ludzie uwierzyli, że to prawda",
+          "opis": "„The Coming Race” z 1871 r. dała początek mitom o energii Vril i tajnym stowarzyszeniu w Berlinie."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/The_Coming_Race_%281871%29.png",
+          "credit": "Edward Bulwer-Lytton / Wikimedia Commons, domena publiczna",
+          "href": "https://commons.wikimedia.org/wiki/File:The_Coming_Race_(1871).png",
+          "alt": "Strona tytułowa powieści The Coming Race z 1871 roku",
+          "caption": "Strona tytułowa pierwszego wydania „The Coming Race”."
+        },
+        "caption": {
+          "credit": "Edward Bulwer-Lytton / Wikimedia Commons",
+          "text": "Strona tytułowa pierwszego wydania „The Coming Race” z 1871 roku. Z tej powieści wzięła się legenda o energii Vril."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "Europa",
+        "initials": "NN",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Nawet 31 kościołów w Europie twierdziło, że ma napletek Jezusa. Czasem jednocześnie",
+        "summary": "Święty Napletek to jedna z relikwii przypisywanych Jezusowi. Przypisywano mu cudowne moce, m.in. zdolność do powielania się.",
+        "body": [
+          "Święty Napletek (łac. praeputium) to relikwia, która miała pozostać po obrzezaniu Jezusa. W różnych momentach historii posiadanie jej ogłaszało nawet 31 kościołów w Europie, czasem w tym samym czasie.",
+          "Relikwii przypisywano cudowne moce, w tym zdolność do powielania się, co miało tłumaczyć, skąd wzięło się tyle egzemplarzy."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Holy_Prepuce"
+          },
+          {
+            "name": "medievalists.net",
+            "url": "https://www.medievalists.net/2024/04/holy-foreskin-medieval-relic/"
+          }
+        ],
+        "insta": {
+          "tytul": "Nawet 31 kościołów naraz twierdziło, że ma tę samą relikwię Jezusa",
+          "opis": "Chodzi o napletek z obrzezania. Tłumaczono, że relikwia potrafi się… powielać."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/St._Jakob_%28Rothenburg_ob_der_Tauber%29%2C_Circoncision.jpg",
+          "credit": "Friedrich Herlin / Wikimedia Commons, domena publiczna",
+          "href": "https://commons.wikimedia.org/wiki/File:St._Jakob_(Rothenburg_ob_der_Tauber),_Circoncision.jpg",
+          "alt": "Średniowieczny obraz przedstawiający obrzezanie Jezusa z kościoła św. Jakuba w Rothenburgu",
+          "caption": "Obraz Friedricha Herlina przedstawiający obrzezanie Jezusa, kościół św. Jakuba w Rothenburg ob der Tauber."
+        },
+        "caption": {
+          "credit": "Friedrich Herlin / Wikimedia Commons",
+          "text": "Obraz Friedricha Herlina z kościoła św. Jakuba w Rothenburgu przedstawia obrzezanie Jezusa. Z tego wydarzenia miała pochodzić relikwia, o którą spierało się wiele kościołów."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-25": {
     "date": "2026-12-25",
     "ryby": [],
