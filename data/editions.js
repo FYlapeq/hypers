@@ -5,6 +5,138 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Stream",
+        "hype": 4,
+        "title": "IShowSpeed zrobił siedmiogodzinny stream w Korei Południowej. Ponad 8 mln wyświetleń",
+        "summary": "IShowSpeed kontynuuje trasę po Azji i tym razem nadawał na żywo z Korei Południowej. Zapis streamu z koreańskimi napisami miał po kilku godzinach ponad 8 mln wyświetleń, a widzowie najwięcej piszą o spotkaniach z gwiazdami K-popu.",
+        "body": [
+          "IShowSpeed wrzucił na YouTube zapis streamu „irl stream in South Korea” z dopiskiem, że ma koreańskie napisy. Transmisja trwała ok. 7 godzin. To kolejny przystanek jego azjatyckiej trasy: kilka dni wcześniej nadawał z Singapuru.",
+          "Według odczytu z 26 grudnia o 14:16 nagranie miało ok. 8,1 mln wyświetleń i ponad 104 tys. polubień, a zostało opublikowane rano tego samego dnia.",
+          "W komentarzach widzowie wyliczają, ilu idolom K-popu udało mu się spotkać po drodze, i żartują, że zbiera ich jak kolekcję. Część koreańskich widzów pisze też o tym, że w mrozie zaczepił go tłum ludzi, a mimo to wytrzymał na ulicy tyle godzin."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube",
+            "url": "https://www.youtube.com/watch?v=A9_aOWaeCt8",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=A9_aOWaeCt8",
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "Miniatura zapisu streamu z Korei Południowej. To ten materiał omawiamy: siedmiogodzinna transmisja z kolejnego kraju azjatyckiej trasy Speeda."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "IShowSpeed nadawał 7 godzin z Korei. Ponad 8 mln wyświetleń w kilka godzin",
+          "opis": "Kolejny przystanek jego trasy po Azji. Widzowie w komentarzach liczą, ilu idoli K-popu spotkał po drodze 🇰🇷"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/A9_aOWaeCt8/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/A9_aOWaeCt8/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/watch?v=A9_aOWaeCt8",
+          "alt": "Miniatura streamu IShowSpeeda z Korei Południowej",
+          "caption": "Kadr z zapisu streamu IShowSpeeda w Korei Południowej."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Kolaboracja",
+        "hype": 3,
+        "title": "IShowSpeed nagrał scenkę w stylu K-dramy z Giselle z aespa",
+        "summary": "Przy okazji wizyty w Korei IShowSpeed wrzucił shorta „I Starred in a K-DRAMA!” z udziałem Giselle, członkini zespołu aespa. W kilka godzin film przekroczył 700 tys. wyświetleń.",
+        "body": [
+          "Krótki film „I Starred in a K-DRAMA! ft. Giselle” trwa 40 sekund i powstał podczas pobytu IShowSpeeda w Korei Południowej, gdzie w tym samym czasie robił wielogodzinny stream.",
+          "Według odczytu z 26 grudnia o 14:16 short miał ok. 747 tys. wyświetleń i ponad 47 tys. polubień.",
+          "Widzowie w komentarzach chwalą Giselle za to, że utrzymała powagę przez całą scenkę, i żartują, że Speed jest o krok od kariery idola K-popu."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube",
+            "url": "https://www.youtube.com/shorts/6gQ58FbRvrY",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/6gQ58FbRvrY",
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "Miniatura shorta z Giselle. Scenka powstała w trakcie koreańskiego przystanku trasy, o którym piszemy wyżej."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "IShowSpeed zagrał w „K-dramie” z Giselle z aespa",
+          "opis": "40 sekund, a w kilka godzin ponad 700 tys. wyświetleń. Widzowie piszą, że Giselle należy się Oscar za to, że się nie roześmiała."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/6gQ58FbRvrY/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/6gQ58FbRvrY/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/shorts/6gQ58FbRvrY",
+          "alt": "Miniatura shorta IShowSpeeda z Giselle",
+          "caption": "Kadr z shorta „I Starred in a K-DRAMA! ft. Giselle”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "T-Series",
+        "initials": "TS",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Ed Sheeran rapuje w piosence z bollywoodzkiego filmu „KING” z Shah Rukh Khanem",
+        "summary": "T-Series opublikowało wersję z tekstem piosenki „Tu Mil Jaaye” z filmu „KING”. Śpiewają Arijit Singh i Madhubanti Bagchi, a zwrotkę rapową napisał i wykonał Ed Sheeran.",
+        "body": [
+          "Na kanale T-Series pojawiło się lyric video „Tu Mil Jaaye” z filmu „KING” w reżyserii Siddhartha Ananda, w którym grają Shah Rukh Khan i Deepika Padukone.",
+          "Muzykę skomponował duet Sachin-Jigar, a w opisie filmu wytwórnia podaje, że partię rapową napisał i wykonał Ed Sheeran. Wokal należy do Arijita Singha i Madhubanti Bagchi.",
+          "Według odczytu z 26 grudnia o 14:16 nagranie miało ok. 258 tys. wyświetleń. W komentarzach fani najczęściej chwalą połączenie Arijita Singha i Eda Sheerana."
+        ],
+        "sources": [
+          {
+            "name": "T-Series / YouTube",
+            "url": "https://www.youtube.com/watch?v=113i_R6bmzM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=113i_R6bmzM",
+        "caption": {
+          "credit": "T-Series / YouTube",
+          "text": "Miniatura lyric video „Tu Mil Jaaye”. To nagranie, w którego opisie T-Series wymienia Eda Sheerana jako autora i wykonawcę rapu."
+        },
+        "ig": [
+          "tseries.official"
+        ],
+        "insta": {
+          "tytul": "Ed Sheeran zarapował w piosence do bollywoodzkiego filmu",
+          "opis": "„Tu Mil Jaaye” z filmu „KING” z Shah Rukh Khanem. Obok niego śpiewa Arijit Singh."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/113i_R6bmzM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/113i_R6bmzM/hqdefault.jpg",
+          "credit": "T-Series / YouTube",
+          "href": "https://www.youtube.com/watch?v=113i_R6bmzM",
+          "alt": "Miniatura lyric video Tu Mil Jaaye z filmu KING",
+          "caption": "Kadr z lyric video „Tu Mil Jaaye” na kanale T-Series."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "pl",
         "published": "2026-12-25",
         "who": "Książulo",
@@ -140,6 +272,211 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "Japonia",
+        "initials": "JP",
+        "category": "Telewizja",
+        "hype": 3,
+        "title": "W japońskiej TV po scenach z jedzeniem pojawia się napis: „personel zjadł to później”",
+        "summary": "Japońskie programy rozrywkowe wyświetlają podpis, że jedzenie użyte w nagraniu nie zostało wyrzucone, tylko zjadła je ekipa. Nie wszyscy w to wierzą.",
+        "body": [
+          "Podpis „kono ato, sutaffu ga oishiku itadakimashita” znaczy mniej więcej „potem personel zjadł to ze smakiem”. Pojawia się w programach rozrywkowych, gdy jedzenie jest niszczone, rzucane albo używane do zabawy.",
+          "Według jednej z popularnych wersji napis wprowadzono po fali skarg widzów na marnowanie jedzenia. Sceptycy pytają jednak, kto naprawdę zje tort rozsmarowany po podłodze albo jedzenie, które godzinami stało pod lampami."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/The_staff_ate_it_later"
+          },
+          {
+            "name": "Slurrp",
+            "url": "https://www.slurrp.com/article/the-staff-ate-it-later-japanese-tvs-most-comforting-little-lie-1775724615365"
+          }
+        ],
+        "insta": {
+          "tytul": "Japońska telewizja zapewnia widzów, że ekipa zjadła potem całe jedzenie z programu",
+          "opis": "Po scenach z jedzeniem wyskakuje napis „personel zjadł to później”. Część widzów mocno w to wątpi, zwłaszcza przy torcie z podłogi."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cake_%28and_telop%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Cake_(and_telop).jpg",
+          "credit": "逃亡者 (ja:利用者:逃亡者) / Wikimedia Commons, domena publiczna",
+          "alt": "Tort z japońskim napisem ekranowym na dole kadru",
+          "caption": "Przykład: tort z japońskim napisem ekranowym w stylu telewizyjnym."
+        },
+        "caption": {
+          "credit": "逃亡者 (ja:利用者:逃亡者) / Wikimedia Commons",
+          "text": "Kadr pokazuje typowy przykład: jedzenie na ekranie i japoński napis telewizyjny pod nim. Właśnie takie podpisy mają uspokajać widzów, że nic się nie zmarnowało."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "Ślimaki",
+        "initials": "ŚL",
+        "category": "Przyroda",
+        "hype": 4,
+        "title": "Niektóre ślimaki przed kopulacją wbijają partnerowi „strzałkę miłości” z wapnia",
+        "summary": "Część obojnaczych ślimaków lądowych wytwarza ostre strzałki i dźga nimi partnera przed kopulacją. Strzałka wprowadza śluz, który pomaga nasieniu.",
+        "body": [
+          "Takie strzałki robi mniej więcej jedna trzecia gatunków ślimaków. Są wapienne albo chitynowe, powstają i są przechowywane w specjalnym worku, a używają ich tylko dorosłe osobniki w trakcie zalotów.",
+          "Strzałka przenosi śluz i substancje, które pomagają plemnikom dotrzeć do miejsca przechowywania w ciele partnera. W badaniu japońskiego ślimaka Euhadra quaesita dźgnięte osobniki ponownie kopulowały dopiero po ok. 15 dniach, a niedźgnięte po ok. 7."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Love_dart"
+          },
+          {
+            "name": "Live Science",
+            "url": "https://www.livescience.com/27132-snail-mating-love-darts.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Ślimaki przed seksem dźgają się „strzałką miłości”",
+          "opis": "Ostra, wapienna strzałka wprowadza partnerowi śluz, który pomaga plemnikom. Robi tak co trzeci gatunek ślimaka."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Monachoides_vicinus_dart_lateral.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Monachoides_vicinus_dart_lateral.jpg",
+          "credit": "Joris M. Koene and Hinrich Schulenburg / Wikimedia Commons, CC BY 2.0",
+          "alt": "Mikroskopowe zdjęcie strzałki miłości ślimaka Monachoides vicinus z boku",
+          "caption": "Strzałka miłości ślimaka Monachoides vicinus, widok z boku."
+        },
+        "caption": {
+          "credit": "Joris M. Koene and Hinrich Schulenburg / Wikimedia Commons",
+          "text": "Tak wygląda strzałka miłości pod mikroskopem. Ten maleńki wapienny kolec ślimak wbija partnerowi przed kopulacją."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "Folklor",
+        "initials": "FO",
+        "category": "Legendy",
+        "hype": 3,
+        "title": "W amerykańskim folklorze żyje zwierzę z krótszymi nogami po jednej stronie, by chodzić po zboczach",
+        "summary": "Sidehill gouger to wymyślone stworzenie, które ma nogi krótsze z jednej strony ciała. Dzięki temu chodzi po stromych zboczach, ale tylko w jedną stronę.",
+        "body": [
+          "Według opowieści gouger krąży wokół wzgórza zawsze w tym samym kierunku. Gdy spróbuje zawrócić, przewraca się. Istnieją podobno odmiany „lewo-” i „prawonożne”, które obchodzą wzgórza w przeciwnych kierunkach.",
+          "Stworzenie ma wiele nazw, m.in. gyascutus, i należy do tzw. „straszliwych stworzeń” z amerykańskich bajań. Podobny pomysł pojawia się już w XVII w., gdy pisano, że borsuk ma nogi krótsze po jednej stronie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Sidehill_gouger"
+          },
+          {
+            "name": "Museum of Hoaxes",
+            "url": "https://hoaxes.org/animals/comments/sidehill_gouger"
+          }
+        ],
+        "insta": {
+          "tytul": "Legendarne zwierzę ma krótsze nogi z jednej strony. Żeby chodzić po górach",
+          "opis": "Sidehill gouger obchodzi wzgórza tylko w jedną stronę. Jak spróbuje zawrócić, to się przewraca."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Sidehill-Gouger.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Sidehill-Gouger.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, CC BY 3.0",
+          "alt": "Rysunek stworzenia sidehill gouger stojącego na zboczu",
+          "caption": "Rysunek sidehill gougera, stworzenia z amerykańskiego folkloru."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Rysunek pokazuje, jak wyobrażano sobie gougera: zwierzę dopasowane do stoku. To właśnie te nierówne nogi są sednem legendy."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "Niemcy",
+        "initials": "DE",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Po I wojnie światowej w Niemczech przez półtora roku istniało „Wolne Państwo Szyjka od Butelki”",
+        "summary": "Strefy okupacyjne nad Renem nie zeszły się w jednym miejscu i powstał skrawek ziemi poza nimi. Istniał jako quasi-państwo od 1919 do 1920 roku.",
+        "body": [
+          "Freistaat Flaschenhals, czyli Wolne Państwo Szyjka od Butelki, istniało od 10 stycznia 1919 do 1 lipca 1920 r. Powstało z części pruskiej prowincji Hesja-Nassau, gdy po wojnie okupowano Nadrenię i między strefami został wąski pas bez okupanta.",
+          "W Lorch am Rhein do dziś przypomina się tę historię, nazywając Flaschenhals „geometryczną ziemią niczyją”. Dziś obszar należy do Hesji i Nadrenii-Palatynatu."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Free_State_of_Bottleneck"
+          },
+          {
+            "name": "Romantischer Rhein",
+            "url": "https://www.romantischer-rhein.de/en/a-freistaat-flaschenhals"
+          }
+        ],
+        "insta": {
+          "tytul": "Przez półtora roku w Niemczech istniało państwo „Szyjka od Butelki”",
+          "opis": "Strefy okupacyjne po I wojnie się nie zeszły i nad Renem został skrawek ziemi niczyjej. Tak powstał Freistaat Flaschenhals."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Flag_of_the_Free_State_of_Bottleneck.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Free_State_of_Bottleneck.png",
+          "credit": "Skrattar du Fölora du / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Flaga Wolnego Państwa Szyjka od Butelki",
+          "caption": "Flaga Wolnego Państwa Szyjka od Butelki (Freistaat Flaschenhals)."
+        },
+        "caption": {
+          "credit": "Skrattar du Fölora du / Wikimedia Commons",
+          "text": "Flaga quasi-państwa, które powstało, bo strefy okupacyjne nad Renem się nie zeszły. Istniało od stycznia 1919 do lipca 1920 r."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "Ursula Bethell",
+        "initials": "UB",
+        "category": "Literatura",
+        "hype": 2,
+        "title": "Ważna poetka Nowej Zelandii zaczęła pisać wiersze dopiero ok. 50. roku życia",
+        "summary": "Ursula Bethell zaczęła pisać poezję około pięćdziesiątki, a większość dorobku stworzyła w ciągu kolejnej dekady. Dziś uchodzi za jedną z ważnych postaci nowoczesnej poezji nowozelandzkiej.",
+        "body": [
+          "Mary Ursula Bethell (1874–1945) urodziła się w Anglii, a dorastała w Nowej Zelandii. Przez większość dorosłego życia kursowała między oboma krajami, a w 1924 r. osiadła w domku Rise Cottage na wzgórzach Cashmere koło Christchurch.",
+          "Wiersze zaczęła pisać około 50. roku życia i większość z nich powstała w ciągu następnych dziesięciu lat. Jej nazwisko nosi dziś rezydencja pisarska Uniwersytetu Canterbury."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Ursula_Bethell"
+          },
+          {
+            "name": "University of Canterbury",
+            "url": "https://www.canterbury.ac.nz/study/academic-study/arts/arts-schools-and-departments/english-department/ursula-bethell-residency"
+          }
+        ],
+        "insta": {
+          "tytul": "Zaczęła pisać wiersze w wieku ok. 50 lat. Dziś to klasyka Nowej Zelandii",
+          "opis": "Ursula Bethell większość swojej poezji napisała w ciągu jednej dekady, już po pięćdziesiątce."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Ursula_Bethell%2C_c1900s_01.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Ursula_Bethell,_c1900s_01.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, domena publiczna",
+          "alt": "Portret Ursuli Bethell z początku XX wieku",
+          "caption": "Ursula Bethell na zdjęciu z początku XX wieku."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Portret poetki z początku XX wieku, sprzed jej debiutu. Wiersze zaczęła pisać dopiero około 50. roku życia."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-26",

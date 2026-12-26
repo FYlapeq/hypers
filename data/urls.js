@@ -2,11 +2,19 @@
 window.HYPERS_URLS = {
  "2026-12-26": {
   "luz": [
+   "artykuly/2026-12-26/ishowspeed-zrobil-siedmiogodzinny-stream-w-korei-poludniowej-ponad-8.html",
+   "artykuly/2026-12-26/ishowspeed-nagral-scenke-w-stylu-k-dramy-z-giselle-z-aespa.html",
+   "artykuly/2026-12-26/ed-sheeran-rapuje-w-piosence-z-bollywoodzkiego-filmu-king-z-shah-rukh.html",
    "artykuly/2026-12-26/ksiazulo-znowu-przetestowal-swiateczny-catering-magdy-gessler-ponad.html",
    "artykuly/2026-12-26/bachus-dostal-swiateczna-paczke-od-rockstar-games-widzowie-w-koncu.html",
    "artykuly/2026-12-26/arkadikuss-o-kontynuacji-007-first-light-i-paradoxie-gdzie-si-ma-byc.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-26/w-japonskiej-tv-po-scenach-z-jedzeniem-pojawia-sie-napis-personel.html",
+   "artykuly/2026-12-26/niektore-slimaki-przed-kopulacja-wbijaja-partnerowi-strzalke-milosci.html",
+   "artykuly/2026-12-26/w-amerykanskim-folklorze-zyje-zwierze-z-krotszymi-nogami-po-jednej.html",
+   "artykuly/2026-12-26/po-i-wojnie-swiatowej-w-niemczech-przez-poltora-roku-istnialo-wolne.html",
+   "artykuly/2026-12-26/wazna-poetka-nowej-zelandii-zaczela-pisac-wiersze-dopiero-ok-50-roku.html",
    "artykuly/2026-12-26/brytyjski-youtuber-mial-piec-swiatecznych-numerow-1-z-rzedu-wszystkie.html",
    "artykuly/2026-12-26/w-1973-r-w-michigan-urzadzono-pogrzeb-ponad-29-tys-mrozonych-pizz.html",
    "artykuly/2026-12-26/pewdiepie-przez-osiem-miesiecy-walczyl-z-indyjska-wytwornia-o-tytul.html",
