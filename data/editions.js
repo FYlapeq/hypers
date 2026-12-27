@@ -5,6 +5,96 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "pl",
+        "published": "2026-12-27",
+        "who": "Wersow",
+        "initials": "WE",
+        "category": "Lifestyle",
+        "hype": 3,
+        "title": "Wersow i Friz podsumowali 2026 rok i zrobili vision boardy na 2027. Dla Karola to pierwszy raz",
+        "summary": "Wersow wrzuciła na YouTube film „2026 ZMIENIŁ WSZYSTKO!”. Razem z Karolem wspominają najważniejsze momenty roku, mówią o planach na 2027 i tworzą własne vision boardy.",
+        "body": [
+          "Wersow opublikowała 27 grudnia na swoim kanale YouTube ponad 30-minutowy film „2026 ZMIENIŁ WSZYSTKO!”. To jej coroczne podsumowanie, tym razem nagrane razem z Karolem, czyli Frizem.",
+          "Według opisu filmu para rozmawia o planach i marzeniach na 2027 rok i tworzy własne vision boardy. Wersow zaznacza, że dla Karola to zupełnie nowe doświadczenie, bo robi taką tablicę po raz pierwszy. W odcinku jest też powrót do najważniejszych momentów i sukcesów mijającego roku.",
+          "Na koniec opisu Wersow dziękuje widzom za kolejny wspólny rok i życzy im wszystkiego dobrego w nowym roku.",
+          "Widzowie w komentarzach najczęściej piszą o nowej fryzurze Karola, a część prosi o drugi sezon serialu pary. Około 14:16 film miał niecałe 9 tys. wyświetleń i ponad 750 polubień."
+        ],
+        "sources": [
+          {
+            "name": "Wersow / YouTube",
+            "url": "https://www.youtube.com/watch?v=6G3S0KCFIiE",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=6G3S0KCFIiE",
+        "caption": {
+          "credit": "Wersow / YouTube",
+          "text": "Miniatura filmu, w którym Wersow i Friz podsumowują 2026 rok. W odcinku para tworzy vision boardy z planami na 2027."
+        },
+        "ig": [
+          "wersow"
+        ],
+        "insta": {
+          "tytul": "Wersow i Friz zrobili vision boardy na 2027. Karol pierwszy raz w życiu",
+          "opis": "W nowym filmie podsumowują cały 2026 i opowiadają, co planują na kolejny rok. A widzowie i tak głównie piszą o nowej fryzurze Karola 😄"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/6G3S0KCFIiE/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/6G3S0KCFIiE/hqdefault.jpg",
+          "credit": "Wersow / YouTube",
+          "href": "https://www.youtube.com/watch?v=6G3S0KCFIiE",
+          "alt": "Miniatura filmu Wersow „2026 ZMIENIŁ WSZYSTKO!”",
+          "caption": "Kadr z filmu „2026 ZMIENIŁ WSZYSTKO!” na kanale Wersow."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-27",
+        "who": "EKIPA WK",
+        "initials": "WK",
+        "category": "Rozrywka",
+        "hype": 3,
+        "title": "Ekipa WK wróciła z formatem „1 trzeźwy wśród 6 nietrzeźwych”. Druga część ma ponad 160 tys. wyświetleń",
+        "summary": "Na kanale EKIPA WK wyszła druga część „1 TRZEŹWY wśród 6 NIETRZEŹWYCH”. Prawie godzinny odcinek w kilka godzin przekroczył 160 tys. wyświetleń.",
+        "body": [
+          "27 grudnia rano na kanale EKIPA WK pojawił się film „1 TRZEŹWY wśród 6 NIETRZEŹWYCH 2”, czyli kontynuacja wcześniejszego odcinka w tym formacie. Materiał trwa prawie 54 minuty.",
+          "Twórcy na początku opisu zaznaczają, że film nie ma promować alkoholu, że go nie zalecają i że alkohol szkodzi zdrowiu. W opisie jest też autopromocja ich marki DZIK i sieci siłowni DZIK GYM.",
+          "W komentarzach widzowie najczęściej chwalą jednego z uczestników, który według nich „zrobił cały odcinek”, a część docenia reklamę puszczoną przed filmem.",
+          "Około 14:16 film miał ponad 161 tys. wyświetleń, ponad 5,2 tys. polubień i 160 komentarzy."
+        ],
+        "sources": [
+          {
+            "name": "EKIPA WK / YouTube",
+            "url": "https://www.youtube.com/watch?v=Uwl4AmuT2HA",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Uwl4AmuT2HA",
+        "caption": {
+          "credit": "EKIPA WK / YouTube",
+          "text": "Miniatura drugiej części formatu „1 TRZEŹWY wśród 6 NIETRZEŹWYCH” na kanale Ekipy WK. Odcinek wyszedł 27 grudnia rano."
+        },
+        "ig": [
+          "wkdzik"
+        ],
+        "insta": {
+          "tytul": "Ekipa WK znowu zrobiła „1 trzeźwy wśród 6 nietrzeźwych”",
+          "opis": "Druga część wyszła dziś rano i ma już ponad 160 tys. wyświetleń. W komentarzach wszyscy piszą o jednym uczestniku."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Uwl4AmuT2HA/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Uwl4AmuT2HA/hqdefault.jpg",
+          "credit": "EKIPA WK / YouTube",
+          "href": "https://www.youtube.com/watch?v=Uwl4AmuT2HA",
+          "alt": "Miniatura filmu Ekipy WK „1 TRZEŹWY wśród 6 NIETRZEŹWYCH 2”",
+          "caption": "Kadr z filmu „1 TRZEŹWY wśród 6 NIETRZEŹWYCH 2” na kanale EKIPA WK."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "world",
         "published": "2026-12-26",
         "who": "Linus Tech Tips",
@@ -227,6 +317,297 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-27",
+        "who": "Hiszpania i Francja",
+        "initials": "HF",
+        "category": "Geografia",
+        "hype": 3,
+        "title": "Hiszpańskie miasteczko otoczone Francją toczyło „wojnę na znaki stopu” z francuskimi drogowcami",
+        "summary": "Llívia od XVII wieku jest hiszpańską enklawą we Francji. Gdy w latach 70. Francuzi postawili znaki stopu na drodze do Hiszpanii, mieszkańcy zaczęli je zrywać.",
+        "body": [
+          "Llívia to katalońskie miasteczko otoczone ze wszystkich stron Francją. Po traktacie pirenejskim z 1659 roku Francja przejęła okoliczne wsie, ale Hiszpania zatrzymała Llívię, wskazując, że to miasto, a nie wieś. Traktat z Bajonny z 1866 roku zagwarantował drodze do hiszpańskiej Puigcerdy swobodny przejazd.",
+          "Na początku lat 70. Francja dała pierwszeństwo dwóm drogom przecinającym tę trasę i postawiła na niej znaki stopu. Mieszkańcy Llívii uznali to za złamanie traktatu i je zrywali. Spór rozwiązano dopiero po latach budową wiaduktu i ronda."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/War_of_the_stop_signs"
+          },
+          {
+            "name": "CNN Travel",
+            "url": "https://amp.cnn.com/cnn/travel/article/llivia-spain-france"
+          }
+        ],
+        "caption": {
+          "credit": "Ignaciogavira / Wikimedia Commons, domena publiczna",
+          "text": "Zdjęcie z granicy Llívii, hiszpańskiej enklawy otoczonej terytorium Francji."
+        },
+        "insta": {
+          "tytul": "Hiszpańska wioska w środku Francji walczyła z… francuskimi znakami stopu",
+          "opis": "Llívia jest otoczona Francją. Gdy Francuzi postawili znaki stopu na jej drodze do Hiszpanii, mieszkańcy zaczęli je zrywać. Pomógł dopiero wiadukt."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Terme_de_Llivia.jpg",
+          "credit": "Ignaciogavira / Wikimedia Commons, domena publiczna",
+          "href": "https://commons.wikimedia.org/wiki/File:Terme_de_Llivia.jpg",
+          "alt": "Zdjęcie z granicy gminy Llívia",
+          "caption": "Granica Llívii, hiszpańskiej enklawy we Francji."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-27",
+        "who": "Joseph Haydn",
+        "initials": "JH",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Haydn wstawił do symfonii jeden nagły głośny akord. Do dziś nazywa się ją „Niespodzianką”",
+        "summary": "Symfonia nr 94 z 1791 roku ma w cichej drugiej części nagłe uderzenie. Krążyła plotka, że miało budzić śpiących słuchaczy, ale Haydn jej zaprzeczył.",
+        "body": [
+          "Joseph Haydn napisał Symfonię nr 94 G-dur w 1791 roku w Londynie, na koncerty podczas swojej pierwszej wizyty w Anglii. Angielska publiczność nazwała ją „Surprise”, czyli „Niespodzianka”, przez pojedynczy głośny akord w cichej drugiej części. Niemcy mówią na nią „z uderzeniem w kotły”.",
+          "Szybko rozeszła się historia, że Haydn chciał w ten sposób budzić drzemiących słuchaczy. Zapytany o to kompozytor odpowiedział, że nie: chciał zaskoczyć publiczność czymś nowym, żeby nie dać się prześcignąć swojemu uczniowi Ignazowi Pleyelowi."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Symphony_No._94_(Haydn)"
+          },
+          {
+            "name": "Composers Datebook / YourClassical",
+            "url": "https://www.yourclassical.org/episode/2005/03/23/a-good-story-but-not-exactly-true-says-haydn"
+          },
+          {
+            "name": "Hollywood Bowl",
+            "url": "https://www.hollywoodbowl.com/works/symphony-no-94-surprise"
+          }
+        ],
+        "caption": {
+          "credit": "Thomas Hardy / Wikimedia Commons, domena publiczna",
+          "text": "Portret Josepha Haydna autorstwa Thomasa Hardy’ego. Symfonię nr 94 kompozytor napisał podczas pierwszego pobytu w Londynie."
+        },
+        "insta": {
+          "tytul": "Haydn wrzucił do symfonii jedno nagłe „BUM”. I tak już zostało",
+          "opis": "Ludzie mówili, że chciał budzić śpiących na koncercie. Sam Haydn zaprzeczył: chciał po prostu nie dać się przebić swojemu uczniowi."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Joseph_Haydn.jpg",
+          "credit": "Thomas Hardy / Wikimedia Commons, domena publiczna",
+          "href": "https://commons.wikimedia.org/wiki/File:Joseph_Haydn.jpg",
+          "alt": "Portret Josepha Haydna",
+          "caption": "Joseph Haydn na portrecie Thomasa Hardy'ego."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-27",
+        "who": "Ekologia",
+        "initials": "EK",
+        "category": "Społeczeństwo",
+        "hype": 3,
+        "title": "Istnieje ruch, który namawia całą ludzkość, żeby przestała mieć dzieci i powoli wymarła",
+        "summary": "Voluntary Human Extinction Movement chce dobrowolnego wymarcia ludzi. Jego zwolennicy argumentują, że to powstrzymałoby niszczenie środowiska.",
+        "body": [
+          "Voluntary Human Extinction Movement (VHEMT, Ruch Dobrowolnego Wymarcia Ludzkości) to ruch ekologiczny, który wzywa wszystkich ludzi do rezygnacji z posiadania dzieci. Celem ma być stopniowe, dobrowolne wymarcie gatunku.",
+          "Zwolennicy przekonują, że mniej ludzi oznacza mniej szkód dla środowiska i mniej cierpienia. Jako dowód podają wymieranie innych gatunków i kurczenie się zasobów przez działalność człowieka."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Voluntary_Human_Extinction_Movement"
+          },
+          {
+            "name": "The Independent",
+            "url": "https://www.independent.co.uk/life-style/live-long-and-die-out-stephen-jarvis-encounters-the-voluntary-human-extinction-movement-1372200.html"
+          }
+        ],
+        "caption": {
+          "credit": "Originally uploaded by PNG crusade bot / Wikimedia Commons, CC BY 3.0 us",
+          "text": "Logo Voluntary Human Extinction Movement."
+        },
+        "insta": {
+          "tytul": "Jest ruch, który chce, żeby ludzie dobrowolnie wymarli",
+          "opis": "VHEMT namawia, żeby nikt nie miał już dzieci. Ich argument: bez ludzi przyroda przestanie cierpieć."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Voluntary_Human_Extinction_Movement_logo.png",
+          "credit": "Originally uploaded by PNG crusade bot / Wikimedia Commons, CC BY 3.0 us",
+          "href": "https://commons.wikimedia.org/wiki/File:Voluntary_Human_Extinction_Movement_logo.png",
+          "alt": "Logo ruchu VHEMT",
+          "caption": "Logo Voluntary Human Extinction Movement."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-27",
+        "who": "Muzyka",
+        "initials": "MU",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Słowo „rockizm” wymyślił w 1981 r. muzyk rockowy. Dziś to obelga w sporach o muzykę pop",
+        "summary": "Rockizm to przekonanie, że rock jest bardziej autentyczny i artystyczny od reszty muzyki popularnej. Jego przeciwieństwem jest poptymizm.",
+        "body": [
+          "Spór rockizmu z poptymizmem to jedna z głównych dyskusji w dziennikarstwie muzycznym. Rockiści uważają, że rock opiera się na autentyczności i artyzmie, więc stoi wyżej niż inne gatunki popularne. Poptymiści bronią popu jako równie wartościowego.",
+          "Termin „rockizm” ukuł w 1981 roku angielski muzyk rockowy Pete Wylie. Szybko stał się żartobliwym przytykiem, którego używali dziennikarze nazywający siebie „antyrockistami”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Rockism_and_poptimism"
+          },
+          {
+            "name": "PopMatters",
+            "url": "https://www.popmatters.com/rockism-vs-poptimism-2495499446.html/"
+          }
+        ],
+        "caption": {
+          "credit": "Paul Thompson / Wikimedia Commons, CC BY 3.0",
+          "text": "Pete Wylie, angielski muzyk, który w 1981 roku ukuł termin „rockizm”."
+        },
+        "insta": {
+          "tytul": "Słowo „rockizm” wymyślił rockman. Teraz to przytyk w kłótniach o pop",
+          "opis": "Pete Wylie ukuł je w 1981 roku. Chodzi o przekonanie, że rock jest „prawdziwszy” od popu."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Pete_Wylie.jpg",
+          "credit": "Paul Thompson / Wikimedia Commons, CC BY 3.0",
+          "href": "https://commons.wikimedia.org/wiki/File:Pete_Wylie.jpg",
+          "alt": "Zdjęcie Pete’a Wyliego",
+          "caption": "Pete Wylie, autor terminu „rockizm”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-27",
+        "who": "Wielka Brytania",
+        "initials": "WB",
+        "category": "Historia",
+        "hype": 3,
+        "title": "W Londynie co roku odbywa się prawdziwy proces sądowy… monet. Tradycja sięga XII wieku",
+        "summary": "Na Trial of the Pyx ława przysięgłych z londyńskiej gildii złotników sprawdza, czy nowe monety Mennicy Królewskiej mają właściwy skład, wagę i rozmiar.",
+        "body": [
+          "Trial of the Pyx to ceremonia sądowa, podczas której sprawdza się monety wybite przez brytyjską Mennicę Królewską. Co roku na „proces” trafiają tysiące monet, zarówno obiegowych, jak i kolekcjonerskich. Szef mennicy w praktyce staje przed sądem, a orzeka ława przysięgłych złożona z członków Worshipful Company of Goldsmiths.",
+          "Tradycja sięga XII wieku, a od 1871 roku proces odbywa się w Goldsmiths' Hall w Londynie. Dziś monety bada się też w laboratoriach przez cały rok, ale ceremonia przetrwała jako historyczny zwyczaj."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Trial_of_the_Pyx"
+          },
+          {
+            "name": "Assay Office London",
+            "url": "https://assayofficelondon.co.uk/about-us/trial-of-the-pyx"
+          }
+        ],
+        "caption": {
+          "credit": "Matt Brown / Wikimedia Commons, CC BY 2.0",
+          "text": "Sala w Goldsmiths' Hall w Londynie, gdzie od 1871 roku odbywa się Trial of the Pyx."
+        },
+        "insta": {
+          "tytul": "W Londynie co roku monety stają przed sądem. Serio",
+          "opis": "Ława przysięgłych ze złotników sprawdza, czy nowe monety Mennicy Królewskiej mają dobry skład i wagę. Ta tradycja ma ponad 800 lat."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/The_Livery_Hall_at_Goldsmiths%27_Hall-3269860504.jpg",
+          "credit": "Matt Brown / Wikimedia Commons, CC BY 2.0",
+          "href": "https://commons.wikimedia.org/wiki/File:The_Livery_Hall_at_Goldsmiths%27_Hall-3269860504.jpg",
+          "alt": "Bogato zdobiona sala z kolumnami i żyrandolami w Goldsmiths' Hall",
+          "caption": "Livery Hall w Goldsmiths' Hall w Londynie."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-27",
+        "who": "Muzyka",
+        "initials": "MU",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Utwór „4′33″” Johna Cage'a polega na tym, że muzycy przez cały czas nic nie grają",
+        "summary": "Partytura z 1952 roku każe wykonawcom nie grać na instrumentach przez trzy części utworu. Całość trwa 4 minuty i 33 sekundy.",
+        "body": [
+          "„4′33″” to kompozycja amerykańskiego awangardowego kompozytora Johna Cage'a z 1952 roku. Można ją wykonać na dowolnym instrumencie lub zespole, ale partytura nakazuje, by przez wszystkie trzy części nie grać.",
+          "Prawykonanie odbyło się 29 sierpnia 1952 roku w Maverick Concert Hall niedaleko Woodstock w stanie Nowy Jork. Pianista David Tudor siedział przy fortepianie w ciszy, a „muzyką” stały się dźwięki z sali."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3"
+          },
+          {
+            "name": "BBC Music Magazine (classical-music.com)",
+            "url": "https://www.classical-music.com/features/works/what-is-the-point-of-john-cage-433"
+          }
+        ],
+        "caption": {
+          "credit": "John Cage / Wikimedia Commons, domena publiczna",
+          "text": "Oryginalna okładka partytury „4′33″” Johna Cage'a."
+        },
+        "insta": {
+          "tytul": "Jest słynny utwór, w którym muzycy przez 4 minuty i 33 sekundy nic nie grają",
+          "opis": "To „4′33″” Johna Cage'a z 1952 roku. Na premierze pianista po prostu siedział przy fortepianie w ciszy."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/4%2733%27_%28John_Cage%29_Original_Cover.webp",
+          "credit": "John Cage / Wikimedia Commons, domena publiczna",
+          "href": "https://commons.wikimedia.org/wiki/File:4%2733%27_(John_Cage)_Original_Cover.webp",
+          "alt": "Okładka partytury utworu 4′33″ Johna Cage'a",
+          "caption": "Oryginalna okładka partytury „4′33″”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-27",
+        "who": "USA",
+        "initials": "US",
+        "category": "Zagadki",
+        "hype": 3,
+        "title": "Mężczyzna znaleziony za Burger Kingiem nie pamiętał, kim jest. Nazwisko ustalono po 11 latach",
+        "summary": "W 2004 roku w Georgii znaleziono nieprzytomnego mężczyznę bez dokumentów, który twierdził, że ma ciężką amnezję. Nazwał się Benjaman Kyle, od inicjałów Burger Kinga.",
+        "body": [
+          "31 sierpnia 2004 roku za restauracją Burger King w Richmond Hill w Georgii znaleziono nagiego, rannego mężczyznę bez żadnych rzeczy. Twierdził, że nie pamięta swojej tożsamości, i przyjął pseudonim Benjaman Kyle, od B.K., czyli Burger Kinga.",
+          "Przez 11 lat nikt nie wiedział, kim jest, mimo poszukiwań z udziałem telewizji. Dopiero pod koniec 2015 roku dzięki genealogii genetycznej ustalono, że to William Burgess Powell, urodzony w 1948 roku."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Benjaman_Kyle"
+          },
+          {
+            "name": "The New Republic",
+            "url": "https://newrepublic.com/article/138068/last-unknown-man"
+          }
+        ],
+        "caption": {
+          "credit": "Adam Harbottle / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Zdjęcie mężczyzny znanego jako Benjaman Kyle, którego tożsamość ustalono w 2015 roku."
+        },
+        "insta": {
+          "tytul": "Facet znaleziony za Burger Kingiem nie pamiętał, kim jest. Nazwał się od B.K.",
+          "opis": "Benjaman Kyle przez 11 lat był zagadką. W 2015 roku testy DNA i genealogia pokazały jego prawdziwe nazwisko."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Benjaman_Kyle.jpg",
+          "credit": "Adam Harbottle / Wikimedia Commons, CC BY-SA 3.0",
+          "href": "https://commons.wikimedia.org/wiki/File:Benjaman_Kyle.jpg",
+          "alt": "Portret starszego mężczyzny z siwą brodą",
+          "caption": "Benjaman Kyle, czyli William Burgess Powell."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-27",

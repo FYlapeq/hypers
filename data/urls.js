@@ -2,6 +2,8 @@
 window.HYPERS_URLS = {
  "2026-12-27": {
   "luz": [
+   "artykuly/2026-12-27/wersow-i-friz-podsumowali-2026-rok-i-zrobili-vision-boardy-na-2027.html",
+   "artykuly/2026-12-27/ekipa-wk-wrocila-z-formatem-1-trzezwy-wsrod-6-nietrzezwych-druga.html",
    "artykuly/2026-12-27/linus-tech-tips-w-filmie-hi-sam-altman-i-m-back-sprawdza-ile-sprzetu.html",
    "artykuly/2026-12-27/unchained-zrobil-ostatni-live-w-swoim-studiu-trwal-ponad-trzy-godziny.html",
    "artykuly/2026-12-27/arkadikuss-o-swiatecznym-wpisie-playstation-ktory-zniknal.html",
@@ -9,6 +11,13 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-27/ishowspeed-wrzucil-shorta-gangnam-style-ponad-2-mln-wyswietlen.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-27/hiszpanskie-miasteczko-otoczone-francja-toczylo-wojne-na-znaki-stopu.html",
+   "artykuly/2026-12-27/haydn-wstawil-do-symfonii-jeden-nagly-glosny-akord-do-dzis-nazywa-sie.html",
+   "artykuly/2026-12-27/istnieje-ruch-ktory-namawia-cala-ludzkosc-zeby-przestala-miec-dzieci.html",
+   "artykuly/2026-12-27/slowo-rockizm-wymyslil-w-1981-r-muzyk-rockowy-dzis-to-obelga.html",
+   "artykuly/2026-12-27/w-londynie-co-roku-odbywa-sie-prawdziwy-proces-sadowy-monet-tradycja.html",
+   "artykuly/2026-12-27/utwor-4-33-johna-cage-a-polega-na-tym-ze-muzycy-przez-caly-czas-nic.html",
+   "artykuly/2026-12-27/mezczyzna-znaleziony-za-burger-kingiem-nie-pamietal-kim-jest-nazwisko.html",
    "artykuly/2026-12-27/we-francji-co-roku-przyznaje-sie-antynagrode-angielskiej-wycieraczki.html",
    "artykuly/2026-12-27/napisy-na-scianach-publicznych-toalet-maja-swoja-nazwe-latrinalia.html",
    "artykuly/2026-12-27/zolwie-az-do-samego-dolu-tak-zartem-opisuje-sie-problem.html"
