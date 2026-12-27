@@ -1,5 +1,19 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-27": {
+  "luz": [
+   "artykuly/2026-12-27/linus-tech-tips-w-filmie-hi-sam-altman-i-m-back-sprawdza-ile-sprzetu.html",
+   "artykuly/2026-12-27/unchained-zrobil-ostatni-live-w-swoim-studiu-trwal-ponad-trzy-godziny.html",
+   "artykuly/2026-12-27/arkadikuss-o-swiatecznym-wpisie-playstation-ktory-zniknal.html",
+   "artykuly/2026-12-27/kaluch-po-latach-wskrzesil-krola-juliana-tym-razem-gra-nim-w-gta-6.html",
+   "artykuly/2026-12-27/ishowspeed-wrzucil-shorta-gangnam-style-ponad-2-mln-wyswietlen.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-27/we-francji-co-roku-przyznaje-sie-antynagrode-angielskiej-wycieraczki.html",
+   "artykuly/2026-12-27/napisy-na-scianach-publicznych-toalet-maja-swoja-nazwe-latrinalia.html",
+   "artykuly/2026-12-27/zolwie-az-do-samego-dolu-tak-zartem-opisuje-sie-problem.html"
+  ]
+ },
  "2026-12-26": {
   "luz": [
    "artykuly/2026-12-26/ishowspeed-zrobil-siedmiogodzinny-stream-w-korei-poludniowej-ponad-8.html",

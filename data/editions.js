@@ -1,5 +1,357 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-27": {
+    "date": "2026-12-27",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "Linus Tech Tips",
+        "initials": "LT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips w filmie „Hi Sam Altman, I’m Back” sprawdza, ile sprzętu trzeba do AI w domu",
+        "summary": "Linus Tech Tips porównał gamingową kartę AMD z workstationową Radeon AI Pro R9700, a potem złożył stację z czterema takimi kartami i 128 GB pamięci wideo. W niedzielę rano film miał ponad milion wyświetleń.",
+        "body": [
+          "Na kanale Linus Tech Tips wyszedł film „Hi Sam Altman, I’m Back”. Według opisu tematem jest lokalne AI, czyli uruchamianie modeli na własnym sprzęcie, bez opłat za chmurę i bez oddawania danych na zewnątrz.",
+          "W materiale zestawiono gamingową kartę Radeon RX 9070 XT z workstationową Radeon AI Pro R9700. Testy objęły gry, programy kreatywne (PugetBench), generowanie obrazów i wideo w ComfyUI oraz duże modele językowe. Na koniec ekipa złożyła stację roboczą na Threadripperze PRO z czterema kartami R9700, co daje razem 128 GB pamięci wideo.",
+          "Film jest sponsorowany przez AMD, które, jak podaje opis, przysłało sprzęt do testów.",
+          "W niedzielę ok. 6:15 film miał ponad 1 mln wyświetleń i ok. 18,5 tys. polubień. Widzowie w komentarzach żartują z tytułu wymierzonego w szefa OpenAI i zwracają uwagę na cenę samych kart, a część prosi o podobny poradnik dla zwykłego, domowego sprzętu."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=AOaLcLb3pEw",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=AOaLcLb3pEw",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/AOaLcLb3pEw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/AOaLcLb3pEw/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=AOaLcLb3pEw",
+          "alt": "Miniatura filmu Linus Tech Tips „Hi Sam Altman, I’m Back”",
+          "caption": "Miniatura filmu o lokalnym AI na kanale Linus Tech Tips."
+        },
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "To film, o którym piszemy: test kart AMD do uruchamiania AI na własnym komputerze. Tytuł jest zaczepką w stronę Sama Altmana, a sam materiał to porównanie sprzętu, od jednej karty do zestawu z czterema."
+        },
+        "insta": {
+          "tytul": "Linus złożył komputer z 128 GB pamięci wideo, żeby odpalać AI u siebie w domu",
+          "opis": "Cztery karty AMD, testy w grach, generowaniu obrazów i modelach językowych. Widzowie od razu policzyli, ile kosztują same karty."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "Unchained Gaming",
+        "initials": "UG",
+        "category": "Twórcy",
+        "hype": 3,
+        "title": "Unchained zrobił ostatni live w swoim studiu. Trwał ponad trzy godziny",
+        "summary": "Francuski twórca Unchained nazwał sobotni stream „ostatnim live’em w moim studiu”. Transmisja trwała ok. 3 godzin i 18 minut, a nagranie ma już ponad 460 tys. wyświetleń.",
+        "body": [
+          "Unchained, francuski twórca od Fortnite’a, który zmierza do 8 mln subskrypcji, wrzucił na YouTube nagranie streamu zatytułowanego „Mon Dernier Live dans mon Studio..”, czyli „Mój ostatni live w moim studiu”.",
+          "Transmisja trwała ok. 3 godzin i 18 minut. W niedzielę ok. 6:15 nagranie miało ponad 460 tys. wyświetleń i ok. 8,5 tys. polubień.",
+          "Twórca nie wyjaśnił w opisie, co dalej ze studiem. Widzowie w komentarzach piszą o przeprowadzce, wspominają lata spędzone z kanałem w tym miejscu i pytają, czy zabierze ze sobą dekoracje.",
+          "W opisie Unchained promuje też nowy produkt w swoim sklepie: pluszaka z własnym wizerunkiem."
+        ],
+        "sources": [
+          {
+            "name": "Unchained Gaming / YouTube",
+            "url": "https://www.youtube.com/watch?v=W4XkM5CHZyU",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=W4XkM5CHZyU",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/W4XkM5CHZyU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/W4XkM5CHZyU/hqdefault.jpg",
+          "credit": "Unchained Gaming / YouTube",
+          "href": "https://www.youtube.com/watch?v=W4XkM5CHZyU",
+          "alt": "Miniatura streamu Unchained „Mon Dernier Live dans mon Studio”",
+          "caption": "Miniatura ostatniego streamu Unchained w jego studiu."
+        },
+        "caption": {
+          "credit": "Unchained Gaming / YouTube",
+          "text": "Nagranie streamu, który Unchained sam nazwał ostatnim w swoim studiu. O planach twórca nic nie napisał, więc podajemy tylko tytuł, długość transmisji i reakcje widzów."
+        },
+        "ig": [
+          "unchained_off"
+        ],
+        "insta": {
+          "tytul": "Unchained zrobił ostatni live w swoim studiu",
+          "opis": "Ponad trzy godziny streamu na pożegnanie miejsca. Widzowie w komentarzach piszą o przeprowadzce i trochę się wzruszyli."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-26",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Arkadikuss o świątecznym wpisie PlayStation, który zniknął po komentarzach o końcu płyt",
+        "summary": "Niemieckie PlayStation zapytało graczy o gry spod choinki, a ci przypomnieli, że Sony ma od 2028 roku kończyć z płytami przy nowych premierach. Wpis zniknął, a Arkadikuss rozłożył sprawę w nowym odcinku.",
+        "body": [
+          "Arkadikuss wrzucił film „PlayStation USUNĘŁO świąteczny wpis o grach pod choinką – i trudno się dziwić”. Jak pisze w opisie, niemieckie konto PlayStation zapytało graczy, jakie gry pamiętają spod choinki.",
+          "Gracze szybko odpowiedzieli, że Sony planuje zakończyć produkcję płyt z nowymi premierami od 2028 roku. Wpis zniknął, a sprzeczność, jak zauważa twórca, została.",
+          "W tym samym odcinku Arkadikuss omawia też oddalony pozew o zwrot pieniędzy z amerykańskich ceł, testy PS5 w pyle, dymie i mące, słowa prezesa Sony o tym, że firma nie musi się spieszyć z kolejną generacją, oraz powrót do sklepów karty RTX 3070 Ti, która w Europie pojawiła się w ofercie za 707 euro.",
+          "W niedzielę ok. 6:15 film miał ok. 30,5 tys. wyświetleń. W komentarzach widzowie bronią wersji pudełkowych i piszą, że kod na kartce pod choinką to nie to samo."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=XpBW50Lb7ds",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=XpBW50Lb7ds",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/XpBW50Lb7ds/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/XpBW50Lb7ds/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=XpBW50Lb7ds",
+          "alt": "Miniatura filmu Arkadikussa o usuniętym wpisie PlayStation",
+          "caption": "Miniatura odcinka Arkadikussa o świątecznym wpisie PlayStation."
+        },
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Odcinek, w którym Arkadikuss opisuje usunięty wpis PlayStation i plany Sony dotyczące płyt. Wszystkie podane tu fakty pochodzą z opisu i spisu treści filmu."
+        },
+        "ig": [
+          "arkadikuss"
+        ],
+        "insta": {
+          "tytul": "PlayStation zapytało o gry spod choinki. Gracze przypomnieli o końcu płyt",
+          "opis": "Sony ma od 2028 kończyć z płytami przy nowych premierach, więc wpis szybko zniknął. Arkadikuss rozłożył to w nowym odcinku."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-26",
+        "who": "Kaluch",
+        "initials": "KA",
+        "category": "Twórcy",
+        "hype": 3,
+        "title": "Kaluch po latach wskrzesił Króla Juliana. Tym razem gra nim w GTA 6",
+        "summary": "Kaluch wrócił do jednej ze swoich najbardziej znanych postaci: Króla Juliana. Film z GTA 6 ma prawie 100 tys. wyświetleń, a widzowie piszą o powrocie do dzieciństwa.",
+        "body": [
+          "Na kanale Kalucha wyszedł film „KRÓL JULIAN GRA w GTA 6!”. To powrót postaci z jego starszych materiałów, które widzowie znają sprzed lat.",
+          "W niedzielę ok. 6:15 film miał ok. 96 tys. wyświetleń i ponad 5 tys. polubień.",
+          "Najwyżej oceniane komentarze to głównie nostalgia: widzowie piszą, że jako dorośli bawią się tak samo jak kilkanaście lat temu, i proszą o więcej odcinków z Julianem, nawet o całą serię.",
+          "Kaluch w opisie zapowiada walkę o 3 mln subskrypcji i promuje swoją markę Floride."
+        ],
+        "sources": [
+          {
+            "name": "Kaluch / YouTube",
+            "url": "https://www.youtube.com/watch?v=PeDprXrk050",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=PeDprXrk050",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/PeDprXrk050/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/PeDprXrk050/hqdefault.jpg",
+          "credit": "Kaluch / YouTube",
+          "href": "https://www.youtube.com/watch?v=PeDprXrk050",
+          "alt": "Miniatura filmu Kalucha „Król Julian gra w GTA 6”",
+          "caption": "Miniatura filmu, w którym wraca Król Julian."
+        },
+        "caption": {
+          "credit": "Kaluch / YouTube",
+          "text": "Film z powrotem Króla Juliana, tym razem w GTA 6. Piszemy o nim przez reakcje widzów, dla których to powrót do materiałów sprzed lat."
+        },
+        "ig": [
+          "kaluch_"
+        ],
+        "insta": {
+          "tytul": "Król Julian wrócił. Kaluch zagrał nim w GTA 6",
+          "opis": "Widzowie w komentarzach: „powrót do dzieciństwa”. I od razu proszą o całą serię."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-26",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Twórcy",
+        "hype": 2,
+        "title": "IShowSpeed wrzucił shorta „GANGNAM STYLE”. Ponad 2 mln wyświetleń w kilkanaście godzin",
+        "summary": "Po streamach z Korei Południowej IShowSpeed dorzucił krótki film zatytułowany po największym koreańskim hicie internetu. W niedzielę rano miał ponad 2 mln wyświetleń.",
+        "body": [
+          "IShowSpeed opublikował na YouTube shorta zatytułowanego „GANGNAM STYLE”, jak słynny utwór PSY. To kolejny materiał z jego koreańskiego wyjazdu, z którego w ostatnich dniach wrzucał długie streamy.",
+          "W niedzielę ok. 6:15 short miał ok. 2,07 mln wyświetleń i ok. 118 tys. polubień.",
+          "Najpopularniejszy komentarz żartuje z różnicy między uśmiechniętym Speedem w shortach a tym ze streamów."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube",
+            "url": "https://www.youtube.com/shorts/2hsVbdvZppY",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/2hsVbdvZppY",
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/2hsVbdvZppY/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/2hsVbdvZppY/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/shorts/2hsVbdvZppY",
+          "alt": "Kadr z shorta IShowSpeeda „GANGNAM STYLE”",
+          "caption": "Kadr z shorta IShowSpeeda „GANGNAM STYLE”."
+        },
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "Short z koreańskiego wyjazdu IShowSpeeda. Bez napisów nie opisujemy, co dzieje się w filmie: podajemy tytuł, liczby i reakcje widzów."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "Speed w Korei, więc musiał wpaść „Gangnam Style”",
+          "opis": "Short ma ponad 2 mln wyświetleń w kilkanaście godzin. Koreański wyjazd dalej się kręci."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-27",
+        "who": "Francja",
+        "initials": "FR",
+        "category": "Język",
+        "hype": 3,
+        "title": "We Francji co roku przyznaje się antynagrodę „Angielskiej Wycieraczki” za promowanie angielskiego",
+        "summary": "Académie de la Carpette anglaise „nagradza” francuskie elity, które jej zdaniem wypychają francuski na rzecz angielskiego. Słowo carpette znaczy i „dywanik”, i „lizus”.",
+        "body": [
+          "Akademię założyły w 1999 roku cztery stowarzyszenia broniące języka francuskiego. Co roku wskazuje przedstawiciela francuskiej elity, który według niej najbardziej promuje dominację angielskiego we Francji i w instytucjach europejskich.",
+          "Nazwę można przetłumaczyć jako „Akademia Angielskiej Wycieraczki”. W 2001 roku doszła druga kategoria, dla postaci z międzynarodowej „nomenklatury”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Acad%C3%A9mie_de_la_Carpette_anglaise"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://news.bbc.co.uk/2/hi/europe/1892853.stm"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Made_for_sharing.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Made_for_sharing.jpg",
+          "credit": "Gilbertus / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Anglojęzyczny napis „Made for sharing”",
+          "caption": "Zdjęcie ilustrujące artykuł o Akademii w Wikipedii: anglojęzyczne hasło „Made for sharing”."
+        },
+        "caption": {
+          "credit": "Gilbertus / Wikimedia Commons",
+          "text": "Zdjęcie z artykułu o Akademii pokazuje angielskie hasło. Właśnie takie użycie angielskiego zamiast francuskiego jest celem antynagrody."
+        },
+        "insta": {
+          "tytul": "Francuzi mają antynagrodę „Angielskiej Wycieraczki”",
+          "opis": "Dostaje ją ktoś z elit, kto według jury za mocno pcha angielski zamiast francuskiego. Carpette to i dywanik, i lizus 😄"
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-27",
+        "who": "Ściany toalet",
+        "initials": "LA",
+        "category": "Kultura",
+        "hype": 2,
+        "title": "Napisy na ścianach publicznych toalet mają swoją nazwę: latrinalia",
+        "summary": "Latrinalia to celowo pisane lub ryte napisy w toaletach: wiersze, przemyślenia, rysunki, polityka i wyznania miłosne. Badacze traktują je jak osobny gatunek.",
+        "body": [
+          "Słowo latrinalia obejmuje wszystko, co ludzie zostawiają na ścianach toalet: słowa, poezję, osobiste refleksje, rysunki, komentarze polityczne, wyznania miłosne, ale też obraźliwe hasła.",
+          "Częsty jest humor. Na niektórych amerykańskich kampusach popularne są np. kalambury o fudze, pisane właśnie w szczelinach między kafelkami."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Latrinalia"
+          },
+          {
+            "name": "Davis LocalWiki",
+            "url": "https://localwiki.org/davis/Conversations_on_bathroom_walls"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Peoples_cafe.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Peoples_cafe.jpg",
+          "credit": "Winterwoo at English Wikipedia / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Ściana toalety w kawiarni pokryta napisami",
+          "caption": "Napisy na ścianie toalety w kawiarni, zdjęcie z artykułu o latrinaliach."
+        },
+        "caption": {
+          "credit": "Winterwoo / Wikimedia Commons",
+          "text": "Zdjęcie z artykułu o latrinaliach: tak wygląda ten „gatunek” w praktyce."
+        },
+        "insta": {
+          "tytul": "Bazgroły na ścianach kibli mają naukową nazwę: latrinalia",
+          "opis": "Wiersze, wyznania miłosne, polityka, rysunki. Na amerykańskich kampusach są nawet żarty o fudze pisane w fugach."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-27",
+        "who": "Filozofia",
+        "initials": "ZO",
+        "category": "Filozofia",
+        "hype": 2,
+        "title": "„Żółwie aż do samego dołu”: tak żartem opisuje się problem nieskończonego cofania",
+        "summary": "Powiedzenie nawiązuje do mitu o żółwiu, który niesie płaską Ziemię. Na czym stoi żółw? Na większym żółwiu. A ten na jeszcze większym, i tak bez końca.",
+        "body": [
+          "„Turtles all the way down” to angielskie powiedzenie o regresie w nieskończoność: każde wyjaśnienie potrzebuje kolejnego wyjaśnienia. Odwołuje się do mitycznego Żółwia Świata, który dźwiga Ziemię na grzbiecie.",
+          "Według żartu żółw stoi na większym żółwiu, ten na jeszcze większym i tak dalej, bez końca. Dokładne pochodzenie powiedzenia jest niepewne."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Turtles_all_the_way_down"
+          },
+          {
+            "name": "sniggle.net (dzienniki H.D. Thoreau)",
+            "url": "http://www.sniggle.net/Experiment/index.php?entry=excerpts04#04May52"
+          }
+        ],
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/River_terrapin.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:River_terrapin.jpg",
+          "credit": "Pelf at en.wikipedia / Wikimedia Commons, Public domain",
+          "alt": "Żółw rzeczny",
+          "caption": "Żółw z artykułu o powiedzeniu „turtles all the way down”."
+        },
+        "caption": {
+          "credit": "Pelf / Wikimedia Commons",
+          "text": "Zdjęcie z artykułu o powiedzeniu: żółw, czyli bohater żartu o świecie stojącym na kolejnych żółwiach."
+        },
+        "insta": {
+          "tytul": "Na czym stoi Ziemia? Na żółwiu. A żółw? Na kolejnym żółwiu",
+          "opis": "I tak bez końca. Tym żartem opisuje się wyjaśnienia, które wymagają kolejnych wyjaśnień."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-26": {
     "date": "2026-12-26",
     "ryby": [],
