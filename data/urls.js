@@ -1,5 +1,20 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-28": {
+  "luz": [
+   "artykuly/2026-12-28/sidemen-zamiast-corocznej-kompilacji-zrobili-wlasna-gale-sidemen.html",
+   "artykuly/2026-12-28/rock-i-kasia-babis-wybrali-najlepsze-seriale-2026-roku-od-rodu-smoka.html",
+   "artykuly/2026-12-28/slogo-konczy-wyscigi-w-gta-online-po-13-latach-wrzucil-ostatni-taki.html",
+   "artykuly/2026-12-28/gameranx-zebral-10-najdziwniejszych-historii-z-gier-w-grudniu-2026.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-28/noga-lorda-uxbridge-a-urwana-pod-waterloo-miala-wlasny-grob-i-przez.html",
+   "artykuly/2026-12-28/w-1848-r-przez-glowe-robotnika-przelecial-zelazny-pret-przezyl-i-zyl.html",
+   "artykuly/2026-12-28/arcybiskup-manili-ktory-pomogl-obalic-dyktatora-nazywal-sie-kardynal.html",
+   "artykuly/2026-12-28/w-ksiedze-wyjscia-jest-krotka-scena-w-ktorej-bog-chce-zabic-mojzesza.html",
+   "artykuly/2026-12-28/stockhausen-napisal-kwartet-smyczkowy-ktory-gra-sie-w-czterech.html"
+  ]
+ },
  "2026-12-27": {
   "luz": [
    "artykuly/2026-12-27/wersow-i-friz-podsumowali-2026-rok-i-zrobili-vision-boardy-na-2027.html",

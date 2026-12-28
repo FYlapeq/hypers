@@ -1,5 +1,394 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "world",
+        "published": "2026-12-27",
+        "who": "Sidemen",
+        "initials": "SM",
+        "category": "YouTube",
+        "hype": 4,
+        "title": "Sidemen zamiast corocznej kompilacji zrobili własną galę: „Sidemen Awards 2026”",
+        "summary": "Brytyjska grupa podsumowała rok galą z nagrodami dla własnych filmów i momentów. Rano 28 grudnia film miał prawie 1,7 mln wyświetleń.",
+        "body": [
+          "Sidemen wrzucili 27 grudnia wieczorem film „SIDEMEN AWARDS 2026”. To prawie 50-minutowe podsumowanie roku w formie gali z kategoriami i nominacjami z filmów grupy.",
+          "Według najwyżej ocenianego komentarza na początku pada zapowiedź, że gala zastępuje coroczną kompilację najlepszych momentów. Widzowie przyjęli zmianę ciepło, część proponuje, żeby za rok to fani głosowali w kategoriach.",
+          "W komentarzach najczęściej wraca jeden zarzut: odcinek z murder mystery nie dostał żadnej nagrody, choć wielu widzów uważa go za najlepszy film roku. Inni kłócą się o kategorię na najchłodniejszy moment roku.",
+          "O 6:16 28 grudnia film miał ok. 1,68 mln wyświetleń, ponad 44 tys. polubień i ok. 1,5 tys. komentarzy."
+        ],
+        "sources": [
+          {
+            "name": "Sidemen / YouTube",
+            "url": "https://www.youtube.com/watch?v=L_QDuOQSz1w",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=L_QDuOQSz1w",
+        "caption": {
+          "credit": "Sidemen / YouTube",
+          "text": "Miniatura filmu z galą Sidemen Awards 2026. To format, który w tym roku zastąpił klasyczną kompilację najlepszych momentów grupy."
+        },
+        "ig": [
+          "sidemen"
+        ],
+        "insta": {
+          "tytul": "Sidemen dali sobie nagrody za 2026 rok. Zamiast kompilacji jest cała gala",
+          "opis": "Prawie 1,7 mln wyświetleń w kilkanaście godzin. Fani i tak mają pretensje, że murder mystery nic nie wygrało 😅"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/L_QDuOQSz1w/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/L_QDuOQSz1w/hqdefault.jpg",
+          "credit": "Sidemen / YouTube",
+          "href": "https://www.youtube.com/watch?v=L_QDuOQSz1w",
+          "alt": "Miniatura filmu Sidemen Awards 2026",
+          "caption": "Miniatura filmu „SIDEMEN AWARDS 2026” na kanale Sidemen."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-27",
+        "who": "Remigiusz Maciaszek",
+        "initials": "RM",
+        "category": "Podcast",
+        "hype": 2,
+        "title": "Rock i Kasia Babis wybrali najlepsze seriale 2026 roku. Od „Rodu smoka” po „Lalkę”",
+        "summary": "Remigiusz „Rock” Maciaszek zaprosił rysowniczkę i youtuberkę Kasię Babis na półtoragodzinne podsumowanie serialowego roku.",
+        "body": [
+          "Na kanale Remigiusza Maciaszka 27 grudnia pojawił się odcinek „Najlepsze Seriale 2026 z Kasią Babis”. Gościni prowadzi kanał Babis Media Live i rysuje komiksy.",
+          "Z rozdziałów w opisie wynika, że rozmowa obejmuje m.in. 3. sezon „Rodu smoka”, 5. sezon „The Bear”, 2. sezon „The Pitt”, „Rycerza siedmiu królestw”, „Carrie”, „Lalkę” i „Na wschód od Edenu”. Jest też osobna część z serialami poleconymi przez widzów.",
+          "Odcinek trwa ok. półtorej godziny. O 6:16 28 grudnia miał ok. 450 wyświetleń i ponad 30 komentarzy."
+        ],
+        "sources": [
+          {
+            "name": "Remigiusz Maciaszek / YouTube",
+            "url": "https://www.youtube.com/watch?v=iXltGkX4ms4",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=iXltGkX4ms4",
+        "caption": {
+          "credit": "Remigiusz Maciaszek / YouTube",
+          "text": "Miniatura odcinka z Kasią Babis. Lista omawianych seriali pochodzi z rozdziałów w opisie filmu."
+        },
+        "ig": [
+          "jarockie",
+          "kasiababiscomics"
+        ],
+        "insta": {
+          "tytul": "Rock i Kasia Babis przegadali najlepsze seriale 2026",
+          "opis": "Ród smoka, The Bear, The Pitt, Lalka i sporo więcej. Półtorej godziny, jeśli szukacie, co obejrzeć w sylwestra."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/iXltGkX4ms4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/iXltGkX4ms4/hqdefault.jpg",
+          "credit": "Remigiusz Maciaszek / YouTube",
+          "href": "https://www.youtube.com/watch?v=iXltGkX4ms4",
+          "alt": "Miniatura odcinka Najlepsze Seriale 2026 z Kasią Babis",
+          "caption": "Miniatura odcinka „Najlepsze Seriale 2026 z Kasią Babis”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-27",
+        "who": "Slogo",
+        "initials": "SL",
+        "category": "Gaming",
+        "hype": 3,
+        "title": "Slogo kończy wyścigi w GTA Online. Po 13 latach wrzucił ostatni taki film z kumplami",
+        "summary": "Josh „Slogo” opublikował film „LAST RACE with My Friends in GTA Online”. W opisie potwierdza, że to ostatni wyścig w GTA 5 z ekipą na kanale.",
+        "body": [
+          "Slogo wrzucił 27 grudnia wieczorem film „LAST RACE with My Friends in GTA Online…”. W opisie napisał tylko, że to ostatni wyścig w GTA 5 z przyjaciółmi.",
+          "Wyścigi w GTA Online były jednym ze stałych formatów kanału. Widzowie w komentarzach liczą, że trwały 13 lat, żegnają je jako „koniec ery” i piszą, że rozumieją decyzję, choć szkoda im serii.",
+          "Od listopada Slogo nagrywa z ekipą filmy z GTA 6. O 6:16 28 grudnia pożegnalny film miał ok. 67 tys. wyświetleń i ponad 450 komentarzy."
+        ],
+        "sources": [
+          {
+            "name": "Slogo / YouTube",
+            "url": "https://www.youtube.com/watch?v=V3NaRGPKXDQ",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=V3NaRGPKXDQ",
+        "caption": {
+          "credit": "Slogo / YouTube",
+          "text": "Miniatura ostatniego filmu z serii wyścigów w GTA Online. Według widzów format był na kanale od 13 lat."
+        },
+        "insta": {
+          "tytul": "Slogo po 13 latach kończy wyścigi w GTA Online",
+          "opis": "Ostatni wyścig z ekipą już na kanale. Widzowie w komentarzach: koniec ery."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/V3NaRGPKXDQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/V3NaRGPKXDQ/hqdefault.jpg",
+          "credit": "Slogo / YouTube",
+          "href": "https://www.youtube.com/watch?v=V3NaRGPKXDQ",
+          "alt": "Miniatura filmu LAST RACE with My Friends in GTA Online",
+          "caption": "Miniatura filmu „LAST RACE with My Friends in GTA Online…”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-27",
+        "who": "gameranx",
+        "initials": "GX",
+        "category": "Gaming",
+        "hype": 2,
+        "title": "gameranx zebrał 10 najdziwniejszych historii z gier w grudniu 2026",
+        "summary": "Kanał gameranx podsumował miesiąc listą dziwnych newsów z branży gier. W komentarzach najwięcej mówi się o odwołanym lutowym Steam Next Fest.",
+        "body": [
+          "gameranx opublikował 27 grudnia film „10 WEIRD Gaming Stories of December 2026”, ok. 19 minut z dziesięcioma historiami z branży gier z ostatniego miesiąca.",
+          "Z komentarzy widzów wynika, że w zestawieniu jest m.in. odwołanie lutowej edycji Steam Next Fest i płatny pasjans. Widzowie spierają się, czy przyczyną problemów Steama jest sama liczba zgłoszonych gier, czy zalew tanich produkcji robionych z pomocą AI.",
+          "O 6:16 28 grudnia film miał ok. 250 tys. wyświetleń i ok. 400 komentarzy."
+        ],
+        "sources": [
+          {
+            "name": "gameranx / YouTube",
+            "url": "https://www.youtube.com/watch?v=OexXkgZF8oE",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=OexXkgZF8oE",
+        "caption": {
+          "credit": "gameranx / YouTube",
+          "text": "Miniatura grudniowego zestawienia gameranx. Tematy znamy z opisu i komentarzy widzów, bo film nie ma napisów."
+        },
+        "insta": {
+          "tytul": "Najdziwniejsze historie z gier w grudniu wg gameranx",
+          "opis": "Płatny pasjans, odwołany Steam Next Fest i jeszcze osiem innych. Ćwierć miliona wyświetleń w dobę."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/OexXkgZF8oE/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/OexXkgZF8oE/hqdefault.jpg",
+          "credit": "gameranx / YouTube",
+          "href": "https://www.youtube.com/watch?v=OexXkgZF8oE",
+          "alt": "Miniatura filmu 10 WEIRD Gaming Stories of December 2026",
+          "caption": "Miniatura filmu „10 WEIRD Gaming Stories of December 2026”."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-28",
+        "who": "Lord Uxbridge",
+        "initials": "LU",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Noga lorda Uxbridge'a, urwana pod Waterloo, miała własny grób i przez lata była atrakcją turystyczną",
+        "summary": "Brytyjski dowódca kawalerii stracił nogę w bitwie pod Waterloo w 1815 roku. Amputowaną kończynę pochowano w Waterloo, a jej grób stał się celem wycieczek.",
+        "body": [
+          "Henry Paget, lord Uxbridge, dowodził brytyjską kawalerią pod Waterloo. W bitwie 18 czerwca 1815 roku pocisk zmiażdżył mu prawą nogę, którą chirurg amputował w domu w miasteczku Waterloo.",
+          "Właściciel domu poprosił o zgodę na pochowanie nogi w ogrodzie i postawił jej nagrobek z epitafium. Grób przez dziesięciolecia przyciągał zwiedzających. Sam lord przeżył."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Lord_Uxbridge%27s_leg"
+          },
+          {
+            "name": "Household Cavalry Museum",
+            "url": "https://www.householdcavalrymuseum.co.uk/blog/the-extraordinary-objects-of-waterloo/"
+          },
+          {
+            "name": "Today I Found Out",
+            "url": "https://www.todayifoundout.com/index.php/2016/09/lord-paget-leg/"
+          }
+        ],
+        "insta": {
+          "tytul": "Lord stracił nogę pod Waterloo. Noga dostała własny nagrobek",
+          "opis": "Pochowano ją w ogrodzie w Waterloo i przez lata ludzie przyjeżdżali ją „odwiedzać”."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Henry_William_Paget00a.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Henry_William_Paget00a.jpg",
+          "credit": "Henry Edridge / Wikimedia Commons, Public domain",
+          "alt": "Portret Henry'ego Pageta, lorda Uxbridge'a",
+          "caption": "Henry Paget, lord Uxbridge, na portrecie Henry'ego Edridge'a."
+        },
+        "caption": {
+          "credit": "Henry Edridge / Wikimedia Commons, Public domain",
+          "text": "Portret lorda Uxbridge'a, właściciela słynnej nogi. Po bitwie pod Waterloo jej grób stał się celem wycieczek."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-28",
+        "who": "Phineas Gage",
+        "initials": "PG",
+        "category": "Ludzkie ciało",
+        "hype": 4,
+        "title": "W 1848 r. przez głowę robotnika przeleciał żelazny pręt. Przeżył i żył jeszcze 12 lat",
+        "summary": "Phineas Gage przy pracy na kolei dostał w głowę ponad 6-kilogramowym prętem do ubijania ładunków. Jego przypadek zmienił wiedzę o mózgu.",
+        "body": [
+          "Gage miał 25 lat i pracował przy wysadzaniu skał pod budowę kolei. Wybuch wystrzelił mu w twarz żelazny pręt ważący 13 funtów (ok. 6 kg): wszedł przez lewy policzek i wyszedł czubkiem głowy, niszcząc dużą część lewego płata czołowego.",
+          "Gage przeżył, ale znajomi mówili, że zmienił mu się charakter. To jeden z pierwszych przypadków, które pokazały, że mózg odpowiada za osobowość. Gage zmarł w 1860 roku."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Phineas_Gage"
+          },
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org/sections/health-shots/2017/05/21/528966102/why-brain-scientists-are-still-obsessed-with-the-curious-case-of-phineas-gage"
+          }
+        ],
+        "insta": {
+          "tytul": "Przez głowę przeleciał mu 6-kilogramowy pręt. Przeżył",
+          "opis": "Phineas Gage, rok 1848. Żył jeszcze 12 lat, a lekarze dzięki niemu zrozumieli, że mózg odpowiada za charakter."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Phineas_Gage_Cased_Daguerreotype_WilgusPhoto2008-12-19_EnhancedRetouched_Color.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Phineas_Gage_Cased_Daguerreotype_WilgusPhoto2008-12-19_EnhancedRetouched_Color.jpg",
+          "credit": "Jack and Beverly Wilgus / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Dagerotyp Phineasa Gage'a trzymającego żelazny pręt",
+          "caption": "Phineas Gage na dagerotypie z prętem, który przeszedł przez jego głowę."
+        },
+        "caption": {
+          "credit": "Jack and Beverly Wilgus / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Dagerotyp Gage'a z prętem, który przeleciał mu przez głowę. To jedno z niewielu jego zdjęć."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-28",
+        "who": "Filipiny",
+        "initials": "FI",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Arcybiskup Manili, który pomógł obalić dyktatora, nazywał się… kardynał Sin, czyli „grzech”",
+        "summary": "Jaime Sin był arcybiskupem Manili od 1974 do 2003 roku. Po angielsku jego tytuł brzmiał „Cardinal Sin”, czyli tak samo jak „grzech główny”.",
+        "body": [
+          "Jaime Lachica Sin został arcybiskupem Manili w 1974 roku, a kardynałem w 1976. Angielskie „Cardinal Sin” to jednocześnie wyrażenie oznaczające grzech główny.",
+          "W 1986 roku kardynał wezwał Filipińczyków przez radio, żeby wyszli na ulice. Pokojowa rewolucja EDSA, zwana Rewolucją Władzy Ludu, zakończyła rządy prezydenta Ferdinanda Marcosa."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Jaime_Sin"
+          },
+          {
+            "name": "Radio Veritas Asia",
+            "url": "https://www.rvasia.org/feature-story/philippines-cardinal-sin-voice-summoned-waves-peaceful-edsa-revolution"
+          }
+        ],
+        "insta": {
+          "tytul": "Arcybiskup Manili nazywał się kardynał Sin. Czyli po angielsku „grzech główny”",
+          "opis": "I to on w 1986 r. wezwał ludzi na ulice podczas pokojowej rewolucji, która obaliła Marcosa."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Cardinal_Jaime_Sin_in_1988.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Cardinal_Jaime_Sin_in_1988.jpg",
+          "credit": "Ernmuhl / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Kardynał Jaime Sin w stroju duchownym",
+          "caption": "Kardynał Jaime Sin w 1988 roku."
+        },
+        "caption": {
+          "credit": "Ernmuhl / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Kardynał Jaime Sin dwa lata po rewolucji EDSA. To o jego nazwisku jest ta ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-28",
+        "who": "Biblia",
+        "initials": "BI",
+        "category": "Religia",
+        "hype": 3,
+        "title": "W Księdze Wyjścia jest krótka scena, w której Bóg chce zabić Mojżesza w drodze do Egiptu",
+        "summary": "Trzy wersety z 4. rozdziału Księgi Wyjścia od wieków zastanawiają badaczy. Ratunkiem okazuje się obrzezanie syna przez żonę Mojżesza, Sefforę.",
+        "body": [
+          "W Wj 4,24–26 Mojżesz wraca z rodziną do Egiptu. W gospodzie Bóg „szukał go, by go zabić”. Tekst nie mówi jasno, czy chodzi o Mojżesza, czy o jego syna.",
+          "Seffora obrzezuje syna kamiennym nożem i atak ustaje. Scena jest tak zagadkowa, że późniejsza Księga Jubileuszów przypisała ten atak nie Bogu, ale demonowi Mastemie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Zipporah_at_the_inn"
+          },
+          {
+            "name": "intertextual.bible",
+            "url": "https://intertextual.bible/text/exodus-4.24-jubilees-48.2"
+          }
+        ],
+        "insta": {
+          "tytul": "W Biblii jest scena, w której Bóg chce zabić Mojżesza",
+          "opis": "Trzy wersety z Księgi Wyjścia. Ratuje go żona, Seffora. Badacze do dziś nie są pewni, o co tam chodzi."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Weenix_Circumcision_of_son_of_Moses.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Weenix_Circumcision_of_son_of_Moses.jpg",
+          "credit": "Jan Baptist Weenix / Wikimedia Commons, Public domain",
+          "alt": "Obraz przedstawiający Sefforę obrzezującą syna Mojżesza",
+          "caption": "Scena z gospody na obrazie Jana Baptista Weenixa."
+        },
+        "caption": {
+          "credit": "Jan Baptist Weenix / Wikimedia Commons, Public domain",
+          "text": "Obraz Jana Baptista Weenixa pokazuje scenę z gospody z Księgi Wyjścia. Seffora obrzezuje syna, żeby powstrzymać atak."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-28",
+        "who": "Karlheinz Stockhausen",
+        "initials": "KS",
+        "category": "Muzyka",
+        "hype": 4,
+        "title": "Stockhausen napisał kwartet smyczkowy, który gra się w czterech lecących helikopterach",
+        "summary": "Każdy z czterech muzyków siedzi w osobnym śmigłowcu krążącym nad salą, a dźwięk i obraz z pokładu trafiają do publiczności na ziemi.",
+        "body": [
+          "„Helikopter-Streichquartett” niemieckiego kompozytora Karlheinza Stockhausena to jeden z najtrudniejszych do wykonania utworów w historii. Potrzeba kwartetu smyczkowego, czterech helikopterów z pilotami oraz ekipy od dźwięku i wideo. Warkot wirników jest częścią brzmienia.",
+          "Prawykonanie odbyło się w 1995 roku na Holland Festival w Amsterdamie, zagrał Arditti Quartet. Utwór jest też trzecią sceną opery „Mittwoch aus Licht”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Helikopter-Streichquartett"
+          },
+          {
+            "name": "BBC Music Magazine (classical-music.com)",
+            "url": "https://www.classical-music.com/reviews/chamber/stockhausen"
+          }
+        ],
+        "insta": {
+          "tytul": "Ten kwartet smyczkowy gra się… w czterech lecących helikopterach",
+          "opis": "Stockhausen wsadził każdego muzyka do osobnego śmigłowca, a publiczność słucha na ziemi. Warkot wirników też jest częścią utworu 🚁"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Alouette_III_Grasshoppers_Ramstein_1984.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Alouette_III_Grasshoppers_Ramstein_1984.jpg",
+          "credit": "Cobatfor / Wikimedia Commons, Public domain",
+          "alt": "Helikoptery Alouette III holenderskiego zespołu Grasshoppers w locie",
+          "caption": "Śmigłowce Alouette III holenderskiego zespołu Grasshoppers, Ramstein 1984."
+        },
+        "caption": {
+          "credit": "Cobatfor / Wikimedia Commons, Public domain",
+          "text": "Na zdjęciu holenderskie śmigłowce Alouette III w locie. W tym utworze każdy z czterech muzyków gra w takiej maszynie nad głowami publiczności."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-27": {
     "date": "2026-12-27",
     "ryby": [],
