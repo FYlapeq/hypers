@@ -2,12 +2,20 @@
 window.HYPERS_URLS = {
  "2026-12-28": {
   "luz": [
+   "artykuly/2026-12-28/arkadikuss-o-filmie-halo-i-serialu-warcraft-xbox-rozszerza-wspolprace.html",
    "artykuly/2026-12-28/sidemen-zamiast-corocznej-kompilacji-zrobili-wlasna-gale-sidemen.html",
    "artykuly/2026-12-28/rock-i-kasia-babis-wybrali-najlepsze-seriale-2026-roku-od-rodu-smoka.html",
    "artykuly/2026-12-28/slogo-konczy-wyscigi-w-gta-online-po-13-latach-wrzucil-ostatni-taki.html",
    "artykuly/2026-12-28/gameranx-zebral-10-najdziwniejszych-historii-z-gier-w-grudniu-2026.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-28/zloty-medal-olimpijski-w-1900-r-zdobyl-chlopiec-ktorego-tozsamosci.html",
+   "artykuly/2026-12-28/trololo-nagrano-w-1976-r-a-viralem-stalo-sie-dopiero-w-2010-r-34-lata.html",
+   "artykuly/2026-12-28/slonie-bojowe-dostawaly-miecze-przypinane-do-klow-przetrwaly-tylko.html",
+   "artykuly/2026-12-28/amerykanin-od-dekad-sprzedaje-dzialki-na-ksiezycu-po-ok-20-dolarow.html",
+   "artykuly/2026-12-28/rekord-swiata-w-wyscigu-slimakow-to-2-minuty-na-33-cm-ustanowil.html",
+   "artykuly/2026-12-28/dawniej-w-europie-sasiadow-zawstydzano-kocia-muzyka-tlum-walil.html",
+   "artykuly/2026-12-28/u-konikow-morskich-w-ciaze-zachodzi-samiec-rodzi-nawet-1000-mlodych.html",
    "artykuly/2026-12-28/noga-lorda-uxbridge-a-urwana-pod-waterloo-miala-wlasny-grob-i-przez.html",
    "artykuly/2026-12-28/w-1848-r-przez-glowe-robotnika-przelecial-zelazny-pret-przezyl-i-zyl.html",
    "artykuly/2026-12-28/arcybiskup-manili-ktory-pomogl-obalic-dyktatora-nazywal-sie-kardynal.html",

@@ -5,6 +5,51 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "pl",
+        "published": "2026-12-28",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry i ekranizacje",
+        "hype": 3,
+        "title": "Arkadikuss o filmie Halo i serialu Warcraft. Xbox rozszerza współpracę ze Skydance",
+        "summary": "Arkadikuss poświęcił nowy film zapowiedzi pełnometrażowego Halo i serialu Warcraft od Xboxa i Skydance. Omawia też, kto robi następne Halo i co id Software mówi o Perfect Dark.",
+        "body": [
+          "Arkadikuss wrzucił 28 grudnia film „Halo trafi do KINA, a Warcraft dostanie serial”. Jak pisze w opisie, Xbox i Skydance zapowiedziały pełnometrażowy film Halo oraz serial Warcraft.",
+          "Wśród producentów serialu są Jonathan Nolan i Lisa Joy, a pozostałe szczegóły na razie nie są znane. W filmie pojawia się też „Halo'd”, satyryczna komedia o początkach Bungie i powstawaniu pierwszego Halo.",
+          "Druga część materiału dotyczy gier: według opisu następne Halo powstaje w Methodical Games, studiu weteranów Titanfalla, Call of Duty, Destiny i Fortnite'a, a narrację poprowadzi CJ Cowan, który pracował nad przerywnikami w Halo 2, 3, ODST i Reach.",
+          "Na koniec Arkadikuss wspomina, że id Software, twórcy Dooma, potwierdzili, że przymierzali się do Perfect Dark, ale skończyło się na szkicach, i że nie robią Fallouta w formie FPS-a."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=RHRZU3YVN-c",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=RHRZU3YVN-c",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu, w którym Arkadikuss omawia zapowiedź filmu Halo i serialu Warcraft. Materiał trwa ok. 15 minut i ma rozdziały o umowie Xboxa ze Skydance i o studiu, które robi następne Halo."
+        },
+        "ig": [
+          "arkadikuss"
+        ],
+        "insta": {
+          "tytul": "Halo w końcu trafi do kina, a Warcraft dostanie serial",
+          "opis": "Xbox dogadał się ze Skydance. Arkadikuss rozkłada to na części, a przy okazji mówi, kto robi następne Halo."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/RHRZU3YVN-c/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/RHRZU3YVN-c/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=RHRZU3YVN-c",
+          "alt": "Miniatura filmu Arkadikussa o filmie Halo i serialu Warcraft",
+          "caption": "Kadr z filmu Arkadikussa „Halo trafi do KINA, a Warcraft dostanie serial”."
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "world",
         "published": "2026-12-27",
         "who": "Sidemen",
@@ -178,6 +223,293 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-28",
+        "who": "Igrzyska 1900",
+        "initials": "IO",
+        "category": "Sport",
+        "hype": 4,
+        "title": "Złoty medal olimpijski w 1900 r. zdobył chłopiec, którego tożsamości do dziś nie ustalono",
+        "summary": "Na igrzyskach w Paryżu holenderska dwójka ze sternikiem wzięła na zastępstwo nieznanego chłopca jako sternika i wygrała. Kim był, nie wiadomo.",
+        "body": [
+          "W wyścigu dwójek ze sternikiem na igrzyskach w 1900 r. holenderska załoga zastąpiła swojego sternika miejscowym chłopcem. Osada zdobyła złoto, a w archiwach olimpijskich zapisano go jako „nieznanego francuskiego chłopca”.",
+          "Uważa się, że mógł być najmłodszym medalistą olimpijskim w historii. Jego tożsamość od lat próbują ustalić historycy, ale bez skutku. Nie ma nawet pewności, że był Francuzem."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Unknown_French_boy"
+          },
+          {
+            "name": "Sports Illustrated",
+            "url": "https://www.si.com/olympics/2021/08/05/youngest-medalists-olympics-1900-mystery-french-coxwain"
+          }
+        ],
+        "insta": {
+          "tytul": "Złoto olimpijskie zdobył chłopiec, którego nikt nie umie zidentyfikować",
+          "opis": "Holendrzy w 1900 r. wzięli na sternika przypadkowego dzieciaka i wygrali. Do dziś nie wiadomo, kim był."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Fran%C3%A7ois_Brandt%2C_Roelof_Klein_and_unknown_French_Boy_%281900_Summer_Olympics%29_cropped.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Brandt,_Roelof_Klein_and_unknown_French_Boy_(1900_Summer_Olympics)_cropped.jpg",
+          "credit": "François_Brandt,_Roelof_Klein_and_unknown_French_Boy_(1900_Summer_Olympics).jpg: unknown derivative work: César / Wikimedia Commons, Public domain",
+          "alt": "Stare zdjęcie dwóch wioślarzy i małego chłopca, sternika, z 1900 roku",
+          "caption": "François Brandt i Roelof Klein z nieznanym chłopcem, który był ich sternikiem na igrzyskach w 1900 r."
+        },
+        "caption": {
+          "credit": "César / Wikimedia Commons",
+          "text": "Zdjęcie z 1900 r. pokazuje holenderskich wioślarzy z chłopcem, który był ich sternikiem. To jedyny ślad po nim, bo jego nazwiska nigdy nie zapisano."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-28",
+        "who": "Eduard Chil",
+        "initials": "EC",
+        "category": "Internet",
+        "hype": 4,
+        "title": "„Trololo” nagrano w 1976 r., a viralem stało się dopiero w 2010 r., 34 lata później",
+        "summary": "Radziecki baryton Eduard Chil zaśpiewał piosenkę bez słów w 1976 r. Po wrzuceniu klipu na YouTube stał się światowym memem i przyjął pseudonim Mr. Trololo.",
+        "body": [
+          "Klip, w którym Eduard Chil śpiewa samymi „lo-lo-lo”, pochodzi z 1976 r. Na YouTube trafił w 2009 r., a w lutym i marcu 2010 r. rozszedł się po świecie, także dzięki programowi „The Colbert Report”.",
+          "Piosenka nosiła tytuł „Bardzo się cieszę, bo wreszcie wracam do domu”. Chil mówił, że tekstu nie dało się wtedy wydać, więc zrobiono z niej wokalizę, choć syn kompozytora temu zaprzeczał. Piosenkarz zmarł w 2012 r. w wieku 77 lat."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Eduard_Khil"
+          },
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org/sections/thetwo-way/2012/06/07/154497895/internet-sensation-the-trololo-man-dies"
+          }
+        ],
+        "insta": {
+          "tytul": "„Trololo” nagrano w 1976 r. Memem zostało dopiero 34 lata później",
+          "opis": "Eduard Chil śpiewał bez słów, a internet odkrył to w 2010 r. Potem sam zaczął występować jako Mr. Trololo 😄"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/%D0%AD%D0%B4%D1%83%D0%B0%D1%80%D0%B4_%D0%A5%D0%B8%D0%BB%D1%8C_%2817-11-2007%29_%28cropped%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:%D0%AD%D0%B4%D1%83%D0%B0%D1%80%D0%B4_%D0%A5%D0%B8%D0%BB%D1%8C_(17-11-2007)_(cropped).jpg",
+          "credit": "Владимир Вяткин / Wikimedia Commons, CC BY 4.0",
+          "alt": "Portret starszego mężczyzny, piosenkarza Eduarda Chila",
+          "caption": "Eduard Chil, „Mr. Trololo”, na zdjęciu z 2007 r."
+        },
+        "caption": {
+          "credit": "Владимир Вяткин / Wikimedia Commons",
+          "text": "Portret Eduarda Chila z 2007 r., trzy lata przed tym, jak jego stary klip stał się memem. Zdjęcie pokazuje piosenkarza, o którym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-28",
+        "who": "Indie",
+        "initials": "IN",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Słonie bojowe dostawały miecze przypinane do kłów. Przetrwały tylko cztery pary",
+        "summary": "Miecze na kły zakładano słoniom bojowym, zwykle parami. Metropolitan Museum ma jeden z nielicznych zachowanych egzemplarzy.",
+        "body": [
+          "Miecz słoniowy to stalowe lub żelazne ostrze mocowane na czubku kła słonia bojowego, zwykle w parze. Słonie bojowe przez wieki służyły w armiach od subkontynentu indyjskiego po Bliski Wschód.",
+          "Egzemplarz w Metropolitan Museum w Nowym Jorku pochodzi z Indii z XV–XVII wieku. Ma 61 cm długości i waży ok. 2,4 kg. Według muzeum zachowały się tylko cztery pary takich mieczy i ten jeden pojedynczy."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Elephant_sword"
+          },
+          {
+            "name": "The Metropolitan Museum of Art",
+            "url": "https://www.metmuseum.org/art/collection/search/679021"
+          }
+        ],
+        "insta": {
+          "tytul": "Słonie bojowe dostawały miecze przypinane do kłów",
+          "opis": "Jeden taki ma 61 cm i waży ok. 2,4 kg. Na świecie przetrwały tylko cztery pary i jeden pojedynczy."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Elephant_sword_at_Met.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Elephant_sword_at_Met.jpg",
+          "credit": "Station1 / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Zakrzywione ostrze miecza słoniowego w gablocie muzeum",
+          "caption": "Miecz słoniowy w Metropolitan Museum of Art w Nowym Jorku."
+        },
+        "caption": {
+          "credit": "Station1 / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje miecz słoniowy z Metropolitan Museum, ten sam egzemplarz, którego wymiary podaje muzeum. Widać zakrzywione ostrze, które zakładano na kieł."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-28",
+        "who": "Księżyc",
+        "initials": "KS",
+        "category": "Kosmos",
+        "hype": 4,
+        "title": "Amerykanin od dekad „sprzedaje” działki na Księżycu po ok. 20 dolarów za akr",
+        "summary": "Dennis Hope uznał Księżyc za swój i sprzedaje „akty własności” działek. Zarobił miliony, choć prawnicy mówią, że takie roszczenia nic nie znaczą.",
+        "body": [
+          "Dennis Hope ze swoją firmą Lunar Embassy od ponad 30 lat sprzedaje certyfikaty własności działek na Księżycu. Akr kosztuje 19,99 dolara plus opłaty, a biznes przyniósł mu miliony dolarów.",
+          "Prywatne roszczenia do ciał niebieskich nie są uznawane przez żadną władzę i nie mają mocy prawnej. Prawnik kosmiczny Ram Jakhu z Uniwersytetu McGill mówi, że Księżyc jest wspólną własnością społeczności międzynarodowej i nie może go mieć ani człowiek, ani państwo."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Extraterrestrial_real_estate"
+          },
+          {
+            "name": "Smithsonian Magazine",
+            "url": "https://www.smithsonianmag.com/smart-news/dennis-hope-thinks-he-owns-the-moon-1460757/"
+          }
+        ],
+        "insta": {
+          "tytul": "Facet od lat sprzedaje działki na Księżycu. Akr za 20 dolarów",
+          "opis": "Dennis Hope zarobił na tym miliony. Prawnie te papiery nic nie znaczą, ale ludzie i tak kupują."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Moon_merged_small.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Moon_merged_small.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Tarcza Księżyca w pełni",
+          "caption": "Księżyc, na którym Dennis Hope „sprzedaje” działki."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Zdjęcie przedstawia Księżyc, na którym Dennis Hope „sprzedaje” działki. Jego certyfikaty nie dają żadnego prawa do tego terenu."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-28",
+        "who": "Anglia",
+        "initials": "AN",
+        "category": "Przyroda",
+        "hype": 3,
+        "title": "Rekord świata w wyścigu ślimaków to 2 minuty na 33 cm. Ustanowił go ślimak Archie",
+        "summary": "W angielskiej wiosce Congham od 1967 r. odbywają się mistrzostwa świata w wyścigach ślimaków. Rekord od 1995 r. należy do Archiego.",
+        "body": [
+          "Wyścigi ślimaków to zabawa, w której zwykle startują ślimaki ogrodowe. Takich zawodów jest na świecie sporo, ale większość odbywa się w Wielkiej Brytanii.",
+          "Mistrzostwa świata odbywają się co roku w lipcu w Congham w hrabstwie Norfolk, od 1967 r. Ślimaki ruszają ze środka okrągłego toru o średnicy 33 cm. Rekord Guinnessa należy do ślimaka Archie, trenowanego przez Carla Bramhama, który w 1995 r. dotarł do mety w 2 minuty."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Snail_racing"
+          },
+          {
+            "name": "Guinness World Records",
+            "url": "https://guinnessworldrecords.com/world-records/70393-fastest-snail-racing"
+          }
+        ],
+        "insta": {
+          "tytul": "Najszybszy ślimak świata pokonał 33 cm w 2 minuty",
+          "opis": "Nazywał się Archie i ten rekord trzyma od 1995 r. Mistrzostwa w wyścigach ślimaków są w Anglii co roku."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Melb_cup_07_041.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Melb_cup_07_041.jpg",
+          "credit": "Simon Jardine / Wikimedia Commons, CC BY 2.0",
+          "alt": "Ślimaki na torze podczas wyścigu",
+          "caption": "Wyścig ślimaków, zdjęcie z artykułu Wikipedii o wyścigach ślimaków."
+        },
+        "caption": {
+          "credit": "Simon Jardine / Wikimedia Commons",
+          "text": "Zdjęcie pochodzi z artykułu Wikipedii o wyścigach ślimaków i pokazuje ślimaki na torze. Tak wyglądają zawody, w których Archie ustanowił rekord."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-28",
+        "who": "Europa",
+        "initials": "EU",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Dawniej w Europie sąsiadów zawstydzano „kocią muzyką”: tłum walił w garnki pod ich domem",
+        "summary": "Zwyczaj nazywany charivari polegał na hałaśliwej, prześmiewczej paradzie, która miała publicznie zawstydzić członka społeczności.",
+        "body": [
+          "Charivari, w Anglii zwane też skimmington, to dawny zwyczaj z Europy i Ameryki Północnej. Mieszkańcy urządzali prześmiewczą paradę i fałszywą serenadę, by zawstydzić kogoś ze swojej społeczności.",
+          "Tłum starał się narobić jak najwięcej hałasu, bijąc w garnki, patelnie i wszystko, co było pod ręką, dlatego takie parady nazywano „szorstką muzyką”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Charivari"
+          },
+          {
+            "name": "Gynocentrism and its Cultural Origins",
+            "url": "https://gynocentrism.com/2015/12/02/stang-riding-as-punishment-for-male-victims-of-intimate-partner-violence/"
+          }
+        ],
+        "insta": {
+          "tytul": "Kiedyś sąsiadów zawstydzało się waleniem w garnki pod ich domem",
+          "opis": "Ten zwyczaj nazywał się charivari. Cała wioska robiła hałaśliwą paradę i fałszywą serenadę."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/William_Hogarth._Hudibras_Encounters_the_Skimmington.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:William_Hogarth._Hudibras_Encounters_the_Skimmington.jpg",
+          "credit": "William Hogarth / Wikimedia Commons, Public domain",
+          "alt": "Rycina przedstawiająca hałaśliwy tłum na ulicy podczas parady skimmington",
+          "caption": "Rycina Williama Hogartha pokazująca paradę skimmington, czyli angielską odmianę charivari."
+        },
+        "caption": {
+          "credit": "William Hogarth / Wikimedia Commons",
+          "text": "Rycina Williama Hogartha pokazuje paradę skimmington, czyli angielską wersję charivari. Widać hałaśliwy tłum na ulicy."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-28",
+        "who": "Koniki morskie",
+        "initials": "KM",
+        "category": "Przyroda",
+        "hype": 4,
+        "title": "U koników morskich w ciążę zachodzi samiec. Rodzi nawet 1000 młodych naraz",
+        "summary": "Samica składa jaja do torby lęgowej samca, a on nosi je przez kilka tygodni i rodzi w pełni ukształtowane młode.",
+        "body": [
+          "U niemal wszystkich zwierząt rodzących żywe młode nosi je samica. Wyjątkiem są ryby z rodziny igliczniowatych: koniki morskie, iglicznie i smoki morskie, u których robi to samiec.",
+          "Po zalotach, które mogą trwać godzinami albo dniami, samica przekazuje dojrzałe jaja do torby lęgowej samca, gdzie zostają zapłodnione. Ciąża trwa zwykle od dwóch do czterech tygodni, a samiec wypuszcza do wody od kilkudziesięciu do nawet 1000 młodych. Dorosłości dożywa ok. 0,5 proc. z nich."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Male_pregnancy"
+          },
+          {
+            "name": "NOAA National Ocean Service",
+            "url": "https://oceanservice.noaa.gov/facts/seahorse.html"
+          }
+        ],
+        "insta": {
+          "tytul": "U koników morskich w ciąży chodzi tata",
+          "opis": "Samica wkłada jaja do jego torby, a on po 2–4 tygodniach rodzi nawet 1000 maluchów."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Tehotny_morsky_konik.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Tehotny_morsky_konik.jpg",
+          "credit": "Jaro Nemčok / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Samiec konika morskiego z wyraźnie powiększoną torbą lęgową",
+          "caption": "Ciężarny samiec konika morskiego z wypełnioną torbą lęgową."
+        },
+        "caption": {
+          "credit": "Jaro Nemčok / Wikimedia Commons",
+          "text": "Zdjęcie pokazuje ciężarnego samca konika morskiego. Powiększona część ciała to torba lęgowa, w której rozwijają się młode."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-28",
