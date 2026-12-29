@@ -1,5 +1,20 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-29": {
+  "luz": [
+   "artykuly/2026-12-29/drwal-rebajlo-ocenia-pierwsze-odcinki-serialu-harry-potter-od-hbo.html",
+   "artykuly/2026-12-29/kalach-zrobil-wlasnego-moda-na-polske-do-hearts-of-iron-4-i-wrzucil.html",
+   "artykuly/2026-12-29/blowek-znowu-kupil-rzeczy-z-reklam-ai-to-juz-piata-czesc-serii.html",
+   "artykuly/2026-12-29/gameranx-wybral-10-najgorszych-gier-2026-roku-widzowie-bronia-czesci.html",
+   "artykuly/2026-12-29/kordian-cieslik-wrzucil-godzinna-skladanke-swoich-hitow-na-sylwestra.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-29/w-hiszpanskiej-wsi-przez-lata-zrzucano-koze-z-dzwonnicy-kosciola.html",
+   "artykuly/2026-12-29/zachowania-jednoplciowe-zaobserwowano-u-setek-gatunkow-od-lososi.html",
+   "artykuly/2026-12-29/slaby-palkarz-bob-lemon-zostal-miotaczem-dzieki-kolegom-z-wojska.html",
+   "artykuly/2026-12-29/michael-praetorius-rozpisal-jedna-kolede-na-od-2-do-nawet-20-glosow.html"
+  ]
+ },
  "2026-12-28": {
   "luz": [
    "artykuly/2026-12-28/arkadikuss-o-filmie-halo-i-serialu-warcraft-xbox-rozszerza-wspolprace.html",

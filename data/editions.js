@@ -1,5 +1,395 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-28",
+        "who": "DRWAL Rębajło",
+        "initials": "DR",
+        "category": "Seriale",
+        "hype": 3,
+        "title": "Drwal Rębajło ocenia pierwsze odcinki serialu „Harry Potter” od HBO. Pyta, czy to „slop”",
+        "summary": "Drwal Rębajło wrzucił film „Czy serial HARRY POTTER to SLOP?” o dwóch pierwszych odcinkach nowej adaptacji HBO. Serial zadebiutował w HBO Max w pierwszy dzień świąt, a widzowie w komentarzach są wyraźnie podzieleni.",
+        "body": [
+          "Drwal Rębajło opublikował 28 grudnia wieczorem ponad 20-minutowy film „Czy serial HARRY POTTER to SLOP?”. To jego komentarz do serialowej wersji przygód Harry'ego Pottera, którą HBO pokazało kilka dni wcześniej.",
+          "Według Telepolis serial zadebiutował w HBO Max w piątek 25 grudnia o 9:00 czasu polskiego, od razu dwoma odcinkami. Kolejne sześć ma się pojawiać w niedziele, począwszy od 3 stycznia 2027 r. W rolę Harry'ego wcielił się Dominic McLaughlin, a Dumbledore'a gra John Lithgow.",
+          "W komentarzach pod filmem widać spór. Część widzów pisze, że jest pozytywnie zaskoczona, i chwali wierność książce oraz rozbudowany wątek na Privet Drive. Inni krytykują tempo i niektóre decyzje obsadowe. Kilka osób przypomina, że serial ma znacznie więcej czasu niż filmy, więc może pokazać sceny pominięte w kinie.",
+          "Około 6:15 rano 29 grudnia film miał blisko 40 tys. wyświetleń, ponad tysiąc polubień i ok. 220 komentarzy."
+        ],
+        "sources": [
+          {
+            "name": "DRWAL Rębajło / YouTube",
+            "url": "https://www.youtube.com/watch?v=CragAMYMAeQ",
+            "origin": true
+          },
+          {
+            "name": "Telepolis",
+            "url": "https://www.telepolis.pl/rozrywka/telewizja-i-vod/harry-potter-hbo-max-2-pierwsze-odcinki-harmonogram"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=CragAMYMAeQ",
+        "caption": {
+          "credit": "DRWAL Rębajło / YouTube",
+          "text": "Miniatura filmu, w którym Drwal rozkłada na części dwa pierwsze odcinki serialu HBO. To jeden z pierwszych dużych polskich komentarzy do nowej adaptacji."
+        },
+        "insta": {
+          "tytul": "Drwal obejrzał nowego Harry'ego Pottera od HBO i pyta, czy to slop",
+          "opis": "Dwa pierwsze odcinki wyszły w święta. W komentarzach pod jego filmem widzowie kłócą się, czy serial broni się lepiej niż filmy."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/CragAMYMAeQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/CragAMYMAeQ/hqdefault.jpg",
+          "credit": "DRWAL Rębajło / YouTube",
+          "href": "https://www.youtube.com/watch?v=CragAMYMAeQ",
+          "alt": "Miniatura filmu Drwala Rębajło o serialu Harry Potter",
+          "caption": "Kadr z filmu „Czy serial HARRY POTTER to SLOP?”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-28",
+        "who": "Kałach",
+        "initials": "KA",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Kałach zrobił własnego moda na Polskę do Hearts of Iron 4 i wrzucił go na Steam",
+        "summary": "Kałach pokazał w nowym filmie modyfikację do Hearts of Iron 4, którą sam przygotował dla Polski. Link do niej dał w opisie, na Warsztacie Steam.",
+        "body": [
+          "Kałach opublikował 28 grudnia film „ZROBIŁEM WŁASNEGO MODA NA POLSKĘ W HEARTS OF IRON 4!”. Trwa prawie 40 minut, a w opisie jest link do modyfikacji na Warsztacie Steam, więc widzowie mogą ją pobrać sami.",
+          "Hearts of Iron 4 to strategia o II wojnie światowej, w której gra się wybranym państwem. Mody często dodają krajom nowe ścieżki rozwoju i wydarzenia.",
+          "W komentarzach widzowie podsuwają kolejne pomysły na drzewka dla Polski, a część pisze, że sama pracuje nad podobnymi modami. Wiele osób żartuje też z pomocnika AI, który pojawia się w filmie.",
+          "Około 6:15 rano 29 grudnia film miał ok. 34 tys. wyświetleń i ponad 1,7 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "Kałach / YouTube",
+            "url": "https://www.youtube.com/watch?v=w_l8MDdvSDw",
+            "origin": true
+          },
+          {
+            "name": "Warsztat Steam",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864288917"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=w_l8MDdvSDw",
+        "caption": {
+          "credit": "Kałach / YouTube",
+          "text": "Miniatura filmu, w którym Kałach pokazuje swoją modyfikację. Sam mod jest podlinkowany w opisie filmu."
+        },
+        "insta": {
+          "tytul": "Kałach zrobił własnego moda na Polskę do Hearts of Iron 4",
+          "opis": "Mod jest już na Steamie, link dał w opisie filmu. Widzowie od razu zaczęli podsyłać pomysły na kolejne ścieżki."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/w_l8MDdvSDw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/w_l8MDdvSDw/hqdefault.jpg",
+          "credit": "Kałach / YouTube",
+          "href": "https://www.youtube.com/watch?v=w_l8MDdvSDw",
+          "alt": "Miniatura filmu Kałacha o modzie do Hearts of Iron 4",
+          "caption": "Kadr z filmu Kałacha o własnym modzie."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-28",
+        "who": "Blowek",
+        "initials": "BL",
+        "category": "Lifestyle",
+        "hype": 2,
+        "title": "Blowek znowu kupił rzeczy z reklam AI. To już piąta część serii",
+        "summary": "Blowek wrzucił piąty odcinek serii, w której zamawia produkty z reklam generowanych przez AI i sprawdza, czy to w ogóle działa. Film ma ponad 100 tys. wyświetleń.",
+        "body": [
+          "Blowek opublikował 28 grudnia film „KUPIŁEM WSZYSTKO z REKLAM AI 5”. W opisie pisze, że poprzednie części bardzo się widzom spodobały, więc wraca z kolejnymi rzeczami prosto z reklam AI, by sprawdzić, czy mają sens, czy to znów ściema.",
+          "Pod filmem część widzów pisze, że reklamy AI powinny być zakazane, a inni opowiadają, jak ich bliscy dają się nabrać na takie filmiki z produktami.",
+          "Około 6:15 rano 29 grudnia film miał ponad 102 tys. wyświetleń i ok. 2,2 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "Blowek / YouTube",
+            "url": "https://www.youtube.com/watch?v=-2k8AXJXqWc",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=-2k8AXJXqWc",
+        "caption": {
+          "credit": "Blowek / YouTube",
+          "text": "Miniatura piątego odcinka serii o zakupach z reklam AI. Blowek sprawdza w nim, co faktycznie przychodzi po zamówieniu."
+        },
+        "insta": {
+          "tytul": "Blowek znowu zamówił rzeczy z reklam AI. To już piąta część",
+          "opis": "Sprawdza, co przychodzi naprawdę, a co jest ściemą. W komentarzach ludzie piszą, że ich rodzice też się na to łapią."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/-2k8AXJXqWc/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/-2k8AXJXqWc/hqdefault.jpg",
+          "credit": "Blowek / YouTube",
+          "href": "https://www.youtube.com/watch?v=-2k8AXJXqWc",
+          "alt": "Miniatura filmu Blowka o produktach z reklam AI",
+          "caption": "Kadr z filmu „KUPIŁEM WSZYSTKO z REKLAM AI 5”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-28",
+        "who": "gameranx",
+        "initials": "GX",
+        "category": "Gry",
+        "hype": 2,
+        "title": "gameranx wybrał 10 najgorszych gier 2026 roku. Widzowie bronią części z nich",
+        "summary": "Kanał gameranx podsumował rok listą dziesięciu gier, które jego zdaniem zawiodły w 2026. Film ma prawie 300 tys. wyświetleń, a w komentarzach trwa spór o kilka pozycji.",
+        "body": [
+          "gameranx opublikował 28 grudnia film „10 Games That SUCKED in 2026”, ok. 20-minutowe zestawienie najsłabszych według kanału gier tego roku, z dodatkową pozycją bonusową na końcu.",
+          "W komentarzach kilku widzów broni gry Wicked Seed, pisząc, że ma dobrą walkę i jest rozwijana przez małe studio. Inni dorzucają tytuły, których ich zdaniem zabrakło, a część ostrzega, że w kolejnych latach przybędzie słabych gier robionych przez AI.",
+          "Około 6:15 rano 29 grudnia film miał ok. 294 tys. wyświetleń i ponad 500 komentarzy."
+        ],
+        "sources": [
+          {
+            "name": "gameranx / YouTube",
+            "url": "https://www.youtube.com/watch?v=X36xvrJz-Og",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=X36xvrJz-Og",
+        "caption": {
+          "credit": "gameranx / YouTube",
+          "text": "Miniatura rocznego zestawienia najsłabszych gier według gameranx. Lista wywołała pod filmem dyskusję o kilku tytułach."
+        },
+        "insta": {
+          "tytul": "gameranx wybrał 10 najgorszych gier 2026 roku",
+          "opis": "Pod filmem od razu spór: część widzów broni gier z listy, inni dorzucają swoje typy."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/X36xvrJz-Og/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/X36xvrJz-Og/hqdefault.jpg",
+          "credit": "gameranx / YouTube",
+          "href": "https://www.youtube.com/watch?v=X36xvrJz-Og",
+          "alt": "Miniatura filmu gameranx o najgorszych grach 2026",
+          "caption": "Kadr z filmu „10 Games That SUCKED in 2026”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-28",
+        "who": "Kordian Cieślik",
+        "initials": "KC",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Kordian Cieślik wrzucił godzinną składankę swoich hitów na Sylwestra",
+        "summary": "Góralski wokalista Kordian Cieślik opublikował ponad godzinny mix tanecznych przebojów na powitanie 2027 roku. Pisze, że to propozycja na Sylwestra i domówki.",
+        "body": [
+          "Kordian Cieślik opublikował 28 grudnia film „KORDIAN NA SYLWESTRA 2026 – GODZINA NAJWIĘKSZYCH HITÓW DO TAŃCA!”. Nagranie trwa ponad 63 minuty.",
+          "W opisie zachęca, by przywitać Nowy Rok 2027 przy jego najpopularniejszych utworach, i zapowiada składankę tanecznych hitów z góralskim klimatem na Sylwestra, domówkę i zabawę do rana.",
+          "Około 6:15 rano 29 grudnia nagranie miało ok. 2,7 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Kordian Cieślik / YouTube",
+            "url": "https://www.youtube.com/watch?v=XKX_L_9QpHA",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=XKX_L_9QpHA",
+        "caption": {
+          "credit": "Kordian Cieślik / YouTube",
+          "text": "Miniatura sylwestrowej składanki Kordiana. Wokalista zebrał w niej swoje taneczne utwory w jedną godzinę."
+        },
+        "ig": [
+          "kordian.cieslik"
+        ],
+        "insta": {
+          "tytul": "Kordian zrobił godzinną składankę swoich hitów na Sylwestra",
+          "opis": "Ponad godzina góralskich tanecznych kawałków, specjalnie na powitanie 2027 🎆"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/XKX_L_9QpHA/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/XKX_L_9QpHA/hqdefault.jpg",
+          "credit": "Kordian Cieślik / YouTube",
+          "href": "https://www.youtube.com/watch?v=XKX_L_9QpHA",
+          "alt": "Miniatura sylwestrowej składanki Kordiana Cieślika",
+          "caption": "Kadr z sylwestrowej składanki Kordiana."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-29",
+        "who": "Hiszpania",
+        "initials": "ES",
+        "category": "Tradycje",
+        "hype": 3,
+        "title": "W hiszpańskiej wsi przez lata zrzucano kozę z dzwonnicy kościoła i łapano ją w płachtę",
+        "summary": "W Manganeses de la Polvorosa podczas święta ku czci św. Wincentego żywą kozę zrzucano z wieży kościoła. Mieszkańcy na dole próbowali złapać ją w rozciągnięte prześcieradło.",
+        "body": [
+          "Święto „Salto de la cabra” odbywało się w miasteczku Manganeses de la Polvorosa w prowincji Zamora co roku w czwartą niedzielę stycznia, w dzień wspomnienia św. Wincentego.",
+          "Zwyczaj budził protesty obrońców zwierząt. W 2000 r. The Guardian opisywał, jak władze zabroniły mieszkańcom zrzucania kozy i święto zostało „zepsute”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Goat_throwing"
+          },
+          {
+            "name": "theguardian.com",
+            "url": "https://www.theguardian.com/world/2000/jan/24/2"
+          }
+        ],
+        "insta": {
+          "tytul": "W jednej hiszpańskiej wsi kozę zrzucano z wieży kościoła",
+          "opis": "Na dole ludzie łapali ją w płachtę. Tak wyglądało tam święto św. Wincentego, aż władze tego zakazały."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Manganeses_iglesia.JPG",
+          "href": "https://commons.wikimedia.org/wiki/File:Manganeses_iglesia.JPG",
+          "credit": "Arubiod / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Kościół z wieżą w Manganeses de la Polvorosa",
+          "caption": "Kościół w Manganeses de la Polvorosa, z którego wieży zrzucano kozę."
+        },
+        "caption": {
+          "credit": "Arubiod / Wikimedia Commons",
+          "text": "Kościół w Manganeses de la Polvorosa, z którego wieży zrzucano kozę. To tu co roku w styczniu odbywało się święto."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-29",
+        "who": "Przyroda",
+        "initials": "PR",
+        "category": "Zwierzęta",
+        "hype": 3,
+        "title": "Zachowania jednopłciowe zaobserwowano u setek gatunków, od łososi i mew po ważki",
+        "summary": "Biolog Bruce Bagemihl opisał w książce z 1999 r. setki gatunków, u których obserwowano jednopłciowe zaloty, pary albo wspólne wychowywanie młodych.",
+        "body": [
+          "Lista zwierząt z takimi zachowaniami opiera się w dużej mierze na książce „Biological Exuberance” Bruce'a Bagemihla z 1999 r. Obejmuje m.in. ryby, ptaki, ssaki i owady.",
+          "Bagemihl pisał, że naukowcy długo pomijali takie obserwacje z powodu uprzedzeń. Dziś temat bada się szerzej, np. w pracach o ewolucji takich zachowań u ssaków."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/List_of_animals_displaying_homosexual_behavior"
+          },
+          {
+            "name": "ncbi.nlm.nih.gov",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10547684"
+          }
+        ],
+        "insta": {
+          "tytul": "Jednopłciowe pary w naturze? Od łososi po ważki, setki gatunków",
+          "opis": "Biolog Bruce Bagemihl zebrał je w książce z 1999 r. Długo nikt nie chciał tego oficjalnie opisywać."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Manchot_01.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Manchot_01.jpg",
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Pingwiny",
+          "caption": "Pingwiny, jeden z gatunków, u których obserwowano jednopłciowe pary."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Pingwiny to jeden z gatunków, u których obserwowano jednopłciowe pary. Zdjęcie pokazuje parę ptaków w naturze."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-29",
+        "who": "Bob Lemon",
+        "initials": "BL",
+        "category": "Sport",
+        "hype": 2,
+        "title": "Słaby pałkarz Bob Lemon został miotaczem dzięki kolegom z wojska. Trafił do Galerii Sław",
+        "summary": "Bob Lemon w MLB słabo odbijał, ale gracze, z którymi grał w czasie II wojny światowej, polecili go jako miotacza. Jako pitcher Cleveland Indians trafił w 1976 r. do Hall of Fame.",
+        "body": [
+          "Lemon całą zawodową karierę spędził w organizacji Cleveland Indians. Jako odbijający był poniżej średniej, więc gdy koledzy z wojskowych drużyn chwalili jego rzuty, przestawiono go na pozycję miotacza.",
+          "Okazało się to strzałem w dziesiątkę: w 1976 r. wybrano go do National Baseball Hall of Fame. Później był też menedżerem drużyn MLB."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Bob_Lemon"
+          },
+          {
+            "name": "sabr.org",
+            "url": "https://sabr.org/bioproj/person/bob-lemon/"
+          }
+        ],
+        "insta": {
+          "tytul": "Słabo odbijał, więc koledzy z wojska kazali mu rzucać. Trafił do Galerii Sław",
+          "opis": "Bob Lemon jako miotacz Cleveland Indians w 1976 r. dostał miejsce w baseballowym Hall of Fame."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/BobLemonCLE.png",
+          "href": "https://commons.wikimedia.org/wiki/File:BobLemonCLE.png",
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Bob Lemon w stroju Cleveland Indians",
+          "caption": "Bob Lemon jako zawodnik Cleveland Indians."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Bob Lemon w stroju Cleveland Indians, klubu, w którym spędził całą karierę. Jako miotacz tej drużyny trafił do Hall of Fame."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-29",
+        "who": "Kolędy",
+        "initials": "KO",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Michael Praetorius rozpisał jedną kolędę na od 2 do nawet 20 głosów",
+        "summary": "Kompozytor Michael Praetorius kilka razy opracował kolędę „In dulci jubilo”. Wydane wersje są przeznaczone dla od dwóch do dwudziestu głosów.",
+        "body": [
+          "Praetorius publikował swoje opracowania w zbiorze „Musae Sioniae”, wydawanym w 9 tomach w latach 1607–1619. Wersja na podwójny chór ukazała się w drugiej części w 1607 r.",
+          "„In dulci jubilo” („W słodkiej radości”) to stara kolęda, którą przez wieki opracowywało wielu kompozytorów."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/In_dulci_jubilo_(Praetorius)"
+          },
+          {
+            "name": "hyperion-records.co.uk",
+            "url": "https://www.hyperion-records.co.uk/dw.asp?dc=W22070_GBLLH2062718"
+          }
+        ],
+        "insta": {
+          "tytul": "Jedną kolędę rozpisał na nawet 20 głosów naraz",
+          "opis": "Michael Praetorius opracował „In dulci jubilo” w kilku wersjach, od duetu po wielki chór."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Michael_Praetorius_Partitur.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Michael_Praetorius_Partitur.png",
+          "credit": "nieznany autor / Wikimedia Commons, Public domain",
+          "alt": "Stara partytura Michaela Praetoriusa",
+          "caption": "Partytura Michaela Praetoriusa."
+        },
+        "caption": {
+          "credit": "nieznany autor / Wikimedia Commons",
+          "text": "Stara partytura Michaela Praetoriusa. Kompozytor wydawał swoje opracowania kolęd w zbiorze „Musae Sioniae”."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-28": {
     "date": "2026-12-28",
     "ryby": [],
