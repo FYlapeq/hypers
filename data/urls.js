@@ -2,6 +2,9 @@
 window.HYPERS_URLS = {
  "2026-12-29": {
   "luz": [
+   "artykuly/2026-12-29/arkadikuss-o-wecie-dla-druku-3003-i-ustawie-o-weryfikacji-wieku.html",
+   "artykuly/2026-12-29/ishowspeed-wrocil-do-malezji-po-dwoch-latach-stream-ma-prawie-10-mln.html",
+   "artykuly/2026-12-29/bonus-rpk-i-okekel-wydali-remix-mrowek-to-ostatni-numer-z-plyty.html",
    "artykuly/2026-12-29/drwal-rebajlo-ocenia-pierwsze-odcinki-serialu-harry-potter-od-hbo.html",
    "artykuly/2026-12-29/kalach-zrobil-wlasnego-moda-na-polske-do-hearts-of-iron-4-i-wrzucil.html",
    "artykuly/2026-12-29/blowek-znowu-kupil-rzeczy-z-reklam-ai-to-juz-piata-czesc-serii.html",
@@ -9,6 +12,11 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-29/kordian-cieslik-wrzucil-godzinna-skladanke-swoich-hitow-na-sylwestra.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-29/papiez-leon-x-mial-bialego-slonia-hanno-po-jego-smierci-zamowiono-dla.html",
+   "artykuly/2026-12-29/w-1932-r-australijskie-wojsko-z-karabinami-maszynowymi-ruszylo-na-emu.html",
+   "artykuly/2026-12-29/istnieja-roboty-ktore-zamiast-nog-czy-kol-jezdza-balansujac-na-jednej.html",
+   "artykuly/2026-12-29/obraz-jozefa-brandta-z-pochodem-kozakow-sprzedano-w-2011-r-za-ponad.html",
+   "artykuly/2026-12-29/na-wojnach-kobiety-przebieraly-sie-za-mezczyzn-zeby-walczyc.html",
    "artykuly/2026-12-29/w-hiszpanskiej-wsi-przez-lata-zrzucano-koze-z-dzwonnicy-kosciola.html",
    "artykuly/2026-12-29/zachowania-jednoplciowe-zaobserwowano-u-setek-gatunkow-od-lososi.html",
    "artykuly/2026-12-29/slaby-palkarz-bob-lemon-zostal-miotaczem-dzieki-kolegom-z-wojska.html",

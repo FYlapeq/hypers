@@ -6,6 +6,167 @@ window.HYPERS_EDITIONS = {
     "luz": [
       {
         "region": "pl",
+        "published": "2026-12-29",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Internet i prawo",
+        "hype": 3,
+        "title": "Arkadikuss o wecie dla „druku 3003” i ustawie o weryfikacji wieku. „Co się dzieje z internetem?”",
+        "summary": "Arkadikuss wrzucił 16-minutowy materiał o dwóch sprawach, które dotyczą internetu: wecie prezydenta dla ustawy o środkach ograniczających i ustawie o weryfikacji wieku, którą przyjął Sejm.",
+        "body": [
+          "Arkadikuss opublikował 29 grudnia film „Weto dla druku 3003, a Sejm uchwala WERYFIKACJĘ wieku – co się dzieje z internetem?”. Materiał trwa około 16 minut i łączy dwie grudniowe decyzje dotyczące sieci.",
+          "Pierwsza to weto prezydenta Karola Nawrockiego z 22 grudnia dla ustawy o środkach ograniczających (druk nr 3003). Według opisu w RMF24 ustawa miała wprowadzić jednolite zasady nakładania sankcji, m.in. na osoby i firmy wspierające państwa objęte unijnymi ograniczeniami albo biorące udział w zagranicznej manipulacji informacją. Prezydent uzasadniał weto tym, że walka z dezinformacją nie może być walką z wolnością słowa, a minister spraw wewnętrznych mógłby nakładać sankcje finansowe bez wcześniejszej kontroli sądu. Zwolennicy ustawy przekonywali, że to narzędzie przeciw działaniom Rosji.",
+          "Druga sprawa to ustawa o ochronie małoletnich przed dostępem do treści pornograficznych w internecie, przyjęta przez Sejm 18 grudnia (419 posłów za, nikt przeciw, 8 wstrzymało się). Serwisy z takimi treściami mają skutecznie weryfikować wiek, zamiast pytać o kliknięcie „mam 18 lat”. Nadzór ma prowadzić Prezes UKE, a za brak weryfikacji grożą kary do 1 mln zł. Minister cyfryzacji Krzysztof Gawkowski mówi o końcu bezkarności takich serwisów, a w dyskusji pojawiają się pytania o prywatność dorosłych użytkowników. Ustawa trafiła do Senatu.",
+          "Pod filmem widzowie dyskutują głównie o prywatności i wolności słowa. Część pisze, że już teraz korzysta z VPN przez weryfikację wieku na niektórych platformach, inni zwracają uwagę, że w Sejmie nikt nie głosował przeciw ustawie."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=WEoTzKM-MYc",
+            "origin": true
+          },
+          {
+            "name": "RMF24",
+            "url": "https://www.rmf24.pl/fakty/polityka/news-prezydent-karol-nawrocki-zawetowal-dwie-kolejne-ustawy,nIdn,1031377"
+          },
+          {
+            "name": "Niedziela",
+            "url": "https://www.niedziela.pl/artykul/131150/Prezydent-zawetowal-ustawe-o-srodkach-ograniczajacych-okreslana-mianem-druku-3003"
+          },
+          {
+            "name": "Onet / PAP",
+            "url": "https://wiadomosci.onet.pl/kraj/internet-pod-nadzorem-sejm-za-weryfikacja-wieku-przy-tresciach-18/14rqj74"
+          },
+          {
+            "name": "dobreprogramy",
+            "url": "https://www.dobreprogramy.pl/koniec-z-klikaniem-mam-18-lat-sejm-zmienia-zasady-dostepu-do-pornografii,7363026756651424a"
+          },
+          {
+            "name": "CyberDefence24",
+            "url": "https://cyberdefence24.pl/polityka-i-prawo/dostep-do-pornografii-na-nowych-zasadach-sejm-przyjal-ustawe"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=WEoTzKM-MYc",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu Arkadikussa, w którym zestawia weto dla druku 3003 z ustawą o weryfikacji wieku. Obie decyzje zapadły w grudniu i obie dotyczą tego, jak państwo ma pilnować treści w sieci."
+        },
+        "ig": [
+          "arkadikuss"
+        ],
+        "insta": {
+          "tytul": "Arkadikuss o wecie dla druku 3003 i weryfikacji wieku w necie",
+          "opis": "Prezydent zawetował ustawę o sankcjach, a Sejm przyjął obowiązkową weryfikację wieku na stronach 18+. Ustawa czeka teraz na Senat."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/WEoTzKM-MYc/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/WEoTzKM-MYc/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=WEoTzKM-MYc",
+          "alt": "Miniatura filmu Arkadikussa o wecie dla druku 3003 i weryfikacji wieku",
+          "caption": "Kadr z filmu Arkadikussa o grudniowych zmianach w prawie dotyczących internetu."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-29",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Podróże",
+        "hype": 4,
+        "title": "IShowSpeed wrócił do Malezji po dwóch latach. Stream ma prawie 10 mln wyświetleń",
+        "summary": "Kolejny przystanek drugiej części azjatyckiej trasy IShowSpeeda to Malezja. Ponad czterogodzinny stream z tego kraju w kilka godzin zebrał blisko 10 mln wyświetleń.",
+        "body": [
+          "IShowSpeed opublikował 29 grudnia ponad czterogodzinny zapis streamu „irl stream in Malaysia”. O godz. 14:16 film miał ok. 9,8 mln wyświetleń i ponad 150 tys. polubień. Tego samego dnia wrzucił też shorta „I BEAT A WORLD RECORD IN MALAYSIA” (ok. 2,6 mln wyświetleń o tej samej godzinie), w którym sam pisze o pobiciu rekordu świata.",
+          "Malay Mail już 26 grudnia informował, że Speed zapowiedział stream w Malezji na 29 grudnia w południe czasu lokalnego. Poprzednio streamer odwiedził Kuala Lumpur we wrześniu 2024 roku. Malezja to część drugiej odsłony jego azjatyckiej trasy, która ruszyła 7 grudnia; wcześniej był m.in. w Singapurze.",
+          "Widzowie w komentarzach chwalą, że tym razem Speed zobaczył dużo więcej z kraju niż dwa lata temu, i dziwią się, skąd ma tyle energii, skoro co kilka dni jest w innym państwie."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube",
+            "url": "https://www.youtube.com/watch?v=QmMJgqAf_vk",
+            "origin": true
+          },
+          {
+            "name": "IShowSpeed / YouTube (short)",
+            "url": "https://www.youtube.com/shorts/l4Oy-KcjRSc",
+            "origin": true
+          },
+          {
+            "name": "Malay Mail",
+            "url": "https://www.malaymail.com/news/showbiz/2026/12/26/american-youtuber-ishowspeed-sets-malaysia-livestream-for-dec-29-at-noon/248570"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=QmMJgqAf_vk",
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "Miniatura zapisu streamu z Malezji. To kolejny przystanek azjatyckiej trasy Speeda i jego drugi raz w tym kraju po wizycie z 2024 roku."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "insta": {
+          "tytul": "Speed znowu w Malezji i prawie 10 mln wyświetleń w kilka godzin",
+          "opis": "Ponad 4 godziny streamu z kolejnego przystanku trasy po Azji. Ludzie w komentarzach piszą, że to dużo lepsza wizyta niż ta z 2024 roku 🇲🇾"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/QmMJgqAf_vk/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/QmMJgqAf_vk/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/watch?v=QmMJgqAf_vk",
+          "alt": "Miniatura streamu IShowSpeeda z Malezji",
+          "caption": "Kadr ze streamu IShowSpeeda w Malezji."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-29",
+        "who": "Bonus RPK",
+        "initials": "BR",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Bonus RPK i Okekel wydali remix „Mrówek”. To ostatni numer z płyty „Ambitny Twórca”",
+        "summary": "Bonus RPK opublikował „Mrówki RMX” z gościnnym udziałem Okekela. Według opisu to ostatni utwór z albumu „Ambitny Twórca”.",
+        "body": [
+          "29 grudnia na kanale Bonusa RPK pojawił się klip „Bonus RPK ft. Okekel - MRÓWKI RMX”. W opisie wytwórnia Ciemna Strefa przedstawia go jako ostatni utwór z płyty „Ambitny Twórca”.",
+          "Za remix odpowiadają Kalifek i Spat, miks zrobił Wowo, a mastering DJ Deszczu Strugi. Tekst napisali Bonus RPK i Okekel. Numer jest już też w serwisach streamingowych."
+        ],
+        "sources": [
+          {
+            "name": "Bonus RPK / YouTube",
+            "url": "https://www.youtube.com/shorts/TRVCGBnzPtE",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/TRVCGBnzPtE",
+        "caption": {
+          "credit": "Bonus RPK / YouTube",
+          "text": "Miniatura klipu „Mrówki RMX”, w którym Bonus RPK nagrał nową wersję numeru z Okekelem. Utwór zamyka wydawnictwo „Ambitny Twórca”."
+        },
+        "ig": [
+          "bonusrpk_official"
+        ],
+        "insta": {
+          "tytul": "Bonus RPK i Okekel wrzucili remix „Mrówek”",
+          "opis": "To ostatni numer z płyty „Ambitny Twórca”. Za bit odpowiadają Kalifek i Spat."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/TRVCGBnzPtE/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/TRVCGBnzPtE/hqdefault.jpg",
+          "credit": "Bonus RPK / YouTube",
+          "href": "https://www.youtube.com/shorts/TRVCGBnzPtE",
+          "alt": "Miniatura klipu Mrówki RMX Bonusa RPK i Okekela",
+          "caption": "Kadr z klipu „Mrówki RMX”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
         "published": "2026-12-28",
         "who": "DRWAL Rębajło",
         "initials": "DR",
@@ -224,6 +385,211 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-29",
+        "who": "Watykan",
+        "initials": "HA",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Papież Leon X miał białego słonia Hanno. Po jego śmierci zamówiono dla niego fresk",
+        "summary": "Król Portugalii Manuel I podarował papieżowi Leonowi X słonia, który w 1514 r. dotarł do Rzymu i szybko stał się ulubieńcem papieża.",
+        "body": [
+          "Hanno był młodym słoniem indyjskim, opisywanym jako biały albo bardzo jasny. Do Rzymu przywiózł go w 1514 r. portugalski poseł jako prezent króla Manuela I dla Leona X z okazji początku pontyfikatu. Miał wtedy ok. czterech lat.",
+          "Słoń zachorował i zmarł po kuracji, którą zalecili mu lekarze. Papież mocno go opłakiwał: Hanno został pochowany w ogrodach Belwederu, a ku jego pamięci powstał fresk z epitafium. Fresk się nie zachował, ale przetrwały rysunki słonia przypisywane Rafaelowi lub jego warsztatowi."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Hanno_(elephant)"
+          },
+          {
+            "name": "Linda Hall Library",
+            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hanno-the-elephant/"
+          }
+        ],
+        "insta": {
+          "tytul": "Papież miał swojego słonia. Nazywał się Hanno",
+          "opis": "Dostał go od króla Portugalii w 1514 r. Kiedy słoń zmarł, papież kazał go pochować w Watykanie i upamiętnić freskiem."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Hanno.RaffaelWerkstatt1516.Berlin.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Hanno.RaffaelWerkstatt1516.Berlin.jpg",
+          "credit": "Raffael (Schule) / Wikimedia Commons, Public domain",
+          "alt": "Rysunek słonia Hanno z warsztatu Rafaela",
+          "caption": "Rysunek słonia Hanno przypisywany warsztatowi Rafaela, ok. 1516 r."
+        },
+        "caption": {
+          "credit": "Raffael (Schule) / Wikimedia Commons",
+          "text": "Rysunek z warsztatu Rafaela pokazuje słonia Hanno, o którym jest ciekawostka. Fresk ku jego pamięci zaginął, a takie rysunki są jednymi z niewielu jego wizerunków."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-29",
+        "who": "Australia",
+        "initials": "EM",
+        "category": "Historia",
+        "hype": 5,
+        "title": "W 1932 r. australijskie wojsko z karabinami maszynowymi ruszyło na emu. I przegrało",
+        "summary": "Farmerzy z Australii Zachodniej skarżyli się na ok. 20 tys. emu niszczących uprawy. Wysłano żołnierzy z dwoma karabinami Lewisa, ale akcję w końcu odwołano.",
+        "body": [
+          "Jesienią 1932 r. na pola w okolicach Campion w Australii Zachodniej przyszło ok. 20 tys. emu. Do walki z nimi wysłano majora Meredytha i dwóch artylerzystów z dwoma lekkimi karabinami maszynowymi Lewis i 10 tys. naboi.",
+          "Ptaki rozbiegały się, a broń się zacinała. Według National Geographic w pierwszych dniach zabito tylko ok. 30 emu, a po około półtora miesiąca rząd odwołał operację. Meredith miał powiedzieć, że emu znoszą ostrzał jak czołgi. Akcja przeszła do historii jako „Wielka wojna z emu”."
+        ],
+        "sources": [
+          {
+            "name": "National Geographic",
+            "url": "https://www.nationalgeographic.com/history/article/australian-emu-war-history"
+          },
+          {
+            "name": "History Hit",
+            "url": "https://www.historyhit.com/the-great-emu-war/"
+          }
+        ],
+        "insta": {
+          "tytul": "Australia wypowiedziała wojnę emu. I ją przegrała",
+          "opis": "W 1932 r. wysłano żołnierzy z karabinami maszynowymi na ok. 20 tys. ptaków. Po kilku tygodniach akcję odwołano."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Deceased_emu_during_Emu_War.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Deceased_emu_during_Emu_War.jpg",
+          "credit": "Autor nieznany / Wikimedia Commons, Public domain",
+          "alt": "Archiwalne zdjęcie martwego emu z 1932 roku",
+          "caption": "Archiwalne zdjęcie z akcji przeciw emu w Australii Zachodniej, 1932 r."
+        },
+        "caption": {
+          "credit": "Autor nieznany / Wikimedia Commons",
+          "text": "Archiwalne zdjęcie z 1932 r. pokazuje martwego emu z czasów akcji wojska w Australii Zachodniej. To jeden z nielicznych zachowanych śladów tej operacji."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-29",
+        "who": "Robotyka",
+        "initials": "BB",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Istnieją roboty, które zamiast nóg czy kół jeżdżą, balansując na jednej kuli",
+        "summary": "Ballbot utrzymuje równowagę na jednej kuli, jak odwrócone wahadło. Pierwszy udany taki robot powstał w 2005 r. na Carnegie Mellon University.",
+        "body": [
+          "Ballbota zbudował zespół prof. Ralpha Hollisa z Carnegie Mellon University w Pittsburghu. Robot ma mniej więcej wzrost i szerokość człowieka, waży ok. 43 kg (95 funtów) i stoi na jednej metalowej kuli pokrytej uretanem. Komputer cały czas odczytuje czujniki i porusza rolkami, które obracają kulą.",
+          "Dzięki jednemu punktowi styku z podłożem robot może jechać w każdą stronę i lepiej mieści się w ciasnych miejscach wśród ludzi. Gdy jest wyłączony, opiera się na trzech wysuwanych nóżkach."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Ballbot"
+          },
+          {
+            "name": "Carnegie Mellon University",
+            "url": "https://www.cs.cmu.edu/news/2006/carnegie-mellon-researchers-develop-new-type-mobile-robotthat-balances-and-moves-ball-instead"
+          }
+        ],
+        "insta": {
+          "tytul": "Ten robot nie ma nóg ani kół. Balansuje na jednej kuli",
+          "opis": "Zbudowali go w 2005 r. na Carnegie Mellon. Waży ok. 43 kg i może jechać w każdą stronę."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ballbot_CMU_2008.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Ballbot_CMU_2008.jpg",
+          "credit": "Unagaraj / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Robot ballbot z Carnegie Mellon University stojący na kuli",
+          "caption": "Ballbot z Carnegie Mellon University, zdjęcie z 2008 r."
+        },
+        "caption": {
+          "credit": "Unagaraj / Wikimedia Commons",
+          "text": "Na zdjęciu ballbot z Carnegie Mellon University, czyli robot opisany w ciekawostce. Widać, że cały stoi na jednej kuli."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-29",
+        "who": "Józef Brandt",
+        "initials": "JB",
+        "category": "Sztuka",
+        "hype": 3,
+        "title": "Obraz Józefa Brandta z pochodem Kozaków sprzedano w 2011 r. za ponad milion złotych",
+        "summary": "„Pieśń zwycięzców” Józefa Brandta, znana też jako „Powrót zwycięzców”, w 2011 r. trafiła do prywatnej kolekcji za ponad milion złotych.",
+        "body": [
+          "Józef Brandt, polski malarz z kręgu monachijskiego, namalował „Pieśń zwycięzców” pod koniec XIX wieku. Obraz pokazuje konny pochód Kozaków zaporoskich wracających z wyprawy, z jeźdźcem z chorągwią na pierwszym planie.",
+          "W lipcu 2011 r. Desa Unicum sprzedała go w sprzedaży prywatnej za ponad milion złotych. Wcześniej, w 2008 r., obraz był wystawiony na aukcji w Sotheby's."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (PL)",
+            "url": "https://pl.wikipedia.org/wiki/Pie%C5%9B%C5%84_zwyci%C4%99zc%C3%B3w"
+          },
+          {
+            "name": "Wprost",
+            "url": "https://www.wprost.pl/254559"
+          }
+        ],
+        "insta": {
+          "tytul": "Ten obraz Brandta poszedł za ponad milion złotych",
+          "opis": "Konny pochód Kozaków po zwycięskiej wyprawie. W 2011 r. kupił go prywatny kolekcjoner."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/J%C3%B3zef_Brandt_-_Powr%C3%B3t_zwyci%C4%99zc%C3%B3w.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Brandt_-_Powr%C3%B3t_zwyci%C4%99zc%C3%B3w.jpg",
+          "credit": "Józef Brandt / Wikimedia Commons, Public domain",
+          "alt": "Obraz Józefa Brandta przedstawiający konny pochód Kozaków",
+          "caption": "„Pieśń zwycięzców” (inaczej „Powrót zwycięzców”) Józefa Brandta."
+        },
+        "caption": {
+          "credit": "Józef Brandt / Wikimedia Commons",
+          "text": "To obraz, o którym mowa w ciekawostce: konny pochód Kozaków na płótnie Józefa Brandta. W 2011 r. sprzedano go za ponad milion złotych."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-29",
+        "who": "Wojsko",
+        "initials": "WP",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Na wojnach kobiety przebierały się za mężczyzn, żeby walczyć, a mężczyźni za kobiety, by uniknąć poboru",
+        "summary": "Przebieranie się w czasie wojny ma długą historię. Kobiety udawały mężczyzn, by służyć w armiach, a mężczyźni udawali kobiety, by nie trafić do wojska.",
+        "body": [
+          "Najczęściej przebierały się kobiety: jedne, żeby służyć jako żołnierze w armiach przyjmujących tylko mężczyzn, inne, żeby ukryć tożsamość i chronić się w niebezpiecznych sytuacjach.",
+          "Działało to też w drugą stronę: mężczyźni przebierali się za kobiety, żeby uniknąć poboru. Mitologicznym wzorem jest Achilles, który ukrywał się w kobiecym przebraniu na dworze króla Likomedesa, żeby nie iść na wojnę trojańską."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Wartime_cross-dressers"
+          },
+          {
+            "name": "The Scotsman",
+            "url": "http://heritage.scotsman.com/greatscots.cfm?id=41412005"
+          }
+        ],
+        "insta": {
+          "tytul": "Kobiety przebierały się za facetów, żeby iść na wojnę",
+          "opis": "A faceci za kobiety, żeby na nią nie iść. Nawet Achilles podobno chował się w sukience przed wojną trojańską."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Daniel_Williamson_%281783-1843%29_-_Hannah_Snell_%281723%E2%80%931792%29_%28detail%29_-_51-88_-_Royal_Marines_Museum.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Daniel_Williamson_(1783-1843)_-_Hannah_Snell_(1723%E2%80%931792)_(detail)_-_51-88_-_Royal_Marines_Museum.jpg",
+          "credit": "Daniel Williamson / Wikimedia Commons, Public domain",
+          "alt": "Portret Hannah Snell",
+          "caption": "Portret Hannah Snell (1723–1792) pędzla Daniela Williamsona, ze zbiorów Royal Marines Museum."
+        },
+        "caption": {
+          "credit": "Daniel Williamson / Wikimedia Commons",
+          "text": "Hannah Snell to jedna z kobiet, które w XVIII w. przebrały się za mężczyznę i służyły w wojsku. Jej portret ilustruje artykuł o wojennych przebierańcach."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-29",
