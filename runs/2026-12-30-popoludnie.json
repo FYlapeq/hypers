@@ -1,0 +1,1870 @@
+{
+ "run": {
+  "date": "2026-12-30",
+  "slot": "popoludnie",
+  "generated_at": "2026-12-30T13:16:52.487Z",
+  "candidates": 96,
+  "with_free_image": 34,
+  "ready": 8
+ },
+ "status": {
+  "wiki-en:Template:Did you know": "ok 9",
+  "wiki-pl:Szablon:Czy wiesz": "ok 7",
+  "rss:Atlas Obscura": "ok 12",
+  "wiki-pl:Wikiprojekt:Czy wiesz/ekspozycje": "ok 9",
+  "wiki-en:Wikipedia:Recent additions": "ok 313",
+  "rss:Mental Floss": "ok 12",
+  "rss:Smithsonian Smart News": "ok 12",
+  "rss:Ciekawostki historyczne": "ok 12",
+  "wiki-en:Wikipedia:Unusual articles": "ok 4281",
+  "drugie-zrodlo": "ok 8/27"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…kto habilitował się, konstruując przestrzenie Banacha C(K) z małą ilością operatorów liniowych?",
+   "article": {
+    "title": "Piotr Koszmider",
+    "url": "https://pl.wikipedia.org/wiki/Piotr_Koszmider",
+    "extract": "Piotr Bolesław Koszmider – polski matematyk, profesor nauk matematycznych, pracownik Instytutu Matematycznego Polskiej Akademii Nauk. Zajmuje się teorią mnogości i jej zastosowaniami w analizie funkcjonalnej, topologii oraz teorii algebr operatorów, w szczególności badaniami przestrzeni Banacha i C*-algebr."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c2",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że już w XIX wieku pisano crossovery, często wykorzystując postać Sherlocka Holmesa?",
+   "article": {
+    "title": "Crossover (fikcja)",
+    "url": "https://pl.wikipedia.org/wiki/Crossover_(fikcja)",
+    "extract": "Crossover (z ang. crossover – skrzyżowanie) – zabieg stosowany w fikcji, polegający na łączeniu w jednym utworze postaci lub światów przedstawionych znanych wcześniej z odrębnych utworów bądź serii. Crossovery występują w literaturze, komiksie, filmie, serialach telewizyjnych, grach komputerowych, planszowych i karcianych, a także w twórczości fanowskiej.\nCrossovery mogą łączyć bohaterów należących do jednego uniwersum fikcyjnego lub do różnych franczyz medialnych."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/eb/King_Kong_vs._Godzilla_US_poster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:King_Kong_vs._Godzilla_US_poster.jpg",
+    "file": "File:King Kong vs. Godzilla US poster.jpg",
+    "artist": "Universal International",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 789,
+    "height": 1200,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://journals.phil.muni.cz/graeco-latina-brunensia/article/view/44718"
+   }
+  },
+  {
+   "id": "c3",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…który gruczoł bierze udział w wydzielaniu śliny, chemorecepcji, znakowaniu kwiatów i obronie?",
+   "article": {
+    "title": "Gruczoł żuwaczkowy",
+    "url": "https://pl.wikipedia.org/wiki/Gruczo%C5%82_%C5%BCuwaczkowy",
+    "extract": "Gruczoł żuwaczkowy (łac. glandula mandibularis) – parzysty gruczoł występujący u owadów, znajdujący się nad żuwaczkami. Gruczoły żuwaczkowe należą do gruczołów ślinowych. Główną funkcją gruczołów z tej grupy jest produkcja śliny mającej zwilżać pokarm, jednak u różnych grup owadów gruczoły żuwaczkowe mogą również spełniać inne funkcje."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 2.0 (File:Exploding Ant (Camponotus (Colobopsis) cylindricus) (14914027244).jpg)"
+  },
+  {
+   "id": "c4",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…że bohaterowie powieści LitRPG zwykle znają reguły rządzące ich światem i świadomie z nich korzystają?",
+   "article": {
+    "title": "LitRPG",
+    "url": "https://pl.wikipedia.org/wiki/LitRPG",
+    "extract": "LitRPG (skrót od ang. literary role-playing game, dosł. „literacka gra fabularna”; spotykane również zapisy Lit RPG i litRPG) – gatunek literacki należący do fantastyki, w którym reguły i mechanika gier fabularnych (RPG) stanowią integralną część opowieści. Mogą one obejmować liczbowe współczynniki postaci, klasy postaci, punkty doświadczenia, poziomy, zadania, umiejętności i ekwipunek."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c5",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…czy 9 maja 2025 roku premier Słowacji widział paradę w Moskwie?",
+   "article": {
+    "title": "Parada z okazji Dnia Zwycięstwa w Moskwie (2025)",
+    "url": "https://pl.wikipedia.org/wiki/Parada_z_okazji_Dnia_Zwyci%C4%99stwa_w_Moskwie_(2025)",
+    "extract": "Parada z okazji Dnia Zwycięstwa w Moskwie – parada wojskowa, która odbyła się 9 maja 2025 roku na Placu Czerwonym w Moskwie z okazji 80. rocznicy zakończenia II wojny światowej i obchodów Dnia Zwycięstwa."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY 4.0 (File:2025 Moscow Victory Day Parade 07.jpg)"
+  },
+  {
+   "id": "c6",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jak gra OneShot łamie czwartą ścianę?",
+   "article": {
+    "title": "OneShot",
+    "url": "https://pl.wikipedia.org/wiki/OneShot",
+    "extract": "OneShot – gra przygodowa z elementami logicznej z 2016 roku, opracowana przez niezależne studio Future Cat i wydana przez KOMODO. Gra, oparta na darmowej wersji stworzonej 30 czerwca 2014 roku, została wydana na system Windows 8 grudnia 2016 roku.\nRozgrywka i fabuła gry OneShot przełamują czwartą ścianę i zawierają elementy metafikcyjne. Wiele zagadek wymaga interakcji z systemem operacyjnym komputera poza grą. Wersja konsolowa (zwana „World Machine Edition”) wykorzystuje do tego celu fikcyjny, wbudowany w grę system operacyjny."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c7",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…jaką formę ma Aleja Gwiazd Siatkówki w Katowicach?",
+   "article": {
+    "title": "Aleja Gwiazd Siatkówki w Katowicach",
+    "url": "https://pl.wikipedia.org/wiki/Aleja_Gwiazd_Siatk%C3%B3wki_w_Katowicach",
+    "extract": "Aleja Gwiazd Siatkówki w Katowicach – aleja gwiazd w Katowicach, położona przy Alei Wojciecha Korfantego, upamiętniająca wybitne postaci i wydarzenia ze świata siatkówki. Składa się z szeregu tablic pamiątkowych, a pierwsze z nich odsłonięto w 2017 roku."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Aleja_Gwiazd_Siatk%C3%B3wki_Katowice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Aleja_Gwiazd_Siatk%C3%B3wki_Katowice.jpg",
+    "file": "File:Aleja Gwiazd Siatkówki Katowice.jpg",
+    "artist": "MOs810",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "width": 1200,
+    "height": 862,
+    "ok": true
+   }
+  },
+  {
+   "id": "c8",
+   "source": "wiki-pl",
+   "lang": "pl",
+   "hook": "…gdzie Amelia Korycka poznała kolegów z pracy?",
+   "article": {
+    "title": "Amelia Korycka",
+    "url": "https://pl.wikipedia.org/wiki/Amelia_Korycka",
+    "extract": "Amelia Cecylia Korycka z domu Draber, ps. „Mela” (ur. 1 października 1926 w Sochaczewie) – polska lekarka pediatrii, uczestniczka powstania warszawskiego."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c9",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Landsat Island: A lonesome island with a frankly humorous tale.",
+   "article": {
+    "title": "Landsat Island",
+    "url": "https://en.wikipedia.org/wiki/Landsat_Island",
+    "extract": "Landsat Island is a small, uninhabited island located 20 kilometres (12 mi) off the northeast coast of Labrador (part of the Canadian province of Newfoundland and Labrador). It was discovered in 1976 during the analysis of imagery from the Landsat 1 satellite. The island is only 25 by 45 metres (82 ft × 148 ft), with a total area of 1,125 square metres (12,110 sq ft)."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Attribution (File:Landsat Island Sentinel-2 Imagery.jpg)"
+  },
+  {
+   "id": "c10",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Cory in the House (video game): The critically panned video game adoption of the ”anime” show of the same name. It was review bombed on two separate occasions (each being a decade apart), becoming the second highest rated game on review aggregator Metacritic in terms of user score in January 2026.",
+   "article": {
+    "title": "Cory in the House (video game)",
+    "url": "https://en.wikipedia.org/wiki/Cory_in_the_House_(video_game)",
+    "extract": "Cory in the House is a 2008 adventure video game developed by Handheld Games and published by Disney Interactive Studios for the Nintendo DS. Based on the Disney Channel television series of the same name, its plot follows Cory Baxter and his friends as they attempt to thwart a toymaker's plans to hypnotize the population of Washington, D.C. using bobbleheads depicting the President of the United States. The player controls Cory through various locations to complete tasks such as exploring an area, playing a minigame, or talking to an NPC, in order to progress.\nUpon release, the game was panned by critics; however, in 2015 and 2026 the game was review bombed with positive scores by users on Metacritic, stemming from an internet meme that satirically labeled its source show as an anime. In January 2026, Cory in the House was the second-highest user-rated game on Metacritic, surpassing Gam"
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c11",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Wooden Spoons Museum: A museum with the largest collection of wooden spoons in the world, ranging from 3,500 to over 6,000. Ladles and 500 erasers can also be found!",
+   "article": {
+    "title": "Wooden Spoons Museum",
+    "url": "https://en.wikipedia.org/wiki/Wooden_Spoons_Museum",
+    "extract": "The Wooden Spoons Museum (Romanian: Muzeul Lingurilor de Lemn) or Ion Țugui Spoon Museum (Muzeul Lingurilor \"Ion Țugui\") is a museum in Câmpulung Moldovenesc, in the Suceava County, Romania. It is located in the house where the history professor Ion Țugui lived, at no. 1 in Gh. Popovici Street."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c12",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Plainfield Teachers College: Their American football team was unbeaten …and non-existent.",
+   "article": {
+    "title": "Plainfield Teachers College",
+    "url": "https://en.wikipedia.org/wiki/Plainfield_Teachers_College",
+    "extract": "Plainfield Teachers College was a fictitious college football team created as a hoax. During the 1941 college football season, several co-conspirators called several prominent American newspapers reporting the college's supposed dominance in football. These reports were initially widely believed, with the school's scores and victories published in regional Philadelphia newspapers and The New York Times sports department, before being exposed."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/88/Plainfield_Teachers_College_example.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Plainfield_Teachers_College_example.jpg",
+    "file": "File:Plainfield Teachers College example.jpg",
+    "artist": "wire services (content is simply college football scores as distributed to newspapers)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 530,
+    "height": 278,
+    "ok": true
+   },
+   "second_source": {
+    "name": "newyorker.com",
+    "url": "http://www.newyorker.com/magazine/1941/11/29/plainfield-teachers",
+    "title": "Plainfield Teachers | The New Yorker",
+    "matched": [
+     "plainfield",
+     "teachers",
+     "college",
+     "american",
+     "football"
+    ]
+   }
+  },
+  {
+   "id": "c13",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Maijishan Grottoes: A massive complex of hundreds of man-made caves, stairways and thousands of Buddhist sculptures carved into the side of a mountain in the fifth century, high above the surface.",
+   "article": {
+    "title": "Maijishan Grottoes",
+    "url": "https://en.wikipedia.org/wiki/Maijishan_Grottoes",
+    "extract": "The Maijishan Grottoes (simplified Chinese: 麦积山石窟; traditional Chinese: 麥積山石窟; pinyin: Màijīshān Shíkū), formerly romanized as Maichishan, are a series of 194 rock-cut caves cut into the Maijishan hill in Tianshui, Gansu Province, northwest China. They contain over 7,200 Buddhist sculptures and over 1,000 square meters of murals.\nThe name Maijishan consists of three Chinese words (麦积山): mai (麦) is the generic term for most grains, ji (积) means \"stack\" or \"mound\", and shan (山) means \"mountain\". Maijishan is often translated as \"wheatstack mountain\" or \"corn rick mountain\"."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "CC BY-SA 3.0 (File:Majishan entire hill 20090226.jpg)"
+  },
+  {
+   "id": "c14",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Dark Room Sex Game: Contains explicit sex. Contains no graphics.",
+   "article": {
+    "title": "Dark Room Sex Game",
+    "url": "https://en.wikipedia.org/wiki/Dark_Room_Sex_Game",
+    "extract": "Dark Room Sex Game is a rhythm-oriented party video game released in February 2008 for Windows and MacOS. It was designed and developed by a team of seven students of various nationalities. Subtitled \"Can I touch your Wiimote?\", it is presented as a sex game without graphics. The game runs on a fully black screen, and the gameplay is based solely on sound information and haptics. A player needs to find a rhythm with their partner, and gradually accelerate to a target frequency, representing the orgasm."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c15",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that Chester Marcol, a Green Bay Packers kicker, scored the winning touchdown in a 1980 NFL game after recovering his own blocked field goal?",
+   "article": {
+    "title": "Chester Marcol Game",
+    "url": "https://en.wikipedia.org/wiki/Chester_Marcol_Game",
+    "extract": "The Chester Marcol Game was a National Football League (NFL) game between the Chicago Bears and Green Bay Packers on September 7, 1980, at Lambeau Field, in Green Bay, Wisconsin, United States. In the first game of the regular season, the teams tied 6–6 at the end of the fourth quarter sending the game into overtime. In the extra period, Packers' kicker Chester Marcol attempted what would have been a game-winning field goal, although the attempt was blocked by Bears' player Alan Page. However, the ball bounced right back to Marcol, who caught it and ran 25 yards for the walk-off touchdown."
+   },
+   "related": [
+    "Green Bay Packers"
+   ],
+   "image": null,
+   "image_rejected": "Public domain (File:Chester Marcol catches deflected field goal kick at Chester Marcol Game.jpg)"
+  },
+  {
+   "id": "c16",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Panchiko: A group of British teenagers form a band and record a demo CD-R which is quickly forgotten about. Around fifteen years later, someone discovers a corrupted copy in a charity shop, and it becomes an online phenomenon.",
+   "article": {
+    "title": "Panchiko",
+    "url": "https://en.wikipedia.org/wiki/Panchiko",
+    "extract": "Panchiko ( pan-CHEE-koh) are a British indie rock band originating from Nottingham, England. Formed between 1997 and 1998, the band originally consisted of lead vocalist and guitarist Owain Davies, guitarist/keyboardist Andrew \"Andy\" Wright, bassist Shaun Ferreday, and a drummer named John. A year after the revival of Panchiko in 2020, they were joined by guitarist Robert \"Rob\" Harris and John Schofield, who replaced their original drummer.\nThe band first received public attention in 2016 when their 2000 demo EP D>E>A>T>H>M>E>T>A>L was discovered by a 4chan user in a charity shop in Sherwood, Nottingham and shared online through the music discussion section of the messageboard; the disc was notably distorted due to disc rot, lending further mystery to the EP, leading to a dedicated cult following and an online community devoted to tracking down the band."
+   },
+   "related": [],
+   "image": null,
+   "image_rejected": "Public domain (File:Panchiko Live at the Fonda Theatre.png)"
+  },
+  {
+   "id": "c17",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Anti-Japaneseism: Advocates for self-inflicted genocide.",
+   "article": {
+    "title": "Anti-Japaneseism",
+    "url": "https://en.wikipedia.org/wiki/Anti-Japaneseism",
+    "extract": "Anti-Japaneseism (反日亡国論, han'nichi-bōkoku-ron) was a radical ideology promoted by a faction of the Japanese New Left that advocated for the destruction of the nation of Japan. The ideology was first conceived by Katsuhisa Ōmori, a member of the New Left, in the 1970s. Extending from anti-Japanese sentiments and viewpoints such as the Ainu Revolution Theory, Anti-Japaneseism makes claims that go far back in history, denying the founding of Japan and the history of the Japanese people. It advocated for the extermination of the Japanese ethnicity."
+   },
+   "related": [],
+   "image": null
+  },
+  {
+   "id": "c18",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "One red paperclip: A man's small piece of metal turns out to be worth more than expected.",
+   "article": {
+    "title": "One red paperclip",
+    "url": "https://en.wikipedia.org/wiki/One_red_paperclip",
+    "extract": "One red paperclip is a website created by Canadian blogger Kyle MacDonald, who traded his way from a single red paperclip to a house in a series of 14 online trades over the course of a year. MacDonald was inspired by the children's game Bigger, Better. His site received a considerable amount of notice for tracking the transactions. \"A lot of people have been asking how I've stirred up so much publicity around the project, and my simple answer is: 'I have no idea'\", he told the BBC. The story has inspired countless copycats, who have attempted to trade their way up from a paperclip or other small items to something expensive, with varying degrees of success."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/One_red_paperclip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:One_red_paperclip.jpg",
+    "file": "File:One red paperclip.jpg",
+    "artist": "Kyle MacDonald",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 515,
+    "height": 345,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://news.bbc.co.uk/2/hi/technology/5167388.stm"
+   }
+  },
+  {
+   "id": "c19",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "\"Paul is dead\": Was Paul McCartney replaced by a lookalike in the 1960s?",
+   "article": {
+    "title": "Paul is dead",
+    "url": "https://en.wikipedia.org/wiki/Paul_is_dead",
+    "extract": "\"Paul is dead\" is an urban legend and conspiracy theory alleging that English musician Paul McCartney of the Beatles died in 1966 and was secretly replaced by a look-alike named Billy Shears. The rumour began circulating in 1966, gaining broad popularity in September 1969 following reports on American college campuses. Rumours declined after Life published an interview with McCartney in November 1969.\nAccording to the story, McCartney died in a car crash, and, to spare the public from grief, the surviving Beatles, aided by Britain's MI5, replaced him with a McCartney look-alike, subsequently communicating this secret through subtle details of their albums."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Paul_McCartney_in_1966_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Paul_McCartney_in_1966_(cropped).jpg",
+    "file": "File:Paul McCartney in 1966 (cropped).jpg",
+    "artist": "WCFL/Chicago Federation of Labor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 327,
+    "height": 451,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.the-paulmccartney-project.com/1966/10/brian-epstein-denies-paul-mccartney-is-leaving-the-beatles/"
+   }
+  },
+  {
+   "id": "c20",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Guerrilla gardening: \"Quick… torch on… plant those carrots!\"",
+   "article": {
+    "title": "Guerrilla gardening",
+    "url": "https://en.wikipedia.org/wiki/Guerrilla_gardening",
+    "extract": "Guerrilla gardening is the act of gardening – raising food, plants, or flowers – on land that gardeners do not have the legal right to cultivate, such as abandoned sites, neglected public spaces, or private property. It encompasses a diverse range of people and motivations, ranging from gardeners who garden beyond their legal boundaries in defiance of state or local property laws, to gardeners with a deliberate political purpose, who seek to initiate change by using guerrilla gardening methods as a form of protest or direct action.\nThe term, \"guerrilla gardening\" blends the Spanish word guerrilla (meaning \"little war\") with gardening to symbolize grassroots, activist-style tactics used to help nature reclaim public or private space.\nGuerrilla gardening often challenges social norms concerning land rights, aiming to promote criticism of how public institutions or private land owners manag"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/Guerilla_Gardening_in_front_of_Flying_Pigeon_LA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Guerilla_Gardening_in_front_of_Flying_Pigeon_LA.jpg",
+    "file": "File:Guerilla Gardening in front of Flying Pigeon LA.jpg",
+    "artist": "Umberto Brayj",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 480,
+    "height": 640,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.smh.com.au/environment/on-the-verge-of-a-revolution-20080220-gds1ua.html?page=2"
+   }
+  },
+  {
+   "id": "c21",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Beer can pyramid: Or beeramid, if you prefer.",
+   "article": {
+    "title": "Beer can pyramid",
+    "url": "https://en.wikipedia.org/wiki/Beer_can_pyramid",
+    "extract": "A beer can pyramid, often called a beeramid as a portmanteau, is a pyramid made of discarded beer cans or cups. It can also refer to a drinking game that utilizes playing cards in the shape of a pyramid."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Beeramid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Beeramid.JPG",
+    "file": "File:Beeramid.JPG",
+    "artist": "User Lightdarkness on en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 450,
+    "height": 754,
+    "ok": true
+   }
+  },
+  {
+   "id": "c22",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bake-danuki: Uses its testicles as a weapon.",
+   "article": {
+    "title": "Bake-danuki",
+    "url": "https://en.wikipedia.org/wiki/Bake-danuki",
+    "extract": "Bake-danuki (化け狸) are a kind of yōkai (supernatural beings) found in the classics and in the folklore and legends of various places in Japan, commonly associated with the Japanese raccoon dog or tanuki.\nAlthough the tanuki is a real, extant animal, the bake-danuki that appears in literature has always been depicted as a strange, even supernatural animal. In some regions of Japan, bake-danuki are reputed to have abilities similar to those attributed to kitsune (foxes): they can shapeshift into other things or people, and can possess human beings.\nMany legends of tanuki exist in the Sado Islands of Niigata Prefecture and in Shikoku, and among them, like the Danzaburou-danuki of Sado, the Kinchō-tanuki and Rokuemon-tanuki of Awa Province (Tokushima Prefecture), and the Yashima no Hage-tanuki of Kagawa Prefecture, the tanuki that possessed special abilities were given names, and even became "
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SekienTanuki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:SekienTanuki.jpg",
+    "file": "File:SekienTanuki.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 384,
+    "height": 512,
+    "ok": true
+   }
+  },
+  {
+   "id": "c23",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Criterion of embarrassment: You know it's true because it's too embarrassing for anyone to have made it up.",
+   "article": {
+    "title": "Criterion of embarrassment",
+    "url": "https://en.wikipedia.org/wiki/Criterion_of_embarrassment",
+    "extract": "The criterion of embarrassment is a type of historical analysis in which a historical account is deemed more likely to be true if the author would have no reason to invent a historical account which might embarrass them. It is logically similar to statements against interest in a legal context. Certain Biblical scholars have used this as a meter for assessing whether the New Testament's accounts of Jesus's actions and words are historically probable.\nThe criterion of embarrassment is one of the criteria of authenticity used by academics, the others being the criterion of dissimilarity, the criterion of language and environment, criterion of coherence, and the criterion of multiple attestation."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Francesco_Albani_-_Baptism_of_Christ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Francesco_Albani_-_Baptism_of_Christ.jpg",
+    "file": "File:Francesco Albani - Baptism of Christ.jpg",
+    "artist": "Francesco Albani",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 475,
+    "height": 600,
+    "ok": true
+   },
+   "second_source": {
+    "name": "blue.butler.edu",
+    "url": "http://blue.butler.edu/~jfmcgrat/jesus/intro.htm",
+    "title": "Historical Study of Jesus of Nazareth - An Introduction",
+    "matched": [
+     "criterion",
+     "embarrassment",
+     "because",
+     "embarrassing",
+     "anyone"
+    ]
+   }
+  },
+  {
+   "id": "c24",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "'Pataphysics: A parody of science that purports to study what lies beyond the realm of metaphysics.",
+   "article": {
+    "title": "'Pataphysics",
+    "url": "https://en.wikipedia.org/wiki/%27Pataphysics",
+    "extract": "'Pataphysics (French: 'pataphysique) is a sardonic \"philosophy of science\" invented by French writer Alfred Jarry (1873–1907) intended to be a parody of science. Difficult to be simply defined or pinned down, it has been described as the \"science of imaginary solutions\"."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Jarry_velo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jarry_velo.jpg",
+    "file": "File:Jarry velo.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 894,
+    "height": 627,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://maisons-ecrivains.fr/2008/12/15/alfred-jarry-corbeil/"
+   }
+  },
+  {
+   "id": "c25",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Klaatu (band): A Canadian rock band that for a while was specualted by some people to secretly be the Beatles reunited. Turns out that they weren't.",
+   "article": {
+    "title": "Klaatu (band)",
+    "url": "https://en.wikipedia.org/wiki/Klaatu_(band)",
+    "extract": "Klaatu () was a Canadian rock group formed in 1973 by the duo of John Woloschuk and Dee Long. They named themselves after an ambassador, Klaatu, from an extraterrestrial confederation who visits Earth with his companion robot Gort in the film The Day the Earth Stood Still. After recording two non-charting singles, the band added drummer Terry Draper to the line-up; this trio constituted Klaatu throughout the rest of the band's recording career.\nIn Canada, the band is notable for several hits, including \"California Jam\" (1974), \"Calling Occupants of Interplanetary Craft\" (1976), and \"Knee Deep in Love\" (1980)."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Klaatu_band.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Klaatu_band.webp",
+    "file": "File:Klaatu band.webp",
+    "artist": "Capitol Records",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 934,
+    "height": 957,
+    "ok": true
+   },
+   "second_source": {
+    "name": "udiscovermusic.com",
+    "url": "https://www.udiscovermusic.com/stories/carpenters-meet-prog/",
+    "title": "The Carpenters Meet Klaatu In Outer Space",
+    "matched": [
+     "klaatu",
+     "canadian",
+     "secretly",
+     "beatles",
+     "turns",
+     "weren"
+    ]
+   }
+  },
+  {
+   "id": "c26",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Squirrel fishing: A sport of skill and patience.",
+   "article": {
+    "title": "Squirrel fishing",
+    "url": "https://en.wikipedia.org/wiki/Squirrel_fishing",
+    "extract": "Squirrel fishing is the practice of enticing squirrels and attempting to lift them into the air using a nut (such as a peanut) tied to a string or fishing line and optionally some kind of fishing pole.\nThere has been some debate over where modern squirrel fishing originated. Squirrel fishing occurred at least as early as 1889 in the United States.\nThe practice was popularized either by Nikolas Gloy and Yasuhiro Endo at the Division of Engineering and Applied Sciences at Harvard University or by the Berkeley Squirrel Fisher's Club (BSF), an official student group at the University of California, Berkeley that has been featured in the campus newspaper."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Squirrel-lift.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Squirrel-lift.jpg",
+    "file": "File:Squirrel-lift.jpg",
+    "artist": "Ocicat at en.wikipedia",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 209,
+    "height": 432,
+    "ok": true
+   }
+  },
+  {
+   "id": "c27",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Emu War: Final score for this one: Emus 1, Australians 0.",
+   "article": {
+    "title": "Emu War",
+    "url": "https://en.wikipedia.org/wiki/Emu_War",
+    "extract": "The Emu War (or Great Emu War) was a nuisance wildlife management operation undertaken by the Australian Army in late 1932.\nThe so-called 'war' was started in an attempt to cull emus damaging farmland in the Campion district within the Wheatbelt of Western Australia. A deputation of ex-soldiers requested the deployment of machine-guns to cull the emus, leading to Royal Australian Artillery soldiers armed with Lewis guns attempting to reduce emu numbers. The deployment of soldiers using machine-guns led the media to adopt the name \"Emu War\" when referring to the action."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Deceased_emu_during_Emu_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Deceased_emu_during_Emu_War.jpg",
+    "file": "File:Deceased emu during Emu War.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 712,
+    "height": 856,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://nla.gov.au/nla.news-article4509731"
+   }
+  },
+  {
+   "id": "c28",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Blanche Monnier: A French woman who was locked in an attic for 25 years because her parents disapproved of her choice of suitor.",
+   "article": {
+    "title": "Blanche Monnier",
+    "url": "https://en.wikipedia.org/wiki/Blanche_Monnier",
+    "extract": "Blanche Monnier (French pronunciation: [blɑ̃ʃ mɔnje]; 1 March 1849 – 13 October 1913), often known in France as la Séquestrée de Poitiers (roughly, \"The Confined Woman of Poitiers\"), was a woman from Poitiers, France, who was secretly kept locked in a small room by her aristocratic mother and brother for 25 years. She was eventually found by police, then middle-aged and in emaciated and filthy condition; according to officials, Monnier had not seen any sunlight for her entire captivity."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Blanche_Monnier%2C_1901.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Blanche_Monnier,_1901.jpg",
+    "file": "File:Blanche Monnier, 1901.jpg",
+    "artist": "nieznany autor",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 1200,
+    "height": 861,
+    "ok": true
+   },
+   "second_source": {
+    "name": "infobae.com",
+    "url": "https://www.infobae.com/en/2022/03/15/the-beautiful-young-woman-who-lived-for-25-years-locked-up-by-her-mothers-decision-and-the-anonymous-clue-that-rescued-her-when-she-weighed-24-kilos/",
+    "title": "The beautiful young woman who lived for 25 years locked up by her mother&#x27;s decision and the anonymous clue that rescued her when she we",
+    "matched": [
+     "25",
+     "blanche",
+     "monnier",
+     "french",
+     "woman",
+     "locked",
+     "attic",
+     "because",
+     "parents",
+     "disapproved",
+     "suitor"
+    ]
+   }
+  },
+  {
+   "id": "c29",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that Thomas Aquinas may have hoped to influence the young King Hugh II of Cyprus by dedicating a book to him?",
+   "article": {
+    "title": "Hugh II of Cyprus",
+    "url": "https://en.wikipedia.org/wiki/Hugh_II_of_Cyprus",
+    "extract": "Hugh II (French: Hugues; c. December 1252 – November or 5 December 1267) was the king of Cyprus and lord of the Kingdom of Jerusalem. When his father, King Henry I, died shortly after his birth, the infant became king under the regency of his mother, Plaisance of Antioch. In 1258, he was recognized as the heir presumptive and regent of King Conrad III of Jerusalem."
+   },
+   "related": [
+    "Thomas Aquinas"
+   ],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Thomas_Aquinas_and_the_king_of_Cyprus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Thomas_Aquinas_and_the_king_of_Cyprus.jpg",
+    "file": "File:Thomas Aquinas and the king of Cyprus.jpg",
+    "artist": "Rinaldo da Siena",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 313,
+    "height": 362,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "brak przypisów online"
+   }
+  },
+  {
+   "id": "c30",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Cynocephaly: A kind of human-wolf hybrid where only the head is dog-like.",
+   "article": {
+    "title": "Cynocephaly",
+    "url": "https://en.wikipedia.org/wiki/Cynocephaly",
+    "extract": "The characteristic of cynocephaly, or cynocephalus (), having the head of a canid, typically that of a dog or jackal, is a widely attested mythical phenomenon existing in many different forms and contexts. The literal meaning of cynocephaly is \"dog-headedness\", though it is implied that this refers to a human body with a canine head. Such cynocephalics are known in mythology and legend from many parts of the world, including ancient Egypt, Libya, Greece, India and China. Further mentions come from the medieval East and Europe."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Schedel%27sche_Weltchronik-Dog_head.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Schedel%27sche_Weltchronik-Dog_head.jpg",
+    "file": "File:Schedel'sche Weltchronik-Dog head.jpg",
+    "artist": "Hartmann Schedel (1440-1514),",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 843,
+    "height": 756,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=6:chapter=35"
+   }
+  },
+  {
+   "id": "c31",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "List of barefooters: No shirt, no shoes, no service?",
+   "article": {
+    "title": "List of barefooters",
+    "url": "https://en.wikipedia.org/wiki/List_of_barefooters",
+    "extract": "This is a list of notable barefooters, real and fictional; notable people who are known for going barefoot as a part of their public image, and whose barefoot appearance was consistently reported by media or other reliable sources, or depicted in works of fiction dedicated to them.\nA barefoot appearance can be a notable characteristic for an individual, as it has been associated with various cultural contexts throughout human history. In Ancient Greece, philosophers like Socrates and Diogenes adopted a barefoot lifestyle, and since the Middle Ages, it was seen as a sign of religious ascetism. In particular, discalceation, the practice of going constantly barefoot or clad only in sandals, is a common feature of Christian mendicant orders, practiced by the Discalced Carmelites (1568), the Feuillant Cistercians (1575), the Trinitarians (1594), the Mercedarians (1604), the Passionists, the P"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Isadora_Duncan_%28grayscale%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Isadora_Duncan_(grayscale).jpg",
+    "file": "File:Isadora Duncan (grayscale).jpg",
+    "artist": "Arnold Genthe (1869–1942)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 910,
+    "height": 1416,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "http://theconversation.com/is-the-barefoot-boy-summer-trend-bad-for-your-feet-experts-explain-208901"
+   }
+  },
+  {
+   "id": "c32",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Crown Prince Sado: To prevent him from becoming the new monarch of Joseon Korea, his father, the king, locked him in a rice chest for eight days, killing him through dehydration.",
+   "article": {
+    "title": "Crown Prince Sado",
+    "url": "https://en.wikipedia.org/wiki/Crown_Prince_Sado",
+    "extract": "Crown Prince Sado (Korean: 사도세자; Hanja: 思悼世子; 13 February 1735 – 12 July 1762), personal name Yi Seon, also known by his temple name King Jangjo, was the second son of King Yeongjo, the 21st monarch of Joseon, and the biological father of King Jeongjo. Due to the prior death of his elder half-brother, Crown Prince Hyojang, he was the probable future monarch. However, at the age of 27, he died, most likely of dehydration and possibly of starvation, after being confined in a rice chest in the heat of summer at the order of his father. Following the establishment of the Korean Empire, he was honored as Emperor Ui."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/%EC%82%AC%EB%8F%84%EC%84%B8%EC%9E%90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:%EC%82%AC%EB%8F%84%EC%84%B8%EC%9E%90.jpg",
+    "file": "File:사도세자.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 461,
+    "height": 735,
+    "ok": true
+   },
+   "second_source": {
+    "name": "historicmysteries.com",
+    "url": "https://www.historicmysteries.com/prince-sado/",
+    "title": "Prince Sado in the Rice Chest: Political Victim or Psychopath? - Historic Mysteries",
+    "matched": [
+     "crown",
+     "prince",
+     "joseon",
+     "korea",
+     "father",
+     "chest",
+     "eight",
+     "killing"
+    ]
+   }
+  },
+  {
+   "id": "c33",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Bow-wow theory: Competitors include the pooh-pooh theory, the ding-dong theory, and the yo-he-ho theory.",
+   "article": {
+    "title": "Bow-wow theory",
+    "url": "https://en.wikipedia.org/wiki/Bow-wow_theory",
+    "extract": "A bow-wow theory (or cuckoo theory) is any of the theories by various scholars, including Jean-Jacques Rousseau and Johann Gottfried Herder, on the speculative origins of human language.\nAccording to bow-wow theories, the first human languages developed from onomatopoeia, that is, imitations of natural sounds. The term \"bow-wow theory\" was introduced in English-language literature by the German philologist Max Müller, who was critical of this idea. Despite its simplicity, this theory highlights the human tendency to mimic natural sounds."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Max_Muller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Max_Muller.jpg",
+    "file": "File:Max Muller.jpg",
+    "artist": "The photograph is credited to Walker & Cockerell by the Oxford Dictionary of National Biography in its article about Mul",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 684,
+    "height": 874,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 4,
+    "closest": "https://hdl.handle.net/1794%2F962"
+   }
+  },
+  {
+   "id": "c34",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Political interpretations of The Wonderful Wizard of Oz: The context of U.S. politics of the mid-to-late 1890s gives a different understanding of the gold, silver and emerald symbolism, among other things.",
+   "article": {
+    "title": "Political interpretations of The Wonderful Wizard of Oz",
+    "url": "https://en.wikipedia.org/wiki/Political_interpretations_of_The_Wonderful_Wizard_of_Oz",
+    "extract": "Political interpretations of The Wonderful Wizard of Oz include treatments of the modern fairy tale (written by L. Frank Baum and first published in 1900) as an allegory or metaphor for the political, economic, and social events of America in the 1890s. Scholars have examined four quite different versions of Oz: the novel of 1900, the Broadway play of 1902, the Hollywood film of 1939, and the numerous follow-up Oz novels written after 1900 by Baum and others.\nThe political interpretations focus on the first three, and emphasize the close relationship between the visual images and the storyline to the political interests of the day. Biographers report that Baum had been a political activist in the 1890s with a special interest in the money question of gold and silver (bimetallism), and the illustrator William Wallace Denslow was a full-time editorial cartoonist for a major daily newspaper"
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Hearst_1906_Wizard_of_Ooze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Hearst_1906_Wizard_of_Ooze.jpg",
+    "file": "File:Hearst 1906 Wizard of Ooze.jpg",
+    "artist": "William Allen Rogers",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 720,
+    "height": 922,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://api.semanticscholar.org/CorpusID:144369952"
+   }
+  },
+  {
+   "id": "c35",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Gothabilly: What if Buddy Holly was goth?",
+   "article": {
+    "title": "Gothabilly",
+    "url": "https://en.wikipedia.org/wiki/Gothabilly",
+    "extract": "Gothabilly (sometimes hellbilly) is music genre influenced by rockabilly and the goth subculture. The name is a portmanteau word that combines gothic and rockabilly, first used by the Cramps in the late 1970s to describe their somber blend of rockabilly and punk rock. Since then, the term has come to describe a fashion style influenced by gothic fashion, as seen in its use of black silks, satins, lace and velvet, corsets, top hats, antique jewellery, PVC and leather."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Cramps1982-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cramps1982-07.jpg",
+    "file": "File:Cramps1982-07.jpg",
+    "artist": "Canada Jack aka Jeremy Gilbert",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 790,
+    "height": 1002,
+    "ok": true
+   }
+  },
+  {
+   "id": "c36",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that gymnast Keiko Tanaka-Ikeda resumed training a week after having her second child, and brought both of her children to training camps?",
+   "article": {
+    "title": "Keiko Tanaka-Ikeda",
+    "url": "https://en.wikipedia.org/wiki/Keiko_Tanaka-Ikeda",
+    "extract": "Keiko Ikeda, née Tanaka (池田 敬子; November 11, 1933 – May 13, 2023) was a Japanese female artistic gymnast. She was the first Asian woman to win a World title, which she accomplished on the balance beam in 1954. For 63 years, she remained the only Japanese female gymnast who won a World gold medal, until Mai Murakami won the floor exercise at the 2017 World Championships. Ikeda won seven more medals at the World Championships from 1958 to 1966."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/88/Keiko_Tanaka-Ikeda_1964.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Keiko_Tanaka-Ikeda_1964.jpg",
+    "file": "File:Keiko Tanaka-Ikeda 1964.jpg",
+    "artist": "Unknown (Asahi Shinbun)",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 475,
+    "height": 659,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.city.mihara.hiroshima.jp/soshiki/30/rekisi.html"
+   }
+  },
+  {
+   "id": "c37",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Train surfing: As respectable and practical as drying one's hair in most parts of the world.",
+   "article": {
+    "title": "Train surfing",
+    "url": "https://en.wikipedia.org/wiki/Train_surfing",
+    "extract": "Train surfing (also known as train hopping, train hitching, or subway surfing) is the act of riding on the outside of a moving train, tram, or other form of rail transport vehicle. This may be done for reasons of overcrowding, to avoid buying a ticket, or as a form of entertainment.\nIn a number of countries, the term train hopping is used synonymously with freight hopping, the act of riding on the outside of a freight train. Train surfing can be practiced on any type of train."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Biswa_Ijtema_Dhaka_Bangladesh_24012010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Biswa_Ijtema_Dhaka_Bangladesh_24012010.JPG",
+    "file": "File:Biswa Ijtema Dhaka Bangladesh 24012010.JPG",
+    "artist": "Muntasirmamunimran",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1190,
+    "height": 1786,
+    "ok": true
+   },
+   "second_source": {
+    "name": "thejakartapost.com",
+    "url": "http://www.thejakartapost.com/news/2012/01/25/surfing-bowling-and-other-deadly-games.html",
+    "title": "&lsquo;Surfing&rsquo;, &lsquo;Bowling&rsquo; and other deadly games - Wed, January 25, 2012 - The Jakarta Post",
+    "matched": [
+     "train",
+     "surfing",
+     "respectable",
+     "practical",
+     "world"
+    ]
+   }
+  },
+  {
+   "id": "c38",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Kosher locust: Can Jews eat grasshoppers?",
+   "article": {
+    "title": "Kosher locust",
+    "url": "https://en.wikipedia.org/wiki/Kosher_locust",
+    "extract": "Kosher locusts are types of orthopterans deemed permissible for consumption under the laws of kashrut (Jewish dietary law). While the consumption of most insects is generally forbidden, Leviticus excepts four categories of flying insects (for that reason, the term \"kosher locust\" is somewhat of a misnomer). However, the identity of those species is in dispute. Before their emigration to Israel in the mid-20th century, the Jewish communities of Yemen and parts of northern Africa, ate certain species which they preserved a tradition to be kosher, and they continue to do so occasionally to this day."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Nomadacris_septemfasciata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nomadacris_septemfasciata.jpg",
+    "file": "File:Nomadacris septemfasciata.jpg",
+    "artist": "Christiaan Kooyman",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 762,
+    "height": 1000,
+    "ok": true
+   }
+  },
+  {
+   "id": "c39",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Chen Sheng and Wu Guang uprising: When you're subject to execution for being late, what else can you do but revolt?",
+   "article": {
+    "title": "Chen Sheng and Wu Guang uprising",
+    "url": "https://en.wikipedia.org/wiki/Chen_Sheng_and_Wu_Guang_uprising",
+    "extract": "The Chen Sheng and Wu Guang uprising (simplified Chinese: 陈胜吴广起义; traditional Chinese: 陳勝吳廣起義; pinyin: Chén Shèng Wú Guǎng Qǐyì), August 209 B.C.– January 208 B.C., was the first uprising against the Qin dynasty following the death of Qin Shi Huang. Led by Chen Sheng and Wu Guang, the uprising was unsuccessful."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Qin_Uprisings.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Qin_Uprisings.png",
+    "file": "File:Qin Uprisings.png",
+    "artist": "SY",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1276,
+    "height": 902,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 1,
+    "closest": "https://api.semanticscholar.org/CorpusID:143585546"
+   }
+  },
+  {
+   "id": "c40",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Floyd Collins: A cave explorer from the early 20th century that got stuck in a cave in Kentucky. Despite a massive rescue effort, he ended up dying there, but that wasn't the end of his story.",
+   "article": {
+    "title": "Floyd Collins",
+    "url": "https://en.wikipedia.org/wiki/Floyd_Collins",
+    "extract": "William Floyd Collins (July 20, 1887 – c. February 13, 1925) was an American cave explorer who became trapped and died in what became Mammoth Cave National Park. The incident garnered major media attention during the efforts to rescue him.\nDuring the early 20th century, in an era known as the Kentucky Cave Wars, spelunkers and property owners entered into bitter competition to utilize the bounty of caves for commercial profit from tourists, who paid to see the caves."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Floyd_Collins_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Floyd_Collins_portrait.jpg",
+    "file": "File:Floyd Collins portrait.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 374,
+    "height": 498,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6
+   }
+  },
+  {
+   "id": "c41",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Kanchō: Popular among East Asian children, this \"game\" is played by going up to someone and sneakily poking them in the ass.",
+   "article": {
+    "title": "Kanchō",
+    "url": "https://en.wikipedia.org/wiki/Kanch%C5%8D",
+    "extract": "Kanchō (カンチョー; pronounced [kaɲtɕoː]) is a prank performed by clasping the hands together in the shape of a finger gun and poking the anus of an unsuspecting person, often while exclaiming \"Kan-cho!\" It is a common prank in East Asian countries such as Japan. In Korea, it is called ttongchim (똥침; 똥針, pronounced [t͈oŋ.tɕʰim]), and in China, qiānnián shā (千年殺, \"thousand-year kill\" or \"immortal kill\"). The word \"kanchō\" is a slang adoption of the Japanese word for enema (浣腸, kanchō). In accordance with widespread practice, the word is generally written in katakana when used in its slang sense and in kanji when used for enemas in the medical sense."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Kancho_2021-08-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Kancho_2021-08-20.jpg",
+    "file": "File:Kancho 2021-08-20.jpg",
+    "artist": "Asanagi",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 650,
+    "height": 366,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://ahdictionary.com/word/search.html?q=goose"
+   }
+  },
+  {
+   "id": "c42",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Zeppelin LZ 66: Real-life sky pirates.",
+   "article": {
+    "title": "Zeppelin LZ 66",
+    "url": "https://en.wikipedia.org/wiki/Zeppelin_LZ_66",
+    "extract": "Zeppelin LZ 66, Imperial German Navy serial  L 23, took part in 51 reconnaissance missions during World War I and on 21 August 1917 it was shot down by Second Lt Bernard A. Smart, flying a Sopwith Pup."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/LZ-66_Zeppelin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:LZ-66_Zeppelin.jpg",
+    "file": "File:LZ-66 Zeppelin.jpg",
+    "artist": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 891,
+    "height": 500,
+    "ok": true
+   }
+  },
+  {
+   "id": "c43",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "IP over Avian Carriers: An Internet protocol for sending data packets using homing pigeons.",
+   "article": {
+    "title": "IP over Avian Carriers",
+    "url": "https://en.wikipedia.org/wiki/IP_over_Avian_Carriers",
+    "extract": "IP over Avian Carriers (IPoAC) is an April Fools joke and a semi-serious computer network transfer proposal to carry Internet Protocol (IP) traffic by pigeon post. IP over Avian Carriers was described in RFC 1149 issued by the Internet Engineering Task Force, written by David Waitzman, and released on 1 April 1990. It is one of several April Fools' Day Request for Comments.\nWaitzman on 1 April 1999 described an improvement of his protocol in RFC 2549, IP over Avian Carriers with Quality of Service."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Taube_vor_Sche%C3%9Flitz_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Taube_vor_Sche%C3%9Flitz_(cropped).JPG",
+    "file": "File:Taube vor Scheßlitz (cropped).JPG",
+    "artist": "Monandowitsch",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1158,
+    "height": 1529,
+    "ok": true
+   },
+   "second_source": {
+    "name": "rfc-editor.org",
+    "url": "https://www.rfc-editor.org/rfc/rfc2549",
+    "title": "RFC 2549: IP over Avian Carriers with Quality of Service | RFC Editor",
+    "matched": [
+     "avian",
+     "carriers",
+     "internet",
+     "protocol",
+     "packets",
+     "using",
+     "homing",
+     "pigeons"
+    ]
+   }
+  },
+  {
+   "id": "c44",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Stoolball: An ancestor of cricket (a game it resembles), baseball, and rounders.",
+   "article": {
+    "title": "Stoolball",
+    "url": "https://en.wikipedia.org/wiki/Stoolball",
+    "extract": "Stoolball is a sport that dates back to at least the 15th century, originating in Sussex, southern England. It is considered a \"traditional striking and fielding sport\" and may be an ancestor of cricket (a game it resembles in some respects), baseball, softball, and rounders. The sport has been called \"cricket in the air\". There is evidence to suggest that it was played as a tradition by milkmaids who used their milking stools as a \"wicket\" and the bittle, or milk bowl as a bat, hence its archaic name of bittle-battle."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/King_Georges_Field%2C_South_Park%2C_Reigate_-_geograph.org.uk_-_1424804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:King_Georges_Field,_South_Park,_Reigate_-_geograph.org.uk_-_1424804.jpg",
+    "file": "File:King Georges Field, South Park, Reigate - geograph.org.uk - 1424804.jpg",
+    "artist": "Richard Rogerson",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "width": 640,
+    "height": 480,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.stoolball.org.uk/"
+   }
+  },
+  {
+   "id": "c45",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "229762 Gǃkúnǁʼhòmdímà: Have fun trying to type this out!",
+   "article": {
+    "title": "229762 Gǃkúnǁʼhòmdímà",
+    "url": "https://en.wikipedia.org/wiki/229762_G%C7%83k%C3%BAn%C7%81%CA%BCh%C3%B2md%C3%ADm%C3%A0",
+    "extract": "229762 Gǃkúnǁʼhòmdímà (provisional designation 2007 UK126) is a large binary trans-Neptunian object and dwarf planet candidate in the scattered disc, located in the outermost region of the Solar System. It was discovered on 19 October 2007 by American astronomers Megan Schwamb, Michael Brown, and David Rabinowitz at the Palomar Observatory in California.\nGǃkúnǁʼhòmdímà measures approximately 600 kilometers (400 miles) in diameter. This medium-sized TNO appears to be representative of a class of mid-sized objects under approximately 1000 km that have not collapsed into fully solid bodies."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/2007_UK126_Hubble_%28crop%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2007_UK126_Hubble_(crop).png",
+    "file": "File:2007 UK126 Hubble (crop).png",
+    "artist": "User:Renerpho",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 190,
+    "height": 190,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.minorplanetcenter.net/db_search/show_object?object_id=229762"
+   }
+  },
+  {
+   "id": "c46",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "The Conqueror (1956 film): John Wayne IS Genghis Khan! The filming location IS radioactive!",
+   "article": {
+    "title": "The Conqueror (1956 film)",
+    "url": "https://en.wikipedia.org/wiki/The_Conqueror_(1956_film)",
+    "extract": "The Conqueror is a 1956 American epic historical adventure film directed and produced by Dick Powell and written by Oscar Millard. It stars John Wayne as the Mongol conqueror Genghis Khan and co-stars Susan Hayward, Agnes Moorehead and Pedro Armendáriz. Co-produced by entrepreneur Howard Hughes, the film was principally shot near St. George, Utah."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_Conqueror_%281956%29_film_poster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:The_Conqueror_(1956)_film_poster.jpg",
+    "file": "File:The Conqueror (1956) film poster.jpg",
+    "artist": "Reynold Brown",
+    "license": "Public domain",
+    "license_url": null,
+    "width": 754,
+    "height": 1154,
+    "ok": true
+   },
+   "second_source": {
+    "name": "the-numbers.com",
+    "url": "https://www.the-numbers.com/movie/Conqueror-The",
+    "title": "The Conqueror (1956) - Box Office and Financial Information",
+    "matched": [
+     "1956",
+     "conqueror",
+     "wayne",
+     "genghis"
+    ]
+   }
+  },
+  {
+   "id": "c47",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "... that the Aeon Cup features no national flags or anthems at the award ceremony?",
+   "article": {
+    "title": "Aeon Cup",
+    "url": "https://en.wikipedia.org/wiki/Aeon_Cup",
+    "extract": "The Aeon Cup (stylized as ÆON CUP; Japanese: イオンカップ), also known as the Worldwide Rhythmic Gymnastics Club Championships (世界新体操クラブ選手権), is an international rhythmic gymnastics competition.  It is hosted by the Japanese Rhythmic Gymnastics Federation and staged annually."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Flickr_-_tpower1978_-_Aeon_Cup_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_tpower1978_-_Aeon_Cup_(3).jpg",
+    "file": "File:Flickr - tpower1978 - Aeon Cup (3).jpg",
+    "artist": "Tsutomu Takasu",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 356,
+    "height": 267,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.nikkei.com/article/DGXZQODH0264Z0S2A101C2000000/"
+   }
+  },
+  {
+   "id": "c48",
+   "source": "wiki-en",
+   "lang": "en",
+   "hook": "Robot fetishism: \"Are you attracted to humanoid robots?\"",
+   "article": {
+    "title": "Robot fetishism",
+    "url": "https://en.wikipedia.org/wiki/Robot_fetishism",
+    "extract": "Robot fetishism (also ASFR, robosexuality, and robophilia) is a fetishistic attraction to humanoid robots; also to people acting like robots or people dressed in robot costumes. A less common fantasy involves transformation into a robot. In these ways, it is similar to agalmatophilia, which involves attraction to or transformation into statues or mannequins.\nRobot fetishism can be viewed as a form of erotic anthropomorphism."
+   },
+   "related": [],
+   "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Actroid-DER_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Actroid-DER_01.jpg",
+    "file": "File:Actroid-DER 01.jpg",
+    "artist": "Photo by Gnsin",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 1200,
+    "height": 1600,
+    "ok": true
+   },
+   "second_source_check": {
+    "status": "nie potwierdzono automatycznie",
+    "tried": 6,
+    "closest": "https://www.youtube.com/watch?v=hfHs1xQTZ2E"
+   }
+  },
+  {
+   "id": "c49",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Topiary Man of Pearl Alley in Columbus, Ohio",
+   "article": {
+    "title": "Topiary Man of Pearl Alley in Columbus, Ohio",
+    "url": "https://www.atlasobscura.com/places/topiary-man-of-pearl-alley",
+    "extract": "About 50 feet above the junction of Pearl and Lynn alleys in downtown Columbus, a green figure with a briefcase strides along the edge of a rooftop, as if he's late for a meeting and about to step off. Most people walking below never look up and never see him. He looks like he's covered in fur, but he's actually a welded steel frame covered in UV-resistant artificial greenery. Curtis Smith, the ma"
+   },
+   "published": "Tue, 29 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c50",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Romney Manor in Old Road Town, Saint Kitts and Nevis",
+   "article": {
+    "title": "Romney Manor in Old Road Town, Saint Kitts and Nevis",
+    "url": "https://www.atlasobscura.com/places/romney-manor",
+    "extract": "This 400-year-old plantation once owned by Thomas Jefferson's great, great grandfather Samuel Jefferson is home to an artisanal batik factory. Prior to European conquest of what is now St. Kitts in 1623, the area that is now known as the Romney Estate was the location of Carib Indian Chief Tegreman’s village. Amerindians petroglyphs have been located on the nearby Wingfield Estate, attesting to th"
+   },
+   "published": "Tue, 29 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c51",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Silurian Mineral Springhouse in Waukesha, Wisconsin",
+   "article": {
+    "title": "Silurian Mineral Springhouse in Waukesha, Wisconsin",
+    "url": "https://www.atlasobscura.com/places/silurian-mineral-springhouse",
+    "extract": "Silurian Mineral Springhouse is a one-story concrete octagonal building that sits in Waukesha Springs Park on the east side of Waukesha. It is all that remains of a beautifully landscaped spa catering to tourists who travelled to Waukesha to consume the healthy waters of Silurian Spring. Beginning in 1868, the site was home to the Waukesha Mineral Spring Company, with a water bottling plant, a pon"
+   },
+   "published": "Mon, 28 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c52",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Four Tree Island in Portsmouth, New Hampshire",
+   "article": {
+    "title": "Four Tree Island in Portsmouth, New Hampshire",
+    "url": "https://www.atlasobscura.com/places/four-tree-island",
+    "extract": "While not the smallest island in New Hampshire (that title goes to Becky's Garden on Lake Winnipesaukee), it is nevertheless a very small spit of land that has a very interesting history. Four Tree Island is roughly 3 acres in size (approx 1/10 the size of its nearest neighboring island (Pierce Island). In fact, it's really not an island at all...anymore. In the 1970s, a gravel pedestrian walkway "
+   },
+   "published": "Mon, 28 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c53",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Basilica of the Sacred Heart in Notre Dame, Indiana",
+   "article": {
+    "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
+    "url": "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
+    "extract": "While there are thousands of minor basilicas spread around the world, there are only 94 minor basilicas in the United States. The University of Notre Dame campus is blessed to have the Basilica of the Sacred Heart, which was consecrated in 1888 and designated a minor basilica in 1992. It serves as the church of the University of Notre Dame. A basilica is a church that has been recognized by the Po"
+   },
+   "published": "Thu, 24 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c54",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "The Cordero Coat of Arms in Madrid, Spain",
+   "article": {
+    "title": "The Cordero Coat of Arms in Madrid, Spain",
+    "url": "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
+    "extract": "Look up above the fast-food signs at the corner of Calle Mayor and Calle de Esparteros, and you might spot a curious stone coat of arms. Some visitors mistake it for Madrid’s official emblem, perhaps encouraged by the bears among its heraldic decorations. In fact, it belongs to a rather less familiar character: Santiago Alonso Cordero, a 19th-century businessman from León. Cordero supposedly acqui"
+   },
+   "published": "Thu, 24 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c55",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Revolution in Tbilisi, Georgia",
+   "article": {
+    "title": "Revolution in Tbilisi, Georgia",
+    "url": "https://www.atlasobscura.com/places/revolution-tbilisi",
+    "extract": "Inside Tbilisi’s Nikoloz Baratashvili Bridge, Revolution is a spacious music and art venue with a psychedelic, almost boudoir-like intimacy. Coloured light and soft seating bring listeners close to performers, while the city crosses the river overhead. A night here might mean a crowded punk gig, experimental electronics heard up close, or a photography exhibition beside an installation of old tele"
+   },
+   "published": "Thu, 24 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c56",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Monument to Human Rights in Paris, France",
+   "article": {
+    "title": "Monument to Human Rights in Paris, France",
+    "url": "https://www.atlasobscura.com/places/monument-to-human-rights",
+    "extract": "Across the Champ de Mars from the Eiffel Tower stands a tall, mysterious structure. Bronze panels and stone reliefs overflow with figures, symbols, diagrams, and texts in various languages. An acrobat does a backflip. A snake eats its tail. The All-Seeing Eye peeks over a pair of tablets. A statue of a naked child in a newspaper hat reaches out to you. A plaque credits the artists and craftsmen bu"
+   },
+   "published": "Thu, 24 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c57",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Balboa Island Ferry in Newport Beach, California",
+   "article": {
+    "title": "Balboa Island Ferry in Newport Beach, California",
+    "url": "https://www.atlasobscura.com/places/balboa-island-ferry",
+    "extract": "The Balboa Island Ferry has been providing passage between Balboa Peninsula and Balboa Island since 1919. The crossing is about 800 feet across the Newport Harbor. It is Newport Beach's oldest continuously running business, and has been owned by the Beek family since the beginning. In 1919, Joseph Beek began his ferry operation with \"The Ark,\" which was basically an oversized rowboat with a single"
+   },
+   "published": "Wed, 23 Dec 2026 16:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c58",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Salzburg Witch Tower Memorial in Salzburg, Austria",
+   "article": {
+    "title": "Salzburg Witch Tower Memorial in Salzburg, Austria",
+    "url": "https://www.atlasobscura.com/places/salzburg-witch-tower-memorial",
+    "extract": "On the corner of Paris-Lodron-Straße and Wolf-Dietrich-Straße, a plain postwar building carries a dark memory: a burning pyre in mosaic, signed \"KW 1964.\" The Hexenturm, or Witch Tower, once stood here. Built in the 15th century as a corner tower of the city fortifications, it became a prison in 1678, when 14 cells were installed to hold the overflow of suspects from the Zaubererjackl trials. This"
+   },
+   "published": "Wed, 23 Dec 2026 14:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c59",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Heaven Skate Park in Hartford, Connecticut",
+   "article": {
+    "title": "Heaven Skate Park in Hartford, Connecticut",
+    "url": "https://www.atlasobscura.com/places/heaven-skate-park",
+    "extract": "At least as early as the 1860s it has been said, to paraphrase slightly, one person’s trash is another person’s treasure. This proved true for New Ross, County Wexford Park, built on a platform over Interstate-84/U.S. 6 and dedicated on February 27, 1995 to Hartford’s sister city in the Republic of Ireland. Ten years and three weeks later (to be precise), the Hartford Courant published an unsigned"
+   },
+   "published": "Wed, 23 Dec 2026 12:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c60",
+   "source": "rss",
+   "feed": "Atlas Obscura",
+   "lang": "en",
+   "hook": "Stone Bridge (Камен Мост) in Shkupi, North Macedonia",
+   "article": {
+    "title": "Stone Bridge (Камен Мост) in Shkupi, North Macedonia",
+    "url": "https://www.atlasobscura.com/places/stone-bridge",
+    "extract": "Crossing the Vardar River in the heart of Skopje, the Stone Bridge has connected the two sides of the city for centuries. Its massive stone piers and semicircular arches form one of the defining sights of the Macedonian capital, linking Macedonia Square on one side with the Old Bazaar on the other. The bridge is roughly 220 metres long and is built from finely worked stone blocks. Over its long hi"
+   },
+   "published": "Wed, 23 Dec 2026 10:00:00 -0500",
+   "image": null
+  },
+  {
+   "id": "c61",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Best New Year's Trivia Questions to Spark a Debate Before Midnight",
+   "article": {
+    "title": "The Best New Year's Trivia Questions to Spark a Debate Before Midnight",
+    "url": "https://www.mentalfloss.com/holidays/best-new-years-trivia-questions?utm_source=RSS",
+    "extract": "New Year's trivia questions and answers covering New Year's Eve history, timekeeping, good-luck foods, global New Year's superstitions, and classic TV and movie scenes."
+   },
+   "published": "Tue, 29 Dec 2026 23:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c62",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Most Famous Actress Born the Same Year as You",
+   "article": {
+    "title": "The Most Famous Actress Born the Same Year as You",
+    "url": "https://www.mentalfloss.com/entertainment/most-famous-actress-born-same-year-you?utm_source=RSS",
+    "extract": "Which Hollywood leading lady do you share a birth year with?"
+   },
+   "published": "Tue, 29 Dec 2026 21:06:50 +0000",
+   "image": null
+  },
+  {
+   "id": "c63",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "13 Unlucky Foods You Should Avoid Eating on New Year's Day",
+   "article": {
+    "title": "13 Unlucky Foods You Should Avoid Eating on New Year's Day",
+    "url": "https://www.mentalfloss.com/food/unlucky-foods-avoid-eating-new-year-s-day?utm_source=RSS",
+    "extract": "From oddly specific meats to unfruitful fruits, these foods are traditionally left out of the New Year's Day spread."
+   },
+   "published": "Tue, 29 Dec 2026 19:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c64",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The World's Most Expensive Cities For Celebrating New Year's Eve",
+   "article": {
+    "title": "The World's Most Expensive Cities For Celebrating New Year's Eve",
+    "url": "https://www.mentalfloss.com/holidays/most-expensive-cities-celebrating-new-year?utm_source=RSS",
+    "extract": "From Rio de Janeiro to New York, ringing in the New Year in these cities will cost you a pretty penny thanks to high hotel prices, food costs, and more."
+   },
+   "published": "Tue, 29 Dec 2026 17:33:34 +0000",
+   "image": null
+  },
+  {
+   "id": "c65",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "America's Most Expensive Places to Heat Your Home This Winter, Ranked",
+   "article": {
+    "title": "America's Most Expensive Places to Heat Your Home This Winter, Ranked",
+    "url": "https://www.mentalfloss.com/live-smarter/money/most-expensive-places-heat-home-winter-ranked?utm_source=RSS",
+    "extract": "Winter heating costs jumped 7.6% nationwide. See which U.S. states and regions saw the biggest spikes in natural gas and electricity bills, based on NEADA data."
+   },
+   "published": "Tue, 29 Dec 2026 15:36:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c66",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "12 Festive Facts About New Year’s Eve",
+   "article": {
+    "title": "12 Festive Facts About New Year’s Eve",
+    "url": "https://www.mentalfloss.com/holidays/new-years-eve-facts?utm_source=RSS",
+    "extract": "Entertain your fellow revelers with these fun facts while you wait for the countdown to midnight to begin."
+   },
+   "published": "Fri, 20 Dec 2019 16:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c67",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "What Your New Year's Resolution Would Have Looked Like 100 Years Ago",
+   "article": {
+    "title": "What Your New Year's Resolution Would Have Looked Like 100 Years Ago",
+    "url": "https://www.mentalfloss.com/history/new-years-resolutions-100-years-ago?utm_source=RSS",
+    "extract": "In the 1920s, people were still resolving to change their ways in the New Year—and also laughing about how unlikely that actually was. Here's what New Year's resolutions looked like 100 years ago."
+   },
+   "published": "Mon, 28 Dec 2026 23:00:01 +0000",
+   "image": null
+  },
+  {
+   "id": "c68",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "Are You Smarter Than a 3rd Grader? These Trivia Questions (With Answers) Will Put That to the Test",
+   "article": {
+    "title": "Are You Smarter Than a 3rd Grader? These Trivia Questions (With Answers) Will Put That to the Test",
+    "url": "https://www.mentalfloss.com/random-facts/are-you-smarter-than-3rd-grader-trivia-questions?utm_source=RSS",
+    "extract": "Okay, you passed ‘Are You Smarter Than 5th Grader?’ but what about two grades down?"
+   },
+   "published": "Mon, 28 Dec 2026 21:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c69",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "5 Weird Weather Anomalies Around the World",
+   "article": {
+    "title": "5 Weird Weather Anomalies Around the World",
+    "url": "https://www.mentalfloss.com/science/weather/weird-weather-anomalies-around-world?utm_source=RSS",
+    "extract": "From blood rain to showers of mystery meat, some of these weather anomalies continue to baffle scientists."
+   },
+   "published": "Mon, 28 Dec 2026 19:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c70",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "9 Songs Written Under the Influence of Drugs",
+   "article": {
+    "title": "9 Songs Written Under the Influence of Drugs",
+    "url": "https://www.mentalfloss.com/entertainment/music/songs-written-under-influence-drugs?utm_source=RSS",
+    "extract": "Plenty of songs only sound like they were written on drugs, but these songwriters—from George Harrison to David Bowie—have admitted it on the record."
+   },
+   "published": "Mon, 28 Dec 2026 17:00:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c71",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The Academy Awards Best Picture Winner the Year You Were Born",
+   "article": {
+    "title": "The Academy Awards Best Picture Winner the Year You Were Born",
+    "url": "https://www.mentalfloss.com/entertainment/movies/academy-awards-best-picture-year-you-were-born?utm_source=RSS",
+    "extract": "Are you a ‘Midnight Cowboy’ baby or a ‘Chicago’ newborn? Catch up on past Best Picture winners before the 2027 ceremony."
+   },
+   "published": "Mon, 28 Dec 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c72",
+   "source": "rss",
+   "feed": "Mental Floss",
+   "lang": "en",
+   "hook": "The U.S. States Raising Their Minimum Wage in 2027, Mapped",
+   "article": {
+    "title": "The U.S. States Raising Their Minimum Wage in 2027, Mapped",
+    "url": "https://www.mentalfloss.com/geography/maps/us-states-raising-minimum-wage-2027?utm_source=RSS",
+    "extract": "Sixteen states are raising their minimum wage on January 1, 2027."
+   },
+   "published": "Sun, 27 Dec 2026 23:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c73",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
+   "article": {
+    "title": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
+    "url": "https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/",
+    "extract": "Expeditions that occurred more than a century ago helped supply museums with Australian animal specimens. A new study suggests that European researchers relied extensively on Indigenous expertise"
+   },
+   "published": "Wed, 30 Dec 2026 13:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c74",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
+   "article": {
+    "title": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
+    "url": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/",
+    "extract": "The unusual animal, which lives in China's Sichuan province, is the only white panda known to have survived to adulthood. Scientists aren't sure what caused the striking discoloration, although they suspect it's albinism"
+   },
+   "published": "Tue, 29 Dec 2026 20:00:54 +0000",
+   "image": null
+  },
+  {
+   "id": "c75",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
+   "article": {
+    "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
+    "url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114/",
+    "extract": "The newly released Claude Conjectures catalog contains ideas about everything from sharks' sense of smell to unusual antibodies in hippos. But some researchers are wary of letting Anthropic steer scientific inquiry"
+   },
+   "published": "Tue, 29 Dec 2026 16:38:44 +0000",
+   "image": null
+  },
+  {
+   "id": "c76",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Near San Francisco Is to Blame",
+   "article": {
+    "title": "More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Near San Francisco Is to Blame",
+    "url": "https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/",
+    "extract": "Recent storms and high tides have dislodged oil from the S.S. \"Jacob Luckenbach,\" a 468-foot steamship that sank 17 miles from the city after being struck by another ship amid dense fog"
+   },
+   "published": "Tue, 29 Dec 2026 14:34:45 +0000",
+   "image": null
+  },
+  {
+   "id": "c77",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Historian Unearthed a 1593 Lawsuit Against William Shakespeare, Who Had Been in Debt During a Bubonic Plague Outbreak",
+   "article": {
+    "title": "A Historian Unearthed a 1593 Lawsuit Against William Shakespeare, Who Had Been in Debt During a Bubonic Plague Outbreak",
+    "url": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/",
+    "extract": "The court record sheds new light on the Bard’s early career in London. Found in the archives with the help of A.I. tools, it had been hiding in plain sight for years"
+   },
+   "published": "Mon, 28 Dec 2026 13:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c78",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A New Exhibition Explores How Two Colorado Kids Created a Global Pop Culture Phenomenon With ‘South Park’",
+   "article": {
+    "title": "A New Exhibition Explores How Two Colorado Kids Created a Global Pop Culture Phenomenon With ‘South Park’",
+    "url": "https://www.smithsonianmag.com/smart-news/a-new-exhibition-explores-how-two-colorado-kids-created-a-global-pop-culture-phenomenon-with-south-park-180990115/",
+    "extract": "The long-running Comedy Central series, created by Trey Parker and Matt Stone, is the focus of a new exhibition at the Colorado History Museum in Denver, which also examines the duo's other creative endeavors"
+   },
+   "published": "Mon, 28 Dec 2026 12:30:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c79",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+   "article": {
+    "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+    "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+    "extract": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate"
+   },
+   "published": "Wed, 23 Dec 2026 21:24:19 +0000",
+   "image": null
+  },
+  {
+   "id": "c80",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
+   "article": {
+    "title": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
+    "url": "https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111/",
+    "extract": "A viral trend encourages children to microwave the gel-filled toys, which can cause them to explode. The U.S. Consumer Product Safety Commission has issued a warning against attempting or imitating the videos after an increase in gel-related burns"
+   },
+   "published": "Wed, 23 Dec 2026 19:34:17 +0000",
+   "image": null
+  },
+  {
+   "id": "c81",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
+   "article": {
+    "title": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
+    "url": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
+    "extract": "Mucha gifted his series of paintings to the city of Prague on the condition that they be displayed in a purpose-built exhibition hall. After legal disputes, a plan is taking shape, but an opening remains years away"
+   },
+   "published": "Wed, 23 Dec 2026 19:00:11 +0000",
+   "image": null
+  },
+  {
+   "id": "c82",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
+   "article": {
+    "title": "Could the Star of Bethlehem Have Been a Real Celestial Object? A New Study Suggests It Would Have Defied the Laws of Physics",
+    "url": "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
+    "extract": "For centuries, astronomers have proposed various explanations for the Christmas Star, including comets, exploding stars and planetary alignments. Now, a physicist is casting doubt on all of them"
+   },
+   "published": "Wed, 23 Dec 2026 16:19:39 +0000",
+   "image": null
+  },
+  {
+   "id": "c83",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "Party Hard, Get Bitten: Mosquitoes Seem to Favor Festivalgoers Who Let Loose by Drinking Beer, Smoking Weed and Sharing Beds",
+   "article": {
+    "title": "Party Hard, Get Bitten: Mosquitoes Seem to Favor Festivalgoers Who Let Loose by Drinking Beer, Smoking Weed and Sharing Beds",
+    "url": "https://www.smithsonianmag.com/smart-news/party-hard-get-bitten-mosquitoes-seem-to-favor-festivalgoers-who-let-loose-by-drinking-beer-smoking-weed-and-sharing-beds-180990104/",
+    "extract": "An unconventional study conducted at a three-day summer music festival in the Netherlands offers fresh clues about mosquito attraction"
+   },
+   "published": "Wed, 23 Dec 2026 15:00:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c84",
+   "source": "rss",
+   "feed": "Smithsonian Smart News",
+   "lang": "en",
+   "hook": "A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleaned",
+   "article": {
+    "title": "A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleaned",
+    "url": "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
+    "extract": "Restorers at the Vatican are working to determine if the spots were caused by the same source as the earlier buildup: sweat from tourists mixing with calcium carbonate in the walls"
+   },
+   "published": "Wed, 23 Dec 2026 13:20:00 +0000",
+   "image": null
+  },
+  {
+   "id": "c85",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Jak naziści używali kina, by uzasadnić przymusową sterylizację",
+   "article": {
+    "title": "Jak naziści używali kina, by uzasadnić przymusową sterylizację",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/17/obled-w-breslau-zbrodnia-w-imie-czystosci-rasy/",
+    "extract": "Reżim dociera już ze swoimi radiowymi audycjami do niemal każdego domu w Niemczech. Ale Goebbels kocha też film i kino. Kochają je też Niemcy. Ta wciąż nowa rozrywka przyciąga miliony. Państwo wyposaża w projektory sale konferencyjne podległych mu przedsiębiorstw. Dostają je również organizacje partyjne. Ludzie bardzo chętnie przychodzą na seanse nie tylko do kin. W […] The post Jak naziści używal"
+   },
+   "published": "Thu, 17 Dec 2026 15:02:20 +0000",
+   "image": null
+  },
+  {
+   "id": "c86",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+   "article": {
+    "title": "Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/06/krol-leopold-ii-jak-belgijski-monarcha-zdobyl-prywatna-kolonie-w-afryce/",
+    "extract": "Pod płaszczykiem niesienia pomocy humanitarnej i cywilizowania Afryki Leopold II stworzył własne kolonialne imperium. W realizacji jego ambicji ważną rolę odegrali Brytyjczycy. Dlaczego Londyn przez lata przymykał oko na zbrodnie popełniane w Kongu? The post Król Leopold II. Jak belgijski monarcha zdobył prywatną kolonię w Afryce? first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 06 Dec 2026 11:38:16 +0000",
+   "image": null
+  },
+  {
+   "id": "c87",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+   "article": {
+    "title": "Mroczne początki Ameryki. Co zastali pasażerowie Mayflower?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/mroczne-poczatki-ameryki-co-zastali-pasazerowie-mayflower/",
+    "extract": "W listopadzie 1620 roku do wybrzeży Ameryki dotarł słynny statek Mayflower. Zamiast tętniących życiem indiańskich osad angielscy pielgrzymi zastali opuszczone domy, puste pola i ludzkie szczątki. Zaledwie kilka lat wcześniej Europejczycy opisywali tę krainę jako raj na ziemi. Co się wydarzyło? The post Mroczne początki Ameryki. Co zastali pasażerowie Mayflower? first appeared on CiekawostkiHistory"
+   },
+   "published": "Sat, 05 Dec 2026 17:19:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c88",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+   "article": {
+    "title": "Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość?",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/05/seks-zakazany-przez-kosciol-kiedy-malzonkowie-musieli-zachowac-wstrzemiezliwosc/",
+    "extract": "W średniowieczu nawet małżonkowie nie mogli cieszyć się pełną swobodą w sypialni. Kościół określał, kiedy, w jaki sposób i w jakim celu wolno było współżyć. Lista zakazów i zaleceń była tak długa, że według niektórych historyków okresy wstrzemięźliwości mogły obejmować nawet osiem miesięcy w roku. The post Seks zakazany przez Kościół. Kiedy małżonkowie musieli zachować wstrzemięźliwość? first appe"
+   },
+   "published": "Sat, 05 Dec 2026 10:43:30 +0000",
+   "image": null
+  },
+  {
+   "id": "c89",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+   "article": {
+    "title": "CIA pomogła zestrzelić samolot z misjonarzami. Potem próbowała ukryć prawdę",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/cia-pomogla-zestrzelic-samolot-z-misjonarzami-potem-probowala-ukryc-prawde/",
+    "extract": "W kwietniu 2001 roku nad amazońską dżunglą doszło do tragedii. W ramach walki z przemytem narkotyków zestrzelono samolot, którym podróżowała rodzina amerykańskich misjonarzy. Początkowo CIA przedstawiała zdarzenie jako nieszczęśliwy wyjątek w doskonale prowadzonej operacji. W rzeczywistości za tragedią kryła się znacznie mroczniejsza historia. The post CIA pomogła zestrzelić samolot z misjonarzami"
+   },
+   "published": "Fri, 04 Dec 2026 17:19:37 +0000",
+   "image": null
+  },
+  {
+   "id": "c90",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+   "article": {
+    "title": "Sowieckie „wyzwolenie”. Kulisy agresji na Polskę w 1939 roku",
+    "url": "https://ciekawostkihistoryczne.pl/2026/12/04/sowieckie-wyzwolenie-kulisy-agresji-na-polske-w-1939-roku/",
+    "extract": "17 września 1939 roku Armia Czerwona wkroczyła na terytorium Polski bez wypowiedzenia wojny. Sowiecka propaganda przedstawiała agresję jako misję wyzwoleńczą, która miała przynieść ludności pokój i bezpieczeństwo. Jednak już na kilka dni przed przekroczeniem polskiej granicy Stalin dysponował potężnymi siłami przygotowanymi do inwazji. Jak wyglądały kulisy tej rzekomo pokojowej operacji? The post "
+   },
+   "published": "Fri, 04 Dec 2026 16:40:05 +0000",
+   "image": null
+  },
+  {
+   "id": "c91",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+   "article": {
+    "title": "Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/29/krwawa-sched%d0%b0-po-karolu-wielkim-bratobojcza-bitwa-pod-fontenoy/",
+    "extract": "„Ludwik Pobożny zmarł 20 czerwca 840 roku. Niemal dokładnie rok później jego synowie próbowali wzajemnie się pozabijać. Wszystko, co próbował zbudować, zostało zniweczone, a kruki i wilki ucztowały na ciałach Franków”. Ten cytat idealnie oddaje kontekst bitwy pod Fontenoy. The post Krwawa schedа po Karolu Wielkim. Bratobójcza bitwa pod Fontenoy first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Sun, 29 Nov 2026 14:54:04 +0000",
+   "image": null
+  },
+  {
+   "id": "c92",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+   "article": {
+    "title": "Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/krzysztof-kolumb-jako-handlarz-niewolnikow-mroczna-strona-odkrywcy-ameryki/",
+    "extract": "Krzysztof Kolumb zachwycał się łagodnością rdzennych mieszkańców Ameryki, co nie przeszkodziło mu w braniu ich do niewoli i wysyłaniu do Hiszpanii. Miał nawet plany przekształcenia Hispanioli w ośrodek handlu niewolnikami. Na drodze do realizacji jego zamierzeń stanęła jednak królowa Izabela Kastylijska. The post Krzysztof Kolumb jako handlarz niewolników. Mroczna strona odkrywcy Ameryki first app"
+   },
+   "published": "Fri, 27 Nov 2026 19:57:59 +0000",
+   "image": null
+  },
+  {
+   "id": "c93",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Ameryka kontra América. Nowa historia Nowego Świata",
+   "article": {
+    "title": "Ameryka kontra América. Nowa historia Nowego Świata",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/27/ameryka-kontra-america-nowa-historia-nowego-swiata/",
+    "extract": "Kiedy 12 października 1492 roku Kolumb dopłynął do wyspy San Salvador, nie przypuszczał, że Europa popadnie w zdumienie na wieść o nieznanej dotąd części świata. The post Ameryka kontra América. Nowa historia Nowego Świata first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Fri, 27 Nov 2026 16:05:02 +0000",
+   "image": null
+  },
+  {
+   "id": "c94",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+   "article": {
+    "title": "Polowanie na ludzi. Najmroczniejszy sekret starożytnej Sparty",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/25/polowanie-na-ludzi-najmroczniejszy-sekret-starozytnej-sparty/",
+    "extract": "Spartanie uchodzili za niezwyciężonych wojowników, dla których honor, odwaga i wolność stanowiły najwyższe wartości. Jednak ich potęga opierała się na bezwzględnym wyzysku dziesiątek tysięcy helotów. Poniżanie, bicie, a nawet mordowanie niewolników stanowiło element spartańskiego systemu. Dlaczego słynni wojownicy tak bardzo obawiali się ludzi, dzięki którym mogli wieść dostatnie życie? The post P"
+   },
+   "published": "Wed, 25 Nov 2026 12:06:07 +0000",
+   "image": null
+  },
+  {
+   "id": "c95",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+   "article": {
+    "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/",
+    "extract": "Latem 1939 roku mieszkańcy Metzu nie obawiali się niemieckiej inwazji. Wierzyli, że potężna Linia Maginota zapewni im bezpieczeństwo, a ich miasto już nigdy nie padnie łupem Niemiec. Jeszcze w kwietniu 1940 roku panowała tam powszechna pewność siebie. Zaledwie kilka tygodni później rzeczywistość brutalnie zweryfikowała te przekonania. The post Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie"
+   },
+   "published": "Tue, 24 Nov 2026 17:48:03 +0000",
+   "image": null
+  },
+  {
+   "id": "c96",
+   "source": "rss",
+   "feed": "Ciekawostki historyczne",
+   "lang": "pl",
+   "hook": "Rowerem do Afryki 1939",
+   "article": {
+    "title": "Rowerem do Afryki 1939",
+    "url": "https://ciekawostkihistoryczne.pl/2026/11/24/rowerem-do-afryki-1939/",
+    "extract": "Podróż na drugi kontynent i do świata, który wkrótce przestanie istnieć The post Rowerem do Afryki 1939 first appeared on CiekawostkiHistoryczne.pl."
+   },
+   "published": "Tue, 24 Nov 2026 16:57:56 +0000",
+   "image": null
+  }
+ ]
+}
