@@ -1,5 +1,365 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-30": {
+    "date": "2026-12-30",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-29",
+        "who": "LootBox",
+        "initials": "LB",
+        "category": "Gry i miasto",
+        "hype": 3,
+        "title": "LootBox o sporze o ulicę Geralta z Rivii na Pradze. Mieszkańcy Golędzinowa nie chcą zmiany adresów",
+        "summary": "W codziennym przeglądzie newsów LootBox wziął na tapet pomysł nazwania ulicy na warszawskim Golędzinowie imieniem Geralta z Rivii. Radni dzielnicy byli za, ale część mieszkańców protestuje i zbiera podpisy pod petycją.",
+        "body": [
+          "Kanał LootBox w odcinku z 29 grudnia omówił kilka tematów ze świata gier, m.in. modyfikację dodającą tryb wieloosobowy do „Wiedźmina 3” i premierę „Intergalactic”. Osobny segment dotyczył sprawy z Warszawy: mieszkańcy Pragi-Północ nie chcą ulicy Geralta z Rivii.",
+          "Chodzi o osiedle Golędzinów, gdzie bloki mają dziś adresy przy ul. Jagiellońskiej, choć stoją przy drogach wewnętrznych bez własnych nazw. Według Spider's Web wśród proponowanych nazw są ulice Kaponiery, Esplanady i Geralta. Warszawska Komisja ds. Nazewnictwa wydała wstępną opinię w listopadzie, a radni dzielnicy na początku grudnia poparli projekt (10 głosów za, 2 wstrzymujące się). Ostateczną decyzję podejmie Rada Warszawy.",
+          "Jak podaje RMF24, część mieszkańców i radny Ernest Kobyliński zarzucają brak konsultacji społecznych. Najwięcej sprzeciwu budzi zmiana adresów dziewięciu bloków, w których mieszka wiele starszych osób. Stowarzyszenie „Łączy nas Praga” uruchomiło petycję o wstrzymanie procedury do czasu konsultacji.",
+          "Rzecznik dzielnicy Julian Rembelski tłumaczy, że uporządkowanie adresów jest potrzebne m.in. ze względu na służby ratunkowe, a wybór Geralta wiąże się z pobliską siedzibą CD Projekt RED i pomnikiem przyrody „Dąb Geralt”."
+        ],
+        "sources": [
+          {
+            "name": "LootBox / YouTube",
+            "url": "https://www.youtube.com/watch?v=Q7EVZMV7Nmw",
+            "origin": true
+          },
+          {
+            "name": "RMF24",
+            "url": "https://www.rmf24.pl/regiony/warszawa/news-mieszkancy-goledzinowa-nie-chca-wiedzmina-spor-o-ulice-geral,nIdn,1031965"
+          },
+          {
+            "name": "Spider's Web",
+            "url": "https://spidersweb.pl/2026/12/ulica-geralta-coraz-blizej-wiedzmin-bedzie-obok-drzewa-wisielcow.html"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Q7EVZMV7Nmw",
+        "caption": {
+          "credit": "LootBox / YouTube",
+          "text": "Odcinek LootBoxa z 29 grudnia, w którym jeden z segmentów dotyczy sporu o ulicę Geralta z Rivii. Fakty o procedurze potwierdzają RMF24 i Spider's Web."
+        },
+        "ig": [
+          "lootbox_news"
+        ],
+        "insta": {
+          "tytul": "Na Pradze ma być ulica Geralta z Rivii. Mieszkańcy mówią: nie, dzięki",
+          "opis": "Radni dzielnicy byli za, ale ludzie z Golędzinowa nie chcą zmieniać adresów i zbierają podpisy pod petycją. Decyzja należy do Rady Warszawy."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Q7EVZMV7Nmw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Q7EVZMV7Nmw/hqdefault.jpg",
+          "credit": "LootBox / YouTube",
+          "href": "https://www.youtube.com/watch?v=Q7EVZMV7Nmw",
+          "alt": "Miniatura odcinka LootBox o Wiedźminie 3, Rockstar i Intergalactic",
+          "caption": "Miniatura odcinka LootBox z 29 grudnia 2026."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-29",
+        "who": "DRWAL Rębajło",
+        "initials": "DR",
+        "category": "Seriale",
+        "hype": 3,
+        "title": "Drwal Rębajło o rekordzie serialu „Harry Potter”. Pierwsze odcinki obejrzało prawie 47 mln widzów",
+        "summary": "Drwal Rębajło wrócił do serialu HBO, tym razem z filmem o wynikach oglądalności. W tytule pisze, że zamiast zapowiadanego bojkotu wyszedł rekord. Według TheWrap dwa pierwsze odcinki w trzy dni obejrzało 46,8 mln widzów na świecie.",
+        "body": [
+          "Drwal Rębajło opublikował 29 grudnia film „Miał być BOJKOT, wyszedł REKORD”, w którym zestawia wyniki serialu „Harry Potter” od HBO z wcześniejszymi wezwaniami do bojkotu z powodu poglądów J.K. Rowling. Dzień wcześniej omawiał na kanale same pierwsze odcinki.",
+          "Według TheWrap HBO wypuściło dwa pierwsze odcinki na całym świecie 25 grudnia. Premiera zebrała 46,8 mln widzów w ciągu pierwszych trzech dni (dane wewnętrzne i Nielsen), a drugi odcinek 43,1 mln. Dla porównania premiera „Rodu smoka” miała w tym samym okresie 28,8 mln widzów.",
+          "W Wielkiej Brytanii premiera miała 2,7 mln widzów w dniu emisji. Jak podaje Epicstream za Deadline, to najlepszy wynik oryginalnej produkcji HBO na Wyspach od finału „Gry o tron” w 2019 r. Kolejne odcinki będą pojawiać się w niedziele od 3 stycznia.",
+          "W komentarzach pod filmem widzowie dyskutują o samym bojkocie, a część pisze, że po filmie jednak sięgnie po serial. O 6:16 film miał ok. 54 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "DRWAL Rębajło / YouTube",
+            "url": "https://www.youtube.com/watch?v=Lx973Q2rNzg",
+            "origin": true
+          },
+          {
+            "name": "TheWrap",
+            "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episodes-1-2-ratings/"
+          },
+          {
+            "name": "Epicstream",
+            "url": "https://epicstream.com/article/harry-potter-premiere-nabs-biggest-hbo-audience-in-uk-since-game-of-thrones-finale"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=Lx973Q2rNzg",
+        "caption": {
+          "credit": "DRWAL Rębajło / YouTube",
+          "text": "Film Drwala o oglądalności serialu „Harry Potter”. Liczby widzów pochodzą z TheWrap i Epicstream, nie z samego filmu."
+        },
+        "insta": {
+          "tytul": "Miał być bojkot, a nowy „Harry Potter” od HBO pobił rekord",
+          "opis": "Prawie 47 mln widzów w trzy dni, więcej niż „Ród smoka”. Drwal Rębajło zrobił o tym cały film."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/Lx973Q2rNzg/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/Lx973Q2rNzg/hqdefault.jpg",
+          "credit": "DRWAL Rębajło / YouTube",
+          "href": "https://www.youtube.com/watch?v=Lx973Q2rNzg",
+          "alt": "Miniatura filmu Drwala Rębajło o serialu Harry Potter od HBO",
+          "caption": "Miniatura filmu „Miał być BOJKOT, wyszedł REKORD”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-29",
+        "who": "Linus Tech Tips",
+        "initials": "LTT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips zastąpił subskrypcję za 6000 dolarów lokalnym AI",
+        "summary": "Ekipa Linusa sprawdziła, czy jednorazowy zakup sprzętu i trochę pracy programistów może zastąpić drogą usługę w chmurze. Film ma prawie 700 tys. wyświetleń w kilkanaście godzin.",
+        "body": [
+          "Linus Tech Tips wrzucił 29 grudnia film „I Replaced a $6000 Subscription with Local AI”. W opisie zespół pisze, że dla firmy takiej jak LTT jedna subskrypcja potrafi kosztować tysiące dolarów rocznie, więc sprawdził, czy da się ją na dobre zastąpić jednorazowym zakupem sprzętu.",
+          "Do testu posłużyła kompaktowa stacja robocza do AI MSI EdgeMesa N AI+. MSI jest sponsorem filmu i przysłało sprzęt.",
+          "Widzowie w komentarzach chwalą otwartoźródłowy model Whisper do transkrypcji i proszą o osobny poradnik konfiguracji lokalnego AI, bo nie każdy zna temat. Część zauważa, że takie rozwiązania uderzają w firmy sprzedające podobne usługi w abonamencie. O 6:16 film miał ok. 680 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=zjON__Yeak0",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=zjON__Yeak0",
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "Film LTT o zastąpieniu drogiej subskrypcji lokalnym modelem AI na sprzęcie MSI. Materiał jest sponsorowany przez MSI."
+        },
+        "insta": {
+          "tytul": "Linus wyrzucił subskrypcję za 6000 dolarów i postawił własne AI",
+          "opis": "Jednorazowo kupiony sprzęt zamiast płacenia co roku. Film jest sponsorowany przez MSI, ale widzowie i tak proszą o poradnik."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/zjON__Yeak0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/zjON__Yeak0/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=zjON__Yeak0",
+          "alt": "Miniatura filmu Linus Tech Tips o lokalnym AI",
+          "caption": "Miniatura filmu „I Replaced a $6000 Subscription with Local AI”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-29",
+        "who": "Logan Paul",
+        "initials": "LP",
+        "category": "Vlog",
+        "hype": 2,
+        "title": "Logan Paul wrzucił świąteczny vlog rodzinny. Widzowie piszą o powrocie starego stylu",
+        "summary": "Nowy vlog Logana Paula nosi tytuł „My Brother Got Knocked Out”, a w opisie jest tylko „Very hard to watch”. W komentarzach widzowie wspominają dawne vlogi i chwalą Logana w roli ojca.",
+        "body": [
+          "Logan Paul opublikował 29 grudnia vlog „My Brother Got Knocked Out”, z krótkim opisem „Very hard to watch”. To kolejny po filmie, w którym rozdawał obcym ludziom 50 tys. dolarów na święta.",
+          "Najpopularniejsze komentarze dotyczą klimatu filmu: widzowie piszą o nostalgicznym początku w stylu dawnych vlogów, świątecznym rodzinnym formacie i o tym, że ojcostwo to najlepsza zmiana w historii Logana.",
+          "Film nie ma napisów, więc nie opisujemy, kto i w jakich okolicznościach został „znokautowany”. O 6:16 vlog miał ok. 470 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Logan Paul / YouTube",
+            "url": "https://www.youtube.com/watch?v=t3PeX-x6GyQ",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=t3PeX-x6GyQ",
+        "caption": {
+          "credit": "Logan Paul / YouTube",
+          "text": "Świąteczny vlog Logana Paula. Opisujemy tytuł, opis i reakcje widzów, bo film nie ma napisów."
+        },
+        "ig": [
+          "loganpaul"
+        ],
+        "insta": {
+          "tytul": "Logan Paul wrzucił świąteczny vlog i ludzie mówią, że wrócił stary Logan",
+          "opis": "Rodzinne święta, nostalgiczny początek jak z 2016 i dużo komentarzy o tym, że ojcostwo mu służy."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/t3PeX-x6GyQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/t3PeX-x6GyQ/hqdefault.jpg",
+          "credit": "Logan Paul / YouTube",
+          "href": "https://www.youtube.com/watch?v=t3PeX-x6GyQ",
+          "alt": "Miniatura vloga Logana Paula My Brother Got Knocked Out",
+          "caption": "Miniatura vloga „My Brother Got Knocked Out”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-29",
+        "who": "theRadBrad",
+        "initials": "RB",
+        "category": "Gry",
+        "hype": 2,
+        "title": "theRadBrad zagrał w demo „Stranger Than Heaven” od SEGA. Widzowie chcą całej serii",
+        "summary": "theRadBrad pokazał pierwszą część rozgrywki z „Stranger Than Heaven”, gry gangsterskiej od SEGA, która ma darmowe demo na PS5 i Xbox. Film ma prawie 250 tys. wyświetleń.",
+        "body": [
+          "theRadBrad wrzucił 29 grudnia ponad 80-minutowy materiał „This Gangster Game Is Absolutely Brutal... STRANGER THAN HEAVEN”. Film jest sponsorowany przez SEGA, a w opisie twórca podaje, że darmowe demo jest już dostępne na PS5 i Xboksie.",
+          "W przypiętym komentarzu theRadBrad dziękuje widzom i pisze, że czeka na gry z 2027 roku. Widzowie zwracają uwagę na długie przerywniki filmowe, które kojarzą im się z serią Yakuza, i proszą, żeby po premierze zrobił z tego pełną serię.",
+          "O 6:16 film miał ok. 248 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "theRadBrad / YouTube",
+            "url": "https://www.youtube.com/watch?v=I4f-E-qXNnc",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=I4f-E-qXNnc",
+        "caption": {
+          "credit": "theRadBrad / YouTube",
+          "text": "Sponsorowany przez SEGA gameplay z dema „Stranger Than Heaven”. Opisujemy opis filmu i reakcje widzów."
+        },
+        "insta": {
+          "tytul": "theRadBrad sprawdził demo nowej gangsterskiej gry od SEGA",
+          "opis": "„Stranger Than Heaven” ma darmowe demo na PS5 i Xboksie. Widzowie już proszą o całą serię po premierze."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/I4f-E-qXNnc/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/I4f-E-qXNnc/hqdefault.jpg",
+          "credit": "theRadBrad / YouTube",
+          "href": "https://www.youtube.com/watch?v=I4f-E-qXNnc",
+          "alt": "Miniatura gameplayu Stranger Than Heaven od theRadBrad",
+          "caption": "Miniatura filmu z demo „Stranger Than Heaven”."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-30",
+        "who": "Ignaz Trebitsch-Lincoln",
+        "initials": "TL",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Jeden człowiek był brytyjskim posłem, niemieckim szpiegiem i buddyjskim opatem w Chinach",
+        "summary": "Ignaz Trebitsch-Lincoln, urodzony na Węgrzech oszust, przez całe życie zmieniał role. Na koniec ogłosił się nawet Dalajlamą.",
+        "body": [
+          "Trebitsch-Lincoln (1879–1943) był misjonarzem, anglikańskim duchownym i posłem do brytyjskiego parlamentu z okręgu Darlington. Potem działał jako niemiecki polityk prawicowy i szpieg.",
+          "Pod koniec życia został buddyjskim opatem w Chinach i sam ogłosił się Dalajlamą. Przez lata był też skazywany za oszustwa."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Ignaz_Trebitsch-Lincoln"
+          },
+          {
+            "name": "mentalfloss.com",
+            "url": "https://www.mentalfloss.com/history/world-war-ii/trebitsch-lincoln-international-con-man-and-self-styled-nazi-superweapon"
+          }
+        ],
+        "caption": {
+          "credit": "Nieznany autor / Wikimedia Commons",
+          "text": "Zdjęcie Trebitscha-Lincolna z ok. 1915 r., z czasów, gdy był już po karierze posła. Pokazuje bohatera ciekawostki."
+        },
+        "insta": {
+          "tytul": "Był posłem w Londynie, szpiegiem Niemiec i mnichem w Chinach. Jeden gość",
+          "opis": "Ignaz Trebitsch-Lincoln zmieniał role jak rękawiczki, a na koniec ogłosił się Dalajlamą."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Ignatius_Timothy_Trebitsch-Lincoln_circa_1915.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Ignatius_Timothy_Trebitsch-Lincoln_circa_1915.jpg",
+          "credit": "Nieznany autor / Wikimedia Commons, domena publiczna",
+          "alt": "Czarno-białe portretowe zdjęcie mężczyzny w garniturze",
+          "caption": "Ignaz Trebitsch-Lincoln ok. 1915 r."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-30",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Armia USA miała broń atomową tak małą, że wystrzeliwano ją z lekkiego działa",
+        "summary": "System Davy Crockett z czasów zimnej wojny wystrzeliwał pocisk z głowicą jądrową. To jedna z najmniejszych broni jądrowych, jakie kiedykolwiek zbudowano.",
+        "body": [
+          "M28 i M29 Davy Crockett to bezodrzutowe działa, które armia USA wprowadziła w czasie zimnej wojny. Strzelały pociskiem M388 z głowicą W54 o mocy od 10 do 20 ton trotylu.",
+          "Nazwę wzięto od amerykańskiego bohatera ludowego, żołnierza i kongresmena Davy'ego Crocketta."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Davy_Crockett_(nuclear_device)"
+          },
+          {
+            "name": "Army Historical Foundation",
+            "url": "https://armyhistory.org/the-m28m29-davy-crockett-nuclear-weapon-system/"
+          }
+        ],
+        "caption": {
+          "credit": "US DOD/DOE / Wikimedia Commons",
+          "text": "Rządowe zdjęcie pocisku systemu Davy Crockett. Widać, jak niewielka była ta broń."
+        },
+        "insta": {
+          "tytul": "USA zbudowały atomówkę, którą odpalało się z małego działa",
+          "opis": "System Davy Crockett z zimnej wojny to jedna z najmniejszych broni jądrowych w historii."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/DavyCrockettBomb.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:DavyCrockettBomb.jpg",
+          "credit": "US government DOD and/or DOE photograph / Wikimedia Commons, domena publiczna",
+          "alt": "Pocisk jądrowy Davy Crockett na zdjęciu wojskowym",
+          "caption": "Pocisk M388 systemu Davy Crockett."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-30",
+        "who": "Titanic",
+        "initials": "MH",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Jedyny Japończyk, który przeżył Titanica, został w ojczyźnie potępiony za to, że się uratował",
+        "summary": "Masabumi Hosono wrócił do Japonii, gdzie prasa i władze uznały, że powinien był zginąć razem ze statkiem. Jego wnuk to muzyk z Yellow Magic Orchestra.",
+        "body": [
+          "Masabumi Hosono (1870–1939) był japońskim urzędnikiem. Przeżył zatonięcie Titanica 15 kwietnia 1912 r., ale w kraju spotkał się z potępieniem opinii publicznej, prasy i rządu, bo uważano, że ratował siebie zamiast iść na dno ze statkiem.",
+          "Jego wnuk, Haruomi Hosono, był jednym z liderów zespołu Yellow Magic Orchestra."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Masabumi_Hosono"
+          },
+          {
+            "name": "Vice",
+            "url": "https://www.vice.com/en/article/haruomi-hosono-guide-playlists-essay/"
+          }
+        ],
+        "caption": {
+          "credit": "Nieznany autor / Wikimedia Commons",
+          "text": "Portret Masabumiego Hosono, jedynego Japończyka wśród ocalałych z Titanica."
+        },
+        "insta": {
+          "tytul": "Przeżył Titanica, a w Japonii mieli mu za złe, że w ogóle przeżył",
+          "opis": "Masabumi Hosono był jedynym Japończykiem wśród ocalałych. Jego wnuk grał potem w Yellow Magic Orchestra."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Masabumi_Hosono.jpeg",
+          "href": "https://commons.wikimedia.org/wiki/File:Masabumi_Hosono.jpeg",
+          "credit": "Nieznany autor / Wikimedia Commons, domena publiczna",
+          "alt": "Czarno-biały portret mężczyzny z wąsami w garniturze",
+          "caption": "Masabumi Hosono."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-29": {
     "date": "2026-12-29",
     "ryby": [],

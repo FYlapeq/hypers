@@ -1,5 +1,19 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-30": {
+  "luz": [
+   "artykuly/2026-12-30/lootbox-o-sporze-o-ulice-geralta-z-rivii-na-pradze-mieszkancy.html",
+   "artykuly/2026-12-30/drwal-rebajlo-o-rekordzie-serialu-harry-potter-pierwsze-odcinki.html",
+   "artykuly/2026-12-30/linus-tech-tips-zastapil-subskrypcje-za-6000-dolarow-lokalnym-ai.html",
+   "artykuly/2026-12-30/logan-paul-wrzucil-swiateczny-vlog-rodzinny-widzowie-pisza-o-powrocie.html",
+   "artykuly/2026-12-30/theradbrad-zagral-w-demo-stranger-than-heaven-od-sega-widzowie-chca.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-30/jeden-czlowiek-byl-brytyjskim-poslem-niemieckim-szpiegiem.html",
+   "artykuly/2026-12-30/armia-usa-miala-bron-atomowa-tak-mala-ze-wystrzeliwano-ja-z-lekkiego.html",
+   "artykuly/2026-12-30/jedyny-japonczyk-ktory-przezyl-titanica-zostal-w-ojczyznie-potepiony.html"
+  ]
+ },
  "2026-12-29": {
   "luz": [
    "artykuly/2026-12-29/arkadikuss-o-wecie-dla-druku-3003-i-ustawie-o-weryfikacji-wieku.html",
