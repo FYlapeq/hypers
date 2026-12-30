@@ -6,6 +6,138 @@ window.HYPERS_EDITIONS = {
     "luz": [
       {
         "region": "pl",
+        "published": "2026-12-30",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Arkadikuss o „hipokryzji Epic Games”: firma namawia branżę do AI, ale zakazuje trenować modele na Fortnite",
+        "summary": "Arkadikuss wrzucił film „AI to przyszłość – ale od moich gier WARA! Hipokryzja Epic Games”. Zestawia w nim zapowiedzi Tima Sweeneya o zwolnieniach w 2027 roku z zakazem trenowania AI na grach Epic.",
+        "body": [
+          "Arkadikuss opublikował 30 grudnia ponad 15-minutowy materiał o tym, jak Epic Games mówi o sztucznej inteligencji. Według opisu filmu punktem wyjścia jest ostrzeżenie Tima Sweeneya, że w 2027 roku zwolnienia najmocniej uderzą w zespoły, które nie przestawią się na AI.",
+          "Twórca przypomina w opisie, że Epic w marcu zwolnił ponad tysiąc osób i sam podkreślał wtedy, że cięcia nie miały związku z AI. Omawia też słowa Daniela Vogela z Epic, że gra na skalę GTA 6 mogłaby powstać w trzy, cztery miesiące, jeśli spełni się szereg warunków.",
+          "Główny wątek to zakaz trenowania modeli AI na zawartości Fortnite, Rocket League i Fall Guys, który Sweeney tłumaczy ochroną licencji i twórców. Arkadikuss pyta, czemu zgoda autora liczy się dopiero przy dużych właścicielach praw.",
+          "W drugiej części filmu są złośliwe mody w Warsztacie Steam do gry Brotato, których tworzenie według studia ułatwiła AI, oraz spór Valve o arbitraż z graczami. O 14:16 film miał ok. 3,7 tys. wyświetleń, a widzowie w komentarzach dzielą się głównie obawami o wpływ AI na pracę i jakość gier."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=_nrp8a08vOU",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=_nrp8a08vOU",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu, w którym Arkadikuss zestawia zapowiedzi szefa Epic Games o AI z zakazem trenowania modeli na grach tej firmy. Film ma rozdziały o zwolnieniach, GTA 6 i modach na Steamie."
+        },
+        "ig": [
+          "arkadikuss"
+        ],
+        "insta": {
+          "tytul": "Epic każe branży iść w AI, ale na Fortnite trenować nie wolno",
+          "opis": "Arkadikuss rozebrał słowa Tima Sweeneya o zwolnieniach w 2027 i zakaz trenowania AI na grach Epic. Wyszło mu po prostu: hipokryzja."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/_nrp8a08vOU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/_nrp8a08vOU/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=_nrp8a08vOU",
+          "alt": "Miniatura filmu Arkadikussa o Epic Games i sztucznej inteligencji",
+          "caption": "Kadr z filmu Arkadikussa o podejściu Epic Games do AI."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-29",
+        "who": "ZeboPL",
+        "initials": "ZE",
+        "category": "Internet",
+        "hype": 3,
+        "title": "ZeboPL kupił e-booka Oli Nowak i przeczytał go na kanale",
+        "summary": "ZeboPL wrzucił 20-minutowy film „Kupiłem ebooka Oli Nowak i nie wierzę w to, co czytam…”. W dobę materiał przekroczył 150 tys. wyświetleń.",
+        "body": [
+          "ZeboPL opublikował 29 grudnia film, w którym omawia e-booka influencerki Oli Nowak. Materiał trwa ok. 20 minut, a jako źródło twórca podaje w opisie instagramowy profil autorki.",
+          "Z tytułu wynika tylko tyle, że lektura mocno go zaskoczyła. Napisów do filmu nie ma, więc nie streszczamy, co dokładnie w nim pada.",
+          "Widzowie w komentarzach żartują przede wszystkim z ceny e-booka i dziękują Zebo, że kupił go za nich. O 6:16 30 grudnia film miał ok. 153 tys. wyświetleń i 3,4 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "ZeboPL / YouTube",
+            "url": "https://www.youtube.com/watch?v=EY_oEuApbRs",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=EY_oEuApbRs",
+        "caption": {
+          "credit": "ZeboPL / YouTube",
+          "text": "Miniatura filmu, w którym ZeboPL komentuje e-booka Oli Nowak. Film w dobę przekroczył 150 tys. wyświetleń."
+        },
+        "ig": [
+          "zebolek"
+        ],
+        "insta": {
+          "tytul": "Zebo kupił e-booka Oli Nowak. Nie mógł uwierzyć w to, co czyta",
+          "opis": "Film ma już ponad 150 tys. wyświetleń, a widzowie najbardziej przeżywają cenę tego PDF-a 😅"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/EY_oEuApbRs/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/EY_oEuApbRs/hqdefault.jpg",
+          "credit": "ZeboPL / YouTube",
+          "href": "https://www.youtube.com/watch?v=EY_oEuApbRs",
+          "alt": "Miniatura filmu ZeboPL o e-booku Oli Nowak",
+          "caption": "Kadr z filmu ZeboPL o e-booku Oli Nowak."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-29",
+        "who": "xntentacion",
+        "initials": "XN",
+        "category": "Szachy i warcaby",
+        "hype": 2,
+        "title": "Szachowy twórca xntentacion pokazał, jak wygląda bycie w top 100 warcabistów",
+        "summary": "xntentacion, znany z treści o szachach, wrzucił 30-sekundowego shorta „Jak wygląda bycie top 100 warcabistą?”. Tym razem zamiast szachów są warcaby.",
+        "body": [
+          "xntentacion, polski twórca szachowy, który prowadzi kursy debiutów i streamuje na Kicku i Twitchu, opublikował 29 grudnia krótki film o warcabach. Short trwa 32 sekundy.",
+          "Tytuł zapowiada lekki, żartobliwy format. Widzowie w komentarzach komentują głównie jego miejsce w światowym rankingu. Do 6:16 30 grudnia short obejrzało ok. 11 tys. osób."
+        ],
+        "sources": [
+          {
+            "name": "xntentacion / YouTube",
+            "url": "https://www.youtube.com/shorts/9x68m9QjqS0",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/9x68m9QjqS0",
+        "caption": {
+          "credit": "xntentacion / YouTube",
+          "text": "Miniatura shorta, w którym szachowy twórca xntentacion bierze na warsztat warcaby. To krótki, humorystyczny format."
+        },
+        "ig": [
+          "fake_chess_coach"
+        ],
+        "insta": {
+          "tytul": "Szachista xntentacion przerzucił się na warcaby. Podobno jest w top 100",
+          "opis": "Wrzucił 30-sekundowego shorta o tym, jak wygląda bycie top warcabistą. Komentujący od razu biorą się za jego ranking."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/9x68m9QjqS0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/9x68m9QjqS0/hqdefault.jpg",
+          "credit": "xntentacion / YouTube",
+          "href": "https://www.youtube.com/shorts/9x68m9QjqS0",
+          "alt": "Miniatura shorta xntentaciona o warcabach",
+          "caption": "Kadr z shorta xntentaciona o warcabach."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
         "published": "2026-12-29",
         "who": "LootBox",
         "initials": "LB",
@@ -235,6 +367,211 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-30",
+        "who": "USA",
+        "initials": "US",
+        "category": "Sport",
+        "hype": 4,
+        "title": "W 1941 r. gazety w USA relacjonowały mecze niepokonanej drużyny futbolu z uczelni, która nie istniała",
+        "summary": "Plainfield Teachers College to fikcyjna uczelnia wymyślona dla żartu. Jej „wyniki” drukowały gazety z Filadelfii i dział sportowy New York Timesa.",
+        "body": [
+          "W sezonie 1941 kilku spiskowców dzwoniło do znanych amerykańskich gazet i podawało wyniki meczów futbolowych Plainfield Teachers College, drużyny, która rzekomo wygrywała wszystko. Redakcje w to uwierzyły i publikowały wyniki, w tym regionalne gazety z Filadelfii i New York Times.",
+          "Ani drużyna, ani uczelnia nigdy nie istniały. Mistyfikację w końcu ujawniono, a historię opisał w 1941 r. tygodnik The New Yorker."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Plainfield_Teachers_College"
+          },
+          {
+            "name": "newyorker.com",
+            "url": "http://www.newyorker.com/magazine/1941/11/29/plainfield-teachers"
+          }
+        ],
+        "insta": {
+          "tytul": "Gazety w USA pisały o niepokonanej drużynie z uczelni, której nie było",
+          "opis": "W 1941 r. żartownisie dzwonili do redakcji z wynikami meczów Plainfield Teachers College. Drukował je nawet New York Times."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/88/Plainfield_Teachers_College_example.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Plainfield_Teachers_College_example.jpg",
+          "credit": "wire services (content is simply college football scores as distributed to newspapers) / Wikimedia Commons, Public domain",
+          "alt": "Wycinek gazety z wynikami meczów futbolu uniwersyteckiego, wśród nich Plainfield Teachers",
+          "caption": "Wycinek z wynikami meczów, jakie trafiały do gazet, wśród nich fikcyjnej drużyny Plainfield."
+        },
+        "caption": {
+          "credit": "wire services (content is simply college football scores as distributed to newspapers) / Wikimedia Commons, Public domain",
+          "text": "Wycinek z wynikami meczów, jakie trafiały do gazet, wśród nich fikcyjnej drużyny Plainfield. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-30",
+        "who": "Internet",
+        "initials": "IN",
+        "category": "Technologia",
+        "hype": 4,
+        "title": "Istnieje oficjalny dokument opisujący przesyłanie internetu za pomocą gołębi pocztowych",
+        "summary": "„IP over Avian Carriers” to standard RFC 1149 z 1 kwietnia 1990 r. Był primaaprilisowym żartem, ale napisanym na serio, jak prawdziwa specyfikacja.",
+        "body": [
+          "RFC to dokumenty, w których opisuje się standardy internetu. 1 kwietnia 1990 r. Internet Engineering Task Force wydała RFC 1149 autorstwa Davida Waitzmana: protokół przesyłania pakietów IP gołębiami pocztowymi. To jeden z kilku primaaprilisowych RFC.",
+          "Dziewięć lat później, 1 kwietnia 1999 r., Waitzman opublikował ulepszoną wersję, RFC 2549, czyli gołębi internet „z gwarancją jakości usług”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/IP_over_Avian_Carriers"
+          },
+          {
+            "name": "rfc-editor.org",
+            "url": "https://www.rfc-editor.org/rfc/rfc2549"
+          }
+        ],
+        "insta": {
+          "tytul": "Jest oficjalny standard przesyłania internetu… gołębiami",
+          "opis": "RFC 1149 z 1 kwietnia 1990 r. To żart na prima aprilis, ale napisany jak prawdziwa specyfikacja. W 1999 r. doczekał się poprawionej wersji."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Taube_vor_Sche%C3%9Flitz_%28cropped%29.JPG",
+          "href": "https://commons.wikimedia.org/wiki/File:Taube_vor_Sche%C3%9Flitz_(cropped).JPG",
+          "credit": "Monandowitsch / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Gołąb stojący na ziemi",
+          "caption": "Gołąb, czyli według RFC 1149 nośnik pakietów IP."
+        },
+        "caption": {
+          "credit": "Monandowitsch / Wikimedia Commons, CC BY-SA 3.0",
+          "text": "Gołąb, czyli według RFC 1149 nośnik pakietów IP. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-30",
+        "who": "Klaatu",
+        "initials": "KL",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Kanadyjski zespół Klaatu był przez pewien czas podejrzewany o to, że to potajemnie zjednoczeni Beatlesi",
+        "summary": "Klaatu powstał w 1973 r. w Kanadzie. Część słuchaczy uznała, że za tajemniczą nazwą kryją się Beatlesi. Nie kryli się.",
+        "body": [
+          "Klaatu założyli w 1973 r. John Woloschuk i Dee Long, a potem dołączył perkusista Terry Draper. Nazwę wzięli od kosmicznego ambasadora z filmu „Dzień, w którym zatrzymała się Ziemia”.",
+          "Przez pewien czas krążyła teoria, że to w rzeczywistości Beatlesi, którzy po cichu wrócili do wspólnego grania. Okazało się to nieprawdą. W Kanadzie Klaatu znano z przebojów takich jak „Calling Occupants of Interplanetary Craft”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Klaatu_(band)"
+          },
+          {
+            "name": "udiscovermusic.com",
+            "url": "https://www.udiscovermusic.com/stories/carpenters-meet-prog/"
+          }
+        ],
+        "insta": {
+          "tytul": "Ludzie myśleli, że ten zespół to potajemnie zjednoczeni Beatlesi",
+          "opis": "Kanadyjskie Klaatu z lat 70. Teoria brzmiała kusząco, ale to nie byli Beatlesi."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Klaatu_band.webp",
+          "href": "https://commons.wikimedia.org/wiki/File:Klaatu_band.webp",
+          "credit": "Capitol Records / Wikimedia Commons, Public domain",
+          "alt": "Zdjęcie promocyjne zespołu Klaatu",
+          "caption": "Promocyjne zdjęcie zespołu Klaatu z wytwórni Capitol Records."
+        },
+        "caption": {
+          "credit": "Capitol Records / Wikimedia Commons, Public domain",
+          "text": "Promocyjne zdjęcie zespołu Klaatu z wytwórni Capitol Records. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-30",
+        "who": "John Wayne",
+        "initials": "JW",
+        "category": "Film",
+        "hype": 3,
+        "title": "John Wayne, gwiazda westernów, zagrał w 1956 r. Czyngis-chana",
+        "summary": "W filmie „The Conqueror” z 1956 r. mongolskiego zdobywcę zagrał najbardziej amerykański z kowbojów kina. Film współprodukował Howard Hughes.",
+        "body": [
+          "„The Conqueror” to amerykański epicki film przygodowy z 1956 r., który wyreżyserował i wyprodukował Dick Powell. W roli Czyngis-chana obsadzono Johna Wayne'a, kojarzonego przede wszystkim z westernami. Partnerowali mu m.in. Susan Hayward i Agnes Moorehead.",
+          "Współproducentem był milioner Howard Hughes, a zdjęcia kręcono głównie niedaleko St. George w stanie Utah, a nie w Azji."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/The_Conqueror_(1956_film)"
+          },
+          {
+            "name": "the-numbers.com",
+            "url": "https://www.the-numbers.com/movie/Conqueror-The"
+          }
+        ],
+        "insta": {
+          "tytul": "John Wayne, kowboj z westernów, zagrał… Czyngis-chana",
+          "opis": "Film „The Conqueror” z 1956 r. Zamiast w Azji kręcono go głównie w Utah."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_Conqueror_%281956%29_film_poster.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:The_Conqueror_(1956)_film_poster.jpg",
+          "credit": "Reynold Brown / Wikimedia Commons, Public domain",
+          "alt": "Plakat filmu The Conqueror z Johnem Wayne'em jako Czyngis-chanem",
+          "caption": "Plakat filmu „The Conqueror” z 1956 r. z Johnem Wayne'em w roli Czyngis-chana."
+        },
+        "caption": {
+          "credit": "Reynold Brown / Wikimedia Commons, Public domain",
+          "text": "Plakat filmu „The Conqueror” z 1956 r. z Johnem Wayne'em w roli Czyngis-chana. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-30",
+        "who": "Historia",
+        "initials": "HI",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "Historycy mają zasadę: relacja jest bardziej wiarygodna, gdy jest dla autora krępująca",
+        "summary": "To tzw. kryterium zakłopotania. Skoro autor nie miał powodu wymyślać czegoś, co go ośmiesza, to pewnie tak było.",
+        "body": [
+          "Kryterium zakłopotania (ang. criterion of embarrassment) to metoda oceny źródeł: opis wydarzenia uznaje się za bardziej prawdopodobny, jeśli autor nie miałby żadnego interesu w wymyślaniu czegoś, co stawia go w złym świetle. Podobnie działa w prawie zasada, że ktoś raczej nie zmyśla zeznań na własną niekorzyść.",
+          "Kryterium stosują m.in. bibliści, oceniając, które opisy słów i czynów Jezusa w Nowym Testamencie są historycznie prawdopodobne. To jedno z kilku kryteriów autentyczności używanych przez badaczy."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Criterion_of_embarrassment"
+          },
+          {
+            "name": "blue.butler.edu",
+            "url": "http://blue.butler.edu/~jfmcgrat/jesus/intro.htm"
+          }
+        ],
+        "insta": {
+          "tytul": "Historycy bardziej wierzą relacjom, które są dla autora wstydliwe",
+          "opis": "To tzw. kryterium zakłopotania: nikt nie zmyśla czegoś, co go ośmiesza. Używa się go np. przy badaniu Nowego Testamentu."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Francesco_Albani_-_Baptism_of_Christ.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Francesco_Albani_-_Baptism_of_Christ.jpg",
+          "credit": "Francesco Albani / Wikimedia Commons, Public domain",
+          "alt": "Obraz Francesca Albaniego przedstawiający chrzest Chrystusa",
+          "caption": "„Chrzest Chrystusa” Francesca Albaniego. Kryterium zakłopotania stosuje się m.in. do opisów z Nowego Testamentu."
+        },
+        "caption": {
+          "credit": "Francesco Albani / Wikimedia Commons, Public domain",
+          "text": "„Chrzest Chrystusa” Francesca Albaniego. Kryterium zakłopotania stosuje się m.in. do opisów z Nowego Testamentu. Zdjęcie pokazuje dokładnie to, o czym jest ciekawostka."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-30",

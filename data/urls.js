@@ -2,6 +2,9 @@
 window.HYPERS_URLS = {
  "2026-12-30": {
   "luz": [
+   "artykuly/2026-12-30/arkadikuss-o-hipokryzji-epic-games-firma-namawia-branze-do-ai-ale.html",
+   "artykuly/2026-12-30/zebopl-kupil-e-booka-oli-nowak-i-przeczytal-go-na-kanale.html",
+   "artykuly/2026-12-30/szachowy-tworca-xntentacion-pokazal-jak-wyglada-bycie-w-top-100.html",
    "artykuly/2026-12-30/lootbox-o-sporze-o-ulice-geralta-z-rivii-na-pradze-mieszkancy.html",
    "artykuly/2026-12-30/drwal-rebajlo-o-rekordzie-serialu-harry-potter-pierwsze-odcinki.html",
    "artykuly/2026-12-30/linus-tech-tips-zastapil-subskrypcje-za-6000-dolarow-lokalnym-ai.html",
@@ -9,6 +12,11 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-30/theradbrad-zagral-w-demo-stranger-than-heaven-od-sega-widzowie-chca.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-30/w-1941-r-gazety-w-usa-relacjonowaly-mecze-niepokonanej-druzyny.html",
+   "artykuly/2026-12-30/istnieje-oficjalny-dokument-opisujacy-przesylanie-internetu-za-pomoca.html",
+   "artykuly/2026-12-30/kanadyjski-zespol-klaatu-byl-przez-pewien-czas-podejrzewany.html",
+   "artykuly/2026-12-30/john-wayne-gwiazda-westernow-zagral-w-1956-r-czyngis-chana.html",
+   "artykuly/2026-12-30/historycy-maja-zasade-relacja-jest-bardziej-wiarygodna-gdy-jest-dla.html",
    "artykuly/2026-12-30/jeden-czlowiek-byl-brytyjskim-poslem-niemieckim-szpiegiem.html",
    "artykuly/2026-12-30/armia-usa-miala-bron-atomowa-tak-mala-ze-wystrzeliwano-ja-z-lekkiego.html",
    "artykuly/2026-12-30/jedyny-japonczyk-ktory-przezyl-titanica-zostal-w-ojczyznie-potepiony.html"
