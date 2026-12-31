@@ -1,5 +1,350 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2026-12-31": {
+    "date": "2026-12-31",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "pl",
+        "published": "2026-12-30",
+        "who": "Książulo",
+        "initials": "KS",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "Książulo znalazł „tani i smaczny jarmark, na którym nikogo nie ma”. Film ma ponad 840 tys. wyświetleń",
+        "summary": "Książulo na koniec roku wrzucił odcinek z jarmarku, który w tytule nazywa tanim, smacznym i pustym. W komentarzach widzowie najbardziej chwalą montaż.",
+        "body": [
+          "Książulo opublikował 30 grudnia film „Znalazłem tani i smaczny jarmark na którym nikogo nie ma”. Materiał trwa ok. 32 minut.",
+          "Do godz. 6:16 31 grudnia film zebrał ok. 846 tys. wyświetleń, prawie 16 tys. polubień i ponad tysiąc komentarzy.",
+          "Najwyżej oceniane komentarze dotyczą nie jedzenia, a ekipy: widzowie chwalą montaż i komentarz Bartka, który regularnie pojawia się w odcinkach kanału."
+        ],
+        "sources": [
+          {
+            "name": "Książulo / YouTube",
+            "url": "https://www.youtube.com/watch?v=yC-fuvHnqDg",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=yC-fuvHnqDg",
+        "caption": {
+          "credit": "Książulo / YouTube",
+          "text": "Miniatura odcinka z jarmarku. Tytuł zapowiada test tanich stoisk, a widzowie w komentarzach skupili się na montażu."
+        },
+        "insta": {
+          "tytul": "Książulo znalazł jarmark, na którym jest tanio, smacznie i… pusto",
+          "opis": "Nowy odcinek wleciał dzień przed Sylwestrem. W komentarzach wszyscy chwalą montaż i Bartka 😄"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/yC-fuvHnqDg/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/yC-fuvHnqDg/hqdefault.jpg",
+          "credit": "Książulo / YouTube",
+          "href": "https://www.youtube.com/watch?v=yC-fuvHnqDg",
+          "alt": "Miniatura filmu Książula o jarmarku",
+          "caption": "Kadr z filmu Książula o tanim jarmarku."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-30",
+        "who": "Konopskyy",
+        "initials": "KO",
+        "category": "Komentarz",
+        "hype": 4,
+        "ig": [
+          "konopskyy_"
+        ],
+        "title": "Konopskyy wrócił po świątecznej przerwie z ostatnim odcinkiem roku. Omawia m.in. Kubę i glitch YouTube’a",
+        "summary": "Konopskyy po kilkudniowej przerwie opublikował nowy odcinek „Na czasie”. W tytule pyta o „kolejną wojnę Trumpa”, a w rozdziałach są m.in. Kuba, glitch YouTube’a i e-book Oli Nowak.",
+        "body": [
+          "Konopskyy wrzucił 30 grudnia odcinek „Kolejna głupia wojna Trumpa?”. W przypiętym komentarzu przeprosił za przestój w święta i pożegnał się z widzami „do zobaczenia za rok”.",
+          "Według rozdziałów w opisie odcinek porusza m.in. glitch YouTube’a „na miliardy wyświetleń”, sprawę influencera na prokuraturze po żarcie, aferę obyczajową w środowisku adwokackim, święta na Kubie oraz e-book Oli Nowak o tym, jak zostać influencerką.",
+          "Do godz. 6:16 31 grudnia film miał ok. 650 tys. wyświetleń i ponad 12 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "Konopskyy / YouTube",
+            "url": "https://www.youtube.com/watch?v=xSPo_naDNZA",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=xSPo_naDNZA",
+        "caption": {
+          "credit": "Konopskyy / YouTube",
+          "text": "Miniatura ostatniego w tym roku odcinka „Na czasie”. Tematy wymienione w tekście pochodzą z rozdziałów w opisie filmu."
+        },
+        "insta": {
+          "tytul": "Konopskyy wrócił po świętach z ostatnim odcinkiem w tym roku",
+          "opis": "Kuba, glitch YouTube'a na miliardy wyświetleń i recenzja e-booka Oli Nowak. Konop żegna się „do zobaczenia za rok”."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/xSPo_naDNZA/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/xSPo_naDNZA/hqdefault.jpg",
+          "credit": "Konopskyy / YouTube",
+          "href": "https://www.youtube.com/watch?v=xSPo_naDNZA",
+          "alt": "Miniatura odcinka Konopskyy'ego",
+          "caption": "Kadr z odcinka Konopskyy'ego z 30 grudnia."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-30",
+        "who": "Kacper Rietz",
+        "initials": "KR",
+        "category": "Motoryzacja",
+        "hype": 3,
+        "ig": [
+          "kacper.rietz"
+        ],
+        "title": "Kacper Rietz wybrał najgorsze tablice rejestracyjne",
+        "summary": "Kacper Rietz wrzucił film o najgorszych tablicach rejestracyjnych. To jego ostatni materiał przed Nowym Rokiem.",
+        "body": [
+          "Kacper Rietz opublikował 30 grudnia film „Najgorsze tablice rejestracyjne”. Materiał trwa ok. 17 minut.",
+          "Do godz. 6:16 31 grudnia film miał ok. 75 tys. wyświetleń i prawie 3,7 tys. polubień.",
+          "W komentarzach widzowie dopytują o kolejne odcinki w przyszłym roku i składają twórcy życzenia noworoczne."
+        ],
+        "sources": [
+          {
+            "name": "Kacper Rietz / YouTube",
+            "url": "https://www.youtube.com/watch?v=N6ibDJOLEGM",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=N6ibDJOLEGM",
+        "caption": {
+          "credit": "Kacper Rietz / YouTube",
+          "text": "Miniatura filmu o najgorszych tablicach rejestracyjnych, o którym piszemy."
+        },
+        "insta": {
+          "tytul": "Kacper Rietz wziął na celownik najgorsze tablice rejestracyjne",
+          "opis": "Nowy film wleciał tuż przed Sylwestrem, widzowie już pytają o kolejne odcinki w 2027."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/N6ibDJOLEGM/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/N6ibDJOLEGM/hqdefault.jpg",
+          "credit": "Kacper Rietz / YouTube",
+          "href": "https://www.youtube.com/watch?v=N6ibDJOLEGM",
+          "alt": "Miniatura filmu Kacpra Rietza o tablicach rejestracyjnych",
+          "caption": "Kadr z filmu Kacpra Rietza."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-30",
+        "who": "Linus Tech Tips",
+        "initials": "LT",
+        "category": "Technologia",
+        "hype": 3,
+        "title": "Linus Tech Tips sprawdził, jak serwer NAS z AI zebrał 1,34 mln dolarów na Kickstarterze",
+        "summary": "Linus Sebastian przyjrzał się serwerom NAS z AI, w których pliki wyszukuje się zwykłym językiem. W tytule pyta, jak jeden z nich zebrał 1,34 mln dolarów na Kickstarterze.",
+        "body": [
+          "Kanał Linus Tech Tips opublikował 30 grudnia film „How did this AI NAS Raise $1,340,000 on Kickstarter?”. Według opisu Linus wstępnie testuje domowe serwery NAS z AI, które pozwalają szukać plików, pisząc polecenia zwykłym językiem.",
+          "W rozdziałach są m.in. same urządzenia, ich oprogramowanie oraz opcje do zbudowania samemu i alternatywy. W opisie Linus pyta, czy to wreszcie sytuacja, w której modele językowe mają sens.",
+          "Do godz. 6:16 31 grudnia film miał ok. 431 tys. wyświetleń. W najwyżej ocenianych komentarzach widzowie porównują takie urządzenia z darmowym oprogramowaniem do zdjęć z lokalnym AI i proszą o odcinek o lokalnym AI w różnych budżetach."
+        ],
+        "sources": [
+          {
+            "name": "Linus Tech Tips / YouTube",
+            "url": "https://www.youtube.com/watch?v=YYoHDQBxdXk",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=YYoHDQBxdXk",
+        "caption": {
+          "credit": "Linus Tech Tips / YouTube",
+          "text": "Miniatura filmu o serwerach NAS z AI. Kwota z Kickstartera pochodzi z tytułu materiału."
+        },
+        "insta": {
+          "tytul": "Serwer na pliki z AI zebrał 1,34 mln dolarów. Linus sprawdził, o co chodzi",
+          "opis": "Pliki szukasz, pisząc normalnym językiem. Widzowie w komentarzach od razu porównują to z darmowymi programami."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/YYoHDQBxdXk/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/YYoHDQBxdXk/hqdefault.jpg",
+          "credit": "Linus Tech Tips / YouTube",
+          "href": "https://www.youtube.com/watch?v=YYoHDQBxdXk",
+          "alt": "Miniatura filmu Linus Tech Tips o serwerze NAS z AI",
+          "caption": "Kadr z filmu Linus Tech Tips."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-30",
+        "who": "HUBSON GAMES",
+        "initials": "HG",
+        "category": "Gry",
+        "hype": 3,
+        "ig": [
+          "hubson_games"
+        ],
+        "title": "HUBSON GAMES zebrał 15 sposobów, w jakie mapa GTA 6 zmienia się w trakcie fabuły",
+        "summary": "HUBSON GAMES pokazał, jak świat GTA 6 zmienia się wraz z postępami w grze. W filmie wymienia 15 takich zmian.",
+        "body": [
+          "HUBSON GAMES opublikował 30 grudnia film „Jak zmienia się mapa GTA 6 w trakcie gry i fabuły?”. Według rozdziałów zaczyna od tego, jak wyglądały takie zmiany we wcześniejszych częściach serii, a potem omawia 15 zmian w GTA 6.",
+          "Do godz. 6:16 31 grudnia film miał ok. 44 tys. wyświetleń.",
+          "W komentarzach widzowie dorzucają własne obserwacje, np. o miejscach, które gra zabezpiecza po nieudanej próbie wejścia, i proszą o podobny materiał o telewizji w grze."
+        ],
+        "sources": [
+          {
+            "name": "HUBSON GAMES / YouTube",
+            "url": "https://www.youtube.com/watch?v=UdRAeNSG3BU",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=UdRAeNSG3BU",
+        "caption": {
+          "credit": "HUBSON GAMES / YouTube",
+          "text": "Miniatura filmu o zmianach na mapie GTA 6. Liczba zmian pochodzi z rozdziałów w opisie."
+        },
+        "insta": {
+          "tytul": "Mapa GTA 6 zmienia się razem z fabułą. HUBSON znalazł 15 takich zmian",
+          "opis": "Widzowie w komentarzach dorzucają swoje, np. dziury w płocie, które gra łata po nieudanej akcji."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/UdRAeNSG3BU/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/UdRAeNSG3BU/hqdefault.jpg",
+          "credit": "HUBSON GAMES / YouTube",
+          "href": "https://www.youtube.com/watch?v=UdRAeNSG3BU",
+          "alt": "Miniatura filmu HUBSON GAMES o mapie GTA 6",
+          "caption": "Kadr z filmu HUBSON GAMES."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-30",
+        "who": "Tivolt",
+        "initials": "TV",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Tivolt dobił do setnego odcinka serii o GTA 6",
+        "summary": "Tivolt wrzucił setny odcinek swojego przejścia GTA 6 po polsku. Widzowie w komentarzach świętują jubileusz.",
+        "body": [
+          "Tivolt opublikował 30 grudnia odcinek „Powrót legendy | GTA 6 PL [#100]”. W opisie podkreśla, że to setny odcinek serii.",
+          "GTA 6 miało premierę 19 listopada, więc setny odcinek pojawił się po ok. sześciu tygodniach.",
+          "Do godz. 6:16 31 grudnia odcinek miał ok. 46 tys. wyświetleń i ponad 1,6 tys. polubień. Widzowie piszą w komentarzach, że długo czekali na reakcję twórcy z tego odcinka."
+        ],
+        "sources": [
+          {
+            "name": "Tivolt / YouTube",
+            "url": "https://www.youtube.com/watch?v=dnJYqJTZjxQ",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=dnJYqJTZjxQ",
+        "caption": {
+          "credit": "Tivolt / YouTube",
+          "text": "Miniatura setnego odcinka serii GTA 6 PL na kanale Tivolta."
+        },
+        "insta": {
+          "tytul": "Tivolt ma już 100 odcinków GTA 6 po polsku",
+          "opis": "Setka wpadła ok. sześć tygodni po premierze gry. Widzowie świętują w komentarzach."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/dnJYqJTZjxQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/dnJYqJTZjxQ/hqdefault.jpg",
+          "credit": "Tivolt / YouTube",
+          "href": "https://www.youtube.com/watch?v=dnJYqJTZjxQ",
+          "alt": "Miniatura setnego odcinka GTA 6 PL Tivolta",
+          "caption": "Kadr z setnego odcinka serii Tivolta."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-31",
+        "who": "Jynxzi",
+        "initials": "JY",
+        "category": "Szachy",
+        "hype": 3,
+        "title": "Jynxzi wziął się za szachy i zagrał z GothamChess. „Kiedyś będę arcymistrzem”",
+        "summary": "Streamer Jynxzi spędził stream na szachach, w tym na grze z GothamChess. Czterogodzinne nagranie ma ponad 1,2 mln wyświetleń.",
+        "body": [
+          "Jynxzi wrzucił 31 grudnia nagranie streamu „I will be grand master one day”. Według znaczników czasu w opisie spędził sporą część streamu na rankingowym „grindzie” na poziomie ok. 800 punktów, a w środku było spotkanie z GothamChess.",
+          "Nagranie trwa ok. 4 godzin. Do godz. 6:16 31 grudnia miało ponad 1,2 mln wyświetleń.",
+          "Widzowie w komentarzach żartują z jego rankingu i z oddanych hetmanów."
+        ],
+        "sources": [
+          {
+            "name": "Jynxzi / YouTube",
+            "url": "https://www.youtube.com/watch?v=QWswztx6G6I",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=QWswztx6G6I",
+        "caption": {
+          "credit": "Jynxzi / YouTube",
+          "text": "Miniatura szachowego streamu Jynxziego. Informacje o grze z GothamChess pochodzą ze znaczników czasu w opisie."
+        },
+        "insta": {
+          "tytul": "Jynxzi zagrał w szachy z GothamChess i twierdzi, że zostanie arcymistrzem",
+          "opis": "Na razie gra na poziomie ok. 800 punktów, a widzowie liczą oddane hetmany 😅"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/QWswztx6G6I/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/QWswztx6G6I/hqdefault.jpg",
+          "credit": "Jynxzi / YouTube",
+          "href": "https://www.youtube.com/watch?v=QWswztx6G6I",
+          "alt": "Miniatura szachowego streamu Jynxziego",
+          "caption": "Kadr ze streamu Jynxziego."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-31",
+        "who": "Titanic",
+        "initials": "TI",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Piekarz z Titanica przeżył ponad dwie godziny w lodowatej wodzie. Wcześniej pił alkohol",
+        "summary": "Charles Joughin był szefem piekarzy na Titanicu. Twierdził, że przetrwał w lodowatej wodzie ponad dwie godziny, praktycznie bez skutków.",
+        "body": [
+          "Charles Joughin (1878–1956) był głównym piekarzem na RMS Titanic. Przeżył zatonięcie statku i zasłynął relacją, że spędził w lodowatej wodzie ponad dwie godziny, zanim wciągnięto go na przewróconą szalupę składaną B.",
+          "Według jego relacji wyszedł z tego praktycznie bez szwanku. Przed zatonięciem statku pił alkohol, co często łączy się z jego historią."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Charles_Joughin"
+          },
+          {
+            "name": "encyclopedia-titanica.org",
+            "url": "http://www.encyclopedia-titanica.org/titanic-survivor/charles-john-joughin.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Piekarz z Titanica przetrwał ponad 2 godziny w lodowatej wodzie",
+          "opis": "Charles Joughin twierdził, że wyszedł z tego praktycznie bez szwanku. Wcześniej pił alkohol."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Charles_Joughin.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Charles_Joughin.jpg",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Portret Charlesa Joughina, piekarza z Titanica",
+          "caption": "Charles Joughin, szef piekarzy na Titanicu."
+        },
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons",
+          "text": "Portret Charlesa Joughina, o którego relacji z nocy zatonięcia piszemy."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-30": {
     "date": "2026-12-30",
     "ryby": [],

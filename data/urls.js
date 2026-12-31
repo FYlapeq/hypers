@@ -1,5 +1,19 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2026-12-31": {
+  "luz": [
+   "artykuly/2026-12-31/ksiazulo-znalazl-tani-i-smaczny-jarmark-na-ktorym-nikogo-nie-ma-film.html",
+   "artykuly/2026-12-31/konopskyy-wrocil-po-swiatecznej-przerwie-z-ostatnim-odcinkiem-roku.html",
+   "artykuly/2026-12-31/kacper-rietz-wybral-najgorsze-tablice-rejestracyjne.html",
+   "artykuly/2026-12-31/linus-tech-tips-sprawdzil-jak-serwer-nas-z-ai-zebral-1-34-mln-dolarow.html",
+   "artykuly/2026-12-31/hubson-games-zebral-15-sposobow-w-jakie-mapa-gta-6-zmienia-sie.html",
+   "artykuly/2026-12-31/tivolt-dobil-do-setnego-odcinka-serii-o-gta-6.html",
+   "artykuly/2026-12-31/jynxzi-wzial-sie-za-szachy-i-zagral-z-gothamchess-kiedys-bede.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2026-12-31/piekarz-z-titanica-przezyl-ponad-dwie-godziny-w-lodowatej-wodzie.html"
+  ]
+ },
  "2026-12-30": {
   "luz": [
    "artykuly/2026-12-30/arkadikuss-o-hipokryzji-epic-games-firma-namawia-branze-do-ai-ale.html",
