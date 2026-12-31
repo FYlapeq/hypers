@@ -2,6 +2,8 @@
 window.HYPERS_URLS = {
  "2026-12-31": {
   "luz": [
+   "artykuly/2026-12-31/lootbox-o-decyzji-rosji-tworcy-serii-metro-trafili-na-liste.html",
+   "artykuly/2026-12-31/arkadikuss-o-liscie-tworcow-splitgate-a-ktorzy-opisali-wszystkie.html",
    "artykuly/2026-12-31/ksiazulo-znalazl-tani-i-smaczny-jarmark-na-ktorym-nikogo-nie-ma-film.html",
    "artykuly/2026-12-31/konopskyy-wrocil-po-swiatecznej-przerwie-z-ostatnim-odcinkiem-roku.html",
    "artykuly/2026-12-31/kacper-rietz-wybral-najgorsze-tablice-rejestracyjne.html",
@@ -11,6 +13,12 @@ window.HYPERS_URLS = {
    "artykuly/2026-12-31/jynxzi-wzial-sie-za-szachy-i-zagral-z-gothamchess-kiedys-bede.html"
   ],
   "ciekawostki": [
+   "artykuly/2026-12-31/w-anglii-od-ponad-170-lat-odbywaja-sie-mistrzostwa-w-robieniu.html",
+   "artykuly/2026-12-31/pierwszy-szef-brytyjskiego-wywiadu-mi6-polecal-agentom-nasienie-jako.html",
+   "artykuly/2026-12-31/w-stanie-nowy-jork-jest-park-stanowy-imienia-donalda-trumpa-od-2010.html",
+   "artykuly/2026-12-31/studenci-mit-postawili-kiedys-na-kopule-uczelni-radiowoz-a-innym.html",
+   "artykuly/2026-12-31/w-michigan-zeby-skrecic-w-lewo-skreca-sie-w-prawo-i-zawraca.html",
+   "artykuly/2026-12-31/ruch-plaskiej-ziemi-jest-mlody-wspolczesne-grupy-powstaly-dopiero.html",
    "artykuly/2026-12-31/piekarz-z-titanica-przezyl-ponad-dwie-godziny-w-lodowatej-wodzie.html"
   ]
  },

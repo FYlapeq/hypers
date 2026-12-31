@@ -6,6 +6,116 @@ window.HYPERS_EDITIONS = {
     "luz": [
       {
         "region": "pl",
+        "published": "2026-12-31",
+        "who": "LootBox",
+        "initials": "LB",
+        "category": "Gry",
+        "hype": 3,
+        "title": "LootBox o decyzji Rosji: twórcy serii Metro trafili na listę „niepożądanych organizacji”",
+        "summary": "W najnowszym przeglądzie newsów LootBox omówił wpisanie studia 4A Games, twórcy serii Metro, na rosyjską listę „niepożądanych organizacji”. Decyzja zapadła na kilka tygodni przed premierą Metro 2039.",
+        "body": [
+          "Kanał LootBox w wieczornym przeglądzie newsów z 30 grudnia poruszył m.in. sprawę studia 4A Games. Jeden z rozdziałów filmu nosi tytuł „Wspieranie Metro 2039 grozi więzieniem w Rosji”.",
+          "Według The Moscow Times i Meduzy rosyjska Prokuratura Generalna uznała 4A Games za organizację „niepożądaną” decyzją z 17 grudnia, a Ministerstwo Sprawiedliwości wpisało studio do rejestru takich organizacji. Władze nie podały publicznie powodu.",
+          "The Moscow Times przypomina, że według rosyjskiego prawa za współpracę z „niepożądaną” organizacją lub udział w jej działalności grozi do czterech lat więzienia, a organizatorom do sześciu.",
+          "4A Games powstało w Kijowie w 2005 roku, a w 2014 roku przeniosło siedzibę na Maltę. Według The Moscow Times większość deweloperów nadal pracuje w Ukrainie, a premiera Metro 2039 jest zaplanowana na luty."
+        ],
+        "sources": [
+          {
+            "name": "LootBox / YouTube",
+            "url": "https://www.youtube.com/watch?v=X8HtVcJZd1o",
+            "origin": true
+          },
+          {
+            "name": "The Moscow Times",
+            "url": "https://www.themoscowtimes.com/2026/12/29/justice-ministry-designates-maker-of-metro-video-games-as-undesirable-a812632"
+          },
+          {
+            "name": "Meduza",
+            "url": "https://meduza.io/en/news/2026/12/29/russia-declares-developer-of-metro-games-a-studio-founded-in-kyiv-undesirable"
+          },
+          {
+            "name": "Novaya Gazeta Europe",
+            "url": "https://novayagazeta.eu/articles/2026/12/29/russia-bans-developer-of-metro-video-game-series-as-undesirable-weeks-before-new-release-en-news"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=X8HtVcJZd1o",
+        "caption": {
+          "credit": "LootBox / YouTube",
+          "text": "Przegląd newsów LootBox z 30 grudnia. Sprawa 4A Games to jeden z kilku tematów odcinka, obok m.in. sprzedaży GTA 6 i nowego projektu twórcy Kingdom Come."
+        },
+        "ig": [
+          "lootbox_news"
+        ],
+        "insta": {
+          "tytul": "Rosja uznała twórców Metro za „niepożądanych”. Tuż przed Metro 2039",
+          "opis": "Studio 4A Games trafiło na rosyjską czarną listę. Za udział w działalności takiej organizacji grozi tam do 4 lat więzienia."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/X8HtVcJZd1o/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/X8HtVcJZd1o/hqdefault.jpg",
+          "credit": "LootBox / YouTube",
+          "href": "https://www.youtube.com/watch?v=X8HtVcJZd1o",
+          "alt": "Miniatura filmu LootBox z przeglądem newsów o grach",
+          "caption": "Miniatura przeglądu newsów LootBox z 30 grudnia."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-31",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 2,
+        "title": "Arkadikuss o liście twórców Splitgate'a, którzy opisali wszystkie swoje błędy",
+        "summary": "Arkadikuss omówił list założycieli 1047 Games „What happened at 1047 Games”. Nazywa go rzadkim w branży rachunkiem sumienia, podpisanym imionami i nazwiskami.",
+        "body": [
+          "Arkadikuss wrzucił 31 grudnia ponad 20-minutowy film o liście, który opublikowali założyciele studia 1047 Games, Ian Proulx i Nicholas Bagamian. Studio stoi za serią Splitgate.",
+          "Jak wynika z opisu filmu, Arkadikuss przechodzi przez historię studia: od studenckiego prototypu, przez popularność na konsolach i miesiące przepisywania serwerów, po problemy Splitgate'a 2, w tym czapkę „Make FPS Great Again” i paczkę za 80 dolarów.",
+          "Kolejne części dotyczą Arena Reloaded i gry Empulse, przeprosin założycieli oraz ich obietnicy, że kolejne gry 1047 będą kompletne w dniu premiery. Na koniec omawia rady, które studio dało innym twórcom gier.",
+          "List 1047 Games ukazał się w połowie grudnia i opisywały go m.in. PC Gamer i Game Developer."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=4ZfnPRr7U7M",
+            "origin": true
+          },
+          {
+            "name": "PC Gamer",
+            "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/"
+          },
+          {
+            "name": "Game Developer",
+            "url": "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=4ZfnPRr7U7M",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Film Arkadikussa o liście „What happened at 1047 Games”. Miniatura zapowiada temat: twórcy Splitgate'a opisali swoje błędy."
+        },
+        "ig": [
+          "arkadikuss"
+        ],
+        "insta": {
+          "tytul": "Twórcy Splitgate'a wypisali wszystkie swoje błędy. Arkadikuss to rozłożył",
+          "opis": "Od czapki „Make FPS Great Again” po paczkę za 80 dolarów. Szczerość, jakiej w gamedevie raczej się nie widuje."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/4ZfnPRr7U7M/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/4ZfnPRr7U7M/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=4ZfnPRr7U7M",
+          "alt": "Miniatura filmu Arkadikussa o studiu 1047 Games",
+          "caption": "Miniatura filmu Arkadikussa o liście założycieli 1047 Games."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
         "published": "2026-12-30",
         "who": "Książulo",
         "initials": "KS",
@@ -302,6 +412,256 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2026-12-31",
+        "who": "Anglia",
+        "initials": "AN",
+        "category": "Tradycje",
+        "hype": 3,
+        "title": "W Anglii od ponad 170 lat odbywają się mistrzostwa w robieniu najbrzydszej miny przez końskie chomąto",
+        "summary": "Na jarmarku w Egremont w Kumbrii zawodnicy wkładają głowę w końskie chomąto i robią najbrzydszą minę, jaką potrafią. Guinness uznaje to za najdłużej trwające mistrzostwa świata w gurningu.",
+        "body": [
+          "Gurning to po angielsku robienie min, zwykle z żuchwą wysuniętą maksymalnie do przodu i dolną wargą zakrywającą górną. Na Egremont Crab Fair zawodnicy robią to, przekładając głowę przez końskie chomąto, zwane tam „braffin”.",
+          "Sam jarmark odbywa się od 1267 roku, kiedy król Henryk III nadał mu przywilej. Konkurs min jest jego częścią co najmniej od 1852 roku. Skąd się wziął, do końca nie wiadomo."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Gurn"
+          },
+          {
+            "name": "Guinness World Records",
+            "url": "https://www.guinnessworldrecords.com/world-records/758640-longest-running-gurning-world-championships"
+          },
+          {
+            "name": "Egremont Crab Fair",
+            "url": "https://egremontcrabfair.com/history"
+          }
+        ],
+        "caption": {
+          "credit": "Wonderferret / Wikimedia Commons",
+          "text": "Mężczyzna robiący typową minę gurningową: wysunięta żuchwa i dolna warga naciągnięta na górną. Tak wyglądają miny, które oceniają sędziowie w Egremont."
+        },
+        "insta": {
+          "tytul": "W Anglii od ponad 170 lat są mistrzostwa w robieniu najbrzydszej miny",
+          "opis": "Głowę wkłada się w końskie chomąto i krzywi, ile się da. Sam jarmark, na którym to się dzieje, ma ponad 750 lat."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Wonderferret_gurns_%28cropped%29.jpg",
+          "credit": "Wonderferret_gurns.jpg: Mark derivative work: David Kernow / Wikimedia Commons, CC BY 2.0",
+          "href": "https://commons.wikimedia.org/wiki/File:Wonderferret_gurns_(cropped).jpg",
+          "alt": "Mężczyzna robiący minę z wysuniętą żuchwą i dolną wargą zakrywającą górną",
+          "caption": "Typowy „gurn”: wysunięta żuchwa i dolna warga na górnej."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-31",
+        "who": "MI6",
+        "initials": "MI",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Pierwszy szef brytyjskiego wywiadu MI6 polecał agentom nasienie jako niewidzialny atrament",
+        "summary": "Mansfield Smith-Cumming, pierwszy szef Secret Intelligence Service, promował używanie nasienia jako niewidzialnego atramentu. Jego nazwisko sprawiło, że ta historia stała się w wywiadzie anegdotą.",
+        "body": [
+          "Kapitan Sir Mansfield Smith-Cumming (1859–1923) był oficerem marynarki i pierwszym szefem brytyjskiej Secret Intelligence Service, czyli MI6.",
+          "Wśród jego pomysłów było używanie nasienia jako niewidzialnego atramentu do tajnej korespondencji. Ze względu na jego nazwisko (ang. „cumming”) ta historia stała się jedną z bardziej znanych anegdot o początkach brytyjskiego wywiadu."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Mansfield_Smith-Cumming"
+          },
+          {
+            "name": "kaiserscross.com",
+            "url": "http://www.kaiserscross.com/304501/471964.html"
+          }
+        ],
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons",
+          "text": "Portret Mansfielda Smitha-Cumminga z początku XX wieku. To on jako pierwszy kierował brytyjskim wywiadem zagranicznym."
+        },
+        "insta": {
+          "tytul": "Pierwszy szef MI6 polecał agentom niewidzialny atrament z… nasienia",
+          "opis": "Mansfield Smith-Cumming kierował brytyjskim wywiadem od samego początku. A z jego nazwiskiem ta historia brzmi jeszcze lepiej."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/Mansfield_Smith-Cumming.jpg",
+          "credit": "Anonymous circa 1900-1920 / Wikimedia Commons, Public domain",
+          "href": "https://commons.wikimedia.org/wiki/File:Mansfield_Smith-Cumming.jpg",
+          "alt": "Czarno-biały portret Mansfielda Smitha-Cumminga w mundurze marynarki",
+          "caption": "Mansfield Smith-Cumming, pierwszy szef MI6."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-31",
+        "who": "USA",
+        "initials": "US",
+        "category": "Miejsca",
+        "hype": 3,
+        "title": "W stanie Nowy Jork jest park stanowy imienia Donalda Trumpa. Od 2010 r. nikt o niego nie dba",
+        "summary": "Donald Trump podarował stanowi Nowy Jork ziemię, z której w 2006 r. powstał Donald J. Trump State Park. W 2010 r. z powodu cięć budżetowych przestano go utrzymywać.",
+        "body": [
+          "Donald J. Trump State Park ma 436 akrów (ok. 1,8 km²) i leży w hrabstwach Westchester i Putnam w stanie Nowy Jork. Teren podarował stanowi w 2006 roku ówczesny deweloper Donald Trump.",
+          "W 2010 roku z powodu oszczędności stan przestał utrzymywać park i dziś jest on tzw. parkiem pasywnym. Większość budynków rozebrano, zostały fundamenty i kort tenisowy."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Donald_J._Trump_State_Park"
+          },
+          {
+            "name": "The New York Times",
+            "url": "https://cityroom.blogs.nytimes.com/2010/03/03/trump-state-park-to-close-trump-displeased/"
+          }
+        ],
+        "caption": {
+          "credit": "Alankroeger / Wikimedia Commons",
+          "text": "Widok z terenu Donald J. Trump State Park. Park istnieje, ale od 2010 roku nie jest utrzymywany."
+        },
+        "insta": {
+          "tytul": "Jest park stanowy imienia Donalda Trumpa. I od lat nikt go nie sprząta",
+          "opis": "Trump oddał ziemię stanowi Nowy Jork w 2006 r. Cztery lata później przez cięcia budżetu przestano o park dbać."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/TrumpStatePark001.jpg",
+          "credit": "Alankroeger at English Wikipedia / Wikimedia Commons, Public domain",
+          "href": "https://commons.wikimedia.org/wiki/File:TrumpStatePark001.jpg",
+          "alt": "Teren Donald J. Trump State Park w stanie Nowy Jork",
+          "caption": "Donald J. Trump State Park w stanie Nowy Jork."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-31",
+        "who": "MIT",
+        "initials": "MI",
+        "category": "Nauka",
+        "hype": 3,
+        "title": "Studenci MIT postawili kiedyś na kopule uczelni radiowóz, a innym razem zamienili ją w R2-D2",
+        "summary": "Na MIT nocne psikusy, zwane „hackami”, to tradycja. W 1994 r. na Wielkiej Kopule stanął radiowóz policji kampusu, a w 1999 r. kopuła stała się robotem z „Gwiezdnych wojen”.",
+        "body": [
+          "Hacki na MIT to anonimowe żarty montowane nocą, zwykle przez studentów, które mają pokazać pomysłowość i umiejętności techniczne. Rządzą się nieformalnymi zasadami i często wykorzystują Wielką Kopułę uczelni.",
+          "9 maja 1994 roku na kopule pojawił się „radiowóz”: blaszana karoseria chevroleta cavaliera na drewnianej ramie. W maju 1999 roku, tuż przed premierą „Mrocznego widma”, studenci obłożyli kopułę panelami z tkaniny tak, że wyglądała jak R2-D2."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Hacks_at_the_Massachusetts_Institute_of_Technology"
+          },
+          {
+            "name": "MIT News",
+            "url": "https://news.mit.edu/1999/mits-great-dome-becomes-droid-students-pull-star-wars-hack"
+          }
+        ],
+        "caption": {
+          "credit": "Spitzl / Wikimedia Commons",
+          "text": "Jeden z hacków na kampusie MIT: okna akademika Simmons Hall ułożone w uśmiechnięte buźki. Takie nocne żarty to na uczelni stała tradycja."
+        },
+        "insta": {
+          "tytul": "Studenci MIT wstawili kiedyś radiowóz na dach uczelni",
+          "opis": "A pięć lat później przerobili tę samą kopułę na R2-D2 przed premierą „Gwiezdnych wojen”. Na MIT takie nocne żarty to tradycja."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/MIT_Simmons_Smiles.jpg",
+          "credit": "Spitzl (domniemany autor) / Wikimedia Commons, Public domain",
+          "href": "https://commons.wikimedia.org/wiki/File:MIT_Simmons_Smiles.jpg",
+          "alt": "Fasada akademika Simmons Hall na MIT z oknami ułożonymi w uśmiechnięte buźki",
+          "caption": "Hack na akademiku Simmons Hall na MIT."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-31",
+        "who": "Michigan",
+        "initials": "MI",
+        "category": "Drogi",
+        "hype": 2,
+        "title": "W Michigan, żeby skręcić w lewo, skręca się w prawo i zawraca",
+        "summary": "„Michigan left” to skrzyżowanie bez bezpośredniego skrętu w lewo. Kierowca skręca w prawo albo jedzie prosto, a potem zawraca w przejeździe przez pas zieleni.",
+        "body": [
+          "Na takim skrzyżowaniu dużej drogi z pasem rozdzielającym z mniejszą drogą nie ma lewoskrętu. Zamiast niego kierowca skręca w prawo i zawraca albo najpierw zawraca, a potem skręca w prawo.",
+          "Rozwiązanie nazwano od stanu Michigan, gdzie jest bardzo popularne, ale stosuje się je w wielu krajach. Stanowy zarząd dróg Michigan przekonuje, że poprawia ono płynność ruchu i bezpieczeństwo."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Michigan_left"
+          },
+          {
+            "name": "Michigan Department of Transportation",
+            "url": "https://www.michigan.gov/mdot/travel/safety/road-users/michigan-lefts"
+          }
+        ],
+        "caption": {
+          "credit": "FHWA / Wikimedia Commons",
+          "text": "Animacja Federalnej Administracji Autostrad USA pokazuje zawracanie w przejeździe przez szeroki pas rozdzielający. Tak wygląda „Michigan left” w praktyce."
+        },
+        "insta": {
+          "tytul": "W Michigan, żeby skręcić w lewo, skręcasz w prawo i zawracasz",
+          "opis": "Na takich skrzyżowaniach lewoskrętu po prostu nie ma. Stan twierdzi, że dzięki temu jest płynniej i bezpieczniej."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Median_U-turn_crossover_on_wide_median.gif",
+          "credit": "United States Department of Transportation - Federal Highway Administration / Wikimedia Commons, Public domain",
+          "href": "https://commons.wikimedia.org/wiki/File:Median_U-turn_crossover_on_wide_median.gif",
+          "alt": "Schemat skrzyżowania z zawracaniem w przejeździe przez szeroki pas rozdzielający",
+          "caption": "Schemat zawracania w „Michigan left”."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-31",
+        "who": "Ziemia",
+        "initials": "ZI",
+        "category": "Nauka",
+        "hype": 2,
+        "title": "Ruch płaskiej Ziemi jest młody: współczesne grupy powstały dopiero w połowie XX wieku",
+        "summary": "Od ponad dwóch tysięcy lat nauka zgadza się, że Ziemia jest z grubsza kulą. Mimo to wygląda na to, że w płaską Ziemię wierzy dziś więcej ludzi niż w starożytności.",
+        "body": [
+          "Twierdzenia zwolenników płaskiej Ziemi są sprzeczne z konsensusem naukowym trwającym ponad dwa tysiące lat, opartym na wielu niezależnych dowodach. Eksperci zaliczają je do negowania nauki.",
+          "Współczesne grupy wierzące w płaską Ziemię pojawiły się w połowie XX wieku. Część ich członków traktuje to poważnie, a część nie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Modern_flat_Earth_beliefs"
+          },
+          {
+            "name": "Physics World",
+            "url": "https://physicsworld.com/a/fighting-flat-earth-theory/"
+          }
+        ],
+        "caption": {
+          "credit": "Trekky0623 / Wikimedia Commons",
+          "text": "Mapa świata w rzucie, jakim posługują się zwolennicy płaskiej Ziemi: biegun północny w środku, kontynenty wokół."
+        },
+        "insta": {
+          "tytul": "W płaską Ziemię wierzy dziś chyba więcej ludzi niż w starożytności",
+          "opis": "A współczesne grupy „płaskoziemców” powstały dopiero w połowie XX wieku."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Flat_earth.png",
+          "credit": "Trekky0623 at English Wikipedia / Wikimedia Commons, Public domain",
+          "href": "https://commons.wikimedia.org/wiki/File:Flat_earth.png",
+          "alt": "Okrągła mapa świata z biegunem północnym w środku",
+          "caption": "Mapa „płaskiej Ziemi” z biegunem północnym w środku."
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2026-12-31",
