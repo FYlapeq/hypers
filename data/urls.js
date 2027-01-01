@@ -2,6 +2,11 @@
 window.HYPERS_URLS = {
  "2027-01-01": {
   "luz": [
+   "artykuly/2027-01-01/dr-swag-wypuscil-na-sylwestra-nowy-numer-07-na-raz.html",
+   "artykuly/2027-01-01/dizowskyy-nastraszyl-widzow-tytulem-to-moj-ostatni-film-chodzilo.html",
+   "artykuly/2027-01-01/teusz-probowal-zrobic-wlasne-ea-fc-z-pomoca-chatgpt.html",
+   "artykuly/2027-01-01/arek-kopaczewski-na-koniec-roku-cofa-sie-do-lat-80-nowy-singiel.html",
+   "artykuly/2027-01-01/mafiasolec-podsumowal-2026-rok-widzowie-wspominaja-poczatki-typowej.html",
    "artykuly/2027-01-01/ariana-grande-zaczela-rok-od-koncertowej-wersji-petal.html",
    "artykuly/2027-01-01/zebopl-tradycyjnie-przewiduje-co-wydarzy-sie-w-polskim-internecie.html",
    "artykuly/2027-01-01/dudek-p56-pokazal-teledysk-do-przeznaczenia-z-plyty-philip-ragga-2.html",
@@ -11,6 +16,9 @@ window.HYPERS_URLS = {
    "artykuly/2027-01-01/ishowspeed-wital-nowy-rok-na-streamie-w-dubaju.html"
   ],
   "ciekawostki": [
+   "artykuly/2027-01-01/w-walii-w-okresie-swiat-po-domach-chodzi-kon-z-prawdziwej-konskiej.html",
+   "artykuly/2027-01-01/slowo-flash-mob-jest-bardzo-mlode-wymyslono-je-dopiero-w-2003-roku.html",
+   "artykuly/2027-01-01/w-usa-o-sportowcu-ktory-zagral-w-wielkiej-lidze-tylko-przez-chwile.html",
    "artykuly/2027-01-01/w-2001-odysei-kosmicznej-astronauta-gra-z-komputerem-w-szachy-partia.html",
    "artykuly/2027-01-01/przez-spor-o-kurczaki-z-lat-60-usa-do-dzis-nakladaja-25-cla.html",
    "artykuly/2027-01-01/syn-angielskiego-kaznodziei-mial-na-imie-gdyby-chrystus-nie-umarl.html",

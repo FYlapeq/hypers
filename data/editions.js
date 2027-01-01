@@ -5,6 +5,218 @@ window.HYPERS_EDITIONS = {
     "ryby": [],
     "luz": [
       {
+        "region": "pl",
+        "published": "2026-12-31",
+        "who": "Dr. SWAG",
+        "initials": "DS",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Dr. SWAG wypuścił na Sylwestra nowy numer „07 na raz”",
+        "summary": "Dr. SWAG wrzucił w sylwestrowe popołudnie nowy kawałek „07 na raz”. Rano 1 stycznia (odczyt ok. 6:15) miał prawie 30 tys. wyświetleń, a widzowie piszą, że to numer idealny na imprezę.",
+        "body": [
+          "Dr. SWAG opublikował na YouTube nowy utwór „07 na raz”. Premiera była 31 grudnia po godzinie 17, czyli kilka godzin przed północą. Materiał trwa nieco ponad dwie i pół minuty, a w opisie wykonawca podpisał go po prostu jako „Nowość!”.",
+          "Rano 1 stycznia, około 6:15, film miał prawie 30 tys. wyświetleń, ponad 700 polubień i ponad 90 komentarzy.",
+          "W komentarzach widzowie piszą głównie, że numer trafił idealnie na Sylwestra i że to kolejny mocny kawałek w dorobku wykonawcy. Sporo osób przy okazji składa życzenia noworoczne."
+        ],
+        "sources": [
+          {
+            "name": "Dr. SWAG / YouTube",
+            "url": "https://www.youtube.com/watch?v=wjW0p1cxv2c",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=wjW0p1cxv2c",
+        "caption": {
+          "credit": "Dr. SWAG / YouTube",
+          "text": "Miniatura nowego utworu „07 na raz”, który Dr. SWAG wypuścił w sylwestrowe popołudnie. Premiera była zaplanowana tak, żeby numer zdążył przed imprezami."
+        },
+        "ig": [
+          "dr.swagofficial"
+        ],
+        "insta": {
+          "tytul": "Dr. SWAG zdążył przed północą z nowym numerem na Sylwestra",
+          "opis": "„07 na raz” wyszło 31 grudnia po 17. W komentarzach same głosy, że trafił idealnie w imprezę 🍾"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/wjW0p1cxv2c/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/wjW0p1cxv2c/hqdefault.jpg",
+          "credit": "Dr. SWAG / YouTube",
+          "href": "https://www.youtube.com/watch?v=wjW0p1cxv2c",
+          "alt": "Miniatura utworu Dr. SWAG „07 na raz”",
+          "caption": "Kadr z utworu „07 na raz” Dr. SWAG"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-31",
+        "who": "Dizowskyy",
+        "initials": "DZ",
+        "category": "YouTube",
+        "hype": 3,
+        "title": "Dizowskyy nastraszył widzów tytułem „To mój ostatni film…”. Chodziło o ostatni film w 2026 roku",
+        "summary": "Dizowskyy zatytułował sylwestrowy odcinek „To mój ostatni film...”, a w opisie dopisał „W TYM ROKU! XD”. Część widzów, którzy zobaczyli tylko powiadomienie, przyznaje w komentarzach, że się wystraszyła.",
+        "body": [
+          "Dizowskyy wrzucił 31 grudnia wieczorem film zatytułowany „To mój ostatni film...”. Dopiero opis wyjaśnia, o co chodzi: „W TYM ROKU! XD”. To po prostu ostatni materiał na kanale w 2026 roku.",
+          "Sam odcinek to, jak zwykle u tego twórcy, horror. Dizowskyy gra w chińską grę JIAOHUN, w której według opisu utyka się w pętli czasowej na przełomie 1999 i 2000 roku, a fabuła kręci się wokół kopalni i tajemnic miasta. W opisie żartuje, że „wyleciał do Chin świętować Nowy Rok”.",
+          "W komentarzach widać, że tytuł zadziałał. Widzowie piszą, że po przeczytaniu powiadomienia przez chwilę myśleli, że twórca kończy z kanałem, i że ulżyło im, gdy okazało się, że to żart. Najwyżej oceniany komentarz nazywa go żartobliwie „naczelnym baiterem”.",
+          "Rano 1 stycznia (odczyt ok. 6:15) film miał ponad 41 tys. wyświetleń i ponad 180 komentarzy."
+        ],
+        "sources": [
+          {
+            "name": "Dizowskyy / YouTube",
+            "url": "https://www.youtube.com/watch?v=YkA_ilSIB34",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=YkA_ilSIB34",
+        "caption": {
+          "credit": "Dizowskyy / YouTube",
+          "text": "Miniatura sylwestrowego odcinka z tytułem, który wystraszył część widzów. W filmie Dizowskyy gra w chiński horror JIAOHUN."
+        },
+        "insta": {
+          "tytul": "Dizowskyy dał tytuł „To mój ostatni film…”. Chodziło o ostatni w tym roku",
+          "opis": "W opisie dopisał „W TYM ROKU! XD”. W komentarzach widzowie przyznają, że na chwilę serio się przestraszyli."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/YkA_ilSIB34/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/YkA_ilSIB34/hqdefault.jpg",
+          "credit": "Dizowskyy / YouTube",
+          "href": "https://www.youtube.com/watch?v=YkA_ilSIB34",
+          "alt": "Miniatura filmu Dizowskyy „To mój ostatni film...”",
+          "caption": "Kadr z filmu Dizowskyy „To mój ostatni film...”"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-31",
+        "who": "TEUSZ",
+        "initials": "TE",
+        "category": "Gry",
+        "hype": 2,
+        "title": "TEUSZ próbował zrobić własne EA FC z pomocą ChatGPT",
+        "summary": "TEUSZ, który na co dzień gra w EA FC, na koniec roku wziął się za coś innego: spróbował stworzyć własną piłkarską grę przy pomocy ChatGPT. Film trwa ok. 17 minut.",
+        "body": [
+          "TEUSZ opublikował 31 grudnia wieczorem film „Stworzyłem własne EA FC z ChatGPT!”. Zamiast zwykłej kariery w grze od EA twórca próbował zrobić własną wersję piłkarskiej gry, korzystając z czatu AI.",
+          "Tego samego dnia wrzucił też składankę najlepszych momentów z 2026 roku, co widzowie odnotowują w komentarzach („dwa filmy jednego dnia”).",
+          "Rano 1 stycznia (odczyt ok. 6:15) film o grze z ChatGPT miał prawie 28 tys. wyświetleń. Jeden z widzów żartuje w komentarzach, że przez ten odcinek podrożały karty graficzne."
+        ],
+        "sources": [
+          {
+            "name": "TEUSZ / YouTube",
+            "url": "https://www.youtube.com/watch?v=K_xe3FvJhHQ",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=K_xe3FvJhHQ",
+        "caption": {
+          "credit": "TEUSZ / YouTube",
+          "text": "Miniatura filmu, w którym TEUSZ próbuje zrobić własną piłkarską grę z pomocą ChatGPT. To sylwestrowy odcinek jego kanału."
+        },
+        "insta": {
+          "tytul": "TEUSZ spróbował zrobić własne EA FC. Pomagał mu ChatGPT",
+          "opis": "Zamiast kolejnej kariery w grze od EA wziął się za robienie własnej. Film wyszedł w Sylwestra."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/K_xe3FvJhHQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/K_xe3FvJhHQ/hqdefault.jpg",
+          "credit": "TEUSZ / YouTube",
+          "href": "https://www.youtube.com/watch?v=K_xe3FvJhHQ",
+          "alt": "Miniatura filmu TEUSZ o tworzeniu gry z ChatGPT",
+          "caption": "Kadr z filmu TEUSZ „Stworzyłem własne EA FC z ChatGPT!”"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-31",
+        "who": "Arek Kopaczewski",
+        "initials": "AK",
+        "category": "Muzyka",
+        "hype": 2,
+        "title": "Arek Kopaczewski na koniec roku cofa się do lat 80. Nowy singiel „Powiedz, że mnie kochasz”",
+        "summary": "Arek Kopaczewski wypuścił 31 grudnia nowy utwór „Powiedz, że mnie kochasz”, podpisany jako „Back to the 80's”. Numer jest już w serwisach streamingowych.",
+        "body": [
+          "Arek Kopaczewski opublikował w sylwestrowe popołudnie nowy singiel „Powiedz, że mnie kochasz”. W tytule dopisał „BACK TO THE 80'S”, czyli numer ma brzmieć jak z lat 80.",
+          "Według opisu utwór jest dostępny w serwisach streamingowych. Wykonawca zaprasza też na swoje transmisje na żywo na YouTube i TikToku, które prowadzi w każdą środę o 18:30.",
+          "W komentarzach fani chwalą melodię, piszą, że „lekko wpada w ucho”, i składają artyście życzenia noworoczne."
+        ],
+        "sources": [
+          {
+            "name": "Arek Kopaczewski / YouTube",
+            "url": "https://www.youtube.com/watch?v=ht3B3bHYH0g",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=ht3B3bHYH0g",
+        "caption": {
+          "credit": "Arek Kopaczewski / YouTube",
+          "text": "Miniatura nowego singla „Powiedz, że mnie kochasz”. Kopaczewski sam podpisał go jako powrót do brzmienia lat 80."
+        },
+        "insta": {
+          "tytul": "Arek Kopaczewski na Sylwestra cofnął się do lat 80.",
+          "opis": "Nowy numer „Powiedz, że mnie kochasz” wyszedł 31 grudnia. Fani piszą, że od razu wpada w ucho."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/ht3B3bHYH0g/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/ht3B3bHYH0g/hqdefault.jpg",
+          "credit": "Arek Kopaczewski / YouTube",
+          "href": "https://www.youtube.com/watch?v=ht3B3bHYH0g",
+          "alt": "Miniatura utworu Arka Kopaczewskiego „Powiedz, że mnie kochasz”",
+          "caption": "Kadr z utworu „Powiedz, że mnie kochasz”"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "pl",
+        "published": "2027-01-01",
+        "who": "MafiaSolec",
+        "initials": "MS",
+        "category": "YouTube",
+        "hype": 2,
+        "title": "MafiaSolec podsumował 2026 rok. Widzowie wspominają początki „Typowej Polskiej Wsi”",
+        "summary": "MafiaSolec wrzucił 1 stycznia ponad godzinny odcinek z podsumowaniem 2026 roku. W komentarzach widzowie piszą, od kiedy oglądają kanał, i chwalą fragment, w którym twórca mówi o pracy nad nim.",
+        "body": [
+          "Kanał MafiaSolec Games opublikował w Nowy Rok przed południem odcinek „Podsumowanie Roku 2026”, połączony z zimowym odcinkiem serii z Farming Simulator 25. Materiał trwa ponad 69 minut.",
+          "W komentarzach widzowie wspominają, od kiedy oglądają kanał. Jeden przypomina czasy serii „Typowa Polska Wieś”, kiedy, jak pisze, takie kanały były fenomenem. Inny wskazuje fragment z 28. minuty jako mądre słowa i życzy twórcom wytrwałości, bo widać, ile pracy wkładają w kanał.",
+          "Po południu 1 stycznia (odczyt ok. 14:15) film miał ponad 6 tys. wyświetleń i ponad 800 polubień."
+        ],
+        "sources": [
+          {
+            "name": "MafiaSolec Games / YouTube",
+            "url": "https://www.youtube.com/watch?v=cLwz0K5EkS0",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=cLwz0K5EkS0",
+        "caption": {
+          "credit": "MafiaSolec Games / YouTube",
+          "text": "Miniatura noworocznego odcinka z podsumowaniem 2026 roku na kanale MafiaSolec. Pod filmem widzowie wspominają, jak długo oglądają twórców."
+        },
+        "ig": [
+          "mafiasolecofficial"
+        ],
+        "insta": {
+          "tytul": "MafiaSolec podsumował swój 2026 rok. Ponad godzina materiału",
+          "opis": "W komentarzach widzowie wspominają czasy „Typowej Polskiej Wsi” i piszą, od ilu lat ich oglądają."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/cLwz0K5EkS0/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/cLwz0K5EkS0/hqdefault.jpg",
+          "credit": "MafiaSolec Games / YouTube",
+          "href": "https://www.youtube.com/watch?v=cLwz0K5EkS0",
+          "alt": "Miniatura odcinka MafiaSolec z podsumowaniem 2026 roku",
+          "caption": "Kadr z odcinka „Podsumowanie Roku 2026”"
+        },
+        "slot": "15:00"
+      },
+      {
         "region": "world",
         "published": "2027-01-01",
         "who": "Ariana Grande",
@@ -308,6 +520,129 @@ window.HYPERS_EDITIONS = {
       }
     ],
     "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2027-01-01",
+        "who": "Walia",
+        "initials": "WA",
+        "category": "Tradycje",
+        "hype": 4,
+        "title": "W Walii w okresie świąt po domach chodzi „koń” z prawdziwej końskiej czaszki na kiju",
+        "summary": "Mari Lwyd to walijski zwyczaj kolędniczy: ktoś ukryty pod prześcieradłem niesie na kiju końską czaszkę, a grupa przebierańców chodzi z nią od drzwi do drzwi.",
+        "body": [
+          "Mari Lwyd to zwyczaj z południowej Walii. Jego centrum jest „konik” zrobiony z końskiej czaszki zamocowanej na drągu. Niesie go osoba schowana pod białym prześcieradłem, a towarzyszy jej grupa, która w okresie świąt Bożego Narodzenia odwiedza okoliczne domy.",
+          "Pierwszy zapis o tym zwyczaju pochodzi z 1800 roku. Tradycja przetrwała do dziś: w niektórych walijskich miastach, np. w Chepstow, wciąż organizuje się pochody z Mari Lwyd."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Mari_Lwyd"
+          },
+          {
+            "name": "South Wales Argus",
+            "url": "http://www.southwalesargus.co.uk/news/14194889.Chepstow_welcomes_ancient_Mari_Lwyd_tradition_this_weekend/"
+          }
+        ],
+        "caption": {
+          "credit": "Mickwidder / Wikimedia Commons",
+          "text": "Mari Lwyd podczas pochodu w Chepstow. Widać końską czaszkę na drągu i białą płachtę, pod którą chowa się niosący."
+        },
+        "insta": {
+          "tytul": "W Walii na święta po domach chodzi koń z prawdziwej końskiej czaszki",
+          "opis": "Ktoś chowa się pod prześcieradłem i niesie czaszkę na kiju, a cała ekipa puka od drzwi do drzwi. Pierwszy zapis tego zwyczaju jest z 1800 roku."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Chepstow-mari-lwyd.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Chepstow-mari-lwyd.jpg",
+          "credit": "Mickwidder / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Mari Lwyd: końska czaszka na drągu przykryta białą płachtą, ozdobiona wstążkami",
+          "caption": "Mari Lwyd w Chepstow w Walii"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-01",
+        "who": "Internet",
+        "initials": "FM",
+        "category": "Kultura",
+        "hype": 3,
+        "title": "Słowo „flash mob” jest bardzo młode: wymyślono je dopiero w 2003 roku",
+        "summary": "Flash mob to grupa ludzi, która nagle zbiera się w miejscu publicznym, przez chwilę coś robi i równie szybko się rozchodzi. Termin ukuto w 2003 roku.",
+        "body": [
+          "Flash mob to zgromadzenie, które pojawia się znienacka w miejscu publicznym, przez krótki czas coś wykonuje, na przykład bitwę na poduszki albo taniec, i zaraz się rozchodzi. Uczestników zwołuje się SMS-ami, mailami albo przez media społecznościowe.",
+          "Nazwa powstała w 2003 roku. Według Wikipedii nie używa się jej zwykle do akcji politycznych, reklamowych ani opłacanych występów: na takie zorganizowane akcje mówi się raczej „smart mob”. W 2009 roku flash mob zwołany na Facebooku zablokował jedną z londyńskich stacji, o czym pisało CNN."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Flash_mob"
+          },
+          {
+            "name": "CNN",
+            "url": "http://www.cnn.com/2009/WORLD/europe/02/09/uk.station.flashmob/index.html"
+          }
+        ],
+        "caption": {
+          "credit": "Ekolok / Wikimedia Commons",
+          "text": "Flash mob na Madagaskarze: tłum ludzi tańczy razem na ulicy. Tak wygląda typowa akcja, o której mowa w ciekawostce."
+        },
+        "insta": {
+          "tytul": "Słowo „flash mob” ma dopiero nieco ponad 20 lat. Wymyślono je w 2003",
+          "opis": "Ludzie nagle zbierają się w jednym miejscu, robią coś przez chwilę i znikają. W 2009 taki flash mob z Facebooka zablokował stację w Londynie."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Madagascar_Flashmob_1.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Madagascar_Flashmob_1.jpg",
+          "credit": "Ekolok / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Tłum ludzi tańczących razem na ulicy podczas flash mobu na Madagaskarze",
+          "caption": "Flash mob na Madagaskarze"
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-01",
+        "who": "Baseball",
+        "initials": "BB",
+        "category": "Sport",
+        "hype": 3,
+        "title": "W USA o sportowcu, który zagrał w wielkiej lidze tylko przez chwilę, mówi się, że wpadł „na kawę”",
+        "summary": "„Cup of coffee”, czyli filiżanka kawy, to w północnoamerykańskim sporcie określenie na bardzo krótki epizod zawodnika z niższej ligi w najwyższej lidze.",
+        "body": [
+          "W baseballu i hokeju zawodnik, który awansował z niższej ligi do MLB albo NHL tylko na krótko, a potem wrócił niżej, „wypił filiżankę kawy” („cup of coffee”). Chodzi o to, że w wielkiej lidze był akurat tak długo, żeby zdążyć wypić kawę.",
+          "Powiedzenie wzięło się z baseballu. W koszykówce i futbolu amerykańskim słychać je rzadko, bo NBA i NFL nie mają tak rozbudowanego systemu klubów-farm jak MLB i NHL."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Cup_of_coffee_(sports_idiom)"
+          },
+          {
+            "name": "Baseball-Reference.com",
+            "url": "https://www.baseball-reference.com/j/jacksjo01.shtml"
+          }
+        ],
+        "caption": {
+          "credit": "autor nieznany / Wikimedia Commons",
+          "text": "Miotacz Joe Nuxhall na zdjęciu z 1957 roku. To zdjęcie ilustruje artykuł Wikipedii o powiedzeniu „cup of coffee”."
+        },
+        "insta": {
+          "tytul": "W USA jak ktoś zagra w wielkiej lidze tylko chwilę, to „wpadł na kawę”",
+          "opis": "Zawodnik z niższej ligi awansuje do MLB, gra krótko i wraca. Zdążył tylko wypić filiżankę kawy ☕"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Joe_Nuxhall_1957.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Joe_Nuxhall_1957.png",
+          "credit": "autor nieznany / Wikimedia Commons, domena publiczna",
+          "alt": "Czarno-białe zdjęcie baseballisty Joe Nuxhalla w stroju drużyny z 1957 roku",
+          "caption": "Joe Nuxhall, 1957"
+        },
+        "slot": "15:00"
+      },
       {
         "region": "world",
         "published": "2027-01-01",
