@@ -1,5 +1,479 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2027-01-01": {
+    "date": "2027-01-01",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "world",
+        "published": "2027-01-01",
+        "who": "Ariana Grande",
+        "initials": "AG",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Ariana Grande zaczęła rok od koncertowej wersji „petal”",
+        "summary": "Tuż po północy Ariana Grande ogłosiła, że „petal – the complete live album” jest już dostępny. Fani w komentarzach cieszą się z nowej muzyki w pierwszych minutach roku.",
+        "body": [
+          "Ariana Grande wrzuciła 1 stycznia na YouTube krótki film z podpisem „petal - the complete live album out now”. To zapowiedź pełnego albumu koncertowego „petal”.",
+          "Film opublikowano kilka minut po północy czasu amerykańskiego. W komentarzach fani piszą, że nowa muzyka w pierwszych minutach roku to najlepszy możliwy start 2027."
+        ],
+        "sources": [
+          {
+            "name": "Ariana Grande / YouTube",
+            "url": "https://www.youtube.com/shorts/xTK25QIlotc",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/xTK25QIlotc",
+        "caption": {
+          "credit": "Ariana Grande / YouTube",
+          "text": "Kadr z krótkiego filmu, którym Ariana Grande ogłosiła wydanie pełnego albumu koncertowego „petal”."
+        },
+        "insta": {
+          "tytul": "Ariana Grande na dzień dobry w 2027 wrzuciła album koncertowy",
+          "opis": "„petal – the complete live album” wyszedł tuż po północy. Fani w komentarzach szaleją."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/xTK25QIlotc/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/xTK25QIlotc/hqdefault.jpg",
+          "credit": "Ariana Grande / YouTube",
+          "href": "https://www.youtube.com/watch?v=xTK25QIlotc",
+          "alt": "Kadr z filmu Ariany Grande zapowiadającego album „petal” na żywo",
+          "caption": "Kadr z krótkiego filmu, którym Ariana Grande ogłosiła wydanie pełnego albumu koncertowego „petal”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-31",
+        "who": "ZeboPL",
+        "initials": "ZE",
+        "category": "YouTube",
+        "hype": 3,
+        "title": "ZeboPL tradycyjnie przewiduje, co wydarzy się w polskim internecie w 2027 roku",
+        "summary": "ZeboPL na koniec roku wrzucił film „TO WYDARZY SIĘ W 2027 ROKU...”. Widzowie piszą, że czekają, co spełni się z jego noworocznego bingo.",
+        "body": [
+          "ZeboPL opublikował 31 grudnia prawie półgodzinny film „TO WYDARZY SIĘ W 2027 ROKU...”. To jego coroczny format z przewidywaniami na nowy rok w polskim internecie.",
+          "W komentarzach widzowie wracają do zeszłorocznych typów, rozliczają, co się sprawdziło, i piszą, że „już się boją”, co spełni się z bingo na 2027. Wiele osób przyznaje, że spędziło sylwestra przy tym filmie.",
+          "Rano 1 stycznia (ok. 6:16) film miał prawie 120 tys. wyświetleń i ok. 3,6 tys. polubień."
+        ],
+        "sources": [
+          {
+            "name": "ZeboPL / YouTube",
+            "url": "https://www.youtube.com/watch?v=LEn9LLTgGxg",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=LEn9LLTgGxg",
+        "caption": {
+          "credit": "ZeboPL / YouTube",
+          "text": "Miniatura noworocznego filmu ZeboPL z przewidywaniami na 2027 rok. Widzowie komentują pod nim jego coroczne bingo."
+        },
+        "insta": {
+          "tytul": "ZeboPL znowu przewiduje, co się wydarzy w polskim internecie w 2027",
+          "opis": "Coroczne bingo wróciło, a widzowie już liczą, co się sprawdzi."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/LEn9LLTgGxg/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/LEn9LLTgGxg/hqdefault.jpg",
+          "credit": "ZeboPL / YouTube",
+          "href": "https://www.youtube.com/watch?v=LEn9LLTgGxg",
+          "alt": "Miniatura filmu ZeboPL „To wydarzy się w 2027 roku”",
+          "caption": "Miniatura noworocznego filmu ZeboPL z przewidywaniami na 2027 rok. Widzowie komentują pod nim jego coroczne bingo."
+        },
+        "ig": [
+          "zebolek"
+        ],
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-31",
+        "who": "Dudek P56",
+        "initials": "DP",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Dudek P56 pokazał teledysk do „Przeznaczenia” z płyty „Philip Ragga 2”",
+        "summary": "Dudek P56 w sylwestra wypuścił klip do numeru „Przeznaczenie”. To utwór z albumu „Philip Ragga 2”, który w całości wyprodukował Francuz Matt Tosi.",
+        "body": [
+          "Dudek P56 opublikował 31 grudnia o 16:00 teledysk do utworu „Przeznaczenie” (prod. Czaha/Matt Tosi). Premierę zapowiadał wcześniej tego dnia krótkim filmem na kanale.",
+          "Numer pochodzi z albumu „Philip Ragga 2”. Według opisu to 19. solowy materiał rapera, który ma na koncie łącznie 27 wydawnictw, w tym 8 wspólnych projektów z innymi artystami.",
+          "Za muzykę na płycie, od bitów po mastering, odpowiada francuski producent Matt Tosi, z którym Dudek pracował już przy poprzednim krążku nagranym z Daną. Na albumie pojawiają się też goście z polskiej sceny rapowej.",
+          "Rano 1 stycznia (ok. 6:16) klip miał blisko 29 tys. wyświetleń."
+        ],
+        "sources": [
+          {
+            "name": "Dudek P56 / YouTube",
+            "url": "https://www.youtube.com/shorts/SMLJWJlWqjk",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/SMLJWJlWqjk",
+        "caption": {
+          "credit": "Dudek P56 / YouTube",
+          "text": "Kadr z teledysku „Przeznaczenie”, który Dudek P56 opublikował w sylwestra. Opis filmu zawiera informacje o albumie „Philip Ragga 2”."
+        },
+        "insta": {
+          "tytul": "Dudek P56 wrzucił w sylwestra klip do „Przeznaczenia”",
+          "opis": "Numer jest z płyty „Philip Ragga 2”, całą muzykę zrobił Francuz Matt Tosi."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/SMLJWJlWqjk/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/SMLJWJlWqjk/hqdefault.jpg",
+          "credit": "Dudek P56 / YouTube",
+          "href": "https://www.youtube.com/watch?v=SMLJWJlWqjk",
+          "alt": "Kadr z teledysku Dudka P56 „Przeznaczenie”",
+          "caption": "Kadr z teledysku „Przeznaczenie”, który Dudek P56 opublikował w sylwestra. Opis filmu zawiera informacje o albumie „Philip Ragga 2”."
+        },
+        "ig": [
+          "dudek_p56_"
+        ],
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-31",
+        "who": "Arkadikuss",
+        "initials": "AR",
+        "category": "Gry",
+        "hype": 3,
+        "title": "Arkadikuss żegna twórcę Myst. Rand Miller od dziś jest na emeryturze",
+        "summary": "Arkadikuss przypomniał historię Myst z okazji przejścia Randa Millera na emeryturę 1 stycznia 2027 r. Cyan przejmują Hannah Gamiel i Eric A. Anderson.",
+        "body": [
+          "Arkadikuss poświęcił film Randowi Millerowi, współtwórcy Myst i współzałożycielowi studia Cyan. Według opisu materiału Miller przechodzi 1 stycznia 2027 roku na emeryturę po prawie czterech dekadach pracy.",
+          "Studio przejmują Hannah Gamiel jako prezeska i Eric A. Anderson jako naczelny dyrektor kreatywny. Oboje współkierują Cyan od 2019 roku.",
+          "W filmie Arkadikuss przypomina drogę od gier dla dzieci do Myst z 1993 roku i Riven, a w tytule podkreśla, że Myst był najlepiej sprzedającą się grą na PC aż do The Sims. Omawia też trudniejszy okres studia: zwolnienia w 2025 roku, niesfinansowany prototyp Anglerfish i nową grę w uniwersum Myst o nazwie Mudfish."
+        ],
+        "sources": [
+          {
+            "name": "Arkadikuss / YouTube",
+            "url": "https://www.youtube.com/watch?v=S5K1bQ1oFRI",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=S5K1bQ1oFRI",
+        "caption": {
+          "credit": "Arkadikuss / YouTube",
+          "text": "Miniatura filmu Arkadikussa o przejściu Randa Millera na emeryturę i historii studia Cyan."
+        },
+        "insta": {
+          "tytul": "Twórca Myst od dziś jest na emeryturze",
+          "opis": "Arkadikuss przypomniał, jak Myst był najlepiej sprzedającą się grą na PC, zanim wyprzedziło go The Sims."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/S5K1bQ1oFRI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/S5K1bQ1oFRI/hqdefault.jpg",
+          "credit": "Arkadikuss / YouTube",
+          "href": "https://www.youtube.com/watch?v=S5K1bQ1oFRI",
+          "alt": "Miniatura filmu Arkadikussa o Randzie Millerze i grze Myst",
+          "caption": "Miniatura filmu Arkadikussa o przejściu Randa Millera na emeryturę i historii studia Cyan."
+        },
+        "ig": [
+          "arkadikuss"
+        ],
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2026-12-31",
+        "who": "PLKD",
+        "initials": "PL",
+        "category": "YouTube",
+        "hype": 2,
+        "title": "PLKD podsumował swój 2026 rok. „Dziękuję za wszystko, lecimy dalej”",
+        "summary": "PLKD wrzucił na koniec roku zestawienie swoich najlepszych chwil z 2026 roku. Widzowie dziękują mu za emocje na YouTube i Twitchu.",
+        "body": [
+          "PLKD opublikował 31 grudnia film „MOJE NAJLEPSZE PACZKI & CHWILE W 2026 ROKU!!”. To jego podsumowanie roku na kanale.",
+          "W opisie twórca napisał krótko: „Dziękuję za wszystko - lecimy dalej”.",
+          "Rano 1 stycznia (ok. 6:16) film miał ponad 62 tys. wyświetleń i ok. 2,8 tys. polubień. W komentarzach widzowie dziękują za rok emocji na YouTube i Twitchu i składają mu noworoczne życzenia."
+        ],
+        "sources": [
+          {
+            "name": "PLKD / YouTube",
+            "url": "https://www.youtube.com/watch?v=urVkQAHbrKg",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=urVkQAHbrKg",
+        "caption": {
+          "credit": "PLKD / YouTube",
+          "text": "Miniatura podsumowania roku 2026 na kanale PLKD. Opis filmu zawiera podziękowania twórcy dla widzów."
+        },
+        "insta": {
+          "tytul": "PLKD podsumował swój 2026 i dziękuje widzom",
+          "opis": "Zebrał najlepsze chwile roku w jednym filmie. „Lecimy dalej” – napisał."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/urVkQAHbrKg/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/urVkQAHbrKg/hqdefault.jpg",
+          "credit": "PLKD / YouTube",
+          "href": "https://www.youtube.com/watch?v=urVkQAHbrKg",
+          "alt": "Miniatura filmu PLKD z najlepszymi chwilami 2026 roku",
+          "caption": "Miniatura podsumowania roku 2026 na kanale PLKD. Opis filmu zawiera podziękowania twórcy dla widzów."
+        },
+        "ig": [
+          "plkd"
+        ],
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-01",
+        "who": "PewDiePie",
+        "initials": "PD",
+        "category": "Technologia",
+        "hype": 4,
+        "title": "PewDiePie wypuścił własny model AI. Udostępnił go na Hugging Face i GitHubie",
+        "summary": "PewDiePie pożegnał 2026 rok filmem „Releasing My AI Model”. W opisie podlinkował swój model na Hugging Face, kod na GitHubie i stronę z danymi.",
+        "body": [
+          "PewDiePie opublikował w noc sylwestrową (o 0:33 czasu polskiego) film „Releasing My AI Model”. To kolejny materiał, w którym Szwed pokazuje swoje zainteresowanie sztuczną inteligencją uruchamianą na własnym sprzęcie.",
+          "W opisie filmu twórca podlinkował profil na Hugging Face, repozytorium projektu na GitHubie oraz stronę data.pewdiepie.com. To tam można znaleźć udostępnione przez niego materiały.",
+          "Rano 1 stycznia (ok. 6:16) film miał ponad 750 tys. wyświetleń, ok. 27 tys. polubień i 2,5 tys. komentarzy. Widzowie żartują w komentarzach, że PewDiePie zaczął „dawać porady techniczne” Linusowi z Linus Tech Tips, i chwalą pomysł AI działającej lokalnie, bez centrów danych."
+        ],
+        "sources": [
+          {
+            "name": "PewDiePie / YouTube",
+            "url": "https://www.youtube.com/watch?v=49tQU4oochw",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=49tQU4oochw",
+        "caption": {
+          "credit": "PewDiePie / YouTube",
+          "text": "Miniatura filmu, w którym PewDiePie ogłasza udostępnienie własnego modelu AI. Linki do modelu i kodu są w opisie filmu."
+        },
+        "insta": {
+          "tytul": "PewDiePie na koniec roku wypuścił własny model AI",
+          "opis": "Wrzucił go na Hugging Face i GitHuba, a widzowie piszą, że teraz to on uczy Linusa technologii 😅"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/49tQU4oochw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/49tQU4oochw/hqdefault.jpg",
+          "credit": "PewDiePie / YouTube",
+          "href": "https://www.youtube.com/watch?v=49tQU4oochw",
+          "alt": "Miniatura filmu PewDiePie „Releasing My AI Model”",
+          "caption": "Miniatura filmu, w którym PewDiePie ogłasza udostępnienie własnego modelu AI. Linki do modelu i kodu są w opisie filmu."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2026-12-31",
+        "who": "IShowSpeed",
+        "initials": "IS",
+        "category": "Stream",
+        "hype": 3,
+        "title": "IShowSpeed witał Nowy Rok na streamie w Dubaju",
+        "summary": "IShowSpeed spędził sylwestra na transmisji IRL w Dubaju. Nagranie ma ponad 1,5 mln wyświetleń, a widzowie życzą mu 100 mln subskrypcji w 2027 roku.",
+        "body": [
+          "IShowSpeed zrobił noworoczną transmisję na żywo z Dubaju. Nagranie trafiło na jego kanał jako „irl stream in Dubai New Year's stream”.",
+          "To kolejny zagraniczny stream Speeda w ostatnich dniach: kilka dni wcześniej nadawał m.in. z Malezji.",
+          "Rano 1 stycznia (ok. 6:16) nagranie miało ponad 1,5 mln wyświetleń i ponad 47 tys. polubień. W komentarzach widzowie składają mu życzenia i piszą, że liczą na 100 mln subskrypcji kanału w 2027 roku."
+        ],
+        "sources": [
+          {
+            "name": "IShowSpeed / YouTube",
+            "url": "https://www.youtube.com/watch?v=QZqOLX2VQy4",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=QZqOLX2VQy4",
+        "caption": {
+          "credit": "IShowSpeed / YouTube",
+          "text": "Miniatura nagrania noworocznego streamu IShowSpeeda z Dubaju. To z tej transmisji pochodzą opisane reakcje widzów."
+        },
+        "insta": {
+          "tytul": "IShowSpeed witał Nowy Rok na streamie w Dubaju",
+          "opis": "Nagranie ma już ponad 1,5 mln wyświetleń, a fani życzą mu 100 mln subów w 2027."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/QZqOLX2VQy4/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/QZqOLX2VQy4/hqdefault.jpg",
+          "credit": "IShowSpeed / YouTube",
+          "href": "https://www.youtube.com/watch?v=QZqOLX2VQy4",
+          "alt": "Miniatura noworocznego streamu IShowSpeeda w Dubaju",
+          "caption": "Miniatura nagrania noworocznego streamu IShowSpeeda z Dubaju. To z tej transmisji pochodzą opisane reakcje widzów."
+        },
+        "ig": [
+          "ishowspeed"
+        ],
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2027-01-01",
+        "who": "Kino",
+        "initials": "KI",
+        "category": "Film",
+        "hype": 3,
+        "title": "W „2001: Odysei kosmicznej” astronauta gra z komputerem w szachy. Partia jest prawdziwa, z 1910 roku",
+        "summary": "Szachowa scena z filmu Kubricka to nie przypadkowe ruchy. HAL 9000 odtwarza prawdziwą partię rozegraną w Hamburgu w 1910 roku.",
+        "body": [
+          "W filmie „2001: Odyseja kosmiczna” z 1968 roku astronauta Frank Poole gra w szachy z komputerem HAL 9000 na ekranie. Obaj podają ruchy na głos, a HAL wygrywa.",
+          "Stanley Kubrick, zapalony szachista, nie wymyślił tej partii. Pozycja pochodzi z prawdziwej gry Roesch kontra Schlage z Hamburga z 1910 roku. Fani szachów zauważyli też, że HAL opisuje jeden z ruchów nieprecyzyjnie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Poole_versus_HAL_9000"
+          },
+          {
+            "name": "Bill Wall: Kubrick and chess",
+            "url": "http://billwall.phpwebhosting.com/articles/Kubrick.htm"
+          }
+        ],
+        "caption": {
+          "credit": "Morn / Wikimedia Commons, CC0",
+          "text": "Pozycja z partii Roesch – Schlage (Hamburg 1910), którą odtwarza szachowa scena w „2001: Odysei kosmicznej”."
+        },
+        "insta": {
+          "tytul": "Szachy w „Odysei kosmicznej” to prawdziwa partia z 1910 roku",
+          "opis": "HAL 9000 ogrywa astronautę ruchami z gry rozegranej w Hamburgu. Kubrick sam był zapalonym szachistą."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Roesch_vs_Schlage%2C_1910.gif",
+          "href": "https://commons.wikimedia.org/wiki/File:Roesch_vs_Schlage,_1910.gif",
+          "credit": "Morn / Wikimedia Commons, CC0",
+          "alt": "Diagram szachownicy z pozycją z partii Roesch kontra Schlage z 1910 roku",
+          "caption": "Pozycja z partii Roesch – Schlage (Hamburg 1910), którą odtwarza szachowa scena w „2001: Odysei kosmicznej”."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-01",
+        "who": "USA",
+        "initials": "US",
+        "category": "Gospodarka",
+        "hype": 3,
+        "title": "Przez spór o kurczaki z lat 60. USA do dziś nakładają 25% cła na importowane pickupy",
+        "summary": "Tak zwany „podatek od kurczaków” to amerykańskie cło na lekkie ciężarówki. Powstał jako odwet za europejskie cła na amerykański drób.",
+        "body": [
+          "Na początku lat 60. kraje Europy Zachodniej, m.in. Francja i RFN, nałożyły cła na tani amerykański drób. Okres sporów nazwano „wojną kurczakową”.",
+          "Administracja prezydenta Lyndona B. Johnsona odpowiedziała cłami m.in. na skrobię ziemniaczaną, brandy i lekkie ciężarówki. Większość z nich wygasła, ale 25-procentowe cło na importowane lekkie ciężarówki obowiązuje do dziś i nazywa się je „chicken tax”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Chicken_tax"
+          },
+          {
+            "name": "Library of Congress: In Custodia Legis",
+            "url": "https://blogs.loc.gov/law/2023/12/chickens-trucks-and-tariffs-a-1960s-trade-war/"
+          }
+        ],
+        "caption": {
+          "credit": "Larry Rana / Wikimedia Commons, domena publiczna",
+          "text": "Amerykańska ferma drobiu. To tani drób z USA wywołał w latach 60. spór handlowy, po którym zostało cło na pickupy."
+        },
+        "insta": {
+          "tytul": "Przez kurczaki z lat 60. Amerykanie płacą dziś więcej za pickupy",
+          "opis": "Europa dała cła na drób z USA, a USA odpowiedziały 25% cłem na lekkie ciężarówki. To drugie zostało do dziś."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Florida_chicken_house.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Florida_chicken_house.jpg",
+          "credit": "Larry Rana / Wikimedia Commons, domena publiczna",
+          "alt": "Wnętrze amerykańskiego kurnika przemysłowego pełnego kurczaków",
+          "caption": "Amerykańska ferma drobiu. To tani drób z USA wywołał w latach 60. spór handlowy, po którym zostało cło na pickupy."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-01",
+        "who": "Anglia",
+        "initials": "AN",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Syn angielskiego kaznodziei miał na imię „Gdyby Chrystus nie umarł za ciebie, byłbyś potępiony”",
+        "summary": "Praise-God Barebone, kaznodzieja z czasów Cromwella, nosił imię „Chwal Boga”. Jego syn miał jeszcze dłuższe, więc ludzie mówili na niego po prostu „Damned”.",
+        "body": [
+          "Praise-God Barebone (imię znaczy „Chwal Boga”) był XVII-wiecznym angielskim kaletnikiem i kaznodzieją. Od jego nazwiska wziął nazwę „Parlament Barebone'a” z 1653 roku, zgromadzenie powołane przez Olivera Cromwella.",
+          "Jego syn Nicholas został ochrzczony imieniem „If-Jesus-Christ-Had-Not-Died-For-Thee-Thou-Hadst-Been-Damned”, czyli „Gdyby Jezus Chrystus nie umarł za ciebie, byłbyś potępiony”. Ludzie skracali je do „Damned” Barebone, a on sam wolał imię Nicholas. Założył pierwsze w Londynie towarzystwo ubezpieczeń od ognia i straż pożarną."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Praise-God_Barebone"
+          },
+          {
+            "name": "Findmypast",
+            "url": "https://www.findmypast.com/blog/history/if-christ-had-not-died-for-thee-thou-hadst-been-damned-the-weird-and-w"
+          }
+        ],
+        "caption": {
+          "credit": "nieznany rytownik / Wikimedia Commons, domena publiczna",
+          "text": "Praise-God Barebone na dawnej rycinie. To jego syn nosił imię będące całym zdaniem."
+        },
+        "insta": {
+          "tytul": "Ten Anglik dał synowi na imię całe zdanie o potępieniu",
+          "opis": "„Gdyby Chrystus nie umarł za ciebie, byłbyś potępiony”. Wszyscy mówili na niego po prostu „Damned”."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Praise-god_Barebone.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Praise-god_Barebone.jpg",
+          "credit": "nieznany rytownik / Wikimedia Commons, domena publiczna",
+          "alt": "Dawna rycina z portretem Praise-Goda Barebone'a",
+          "caption": "Praise-God Barebone na dawnej rycinie. To jego syn nosił imię będące całym zdaniem."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-01",
+        "who": "Anglia",
+        "initials": "AN",
+        "category": "Historia",
+        "hype": 3,
+        "title": "W XVII-wiecznej Anglii pijaków miano karać noszeniem beczki z dziurami na głowę i ręce",
+        "summary": "„Płaszcz pijaka” to beczka z wyciętymi otworami, w której ukarany musiał chodzić po mieście. Opisano ją w Newcastle w latach 40. XVII wieku.",
+        "body": [
+          "„Drunkard's cloak”, czyli płaszcz pijaka, był rodzajem pręgierza. Beczce usuwano jedno dno, a w drugim wycinano otwór na głowę i dwa po bokach na ręce. Pijak musiał paradować w tym ciężkim „ubraniu” po mieście.",
+          "Karę opisano w Newcastle upon Tyne pod koniec lat 40. XVII wieku, w czasach Cromwella. Historycy wątpią jednak, czy naprawdę ją tam stosowano, bo nie ma o niej wzmianki w miejskich zapisach."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Drunkard%27s_cloak"
+          },
+          {
+            "name": "World Wide Words",
+            "url": "https://www.worldwidewords.org/ww-dru1.html"
+          }
+        ],
+        "caption": {
+          "credit": "William Andrews / Wikimedia Commons, domena publiczna",
+          "text": "Ilustracja z książki Williama Andrewsa pokazująca „płaszcz pijaka” z Newcastle."
+        },
+        "insta": {
+          "tytul": "Pijaków w Anglii miano karać chodzeniem w beczce po mieście",
+          "opis": "Wycinano w niej dziury na głowę i ręce. Historycy nie są pewni, czy naprawdę tak karano."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Brank_and_Drunkard%27s_cloak_at_newcastle-on-tyne.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Brank_and_Drunkard%27s_cloak_at_newcastle-on-tyne.png",
+          "credit": "William Andrews / Wikimedia Commons, domena publiczna",
+          "alt": "Dawna ilustracja mężczyzny w beczce z otworami na głowę i ręce",
+          "caption": "Ilustracja z książki Williama Andrewsa pokazująca „płaszcz pijaka” z Newcastle."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2026-12-31": {
     "date": "2026-12-31",
     "ryby": [],

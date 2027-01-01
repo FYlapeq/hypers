@@ -1,5 +1,22 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2027-01-01": {
+  "luz": [
+   "artykuly/2027-01-01/ariana-grande-zaczela-rok-od-koncertowej-wersji-petal.html",
+   "artykuly/2027-01-01/zebopl-tradycyjnie-przewiduje-co-wydarzy-sie-w-polskim-internecie.html",
+   "artykuly/2027-01-01/dudek-p56-pokazal-teledysk-do-przeznaczenia-z-plyty-philip-ragga-2.html",
+   "artykuly/2027-01-01/arkadikuss-zegna-tworce-myst-rand-miller-od-dzis-jest-na-emeryturze.html",
+   "artykuly/2027-01-01/plkd-podsumowal-swoj-2026-rok-dziekuje-za-wszystko-lecimy-dalej.html",
+   "artykuly/2027-01-01/pewdiepie-wypuscil-wlasny-model-ai-udostepnil-go-na-hugging-face.html",
+   "artykuly/2027-01-01/ishowspeed-wital-nowy-rok-na-streamie-w-dubaju.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2027-01-01/w-2001-odysei-kosmicznej-astronauta-gra-z-komputerem-w-szachy-partia.html",
+   "artykuly/2027-01-01/przez-spor-o-kurczaki-z-lat-60-usa-do-dzis-nakladaja-25-cla.html",
+   "artykuly/2027-01-01/syn-angielskiego-kaznodziei-mial-na-imie-gdyby-chrystus-nie-umarl.html",
+   "artykuly/2027-01-01/w-xvii-wiecznej-anglii-pijakow-miano-karac-noszeniem-beczki.html"
+  ]
+ },
  "2026-12-31": {
   "luz": [
    "artykuly/2026-12-31/lootbox-o-decyzji-rosji-tworcy-serii-metro-trafili-na-liste.html",
