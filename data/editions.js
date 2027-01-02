@@ -1,5 +1,465 @@
 // Wydania Hypers: klucz = data wydania (RRRR-MM-DD)
 window.HYPERS_EDITIONS = {
+  "2027-01-02": {
+    "date": "2027-01-02",
+    "ryby": [],
+    "luz": [
+      {
+        "region": "world",
+        "published": "2027-01-01",
+        "who": "penguinz0",
+        "initials": "P0",
+        "category": "Kontrowersje",
+        "hype": 4,
+        "title": "penguinz0 o aferze Gucci: szef Keringu na nagraniu mówi, że najbogatszych klientów „doi się jak krowy”",
+        "summary": "Nowy film penguinz0 dotyczy wycieku nagrań z wewnętrznego spotkania Gucci we Florencji. Prezes Keringu Luca de Meo przeprosił za swoje słowa o najbogatszych klientach, a Kering twierdzi, że wypowiedzi wyrwano z kontekstu.",
+        "body": [
+          "Charlie White, znany jako penguinz0 (MoistCr1TiKaL), 1 stycznia opublikował film „Gucci Insulting Its Customers”. Do 7:00 w sobotę miał ok. 1,18 mln wyświetleń. Widzowie w komentarzach piszą głównie, że tak brzmią zamknięte spotkania wielu firm, a Gucci po prostu dało się na tym złapać.",
+          "Chodzi o krótkie fragmenty nagrania ze spotkania z pracownikami Gucci we Florencji w grudniu 2026 r. (ABC News podaje 4 grudnia). Według tłumaczenia ABC prezes grupy Kering Luca de Meo mówił o najważniejszych klientach (VIC), którzy potrafią wydać do 100 tys. euro rocznie, jako o „szalonych ludziach”, których „doi się jak krowy”. Prezes Gucci Francesca Bellettini mówiła, że marka oszukała klientów. Agencja AP podaje, że użyła słów „ripped off”.",
+          "Bellettini wspomniała też, że torebka GG Marmont kosztowała na starcie nieco ponad 1700 euro, a później 2300 euro, choć skóra potaniała. Włoska organizacja konsumencka Codacons zapowiedziała skargę do urzędu antymonopolowego.",
+          "De Meo przeprosił w nagraniu na LinkedInie. Powiedział, że „posunął się za daleko” i że jego słowa miały być krytyką samej firmy. Rzecznik Keringu przekazał, że wypowiedzi wyrwano z kontekstu, a rodzina Pinault dalej ufa prezesowi. Akcje Keringu spadły na paryskiej giełdzie o kilka procent."
+        ],
+        "sources": [
+          {
+            "name": "penguinz0 / YouTube",
+            "url": "https://www.youtube.com/watch?v=WRXa5tMwzNI",
+            "origin": true
+          },
+          {
+            "name": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-31/gucci-leaked-comments-fallout-explained/107547082"
+          },
+          {
+            "name": "Quartz",
+            "url": "https://qz.com/gucci-kering-backlash-leaked-ceo-video-customers-123026"
+          },
+          {
+            "name": "The National News Desk / 13WHAM",
+            "url": "https://13wham.com/news/nation-world/gucci-boss-says-brand-milks-top-spenders-in-leaked-video-then-apologizes"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=WRXa5tMwzNI",
+        "caption": {
+          "credit": "penguinz0 / YouTube",
+          "text": "Miniatura filmu, w którym penguinz0 omawia wyciek nagrań z zamkniętego spotkania Gucci. Fakty o samym spotkaniu i przeprosinach potwierdzają ABC News, Quartz i AP."
+        },
+        "insta": {
+          "tytul": "Szef Keringu o klientach Gucci: „doi się ich jak krowy”",
+          "opis": "Wyciekło nagranie z zamkniętego spotkania we Florencji. Prezes przeprosił, a penguinz0 zrobił o tym film z ponad milionem wyświetleń."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/WRXa5tMwzNI/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/WRXa5tMwzNI/hqdefault.jpg",
+          "credit": "penguinz0 / YouTube",
+          "href": "https://www.youtube.com/watch?v=WRXa5tMwzNI",
+          "alt": "Miniatura filmu penguinz0 „Gucci Insulting Its Customers”",
+          "caption": "Kadr z filmu penguinz0 o wycieku nagrań z Gucci."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-02",
+        "who": "penguinz0",
+        "initials": "P0",
+        "category": "Internet",
+        "hype": 3,
+        "title": "Musk obiecał pełnometrażową „Odyseję” z AI do końca 2026 roku. Nie zdążył, a penguinz0 już to skomentował",
+        "summary": "W lipcu Elon Musk zapowiedział, że Grok Imagine przed końcem roku zrobi pełny film „Odyseja”. Do 31 grudnia pojawił się tylko ok. 7-minutowy pierwszy odcinek. W nocy penguinz0 wrzucił o tym film.",
+        "body": [
+          "W lipcu 2026 r. Elon Musk napisał na X, że „przed końcem roku” narzędzie Grok Imagine od xAI zrobi pełnometrażowy film „Odyseja”, wierny historii i Homerowi. Serwisy Digg, Mezha i HighOnFilms przypominają ten wpis.",
+          "Do końca roku pełnego filmu nie było. W październiku konto Grok Imagine opublikowało na X ok. 7-minutowy „Odcinek 1” przygotowany ze studiem Wonder Studios. Później Grok Imagine pisał, że buduje kolejne odcinki „publicznie” z małą ekipą twórców. Według omówień tekstu The Hollywood Reporter nie podano powodu opóźnienia ani nowej daty. Nie ma też informacji, że projekt skasowano.",
+          "Tło: „Odyseja” Christophera Nolana z Mattem Damonem zarobiła według Box Office Mojo ponad 1,8 mld dolarów na świecie.",
+          "W sobotę o 3:15 polskiego czasu penguinz0 opublikował film „Can't Believe He Missed the Deadline”, w opisie nazywając sprawę „AI odyseją”. Do 7:00 miał ok. 270 tys. wyświetleń. Widzowie żartują w komentarzach, że Musk zapomniał dopisać w prompcie „bez błędów”."
+        ],
+        "sources": [
+          {
+            "name": "penguinz0 / YouTube",
+            "url": "https://www.youtube.com/watch?v=PH0tHlAIjNg",
+            "origin": true
+          },
+          {
+            "name": "HighOnFilms",
+            "url": "https://www.highonfilms.com/elon-musk-ai-odyssey-missed-deadline/"
+          },
+          {
+            "name": "Mezha",
+            "url": "https://mezha.net/eng/news/mezha-ad21ad991defee80aaba3963_musk-s_full-length_ai"
+          },
+          {
+            "name": "Digg",
+            "url": "https://digg.com/entertainment/ui0oztzr"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=PH0tHlAIjNg",
+        "caption": {
+          "credit": "penguinz0 / YouTube",
+          "text": "Miniatura nocnego filmu penguinz0 o niedotrzymanej obietnicy Muska. Sam termin i stan projektu potwierdzają HighOnFilms, Mezha i Digg."
+        },
+        "insta": {
+          "tytul": "Musk miał zrobić pełną „Odyseję” z AI do końca 2026. No i nie zrobił",
+          "opis": "Wyszedł tylko ok. 7-minutowy pierwszy odcinek. penguinz0 już się z tego śmieje w nowym filmie."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/PH0tHlAIjNg/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/PH0tHlAIjNg/hqdefault.jpg",
+          "credit": "penguinz0 / YouTube",
+          "href": "https://www.youtube.com/watch?v=PH0tHlAIjNg",
+          "alt": "Miniatura filmu penguinz0 „Can't Believe He Missed the Deadline”",
+          "caption": "Kadr z filmu penguinz0 o filmie AI, który nie powstał na czas."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-01",
+        "who": "GothamChess",
+        "initials": "GC",
+        "category": "Szachy",
+        "hype": 3,
+        "title": "GothamChess zaczął nową serię: speedrun na nowym koncie od 100 do 2000 rankingu",
+        "summary": "Levy Rozman na Nowy Rok ruszył z serią „Chess Speedrun from 100 to 2000”. Pierwszy odcinek w niecałą dobę obejrzało ok. 1,5 mln osób.",
+        "body": [
+          "Levy Rozman, czyli GothamChess, 1 stycznia wrzucił pierwszy odcinek nowej serii „CHESS SPEEDRUN FROM 100 to 2000”. Tytuł zapowiada drogę od rankingu 100 do 2000.",
+          "Do soboty rano (odczyt o 7:00) film miał ok. 1,54 mln wyświetleń i ponad 45 tys. polubień. Widzowie żartują, że powinien zrobić też odwrotny speedrun, z głównego konta w dół do 100, a inni zaznaczają minutę, w której padło pierwsze poświęcenie wieży w 2027 roku.",
+          "Kilka godzin wcześniej na kanale pojawił się też krótki film z nawiązaniem do Jynxziego, z którym Rozman grał pod koniec grudnia."
+        ],
+        "sources": [
+          {
+            "name": "GothamChess / YouTube",
+            "url": "https://www.youtube.com/watch?v=y2NsgsVaFic",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=y2NsgsVaFic",
+        "ig": [
+          "gothamchess"
+        ],
+        "caption": {
+          "credit": "GothamChess / YouTube",
+          "text": "Miniatura pierwszego odcinka nowej serii GothamChessa. Opisujemy tytuł, statystyki i reakcje widzów, bez napisów z samego filmu."
+        },
+        "insta": {
+          "tytul": "GothamChess od zera: nowa seria od 100 do 2000 rankingu",
+          "opis": "Pierwszy odcinek w niecałą dobę ma ok. 1,5 mln wyświetleń. Widzowie już chcą wersji w drugą stronę ♟️"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/y2NsgsVaFic/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/y2NsgsVaFic/hqdefault.jpg",
+          "credit": "GothamChess / YouTube",
+          "href": "https://www.youtube.com/watch?v=y2NsgsVaFic",
+          "alt": "Miniatura filmu GothamChess „Chess Speedrun from 100 to 2000 (Episode 1)”",
+          "caption": "Kadr z pierwszego odcinka speedrunu GothamChessa."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2027-01-01",
+        "who": "Zenek Martyniuk",
+        "initials": "ZM",
+        "category": "Muzyka",
+        "hype": 3,
+        "title": "Zenek Martyniuk i Edyta Górniak razem na scenie Sylwestra Polsatu. Akcent pokazał nagranie",
+        "summary": "Oficjalny kanał zespołu Akcent wrzucił fragment sylwestrowego występu Zenka Martyniuka z Edytą Górniak. Widzowie w komentarzach piszą o połączeniu „króla disco polo” i „diwy”.",
+        "body": [
+          "1 stycznia na oficjalnym kanale AKCENT pojawił się krótki film „Sylwester – scena 31.12.2026”. W opisie podpisano go: Edyta Górniak, Zenek Martyniuk – Sylwester Polsat 2026.",
+          "Do soboty rano (7:00) nagranie miało ok. 117 tys. wyświetleń. Najpopularniejszy komentarz chwali występ we Wrocławiu i połączenie gwiazdy disco polo z Edytą Górniak. Inni zauważają, że jeszcze kilka lat temu ta sama publiczność śmiała się z Martyniuka, a dziś bawi się na jego koncertach."
+        ],
+        "sources": [
+          {
+            "name": "AKCENT – Oficjalny / YouTube",
+            "url": "https://www.youtube.com/shorts/V1nOcgVfjeQ",
+            "origin": true
+          },
+          {
+            "name": "Super Express",
+            "url": "https://www.se.pl/wiadomosci/exclusive/sylwestrowa-moc-przebojow-20262027-kto-wystapi-we-wroclawiu-lista-gwiazd-polsatu-aa-frMa-3MBR-NxYc.html"
+          }
+        ],
+        "embed": "https://www.youtube.com/shorts/V1nOcgVfjeQ",
+        "caption": {
+          "credit": "AKCENT – Oficjalny / YouTube",
+          "text": "Kadr z nagrania wrzuconego przez oficjalny kanał zespołu Akcent. Film pokazuje wspólny sylwestrowy występ Martyniuka i Górniak."
+        },
+        "insta": {
+          "tytul": "Zenek i Edyta Górniak razem na Sylwestrze Polsatu",
+          "opis": "Akcent wrzucił nagranie z wrocławskiej sceny. Komentarze: „król disco polo i diwa” 🎤"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/V1nOcgVfjeQ/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/V1nOcgVfjeQ/hqdefault.jpg",
+          "credit": "AKCENT – Oficjalny / YouTube",
+          "href": "https://www.youtube.com/shorts/V1nOcgVfjeQ",
+          "alt": "Kadr z nagrania sylwestrowego występu Zenka Martyniuka i Edyty Górniak",
+          "caption": "Kadr z nagrania z Sylwestra Polsatu na kanale Akcent."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "pl",
+        "published": "2027-01-01",
+        "who": "Tamae",
+        "initials": "TA",
+        "category": "Gaming",
+        "hype": 2,
+        "title": "Tamae ogląda nowy rekord świata w Elden Ringu na 1. poziomie postaci: 1:03:51",
+        "summary": "Tamae obejrzał na kanale rekordowy speedrun Elden Ringa, w którym gracz przechodzi grę bez podnoszenia poziomu postaci. Czas: 1:03:51 w kategorii Any% Glitchless.",
+        "body": [
+          "Tamae 1 stycznia wrzucił film „Nowy REKORD ŚWIATA w Elden Ringu RL1 Rozwala Głowę..”. Ogląda w nim speedrun z kategorii Any% Glitchless na 1. poziomie postaci z czasem 1:03:51. W opisie podlinkował oryginalny przejazd autora o nicku nuclearpastatom.",
+          "RL1 oznacza przejście gry bez podnoszenia poziomu postaci, a Glitchless – bez korzystania z błędów gry. Do soboty rano (7:00) film miał ok. 56 tys. wyświetleń. Widzowie piszą, że taki speedrun bez wielkich skipów ogląda się przyjemniej, a jeden z nich dodaje, że autor dalej próbuje poprawić swój czas."
+        ],
+        "sources": [
+          {
+            "name": "Tamae / YouTube",
+            "url": "https://www.youtube.com/watch?v=OEBhShTAvEw",
+            "origin": true
+          },
+          {
+            "name": "nuclearpastatom / YouTube",
+            "url": "https://www.youtube.com/watch?v=Jtltzl1sAck"
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=OEBhShTAvEw",
+        "ig": [
+          "tamae_0"
+        ],
+        "caption": {
+          "credit": "Tamae / YouTube",
+          "text": "Miniatura filmu, w którym Tamae reaguje na rekordowy speedrun. Czas i kategoria pochodzą z opisu filmu."
+        },
+        "insta": {
+          "tytul": "Elden Ring na 1. poziomie postaci w godzinę. Tamae to obejrzał",
+          "opis": "Nowy rekord świata: 1:03:51 bez glitchy i bez levelowania."
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/OEBhShTAvEw/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/OEBhShTAvEw/hqdefault.jpg",
+          "credit": "Tamae / YouTube",
+          "href": "https://www.youtube.com/watch?v=OEBhShTAvEw",
+          "alt": "Miniatura filmu Tamae o rekordzie świata w Elden Ringu RL1",
+          "caption": "Kadr z filmu Tamae o rekordzie w Elden Ringu."
+        },
+        "slot": "7:00"
+      }
+    ],
+    "ciekawostki": [
+      {
+        "region": "world",
+        "published": "2027-01-02",
+        "who": "Jedzenie",
+        "initials": "JE",
+        "category": "Jedzenie",
+        "hype": 4,
+        "title": "Według internetowej „zasady sześcianu” pizza to tost, hot dog to taco, a zupa to „mokra sałatka”",
+        "summary": "Cube Rule dzieli jedzenie według tego, gdzie leży skrobia: na dole, na górze, po bokach. Z tego wychodzą zaskakujące werdykty.",
+        "body": [
+          "Internetowa teoria Food Cube Rule (zasada sześcianu żywności) każe wyobrazić sobie jedzenie jako sześcian i patrzeć, po których ścianach jest „skrobia”, czyli pieczywo, ciasto albo tortilla. Kategorie to m.in. tost (skrobia tylko na dole), kanapka, taco, sushi, quiche i calzone.",
+          "Wnioski bywają absurdalne: pizza jest tostem, quesadilla kanapką, hot dog taco, a burrito calzone. Dania bez skrobi albo ze skrobią wymieszaną w środku, jak zupa, lądują w kategorii „sałatka”."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (PL)",
+            "url": "https://pl.wikipedia.org/wiki/Food_Cube_Rule"
+          },
+          {
+            "name": "cuberule.com",
+            "url": "https://cuberule.com/"
+          },
+          {
+            "name": "Kottke.org",
+            "url": "https://kottke.org/18/12/the-cube-rule-of-food-the-grand-unified-theory-of-food-identification"
+          }
+        ],
+        "insta": {
+          "tytul": "Według tej teorii pizza to tost, a hot dog to taco",
+          "opis": "Liczy się tylko to, gdzie jest pieczywo albo ciasto. Zupa? To „mokra sałatka” 🍕"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Food_Cube_Rule_Model.png",
+          "credit": "W. Oz Good / Wikimedia Commons, CC BY 4.0",
+          "href": "https://commons.wikimedia.org/wiki/File:Food_Cube_Rule_Model.png",
+          "alt": "Schemat zasady sześcianu żywności z kategoriami potraw",
+          "caption": "Model zasady sześcianu: kategorie jedzenia według położenia skrobi."
+        },
+        "caption": {
+          "credit": "W. Oz Good / Wikimedia Commons",
+          "text": "Schemat pokazuje, jak zasada sześcianu przypisuje potrawy do kategorii według położenia skrobi. To ilustracja samej teorii, o której jest ciekawostka."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-02",
+        "who": "Kajmany",
+        "initials": "KA",
+        "category": "Gospodarka",
+        "hype": 4,
+        "title": "Jeden pięciopiętrowy biurowiec na Kajmanach jest oficjalnym adresem dziesiątek tysięcy firm",
+        "summary": "Ugland House w George Town to siedziba kancelarii prawnej i zarejestrowany adres ogromnej liczby spółek i funduszy.",
+        "body": [
+          "Ugland House stoi przy South Church Street w George Town na Kajmanach. Mieści kancelarię Maples, a jako adres siedziby podaje go ogromna liczba spółek, funduszy inwestycyjnych i joint venture.",
+          "W 2016 r. Daily Mail pisał o blisko 20 tys. firm zarejestrowanych w tym jednym biurowcu. Wikipedia podaje nowszą liczbę: ok. 40 tys. podmiotów."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Ugland_House"
+          },
+          {
+            "name": "Daily Mail (PressReader)",
+            "url": "https://www.pressreader.com/uk/daily-mail/20160122/282205124899491"
+          }
+        ],
+        "insta": {
+          "tytul": "W tym jednym budynku „mieszka” kilkadziesiąt tysięcy firm",
+          "opis": "Ugland House na Kajmanach to adres siedziby ogromnej liczby spółek i funduszy. Fizycznie to zwykły biurowiec."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ugland_House.jpg",
+          "credit": "Legis / Wikimedia Commons, CC BY-SA 3.0",
+          "href": "https://commons.wikimedia.org/wiki/File:Ugland_House.jpg",
+          "alt": "Budynek Ugland House w George Town na Kajmanach",
+          "caption": "Ugland House w George Town, oficjalny adres dziesiątek tysięcy firm."
+        },
+        "caption": {
+          "credit": "Legis / Wikimedia Commons",
+          "text": "Zdjęcie przedstawia Ugland House, czyli budynek, który jest adresem siedziby dziesiątek tysięcy firm. Widać, że to zwykły biurowiec."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-02",
+        "who": "Douglas Adams",
+        "initials": "DA",
+        "category": "Kultura",
+        "hype": 3,
+        "title": "Co roku 25 maja fani „Autostopem przez Galaktykę” chodzą po mieście z ręcznikiem",
+        "summary": "Dzień Ręcznika to hołd dla Douglasa Adamsa. Obchodzono go pierwszy raz dwa tygodnie po śmierci pisarza w 2001 r.",
+        "body": [
+          "W powieści Douglasa Adamsa ręcznik to najbardziej przydatna rzecz, jaką może mieć autostopowicz w kosmosie. Po śmierci pisarza 11 maja 2001 r. fani wymyślili Towel Day: 25 maja noszą ręcznik ze sobą przez cały dzień.",
+          "Pierwszy Dzień Ręcznika odbył się 25 maja 2001 r. i od tej pory jest obchodzony co roku na całym świecie."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Towel_Day"
+          },
+          {
+            "name": "Space.com",
+            "url": "https://www.space.com/towel-day-hitchhikers-guide-to-the-galaxy"
+          }
+        ],
+        "insta": {
+          "tytul": "25 maja fani Douglasa Adamsa chodzą wszędzie z ręcznikiem",
+          "opis": "To Dzień Ręcznika, hołd dla autora „Autostopem przez Galaktykę”. Obchodzą go od 2001 roku."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Towelday-Innsbruck.jpg",
+          "credit": "Bazillus on the English Wikipedia / Wikimedia Commons, CC BY-SA 3.0",
+          "href": "https://commons.wikimedia.org/wiki/File:Towelday-Innsbruck.jpg",
+          "alt": "Obchody Dnia Ręcznika w Innsbrucku",
+          "caption": "Dzień Ręcznika w Innsbrucku."
+        },
+        "caption": {
+          "credit": "Bazillus on the English Wikipedia / Wikimedia Commons",
+          "text": "Zdjęcie z obchodów Dnia Ręcznika w Innsbrucku. Pokazuje, jak fani Douglasa Adamsa świętują 25 maja."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-02",
+        "who": "Ryga",
+        "initials": "RY",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Ryga miała osiem bram miejskich. Do dziś przetrwała tylko jedna, Brama Szwedzka",
+        "summary": "Brama Szwedzka w Starej Rydze powstała w 1698 r. jako przejście do koszar za murami. Jako jedyna z ośmiu bram przetrwała do dziś.",
+        "body": [
+          "Brama Szwedzka (łot. Zviedru vārti) stoi przy ulicy Torņa w Starej Rydze. Zbudowano ją w 1698 r. w murze miejskim, żeby żołnierze mieli dostęp do koszar za murami.",
+          "Z ośmiu bram, które kiedyś prowadziły przez fortyfikacje Rygi, przetrwała tylko ona. Miejscowa legenda mówi o dziewczynie zamurowanej w bramie za romans ze szwedzkim żołnierzem, ale to opowieść, nie udokumentowana historia."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (PL)",
+            "url": "https://pl.wikipedia.org/wiki/Brama_Szwedzka_w_Rydze"
+          },
+          {
+            "name": "Live Riga",
+            "url": "https://www.liveriga.com/en/1595-swedish-gate"
+          }
+        ],
+        "insta": {
+          "tytul": "Z ośmiu bram Rygi przetrwała tylko jedna",
+          "opis": "Brama Szwedzka z 1698 roku. Według legendy zamurowano w niej dziewczynę, ale to tylko miejska opowieść."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Riga_Wall_entry.JPG",
+          "credit": "DavidConFran / Wikimedia Commons, CC BY-SA 3.0",
+          "href": "https://commons.wikimedia.org/wiki/File:Riga_Wall_entry.JPG",
+          "alt": "Przejście przez dawny mur miejski w Starej Rydze",
+          "caption": "Przejście w dawnym murze miejskim Rygi."
+        },
+        "caption": {
+          "credit": "DavidConFran / Wikimedia Commons",
+          "text": "Zdjęcie przejścia w dawnym murze miejskim Starej Rygi. To okolica, w której stoi jedyna zachowana brama miasta."
+        },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-02",
+        "who": "Amtrak",
+        "initials": "AM",
+        "category": "Transport",
+        "hype": 2,
+        "title": "Amerykański Amtrak przez lata malował pociągi w kolejnych „fazach”, głównie w barwach flagi USA",
+        "summary": "Od 1972 r. Amtrak wprowadził siedem schematów malowania nazwanych Phases. Większość to układy czerwieni, bieli i błękitu.",
+        "body": [
+          "Amtrak przejął pasażerskie przewozy dalekobieżne w USA w 1971 r. Na początku jeździł taborem w barwach prywatnych kolei, które oddały mu przewozy.",
+          "Od 1972 r. przewoźnik wprowadzał kolejne schematy malowania nazwane Phases, razem siedem. Większość to geometryczne układy czerwieni, bieli i błękitu, czyli barw narodowych USA."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Amtrak_paint_schemes"
+          },
+          {
+            "name": "Atlas Obscura",
+            "url": "https://www.atlasobscura.com/articles/amtrak-paint-designs"
+          }
+        ],
+        "insta": {
+          "tytul": "Amtrak ma siedem „faz” malowania pociągów",
+          "opis": "Od 1972 roku zmieniał wzory, ale prawie zawsze w barwach flagi USA: czerwień, biel i błękit 🚆"
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/AMTK_536_with_568_Train_14_San_Jose_77xRP_-_Flickr_-_drewj1946.jpg",
+          "credit": "Drew Jacksich from San Jose, CA, The Republic of California / Wikimedia Commons, CC BY 2.0",
+          "href": "https://commons.wikimedia.org/wiki/File:AMTK_536_with_568_Train_14_San_Jose_77xRP_-_Flickr_-_drewj1946.jpg",
+          "alt": "Lokomotywy Amtraka z pociągiem nr 14 w San Jose",
+          "caption": "Lokomotywy Amtraka z pociągiem nr 14 w San Jose."
+        },
+        "caption": {
+          "credit": "Drew Jacksich from San Jose",
+          "text": "Zdjęcie lokomotyw Amtraka w barwach przewoźnika. Pokazuje jeden ze schematów malowania, o których jest ciekawostka."
+        },
+        "slot": "7:00"
+      }
+    ]
+  },
   "2027-01-01": {
     "date": "2027-01-01",
     "ryby": [],

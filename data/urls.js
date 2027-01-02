@@ -1,5 +1,21 @@
 // Wygenerowane przez scripts/build.mjs, nie edytuj ręcznie.
 window.HYPERS_URLS = {
+ "2027-01-02": {
+  "luz": [
+   "artykuly/2027-01-02/penguinz0-o-aferze-gucci-szef-keringu-na-nagraniu-mowi.html",
+   "artykuly/2027-01-02/musk-obiecal-pelnometrazowa-odyseje-z-ai-do-konca-2026-roku-nie.html",
+   "artykuly/2027-01-02/gothamchess-zaczal-nowa-serie-speedrun-na-nowym-koncie-od-100-do-2000.html",
+   "artykuly/2027-01-02/zenek-martyniuk-i-edyta-gorniak-razem-na-scenie-sylwestra-polsatu.html",
+   "artykuly/2027-01-02/tamae-oglada-nowy-rekord-swiata-w-elden-ringu-na-1-poziomie-postaci-1.html"
+  ],
+  "ciekawostki": [
+   "artykuly/2027-01-02/wedlug-internetowej-zasady-szescianu-pizza-to-tost-hot-dog-to-taco.html",
+   "artykuly/2027-01-02/jeden-pieciopietrowy-biurowiec-na-kajmanach-jest-oficjalnym-adresem.html",
+   "artykuly/2027-01-02/co-roku-25-maja-fani-autostopem-przez-galaktyke-chodza-po-miescie.html",
+   "artykuly/2027-01-02/ryga-miala-osiem-bram-miejskich-do-dzis-przetrwala-tylko-jedna-brama.html",
+   "artykuly/2027-01-02/amerykanski-amtrak-przez-lata-malowal-pociagi-w-kolejnych-fazach.html"
+  ]
+ },
  "2027-01-01": {
   "luz": [
    "artykuly/2027-01-01/dr-swag-wypuscil-na-sylwestra-nowy-numer-07-na-raz.html",
