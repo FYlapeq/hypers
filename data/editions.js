@@ -113,50 +113,6 @@ window.HYPERS_EDITIONS = {
         "slot": "7:00"
       },
       {
-        "region": "world",
-        "published": "2027-01-01",
-        "who": "GothamChess",
-        "initials": "GC",
-        "category": "Szachy",
-        "hype": 3,
-        "title": "GothamChess zaczął nową serię: speedrun na nowym koncie od 100 do 2000 rankingu",
-        "summary": "Levy Rozman na Nowy Rok ruszył z serią „Chess Speedrun from 100 to 2000”. Pierwszy odcinek w niecałą dobę obejrzało ok. 1,5 mln osób.",
-        "body": [
-          "Levy Rozman, czyli GothamChess, 1 stycznia wrzucił pierwszy odcinek nowej serii „CHESS SPEEDRUN FROM 100 to 2000”. Tytuł zapowiada drogę od rankingu 100 do 2000.",
-          "Do soboty rano (odczyt o 7:00) film miał ok. 1,54 mln wyświetleń i ponad 45 tys. polubień. Widzowie żartują, że powinien zrobić też odwrotny speedrun, z głównego konta w dół do 100, a inni zaznaczają minutę, w której padło pierwsze poświęcenie wieży w 2027 roku.",
-          "Kilka godzin wcześniej na kanale pojawił się też krótki film z nawiązaniem do Jynxziego, z którym Rozman grał pod koniec grudnia."
-        ],
-        "sources": [
-          {
-            "name": "GothamChess / YouTube",
-            "url": "https://www.youtube.com/watch?v=y2NsgsVaFic",
-            "origin": true
-          }
-        ],
-        "embed": "https://www.youtube.com/watch?v=y2NsgsVaFic",
-        "ig": [
-          "gothamchess"
-        ],
-        "caption": {
-          "credit": "GothamChess / YouTube",
-          "text": "Miniatura pierwszego odcinka nowej serii GothamChessa. Opisujemy tytuł, statystyki i reakcje widzów, bez napisów z samego filmu."
-        },
-        "insta": {
-          "tytul": "GothamChess od zera: nowa seria od 100 do 2000 rankingu",
-          "opis": "Pierwszy odcinek w niecałą dobę ma ok. 1,5 mln wyświetleń. Widzowie już chcą wersji w drugą stronę ♟️"
-        },
-        "image": {
-          "kind": "kadr",
-          "src": "https://i.ytimg.com/vi/y2NsgsVaFic/maxresdefault.jpg",
-          "fallback": "https://i.ytimg.com/vi/y2NsgsVaFic/hqdefault.jpg",
-          "credit": "GothamChess / YouTube",
-          "href": "https://www.youtube.com/watch?v=y2NsgsVaFic",
-          "alt": "Miniatura filmu GothamChess „Chess Speedrun from 100 to 2000 (Episode 1)”",
-          "caption": "Kadr z pierwszego odcinka speedrunu GothamChessa."
-        },
-        "slot": "7:00"
-      },
-      {
         "region": "pl",
         "published": "2027-01-01",
         "who": "Zenek Martyniuk",
@@ -245,6 +201,51 @@ window.HYPERS_EDITIONS = {
           "alt": "Miniatura filmu Tamae o rekordzie świata w Elden Ringu RL1",
           "caption": "Kadr z filmu Tamae o rekordzie w Elden Ringu."
         },
+        "slot": "7:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-01",
+        "who": "GothamChess",
+        "initials": "GC",
+        "category": "Szachy",
+        "hype": 3,
+        "title": "GothamChess zaczął nową serię: szachowy speedrun od 100 do 2000 rankingu",
+        "summary": "Levy Rozman na Nowy Rok ruszył z serią „Chess Speedrun from 100 to 2000”. Pierwszy odcinek w niecałą dobę obejrzało ok. 1,5 mln osób.",
+        "body": [
+          "Levy Rozman, czyli GothamChess, 1 stycznia wrzucił pierwszy odcinek nowej serii „CHESS SPEEDRUN FROM 100 to 2000”. Tytuł zapowiada drogę od rankingu 100 do 2000.",
+          "Do soboty rano (odczyt o 7:00) film miał ok. 1,54 mln wyświetleń i ponad 45 tys. polubień. Widzowie żartują, że powinien zrobić też odwrotny speedrun, z głównego konta w dół do 100, a inni zaznaczają minutę, w której padło pierwsze poświęcenie wieży w 2027 roku.",
+          "Kilka godzin wcześniej na kanale pojawił się też krótki film z nawiązaniem do Jynxziego, z którym Rozman grał pod koniec grudnia."
+        ],
+        "sources": [
+          {
+            "name": "GothamChess / YouTube",
+            "url": "https://www.youtube.com/watch?v=y2NsgsVaFic",
+            "origin": true
+          }
+        ],
+        "embed": "https://www.youtube.com/watch?v=y2NsgsVaFic",
+        "ig": [
+          "gothamchess"
+        ],
+        "caption": {
+          "credit": "GothamChess / YouTube",
+          "text": "Miniatura pierwszego odcinka nowej serii GothamChessa. Opisujemy tytuł, statystyki i reakcje widzów, bez napisów z samego filmu."
+        },
+        "insta": {
+          "tytul": "GothamChess od zera: nowa seria od 100 do 2000 rankingu",
+          "opis": "Pierwszy odcinek w niecałą dobę ma ok. 1,5 mln wyświetleń. Widzowie już chcą wersji w drugą stronę ♟️"
+        },
+        "image": {
+          "kind": "kadr",
+          "src": "https://i.ytimg.com/vi/y2NsgsVaFic/maxresdefault.jpg",
+          "fallback": "https://i.ytimg.com/vi/y2NsgsVaFic/hqdefault.jpg",
+          "credit": "GothamChess / YouTube",
+          "href": "https://www.youtube.com/watch?v=y2NsgsVaFic",
+          "alt": "Miniatura filmu GothamChess „Chess Speedrun from 100 to 2000 (Episode 1)”",
+          "caption": "Kadr z pierwszego odcinka speedrunu GothamChessa."
+        },
+        "slug": "GothamChess zaczął nową serię: speedrun na nowym koncie od 100 do 2000 rankingu",
         "slot": "7:00"
       }
     ],
