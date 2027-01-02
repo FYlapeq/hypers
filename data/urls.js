@@ -9,6 +9,14 @@ window.HYPERS_URLS = {
    "artykuly/2027-01-02/gothamchess-zaczal-nowa-serie-speedrun-na-nowym-koncie-od-100-do-2000.html"
   ],
   "ciekawostki": [
+   "artykuly/2027-01-02/japonska-klacz-haru-urara-przegrala-wszystkie-113-wyscigow-i-zostala.html",
+   "artykuly/2027-01-02/w-1850-roku-na-wyspie-na-jeziorze-michigan-amerykanski-przywodca.html",
+   "artykuly/2027-01-02/najmniejsza-gmina-belgii-herstappe-ma-mniej-niz-80-mieszkancow.html",
+   "artykuly/2027-01-02/samozwanczy-krol-james-strang-odnalazl-trzy-metalowe-plytki-z-zapisem.html",
+   "artykuly/2027-01-02/w-niektorych-krajach-ludzie-jezdza-na-dachach-pociagow-to-zjawisko.html",
+   "artykuly/2027-01-02/istnieja-sztuki-przypisywane-szekspirowi-ktorych-on-najpewniej-nie.html",
+   "artykuly/2027-01-02/australijska-osa-nazywa-sie-aha-ha-nazwa-wziela-sie-z-zartu.html",
+   "artykuly/2027-01-02/przez-wieki-europejczycy-szukali-krolestwa-ksiedza-jana-wladcy-ktory.html",
    "artykuly/2027-01-02/wedlug-internetowej-zasady-szescianu-pizza-to-tost-hot-dog-to-taco.html",
    "artykuly/2027-01-02/jeden-pieciopietrowy-biurowiec-na-kajmanach-jest-oficjalnym-adresem.html",
    "artykuly/2027-01-02/co-roku-25-maja-fani-autostopem-przez-galaktyke-chodza-po-miescie.html",

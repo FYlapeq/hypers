@@ -253,6 +253,342 @@ window.HYPERS_EDITIONS = {
       {
         "region": "world",
         "published": "2027-01-02",
+        "who": "Japonia",
+        "initials": "JP",
+        "category": "Sport",
+        "hype": 4,
+        "title": "Japońska klacz Haru Urara przegrała wszystkie 113 wyścigów i została narodową gwiazdą",
+        "summary": "Haru Urara nie wygrała ani razu, a mimo to Japończycy ją pokochali. Bilety na jej przegrane wyścigi wozili w autach jako talizmany.",
+        "body": [
+          "Haru Urara ścigała się w latach 1998–2004 i w 113 startach nie wygrała ani razu. Gdy w 2003 roku media opisały jej serię porażek, stała się w Japonii symbolem wytrwałości i zyskała przydomek „gwiazdy przegranych”.",
+          "Przegrane zakłady na nią stały się talizmanami: japońskie słowo „ataranai” znaczy i „nie trafić zakładu”, i „nie zostać uderzonym”, więc kierowcy trzymali je w samochodach na szczęście. Klacz zmarła we wrześniu 2025 roku w wieku 29 lat."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Haru_Urara"
+          },
+          {
+            "name": "SoraNews24",
+            "url": "https://soranews24.com/2025/09/10/haru-urara-japans-winless-star-of-the-losers-race-horse-has-passed-away/"
+          }
+        ],
+        "insta": {
+          "tytul": "Ta klacz przegrała wszystkie 113 wyścigów. Japonia ją pokochała",
+          "opis": "Kierowcy wozili bilety na jej przegrane gonitwy jako talizmany na drogę, bo po japońsku „nie trafić” i „nie zderzyć się” to to samo słowo."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Haru_Urara_20210518_2_%28cropped%29.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Haru_Urara_20210518_2_(cropped).jpg",
+          "credit": "Own work / Wikimedia Commons, Public domain",
+          "alt": "Klacz Haru Urara na padoku",
+          "caption": "Haru Urara na zdjęciu z 2021 roku, już na emeryturze."
+        },
+        "caption": {
+          "credit": "Own work / Wikimedia Commons",
+          "text": "Klacz na zdjęciu z 2021 roku, kilkanaście lat po zakończeniu kariery. To ona przegrała wszystkie 113 startów."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-02",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 4,
+        "title": "W 1850 roku na wyspie na jeziorze Michigan amerykański przywódca religijny koronował się na króla",
+        "summary": "James Strang ogłosił się następcą Josepha Smitha, a na Beaver Island kazał się koronować. Bywa nazywany „jedynym królem Ameryki”.",
+        "body": [
+          "James Strang twierdził, że to on, a nie Brigham Young, ma prowadzić mormonów po śmierci Josepha Smitha. Jego odłam osiedlił się na Beaver Island na jeziorze Michigan, gdzie 8 lipca 1850 roku Strang koronował się na króla.",
+          "Był też posłem do parlamentu stanu Michigan. Jego królestwo skończyło się w 1856 roku, gdy zginął w zamachu, a społeczność na wyspie się rozpadła."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/James_Strang"
+          },
+          {
+            "name": "Wisconsin Historical Society",
+            "url": "https://wisconsinhistory.org/Records/Article/CS320"
+          },
+          {
+            "name": "Smithsonian Magazine",
+            "url": "https://smithsonianmag.com/history/strang-the-strange-americas-only-king-1-35352350"
+          }
+        ],
+        "insta": {
+          "tytul": "W USA był kiedyś król. Koronował się na wyspie na jeziorze Michigan",
+          "opis": "James Strang ogłosił się następcą Josepha Smitha i w 1850 roku kazał się koronować na Beaver Island."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Picture_of_James_Strang.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Picture_of_James_Strang.png",
+          "credit": "WasTNOT / Wikimedia Commons, CC BY-SA 4.0",
+          "alt": "Portret Jamesa Stranga",
+          "caption": "Portret Jamesa Stranga, samozwańczego króla Beaver Island."
+        },
+        "caption": {
+          "credit": "WasTNOT / Wikimedia Commons",
+          "text": "Portret Jamesa Stranga, który w 1850 roku koronował się na króla Beaver Island."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-02",
+        "who": "Belgia",
+        "initials": "BE",
+        "category": "Kraje",
+        "hype": 3,
+        "title": "Najmniejsza gmina Belgii, Herstappe, ma mniej niż 80 mieszkańców",
+        "summary": "Herstappe w Limburgii to jedna wieś na granicy z Walonią. Jest najmniej zaludnioną gminą w całym kraju.",
+        "body": [
+          "Herstappe to samodzielna gmina na samym południu prowincji Limburgia, przy granicy z prowincją Liège. Ma ok. 1,3 km² i według belgijskich szacunków z 2022 roku 79 mieszkańców, a Paris Match w 2025 roku podawał 76.",
+          "To najmniej zaludniona gmina Belgii. Powierzchnią ustępuje tylko dwóm gminom brukselskim, Koekelberg i Saint-Josse-ten-Noode."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Herstappe"
+          },
+          {
+            "name": "Paris Match Belgique",
+            "url": "https://www.parismatch.be/lifestyle/voyages/2025/05/22/avec-moins-de-80-habitants-cette-commune-est-la-mois-peuplee-de-belgique-6BOSIPQLS5AD3CIJRZYGDP2IP4/"
+          },
+          {
+            "name": "City Population",
+            "url": "https://citypopulation.de/en/belgium/places/limburg/73028__herstappe/"
+          }
+        ],
+        "insta": {
+          "tytul": "Ta belgijska gmina ma niecałe 80 mieszkańców",
+          "opis": "Herstappe to jedna wieś, ale formalnie pełnoprawna gmina. Najmniej ludna w całej Belgii."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Herstappe_lucht_1.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Herstappe_lucht_1.jpg",
+          "credit": "Y Cloes / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Widok Herstappe z lotu ptaka",
+          "caption": "Herstappe z lotu ptaka: cała gmina to jedna wieś wśród pól."
+        },
+        "caption": {
+          "credit": "Y Cloes / Wikimedia Commons",
+          "text": "Zdjęcie z lotu ptaka pokazuje całą gminę: kilka zabudowań wśród pól. Tyle wystarcza na najmniej ludną gminę Belgii."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-02",
+        "who": "USA",
+        "initials": "US",
+        "category": "Historia",
+        "hype": 3,
+        "title": "Samozwańczy król James Strang „odnalazł” trzy metalowe płytki z zapisem starożytnego władcy",
+        "summary": "W 1845 roku Strang ogłosił, że w Wisconsin wykopał płytki z testamentem „radży Manchou z Vorito”. Miały dowodzić, że to on jest prawowitym przywódcą mormonów.",
+        "body": [
+          "Tzw. płytki z Voree to trzy malutkie metalowe tabliczki, które James Strang miał znaleźć w 1845 roku w Voree w stanie Wisconsin. Według niego był to ostatni testament starożytnego władcy Ameryki, „radży Manchou z Vorito”.",
+          "Strang twierdził, że znalezisko potwierdza jego prawo do przywództwa po Josephie Smithie. Jego „tłumaczenie” jest uznawane za pismo święte tylko przez jego kościół i kilka odłamów."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Voree_plates"
+          },
+          {
+            "name": "strangite.org",
+            "url": "http://www.strangite.org/Plates.htm"
+          }
+        ],
+        "insta": {
+          "tytul": "Samozwańczy król „wykopał” tabliczki starożytnego radży",
+          "opis": "James Strang twierdził, że w 1845 roku znalazł w Wisconsin testament „radży Manchou z Vorito”. Miało to dowieść, że to on rządzi mormonami."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Voree_Plates.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Voree_Plates.jpg",
+          "credit": "James J. Strang / Wikimedia Commons, Public domain",
+          "alt": "Rysunek płytek z Voree z tajemniczymi znakami",
+          "caption": "Rysunek płytek z Voree, opublikowany przez samego Stranga."
+        },
+        "caption": {
+          "credit": "James J. Strang / Wikimedia Commons",
+          "text": "Rysunek tabliczek z Voree opublikowany przez Stranga. To te płytki miały dowodzić jego prawa do przywództwa."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-02",
+        "who": "Kolej",
+        "initials": "KO",
+        "category": "Transport",
+        "hype": 3,
+        "title": "W niektórych krajach ludzie jeżdżą na dachach pociągów. To zjawisko ma nazwę „train surfing”",
+        "summary": "„Surfowanie” na pociągach to jazda na zewnątrz jadącego składu. Jedni robią to przez tłok, inni, żeby nie płacić za bilet albo dla adrenaliny.",
+        "body": [
+          "Train surfing, nazywany też subway surfing, to jazda na zewnątrz jadącego pociągu, tramwaju lub metra: na dachu, stopniach albo między wagonami. Powody są różne: przepełnione składy, unikanie biletu albo rozrywka.",
+          "Na zdjęciu tłum na dachach pociągów w Dhace w Bangladeszu podczas zgromadzenia Biswa Ijtema w 2010 roku."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Train_surfing"
+          },
+          {
+            "name": "The Jakarta Post",
+            "url": "http://www.thejakartapost.com/news/2012/01/25/surfing-bowling-and-other-deadly-games.html"
+          }
+        ],
+        "insta": {
+          "tytul": "Jazda na dachu pociągu ma swoją nazwę: train surfing",
+          "opis": "Jedni jadą tak, bo w środku nie ma miejsca, inni, żeby nie płacić za bilet."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Biswa_Ijtema_Dhaka_Bangladesh_24012010.JPG",
+          "href": "https://commons.wikimedia.org/wiki/File:Biswa_Ijtema_Dhaka_Bangladesh_24012010.JPG",
+          "credit": "Muntasirmamunimran / Wikimedia Commons, CC BY-SA 3.0",
+          "alt": "Tłum ludzi na dachach pociągu w Dhace",
+          "caption": "Pasażerowie na dachach pociągu w Dhace w 2010 roku."
+        },
+        "caption": {
+          "credit": "Muntasirmamunimran / Wikimedia Commons",
+          "text": "Ludzie siedzą na dachach wagonów w Dhace w 2010 roku. Tak właśnie wygląda jazda na zewnątrz pociągu z powodu tłoku."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-02",
+        "who": "Szekspir",
+        "initials": "WS",
+        "category": "Literatura",
+        "hype": 3,
+        "title": "Istnieją sztuki przypisywane Szekspirowi, których on najpewniej nie napisał",
+        "summary": "To tzw. apokryfy szekspirowskie: sztuki i wiersze, które czasem przypisywano Szekspirowi, choć jego autorstwo jest sporne.",
+        "body": [
+          "Apokryfy szekspirowskie to grupa sztuk i wierszy, które w różnych czasach przypisywano Williamowi Szekspirowi, samemu albo we współpracy, choć jego autorstwo jest podważane.",
+          "To co innego niż słynny spór o to, czy Szekspir napisał swoje uznane dzieła: tu chodzi o teksty spoza kanonu, które trafiały pod jego nazwisko. Na zdjęciu karta tytułowa trzeciego folio jego dzieł."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Shakespeare_apocrypha"
+          },
+          {
+            "name": "Royal Shakespeare Company",
+            "url": "https://www.rsc.org.uk/news/thomas-cromwell-in-shakespeare"
+          }
+        ],
+        "insta": {
+          "tytul": "Pod nazwiskiem Szekspira krążą sztuki, których pewnie nie napisał",
+          "opis": "Nazywa się je apokryfami szekspirowskimi. To co innego niż teoria, że Szekspir w ogóle nie pisał swoich dzieł."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Third_folio.JPG",
+          "href": "https://commons.wikimedia.org/wiki/File:Third_folio.JPG",
+          "credit": "Philip Chetwinde / Wikimedia Commons, Public domain",
+          "alt": "Karta tytułowa trzeciego folio dzieł Szekspira",
+          "caption": "Karta tytułowa trzeciego folio dzieł Szekspira."
+        },
+        "caption": {
+          "credit": "Philip Chetwinde / Wikimedia Commons",
+          "text": "Karta tytułowa trzeciego folio dzieł Szekspira. Zbiorowe wydania jego dzieł to jedno z miejsc, gdzie spory o autorstwo są najbardziej widoczne."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-02",
+        "who": "Przyroda",
+        "initials": "AH",
+        "category": "Przyroda",
+        "hype": 4,
+        "title": "Australijska osa nazywa się Aha ha. Nazwa wzięła się z żartu entomologów",
+        "summary": "Gdy entomolog Arnold Menke dostał nowe osy z Australii, zawołał „Aha! Nowy gatunek!”, a kolega odparł sceptycznie „ha!”. Tak powstały nazwy Aha i Aha ha.",
+        "body": [
+          "Osy zebrał pod koniec lat 70. Howard Ensign Evans i wysłał je Arnoldowi Menke. Ten miał zawołać „Aha! Nowy gatunek!”, na co kolega Eric Grissell rzucił z powątpiewaniem „ha!”. Menke nazwał rodzaj Aha, jeden gatunek Aha evansi, a drugi Aha ha.",
+          "Według Australian Geographic Menke zmienił nawet tablicę rejestracyjną auta na „AHA HA”. Osa żyje tylko w okolicach Kununurry w Australii Zachodniej."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Aha_ha"
+          },
+          {
+            "name": "Australian Geographic",
+            "url": "https://www.australiangeographic.com.au/?p=78263"
+          }
+        ],
+        "insta": {
+          "tytul": "Ta osa naprawdę nazywa się Aha ha",
+          "opis": "Entomolog zawołał „Aha! Nowy gatunek!”, kolega odpowiedział „ha!”. I tak zostało."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Aha_ha_distribution.png",
+          "href": "https://commons.wikimedia.org/wiki/File:Aha_ha_distribution.png",
+          "credit": "Commonwealth of Australia / Wikimedia Commons, CC BY 4.0",
+          "alt": "Mapa Australii z zaznaczonym zasięgiem osy Aha ha",
+          "caption": "Mapa występowania osy Aha ha w Australii."
+        },
+        "caption": {
+          "credit": "Commonwealth of Australia / Wikimedia Commons",
+          "text": "Mapa pokazuje, jak mały jest zasięg osy Aha ha: tylko okolice Kununurry w Australii Zachodniej."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-02",
+        "who": "Średniowiecze",
+        "initials": "PJ",
+        "category": "Historia",
+        "hype": 4,
+        "title": "Przez wieki Europejczycy szukali królestwa księdza Jana, władcy, który nigdy nie istniał",
+        "summary": "Od XII wieku po Europie krążyły listy rzekomego chrześcijańskiego króla ze Wschodu. Kartografowie umieszczali go na mapach, a papież wysłał do niego posła.",
+        "body": [
+          "Legenda o księdzu Janie (Prester John) zaczęła się w 1145 roku, a od ok. 1165 krążyły sfałszowane listy, w których opisywał swoje wspaniałe chrześcijańskie królestwo. Nikt nie wiedział, skąd się wzięły.",
+          "W 1177 roku papież Aleksander III wysłał na jego poszukiwanie swojego lekarza, po którym słuch zaginął. Mapy przez wieki lokowały królestwo w Azji Środkowej, Indiach, Chinach albo Etiopii, choć według historyków był to wymysł Europejczyków."
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia (EN)",
+            "url": "https://en.wikipedia.org/wiki/Prester_John"
+          },
+          {
+            "name": "History Today",
+            "url": "https://www.historytoday.com/archive/feature/prester-john-king-who-wasnt-there"
+          }
+        ],
+        "insta": {
+          "tytul": "Europa przez wieki szukała króla, który nigdy nie istniał",
+          "opis": "Ksiądz Jan miał rządzić chrześcijańskim królestwem na Wschodzie. Papież wysłał do niego posła, a mapy pokazywały go aż do XVII wieku."
+        },
+        "image": {
+          "kind": "wolne",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Prester_John.jpg",
+          "href": "https://commons.wikimedia.org/wiki/File:Prester_John.jpg",
+          "credit": "Diogo Homem / Wikimedia Commons, Public domain",
+          "alt": "Ksiądz Jan na tronie na dawnej mapie",
+          "caption": "Ksiądz Jan na mapie Diogo Homema z XVI wieku."
+        },
+        "caption": {
+          "credit": "Diogo Homem / Wikimedia Commons",
+          "text": "Ksiądz Jan na tronie na XVI-wiecznej mapie Diogo Homema. Takie mapy przez wieki umacniały wiarę, że jego królestwo istnieje."
+        },
+        "slot": "15:00"
+      },
+      {
+        "region": "world",
+        "published": "2027-01-02",
         "who": "Jedzenie",
         "initials": "JE",
         "category": "Jedzenie",
